@@ -6,12 +6,14 @@
 Сухой прогон механики без сети и оплаты (демо-LLM):
     .venv/bin/python scripts/tui_video.py --demo
 
-Результат: images/demo.svg — «терминальная запись» ~3 мин: приложение
-запускается через Textual Pilot, по сценарию вводятся вопросы (RAG с
+Результат: images/demo.svg — «живая» терминальная запись ~3 мин. Приложение
+запускается через Textual Pilot; по сценарию вводятся вопросы (RAG с
 цитатами, закуп через MCP-сервер, veto против Тренера, скилл «Превью
-матча»), снимаются кадры и склеиваются в анимированный SVG с титрами.
-Кадры — настоящие скриншоты терминала (SMIL-анимация, работает в браузере
-и в README на GitHub через <img>).
+матча»). Кадры снимаются непрерывно: вопрос печатается посимвольно, во
+время ответа экран опрашивается каждые POLL секунд (трассировка заполняется
+в реальном времени), одинаковые соседние кадры схлопываются, паузы сжаты
+time-lapse'ом. Кадры — настоящие скриншоты терминала, склейка — SMIL-анимация
+(работает в браузере и в README на GitHub через <img>).
 """
 from __future__ import annotations
 
@@ -19,12 +21,13 @@ import argparse
 import asyncio
 import re
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from rich.console import Console
+from rich.console import Console, Group
 from rich.panel import Panel
 from rich.text import Text
 from textual.widgets import Input
@@ -32,34 +35,70 @@ from textual.widgets import Input
 from cs2agent.cli import build_session
 from cs2agent.config import load_settings
 from cs2agent.tui.app import ConsoleApp
-from cs2agent.tui.demo import chat_model, submit_and_wait, veto_model
+from cs2agent.tui.demo import veto_model
 
 WIDTH, HEIGHT = 110, 34
+POLL = 0.5          # опрос завершения хода, с
+SNAP_INTERVAL = 1.5  # минимальный интервал снимка экрана, с
+TYPE_STEP = 9       # символов на кадр печати вопроса
+MIN_DUR = 0.12      # минимальная длительность кадра, с
+FREEZE = 2.0        # до этой длительности пауза идёт в реальном времени
+SQUEEZE = 0.25      # коэффициент сжатия пауз длиннее FREEZE (time-lapse)
+MAX_TURN_FRAMES = 18  # максимум различных кадров на ход (прореживание)
+TARGET_TOTAL = 175.0  # целевая длительность видео, с
 
-# сценарий демо: (титр, длительность) и ходы; длительности дают ~3 минуты
-TITLE_CARDS: list[tuple[str, str, float]] = [
-    ("Штаб аналитика", "агент-аналитик киберспорта CS 2 · RAG · MCP · veto · скиллы\nЛабораторная работа 3 · МАИ · Зинин Владислав Владимирович", 7.0),
-    ("RAG-поиск по корпусу", "снимок Liquipedia (25 мейджоров, 35 команд) + rulebook Valve;\nлокальные эмбеддинги, ответы с цитатами и ссылками на источники", 7.0),
-    ("MCP-сервер cs2-data", "отдельный процесс по stdio: характеристики оружия, VRS-рейтинги,\nэкономика закупа, коллауты карт — агент зовёт инструменты MCP", 7.0),
-    ("Veto против Тренера", "субагент «Тренер» с собственной стратегией, handoff через Agents SDK;\nконечный автомат BO3: бан-бан · пик-пик · бан-бан · решающая карта", 7.0),
-    ("Скилл «Превью матча»", "подключаемая инструкция: агент меняет формат ответа\nи собирает структурированный предматчевый отчёт", 7.0),
-    ("Итоги", "весь цикл рассуждений виден в трассировке; факты — с источниками.\nПодробнее: README.md · тесты: pytest (74 зелёных)", 10.0),
+# титры: (заголовок, подпись)
+TITLE_CARDS: list[tuple[str, str]] = [
+    (
+        "Штаб аналитика",
+        "агент-аналитик киберспорта CS 2 · RAG · MCP · veto · скиллы\n"
+        "Лабораторная работа 3 · МАИ · Зинин Владислав Владимирович",
+    ),
+    (
+        "RAG-поиск по корпусу",
+        "снимок Liquipedia (25 мейджоров, 35 команд) + rulebook Valve;\n"
+        "локальные эмбеддинги, ответы с цитатами и ссылками на источники",
+    ),
+    (
+        "MCP-сервер cs2-data",
+        "отдельный процесс по stdio: характеристики оружия, VRS-рейтинги,\n"
+        "экономика закупа, коллауты карт — агент зовёт инструменты MCP",
+    ),
+    (
+        "Veto против Тренера",
+        "субагент «Тренер» с собственной стратегией, handoff через Agents SDK;\n"
+        "конечный автомат BO3: бан-бан · пик-пик · бан-бан · решающая карта",
+    ),
+    (
+        "Скилл «Превью матча»",
+        "подключаемая инструкция: агент меняет формат ответа\n"
+        "и собирает структурированный предматчевый отчёт",
+    ),
+    (
+        "Итоги",
+        "весь цикл рассуждений виден в трассировке; факты — с источниками.\n"
+        "Подробнее: README.md и REPORT.md · тесты: pytest (75 зелёных)",
+    ),
 ]
 
+# ходы демо: (сообщение, сколько держать итоговый кадр, с)
 REAL_PLAN: list[tuple[str, float]] = [
-    ("кто выиграл ESL One Cologne 2014?", 22.0),
-    ("что купить на второй раунд при бюджете 3000$?", 22.0),
-    ("сыграем veto, бан мираж", 18.0),
-    ("пик Nuke", 16.0),
-    ("бан Ancient", 16.0),
-    ("подключи скилл match-preview и сделай превью матча Team Spirit против MOUZ", 24.0),
+    ("кто выиграл ESL One Cologne 2014?", 12.0),
+    ("что купить на второй раунд при бюджете 3000$?", 12.0),
+    ("сыграем veto, бан мираж", 9.0),
+    ("пик Nuke", 9.0),
+    ("бан Ancient", 10.0),
+    ("подключи скилл match-preview и сделай превью матча Team Spirit против MOUZ", 14.0),
 ]
 
 DEMO_PLAN: list[tuple[str, float]] = [
-    ("сыграем veto, бан мираж", 12.0),
-    ("пик Nuke", 12.0),
-    ("бан Ancient", 12.0),
+    ("сыграем veto, бан мираж", 6.0),
+    ("пик Nuke", 6.0),
+    ("бан Ancient", 7.0),
 ]
+
+
+# --- работа с кадрами SVG ---
 
 
 def _inner(svg: str) -> tuple[str, float, float]:
@@ -68,9 +107,7 @@ def _inner(svg: str) -> tuple[str, float, float]:
     if not m:
         raise ValueError("не нашёл viewBox в SVG-кадре")
     w, h = float(m.group(1)), float(m.group(2))
-    start = m.end()
-    end = svg.rindex("</svg>")
-    return svg[start:end], w, h
+    return svg[m.end(): svg.rindex("</svg>")], w, h
 
 
 def _namespace(inner: str, prefix: str) -> str:
@@ -81,10 +118,8 @@ def _namespace(inner: str, prefix: str) -> str:
     return inner
 
 
-def title_frame(title: str, subtitle: str) -> str:
+def title_frame(title: str, subtitle: str, viewbox: tuple[float, float]) -> str:
     """Титр-кадр в стиле терминала (rich export_svg, тот же размер кадра)."""
-    from rich.console import Group
-
     console = Console(record=True, width=WIDTH, height=HEIGHT)
     body = Group(
         Text("\n\n\n"),
@@ -96,33 +131,141 @@ def title_frame(title: str, subtitle: str) -> str:
     console.print(
         Panel(body, border_style="blue", title="Штаб аналитика — консоль", title_align="left")
     )
-    inner, w, h = _inner(console.export_svg(title=""))
-    # масштабируем титр к размеру кадров приложения, если метрики разошлись
-    app_w, app_h = _APP_VIEWBOX
-    if (w, h) != (app_w, app_h):
-        scale_x, scale_y = app_w / w, app_h / h
-        inner = f'<g transform="scale({scale_x:.4f} {scale_y:.4f})">{inner}</g>'
-    return inner
+    svg = console.export_svg(title="")
+    inner, w, h = _inner(svg)
+    if (w, h) != viewbox:
+        # масштабируем титр к размеру кадров приложения, если метрики разошлись
+        inner = (
+            f'<g transform="scale({viewbox[0] / w:.4f} {viewbox[1] / h:.4f})">{inner}</g>'
+        )
+        svg = (
+            f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {viewbox[0]} {viewbox[1]}"'
+            f' width="{int(viewbox[0])}" height="{int(viewbox[1])}">{inner}</svg>'
+        )
+    return svg
 
 
-# viewBox кадров приложения узнаем при первом кадре; до этого — заглушка
-_APP_VIEWBOX = (1360.0, 879.6)
+def squeeze(gap: float) -> float:
+    """Длительность паузы в видео: короткие — в реальном времени, длинные — time-lapse."""
+    return min(gap, FREEZE) + max(0.0, gap - FREEZE) * SQUEEZE
 
 
-def assemble(frames: list[tuple[str, float]], out: Path) -> None:
-    """Кадры + длительности → анимированный SVG (SMIL, без цикла)."""
-    w, h = _APP_VIEWBOX
+class Recorder:
+    """Снимает кадры приложения и превращает их в раскадровку с длительностями.
+
+    Кадры дедуплицируются на лету (одинаковые соседние схлопываются), внутри
+    одного хода прореживаются до MAX_TURN_FRAMES, паузы сжимаются time-lapse'ом.
+    """
+
+    def __init__(self, app: ConsoleApp) -> None:
+        self.app = app
+        # раскадровка на лету: (svg, момент снятия); одинаковые соседи схлопываются
+        self.board: list[tuple[str, float]] = []
+        self._last_snap = 0.0
+        self._last_svg: str | None = None
+        self._holds: dict[int, float] = {}  # индекс в board → сколько держать
+        self.viewbox: tuple[float, float] = (1360.0, 879.6)
+
+    def snap(self, *, force: bool = True) -> None:
+        """Снимает кадр; не чаще SNAP_INTERVAL (если не force), дубли пропускает."""
+        now = time.monotonic()
+        if not force and now - self._last_snap < SNAP_INTERVAL:
+            return
+        svg = self.app.export_screenshot()
+        if not self.board:
+            self.viewbox = _inner(svg)[1:]
+        self._last_snap = now
+        if svg == self._last_svg:
+            return
+        self._last_svg = svg
+        self.board.append((svg, now))
+
+    def hold_last(self, hold: float) -> None:
+        """Итоговый кадр секции держится на экране hold секунд."""
+        self._holds[len(self.board) - 1] = hold
+
+    async def type_message(self, pilot, message: str) -> None:
+        """Печатает вопрос посимвольно, снимая кадры."""
+        inp = self.app.query_one("#prompt", Input)
+        for i in range(TYPE_STEP, len(message) + TYPE_STEP, TYPE_STEP):
+            inp.value = message[:i]
+            await pilot.pause()
+            self.snap()
+        inp.value = message
+        await pilot.pause()
+        self.snap()
+
+    async def run_turn(self, pilot, message: str, hold: float) -> None:
+        """Отправляет сообщение и снимает экран, пока агент отвечает."""
+        target = self.app.turns_done + 1
+        start = len(self.board)
+        await pilot.press("enter")
+        while self.app.turns_done < target:
+            await asyncio.sleep(POLL)
+            await pilot.pause()
+            self.snap(force=False)
+        await pilot.pause()
+        self.snap()
+        self._thin(start)
+        self.hold_last(hold)
+
+    def _thin(self, start: int) -> None:
+        """Прореживает кадры хода до MAX_TURN_FRAMES (равномерно)."""
+        turn = self.board[start:]
+        if len(turn) <= MAX_TURN_FRAMES:
+            return
+        step = len(turn) / MAX_TURN_FRAMES
+        kept_idx = {round(i * step) for i in range(MAX_TURN_FRAMES)}
+        kept_idx.add(len(turn) - 1)  # итоговый кадр не теряем
+        self.board = self.board[:start] + [turn[i] for i in sorted(kept_idx)]
+
+    def frames(self, title_cards: list[tuple[str, str, int, float]]) -> list[tuple[str, float]]:
+        """Раскадровка + длительности (сжатие пауз) + титры.
+
+        title_cards: (заголовок, подпись, индекс вставки в board, длительность).
+        """
+        n = len(self.board)
+        # длительность кадра = время до следующего (со сжатием пауз), либо hold
+        out: list[tuple[str, float]] = []
+        for i, (svg, t) in enumerate(self.board):
+            if i in self._holds:
+                dur = self._holds[i]
+            else:
+                gap = self.board[i + 1][1] - t if i + 1 < len(self.board) else 1.0
+                dur = squeeze(gap)
+            out.append((svg, max(dur, MIN_DUR)))
+        # титры вставляются после кадра с записанным индексом
+        result: list[tuple[str, float]] = []
+        cursor = 0
+        for title, subtitle, at, dur in sorted(title_cards, key=lambda c: c[2]):
+            pos = min(at + 1, n)
+            result.extend(out[cursor:pos])
+            result.append((title_frame(title, subtitle, self.viewbox), dur))
+            cursor = pos
+        result.extend(out[cursor:])
+        # растяжка до целевой длительности (не быстрее реального времени)
+        total = sum(d for _, d in result)
+        if total < TARGET_TOTAL:
+            scale = min(TARGET_TOTAL / total, 1.6)
+            result = [(svg, d * scale) for svg, d in result]
+        return result
+
+
+def assemble(frames: list[tuple[str, float]], out: Path) -> float:
+    """Раскадровка → анимированный SVG (SMIL, без цикла). Возвращает длительность."""
     groups = []
     t = 0.0
-    for i, (inner, dur) in enumerate(frames):
+    for i, (svg, dur) in enumerate(frames):
+        inner, _, _ = _inner(svg)
         begin = f"{t:.2f}s"
         t += dur
         freeze = ' fill="freeze"' if i == len(frames) - 1 else ""
         groups.append(
             f'<g display="none">'
             f'<set attributeName="display" to="inline" begin="{begin}" dur="{dur:.2f}s"{freeze}/>'
-            f"{inner}</g>"
+            f"{_namespace(inner, f'f{i}')}</g>"
         )
+    w, h = _inner(frames[0][0])[1:]
     doc = (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" '
         f'width="{int(w)}" height="{int(h)}">\n'
@@ -131,7 +274,7 @@ def assemble(frames: list[tuple[str, float]], out: Path) -> None:
         + "\n</svg>\n"
     )
     out.write_text(doc, encoding="utf-8")
-    print(f"видео: {out} ({t:.0f} с, {len(frames)} кадров)")
+    return t
 
 
 def _app_real() -> ConsoleApp:
@@ -142,111 +285,66 @@ def _app_real() -> ConsoleApp:
     return ConsoleApp(session=session, model_name=settings.model_name)
 
 
-async def record_real() -> list[tuple[str, float]]:
-    """Полный демо-сценарий на реальном LLM: все режимы за одну сессию."""
-    global _APP_VIEWBOX
-    app = _app_real()
-    frames: list[tuple[str, float]] = []
-
+async def _record(plan: list[tuple[str, float]], app: ConsoleApp, *, demo: bool) -> Path:
+    rec = Recorder(app)
     async with app.run_test(size=(WIDTH, HEIGHT)) as pilot:
-        first = app.export_screenshot()
-        _, w, h = _inner(first)
-        _APP_VIEWBOX = (w, h)
-        frames.append((_namespace(_inner(first)[0], "f0"), 6.0))
-
-        steps = iter(REAL_PLAN)
-        card = iter(TITLE_CARDS)
-
-        def next_card() -> tuple[str, str, float]:
-            return next(card)
-
-        # 1) RAG-вопрос с цитатами
-        t, s, d = next_card()
-        frames.append((_namespace(title_frame(t, s), "t0"), d))
-        message, dur = next(steps)
-        await submit_and_wait(app, pilot, message)
         await pilot.pause()
-        frames.append((_namespace(_inner(app.export_screenshot())[0], "f1"), dur))
+        rec.snap()
+        rec.hold_last(4.0)  # стартовый кадр
 
-        # 2) закуп через MCP
-        t, s, d = next_card()
-        frames.append((_namespace(title_frame(t, s), "t1"), d))
-        message, dur = next(steps)
-        await submit_and_wait(app, pilot, message)
-        await pilot.pause()
-        frames.append((_namespace(_inner(app.export_screenshot())[0], "f2"), dur))
+        cards: list[tuple[str, str, int, float]] = []
+        card_titles = iter(TITLE_CARDS)
 
-        # 3) veto против Тренера (3 хода пользователя)
-        t, s, d = next_card()
-        frames.append((_namespace(title_frame(t, s), "t2"), d))
-        for i, (message, dur) in enumerate(
-            [s for s in REAL_PLAN[2:5]]
-        ):
-            await submit_and_wait(app, pilot, message)
-            await pilot.pause()
-            frames.append(
-                (_namespace(_inner(app.export_screenshot())[0], f"f{3 + i}"), dur)
-            )
-        # экран veto после F2
-        await pilot.press("f2")
-        await pilot.pause()
-        frames.append((_namespace(_inner(app.export_screenshot())[0], "f6"), 14.0))
-        await pilot.press("f2")
-        await pilot.pause()
+        def add_card(dur: float = 5.0) -> None:
+            title, subtitle = next(card_titles)
+            cards.append((title, subtitle, len(rec.board) - 1, dur))
 
-        # 4) скилл «Превью матча»
-        t, s, d = next_card()
-        frames.append((_namespace(title_frame(t, s), "t3"), d))
-        message, dur = REAL_PLAN[5]
-        await submit_and_wait(app, pilot, message)
-        await pilot.pause()
-        frames.append((_namespace(_inner(app.export_screenshot())[0], "f7"), dur + 6.0))
+        add_card()  # заставка
 
-        # 5) финальный титр итогов (последний кадр приложения остаётся до конца f7)
-        t, s, d = TITLE_CARDS[-1]
-        frames.append((_namespace(title_frame(t, s), "t4"), d))
+        for i, (message, hold) in enumerate(plan):
+            await rec.type_message(pilot, message)
+            await rec.run_turn(pilot, message, hold)
+            # титры между смысловыми блоками: после RAG-вопроса, после MCP-вопроса,
+            # после veto (перед скиллом) — плюс экран veto внутри блока
+            if i == 1:
+                add_card()
+            if i == 4:
+                # экран veto после завершённого BO3
+                await pilot.press("f2")
+                await pilot.pause()
+                rec.snap()
+                rec.hold_last(12.0)
+                await pilot.press("f2")
+                await pilot.pause()
+                add_card()
+        # финальный титр держим дольше
+        title, subtitle = TITLE_CARDS[-1]
+        cards.append((title, subtitle, len(rec.board) - 1, 12.0))
 
-    return frames
-
-
-async def record_demo() -> list[tuple[str, float]]:
-    """Сухой прогон механики: демо-LLM без сети (валидация склейки кадров)."""
-    global _APP_VIEWBOX
-    from cs2agent.session import AgentSession
-
-    from cs2agent.tui.demo import demo_index
-
-    session = AgentSession(model=veto_model(), index=demo_index())
-    app = ConsoleApp(session=session, model_name="демо-LLM")
-    frames: list[tuple[str, float]] = []
-    async with app.run_test(size=(WIDTH, HEIGHT)) as pilot:
-        first = app.export_screenshot()
-        _, w, h = _inner(first)
-        _APP_VIEWBOX = (w, h)
-        frames.append((_namespace(_inner(first)[0], "f0"), 4.0))
-        for i, (message, dur) in enumerate(DEMO_PLAN):
-            await submit_and_wait(app, pilot, message)
-            await pilot.pause()
-            frames.append(
-                (_namespace(_inner(app.export_screenshot())[0], f"f{i + 1}"), dur)
-            )
-        await pilot.press("f2")
-        await pilot.pause()
-        frames.append((_namespace(_inner(app.export_screenshot())[0], "fz"), 8.0))
-        t, s, d = TITLE_CARDS[0]
-        frames.append((_namespace(title_frame(t, s), "t0"), d))
-    return frames
+        frames = rec.frames(cards)
+        out = ROOT / "images" / ("demo-dryrun.svg" if demo else "demo.svg")
+        out.parent.mkdir(exist_ok=True)
+        total = assemble(frames, out)
+        print(f"видео: {out} ({total:.0f} с, {len(frames)} кадров)")
+        return out
 
 
 async def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--demo", action="store_true", help="без сети, демо-LLM")
     args = parser.parse_args()
-    frames = await (record_demo() if args.demo else record_real())
-    images = ROOT / "images"
-    images.mkdir(exist_ok=True)
-    out = images / "demo.svg" if not args.demo else images / "demo-dryrun.svg"
-    assemble(frames, out)
+    if args.demo:
+        from cs2agent.session import AgentSession
+
+        from cs2agent.tui.demo import demo_index
+
+        app = ConsoleApp(
+            session=AgentSession(model=veto_model(), index=demo_index()),
+            model_name="демо-LLM",
+        )
+    else:
+        app = _app_real()
+    await _record(DEMO_PLAN if args.demo else REAL_PLAN, app, demo=args.demo)
 
 
 if __name__ == "__main__":

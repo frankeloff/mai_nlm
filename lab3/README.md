@@ -10,8 +10,9 @@
 
 ## Демонстрация
 
-- **Видео (~3 мин, анимированный SVG, записан скриптом с реальным DeepSeek):** [`images/demo.svg`](images/demo.svg) — все режимы: RAG с цитатами, закуп через MCP, veto против Тренера, скилл «Превью матча».
+- **Видео (~3 мин, анимированный SVG):** [`images/demo.svg`](images/demo.svg) — «живая» запись реальной сессии с DeepSeek: вопрос печатается посимвольно, трассировка ReAct заполняется по ходу ответа (стриминг чанками, вызовы инструментов, handoff к Тренеру), паузы сжаты time-lapse'ом. Все режимы: RAG с цитатами, закуп через MCP, veto против Тренера, скилл «Превью матча».
 - **Скриншоты:** [`images/01-dialog.svg`](images/01-dialog.svg) — диалог + трассировка ReAct; [`images/02-veto.svg`](images/02-veto.svg) — экран veto (пул, ходы, итог).
+- **Отчёт по лабораторной:** [`REPORT.md`](REPORT.md).
 
 ![Диалог с трассировкой ReAct](images/01-dialog.svg)
 
@@ -63,7 +64,7 @@ python scripts/build_index.py   # индекс корпуса (кэширует�
 cs2hq            # TUI «Консоль агента» (или: python -m cs2agent.tui.app)
 cs2hq-chat       # тот же агент в простом CLI-режиме
 
-pytest           # 74 теста: сессия, RAG, MCP, veto, TUI (Pilot) — без сети
+pytest           # 75 тестов: сессия, RAG, MCP, veto, TUI (Pilot) — без сети
 ```
 
 Артефакты демо воспроизводимы скриптами: `python scripts/tui_screenshots.py` (скриншоты), `python scripts/tui_video.py` (видео, `--demo` — без сети).

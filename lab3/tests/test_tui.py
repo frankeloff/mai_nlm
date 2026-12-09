@@ -111,6 +111,25 @@ async def test_handoff_and_coach_moves_appear_in_trace() -> None:
         assert "coach_veto_move" in trace
 
 
+async def test_streaming_deltas_chunked_into_trace() -> None:
+    """Стриминг ответа виден в трассировке чанками, без пословного мусора."""
+    app = build_app(chat_model())
+    async with app.run_test() as pilot:
+        words = ["NiP ", "взяли ", "верх ", "над ", "fnatic ", "2:1 ", "и ", "впервые ",
+                 "выиграли ", "мейджор ", "ESL ", "One ", "Cologne ", "2014 ", "дома "]
+        for w in words:
+            app._handle(SessionEvent(type="text_delta", text=w))
+        app._handle(SessionEvent(type="message", text="NiP взяли верх над fnatic (2:1)."))
+        await pilot.pause()
+
+        chunks = [l for l in app.trace_lines if l.startswith("✎")]
+        assert len(chunks) >= 2, "стрим не разбился на чанки"
+        assert all(len(l) < 200 for l in chunks), "чанки слишком длинные"
+        # хвост стрима дошёл, полный ответ — в диалоге
+        assert any("Cologne" in c for c in chunks)
+        assert "NiP взяли верх над fnatic (2:1)." in "\n".join(app.chat_transcript)
+
+
 async def test_screenshot_export() -> None:
     """export_screenshot отдаёт SVG — заготовка артефактов тикета 07."""
     app = build_app(chat_model())

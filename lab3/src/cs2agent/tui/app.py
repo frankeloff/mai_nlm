@@ -66,6 +66,7 @@ class ConsoleApp(App[None]):
         self.active_skill: str | None = None
         self.tokens_in = 0
         self.tokens_out = 0
+        self._delta_buffer = ""
 
     # --- компоновка ---
 
@@ -106,6 +107,7 @@ class ConsoleApp(App[None]):
         """Один ход диалога: события сессии → диалог/трассировка/статус/veto."""
         try:
             self._write_chat(f"» {message}", is_user=True)
+            self._delta_buffer = ""
             async with self.session:
                 async for event in self.session.send(message):
                     self._handle(event)
@@ -117,13 +119,23 @@ class ConsoleApp(App[None]):
     def _handle(self, event: SessionEvent) -> None:
         """Событие сессии → соответствующий виджет.
 
-        ``text_delta`` (стриминг ответа) не пишется в трассировку: фрагменты
-        по слову — шум, полный ответ приходит событием ``message``.
+        ``text_delta`` (стриминг ответа) пишется в трассировку чанками
+        ~60 символов: ответ агента виден «печатающимся», но без пословного
+        мусора; полный текст приходит событием ``message``.
         """
         if event.type == "message":
             text = event.text or ""
             self._write_chat(text)
-            self._write_trace(f"✎ ответ: {self._oneline(text)[:80]}…")
+            if self._delta_buffer:
+                self._write_trace(f"✎ {self._delta_buffer}")  # хвост стрима
+            else:
+                self._write_trace(f"✎ ответ: {self._oneline(text)[:80]}…")
+            self._delta_buffer = ""
+        elif event.type == "text_delta":
+            self._delta_buffer += event.text or ""
+            if len(self._delta_buffer) >= 60:
+                self._write_trace(f"✎ {self._delta_buffer}")
+                self._delta_buffer = ""
         elif event.type == "tool_call":
             self._write_trace(f"⚙ {event.name}({event.arguments})")
         elif event.type == "tool_result":
