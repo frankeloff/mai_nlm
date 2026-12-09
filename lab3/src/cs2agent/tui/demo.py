@@ -61,17 +61,23 @@ def veto_model() -> ScriptedModel:
             [
                 function_call(
                     name="coach_veto_move",
-                    arguments={"map_name": "Inferno", "reason": "их сильная карта"},
+                    arguments={
+                        "map_name": "Inferno",
+                        "reason": "твоя сильная карта — не отдам её тебе",
+                    },
                     call_id="v2",
                 )
             ],
-            [assistant_message("Забанил Inferno — их сильная карта. Твой пик.")],
+            [assistant_message("Забанил Inferno — ваша сильная карта. Ваш пик.")],
             [function_call(name="veto_move", arguments={"map_name": "Nuke"}, call_id="v3")],
             [function_call(name="transfer_to_trener", arguments={}, call_id="h2")],
             [
                 function_call(
                     name="coach_veto_move",
-                    arguments={"map_name": "Overpass"},
+                    arguments={
+                        "map_name": "Overpass",
+                        "reason": "наш комфортный пик — на нём мы сыграны",
+                    },
                     call_id="v4",
                 )
             ],
@@ -81,7 +87,10 @@ def veto_model() -> ScriptedModel:
             [
                 function_call(
                     name="coach_veto_move",
-                    arguments={"map_name": "Anubis"},
+                    arguments={
+                        "map_name": "Anubis",
+                        "reason": "убираю твою сильную — решающая останется на Dust II",
+                    },
                     call_id="v6",
                 )
             ],

@@ -187,18 +187,26 @@ class ConsoleApp(App[None]):
         self.query_one("#veto-board", Static).update(self._render_veto(state))
 
     def _render_veto(self, state: VetoState | None) -> str:
-        """Состояние veto → текст доски: пул, ходы, следующий ход, итог."""
+        """Состояние veto → текст доски: пул, стороны, ходы, итог."""
         if state is None:
             return (
                 "Veto не начато.\n\n"
                 "Скажи в чате «сыграем veto», чтобы начать баны и пики\n"
                 "против субагента-«Тренера»."
             )
-        lines = ["Veto BO3 — пул активных карт", ""]
         taken = {m.map for m in state.moves}
-        lines.append(
-            "Пул: " + ", ".join(f"✗ {m}" if m in taken else m for m in state.pool)
-        )
+        lines = [
+            "Veto BO3 — активный маппул CS 2 (7 карт Active Duty,",
+            "тот же набор, что в коллаутах MCP-сервера cs2-data)",
+            "",
+            "Пул: " + ", ".join(f"✗ {m}" if m in taken else m for m in state.pool),
+            "Порядок BO3: бан-бан · пик-пик · бан-бан · решающая (остаток)",
+            "",
+            "Стороны: ты — своя команда (банит первой);",
+            "Тренер — команда-соперник. Его стратегия: банит карты,",
+            "на которых силён ты, и пикует свои комфортные —",
+            "обоснование каждого его хода — в списке ходов ниже.",
+        ]
         if state.moves:
             lines += ["", "Ходы:"]
             for i, m in enumerate(state.moves, 1):
@@ -208,7 +216,14 @@ class ConsoleApp(App[None]):
                     f"{_ACTION_LABEL[m.action]} {m.map}{reason}"
                 )
         if state.is_finished:
-            lines += ["", "Карты матча: " + ", ".join(state.picked_maps)]
+            user_pick = next(m.map for m in state.moves if m.actor == "user" and m.action == "pick")
+            coach_pick = next(m.map for m in state.moves if m.actor == "coach" and m.action == "pick")
+            decider = self._oneline(", ".join(state.remaining_maps))
+            lines += [
+                "",
+                "Карты матча: "
+                f"{user_pick} (твой пик) · {coach_pick} (пик Тренера) · {decider} (решающая)",
+            ]
         else:
             who = _ACTOR_LABEL[state.current_actor or "user"]
             lines += [

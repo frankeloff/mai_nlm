@@ -10,8 +10,8 @@
 
 ## Демонстрация
 
-- **Видео (~3 мин, анимированный SVG):** [`images/demo.svg`](images/demo.svg) — «живая» запись реальной сессии с DeepSeek: вопрос печатается посимвольно, трассировка ReAct заполняется по ходу ответа (стриминг чанками, вызовы инструментов, handoff к Тренеру), паузы сжаты time-lapse'ом. Все режимы: RAG с цитатами, закуп через MCP, veto против Тренера, скилл «Превью матча».
-- **Скриншоты:** [`images/01-dialog.svg`](images/01-dialog.svg) — диалог + трассировка ReAct; [`images/02-veto.svg`](images/02-veto.svg) — экран veto (пул, ходы, итог).
+- **Видео (~3 мин, 175 с):** [`images/demo.mp4`](images/demo.mp4) — «живая» запись реальной сессии с DeepSeek, MP4 (H.264, 1080p, 30 fps, плавные кроссфейды между кадрами): вопрос печатается посимвольно, трассировка ReAct заполняется по ходу ответа (стриминг чанками, вызовы инструментов, handoff к Тренеру), паузы сжаты time-lapse'ом. Все режимы: RAG с цитатами, закуп через MCP, veto против Тренера, скилл «Превью матча». Тот же ролик без конвертации — [`images/demo.svg`](images/demo.svg) (анимированный SVG, SMIL).
+- **Скриншоты:** [`images/01-dialog.svg`](images/01-dialog.svg) — диалог + трассировка ReAct; [`images/02-veto.svg`](images/02-veto.svg) — экран veto: происхождение пула (Active Duty), порядок BO3, стороны и стратегия Тренера, обоснования его ходов, итог с разметкой «твой пик · пик Тренера · решающая».
 - **Отчёт по лабораторной:** [`REPORT.md`](REPORT.md).
 
 ![Диалог с трассировкой ReAct](images/01-dialog.svg)
@@ -67,7 +67,7 @@ cs2hq-chat       # тот же агент в простом CLI-режиме
 pytest           # 75 тестов: сессия, RAG, MCP, veto, TUI (Pilot) — без сети
 ```
 
-Артефакты демо воспроизводимы скриптами: `python scripts/tui_screenshots.py` (скриншоты), `python scripts/tui_video.py` (видео, `--demo` — без сети).
+Артефакты демо воспроизводимы скриптами: `python scripts/tui_screenshots.py` (скриншоты), `python scripts/tui_video.py` (видео-SVG, `--demo` — без сети), `python scripts/svg_to_mp4.py` (SVG → MP4 с кроссфейдами; нужны `resvg` и `ffmpeg`).
 
 ## AI Use Statement
 

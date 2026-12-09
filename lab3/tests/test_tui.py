@@ -92,8 +92,14 @@ async def test_veto_screen_updates_and_switches_by_key() -> None:
         await pilot.pause()
         text = str(board.content)
         assert "Mirage" in text, "пул карт не отображается"
+        assert "Active Duty" in text, "происхождение пула не объяснено"
+        assert "команда-соперник" in text, "сторона Тренера не объяснена"
         assert "Тренер" in text, "ходы соперника не отображаются"
-        assert "Карты матча: Nuke, Overpass, Dust II" in text, "итог veto не отображается"
+        assert "обоснование" in text, "ходы Тренера без обоснования"
+        assert "Nuke (твой пик)" in text and "Overpass (пик Тренера)" in text, (
+            "итог veto не размечен по сторонам"
+        )
+        assert "Dust II (решающая)" in text, "решающая карта не помечена"
 
         # F2 возвращает на экран диалога
         await pilot.press("f2")
