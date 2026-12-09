@@ -1,0 +1,2355 @@
+{{DISPLAYTITLE:PGL Major Kraków 2017}}
+{{Majors Navbox}}<br />
+{{Tabs static
+|name1=Overview |link1=PGL/2017/Krakow
+|name2=Offline Qualifier |link2=PGL/2017/Krakow/Offline Qualifier
+}}
+{{Infobox league
+|publishertier=Major
+|liquipediatier=S-Tier
+|valve=yes
+|name=PGL Major Kraków 2017
+|abbreviation=PGL Major
+|series=PGL Major
+|valvemajor=true
+|image=PGL Krakow Major 2017 allmode.png
+|icon=PGL Krakow Major 2017 allmode.png
+|organizer=PGL
+|sponsor=[https://www.twitch.tv/ Twitch]<br>[https://www.egb.com/ EGB]<br>[https://www.hyperxgaming.com/ HyperX]<br>[http://zowie.benq.com/ ZOWIE]<br>[https://strafe.com/ Strafe Esports]<br>[https://www.monsterenergy.com/gaming/ Monster Energy]<br>[https://www.plantronics.com/us/gaming/ Plantronics]<br>[https://www.boomeo.com/feature/krakow/ Boomeo]
+|game=csgo
+|type=Offline
+|country=Poland
+|city=Kraków
+|venue=[http://www.tauronarenakrakow.pl/en/ TAURON Arena Kraków]
+|format=Swiss System<br>Single Elimination {{abbr/Bo3}}
+|sdate=2017-07-16
+|edate=2017-07-23
+|web=http://major.pglesports.com/
+|prizepoolusd=1,000,000
+|twitch=pgl
+|twitter=pglesports
+|map1=Cache
+|map2=Cobblestone
+|map3=Inferno
+|map4=Mirage
+|map5=Nuke
+|map6=Overpass
+|map7=Train
+|team_number=16
+|previous=ELEAGUE/2017/Major{{!}}EL Atlanta 2017
+|next=ELEAGUE/2018/Major{{!}}EL Boston 2018
+}}
+
+==About==
+===Broadcast Talent===
+{{Tabs dynamic|name1=English Broadcast|name2=Russian Broadcast|name3=Polish Broadcast |This=1}}
+{{Tabs dynamic/tab|1}}
+{{box|start|padding=1em}}
+{{BroadcasterCard
+|position=Host|lang=English
+|b1=Redeye
+}}
+{{BroadcasterCard
+|position=Interviewer|lang=English
+|b1=SirScoots
+}}
+{{BroadcasterCard
+|position=Fluff|lang=English
+|b1=Mantrousse
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Analyst|lang=English
+|b1=Fifflaren
+|b2=moses
+|b3=natu
+|b4=SPUNJ
+|b5=YNk
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Commentator|lang=English
+|b1=Anders
+|b2=Semmler
+|b3=ddk
+|b4=JZFB
+|b5=HenryG
+|b6=Sadokist
+}}
+{{box|break}}
+{{BroadcasterCard
+|position=Observer|lang=English
+|b1=Prius
+|b2=sapphiRe
+}}
+{{box|end}}
+
+{{Tabs dynamic/tab|2}}
+{{box|start|padding=2em}}
+{{BroadcasterCard|lang=Russian
+|position=Host
+|b1=Tonya |b1name=Antonina Predko |b1flag=ua
+}}
+{{BroadcasterCard|lang=Russian
+|position=Analyst
+|b1=Petr1k |b1name=Aleksandr Petryk |b1flag=ua
+|b2=XAOC |b2name=Alexey Kucherov |b2flag=ua
+}}
+{{box|break|padding=2em}}
+{{BroadcasterCard|lang=Russian
+|position=Commentator
+|b1=HomeR
+|b2=KvaN
+|b3=LENINIW
+|b4=okrOha
+|b5=SL4M
+|b6=strike
+|b7=Tafa
+}}
+{{box|break|padding=2em}}
+{{BroadcasterCard|lang=Russian
+|position=Observer
+|b1=.ANKOR |b1name=Ivanko Denys |b1flag=ua |b1link=ANKOR
+|b2=Alewka |b2name=Alexey Adamchuk |b2flag=ua
+|b3=27 |b3name=Oleksandr Pleshakov |b3flag=ua
+}}
+{{box|end}}
+{{Tabs dynamic/tab|3}}
+{{box|start|padding=2em}}
+{{BroadcasterCard|lang=Polish
+|position=Commentator
+|b1=Izak
+|b2=vuzzey|b2name=Aleksander Kłos|b2flag=pl
+}}
+{{box|end}}
+{{Tabs dynamic/end}}
+
+===Format===
+[[File:Swiss System Graphic.png|thumbnail|335px|A graphical explanation of the Swiss System format]]
+* '''Group Stage:'''
+** 16 Team Swiss System Format
+** All matches are {{Abbr/Bo1}}
+** Top 8 Teams proceed to ''Playoffs''
+** Bottom 8 Teams are eliminated
+** {{Swiss Explained|pool tiebreaking=true
+|pool1=Top 4 teams at [[ELEAGUE/2017/Major|ELEAGUE Major 2017]]
+|pool2=5th-8th place teams at [[ELEAGUE/2017/Major|ELEAGUE Major 2017]]
+|pool3=1st-2nd teams, and two teams from 3rd-5th place teams at the [[PGL/2017/Krakow/Offline_Qualifier|Offline Qualifier]]
+|pool4=Remaining team from 3rd-5th place teams, and 6th-8th place teams at the [[PGL/2017/Krakow/Offline_Qualifier|Offline Qualifier]]
+}}
+
+* '''Playoffs:'''
+** Single-Elimination Bracket
+** All matches ''(including the finals)'' are a {{Abbr/Bo3}} series
+
+===Prize Pool===
+$1,000,000 {{Abbr/USD}} are spread among the teams as seen below:
+{{prize pool start |cutafter=8 |localcurrency=seed }}
+{{prize pool slot|place=1 |usdprize=500,000 |localprize=[[ELEAGUE/2018/Major|ELEAGUE Major: Boston 2018]]<br>''{{Abbr/Legend}}''|gambit |lastvs1=imt |lastscore1=2 |lastvsscore1=1}}
+{{prize pool slot|place=2 |usdprize=150,000 |localprize=[[ELEAGUE/2018/Major|ELEAGUE Major: Boston 2018]]<br>''{{Abbr/Legend}}''|imt |lastvs1=gambit |lastscore1=1 |lastvsscore1=2}}
+{{prize pool slot|place=3-4 |localprize=[[ELEAGUE/2018/Major|ELEAGUE Major: Boston 2018]]<br>''{{Abbr/Legend}}''|usdprize=70,000  |date=2017-07-22
+|astralis |lastvs1=gambit |lastscore1=1 |lastvsscore1=2
+|vp |lastvs2=imt |lastscore2=0 |lastvsscore2=2
+}}
+{{prize pool slot|place=5-8|localprize=[[ELEAGUE/2018/Major|ELEAGUE Major: Boston 2018]]<br>''{{Abbr/Legend}}''|usdprize=35,000
+|fnc |lastvs1=gambit |lastscore1=0 |lastvsscore1=2 |date=2017-07-21
+|sk |lastvs2=astralis |lastscore2=0 |lastvsscore2=2 
+|big |lastvs3=imt |lastscore3=1|lastvsscore3=2 
+|north |lastvs4=vp |lastscore4=0|lastvsscore4=2
+}}
+{{prize pool slot|place=9-11|localprize=[[ELEAGUE/2018/Major|ELEAGUE Major: Boston 2018]]<br>''{{Abbr/Challenger}}''|usdprize=8,750  |date=2017-07-19
+|c9 |lastvs1=vp |lastscore1=10 |lastvsscore1=16
+|f3|lastvs2=imt |lastscore2=6 |lastvsscore2=16
+|g2|lastvs3=fnc |lastscore3=10 |lastvsscore3=16
+}}
+{{prize pool slot|place=12-14|localprize=[[ELEAGUE/2018/Major|ELEAGUE Major: Boston 2018]]<br>''{{Abbr/Challenger}}''|usdprize=8,750  |date=2017-07-19
+|navi |lastvs1=fnc |lastscore1=12 |lastvsscore1=16
+|mouz |lastvs2=c9 |lastscore2=11 |lastvsscore2=16
+|penta |lastvs3=f3 |lastscore3=13 |lastvsscore3=16
+}}
+{{prize pool slot|place=15-16|localprize=[[ELEAGUE/2018/Major|ELEAGUE Major: Boston 2018]]<br>''{{Abbr/Challenger}}''|usdprize=8,750  |date=2017-07-18
+|faze |lastvs1=f3 |lastscore1=10|lastvsscore1=16
+|vega |lastvs2=penta |lastscore2=14 |lastvsscore2=16
+}}
+{{Prize pool end}}
+
+==Participants==
+{{TeamCardToggleButton|playerinfo=true}}
+===Legends===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Astralis
+|p1=device
+|p2=dupreeh
+|p3=Xyp9x
+|p4=Kjaerbye
+|p5=gla1ve
+|c=zonic 
+|qualifier=[[ELEAGUE/2017/Major|Atlanta Major 2017]]
+}}
+{{TeamCard
+|team=Virtus.pro
+|p1=TaZ
+|p2=NEO
+|p3=pashaBiceps
+|p4=Snax
+|p5=byali
+|c=kuben
+|qualifier=[[ELEAGUE/2017/Major|Atlanta Major 2017]]
+}}
+{{TeamCard
+|team=Fnatic
+|p1=olofmeister
+|p2=dennis
+|p3=KRIMZ
+|p4=JW
+|p5=flusha
+|c=Jumpy
+|qualifier=[[ELEAGUE/2017/Major|Atlanta Major 2017]]
+|inotes={{NoteBig
+|n1=February 4th - '''[[Fnatic]]''' and '''[[GODSENT]]''' exchange {{player|twist|flag=se}} and {{player|disco doplan|flag=se}} for {{player|JW|flag=se}} and {{player|flusha|flag=se}}. <ref>{{cite web|url=http://www.fnatic.com/content/96797|date=2017-02-04|title=Fnatic & Godsent Transfer Agreement|author=Robert "[[Inz]]" Wylie|publisher='''Fnatic'''}}</ref>
+}}
+}}
+{{TeamCard
+|team=SK Gaming
+|p1=FalleN
+|p2=fer
+|p3=coldzera
+|p4=TACO
+|p5=felps
+|qualifier=[[ELEAGUE/2017/Major|Atlanta Major 2017]]
+|inotes={{NoteBig
+|n1=February 5th - '''[[SK Gaming]]''' and '''[[Immortals]]''' swap {{player|felps|flag=br}} and {{player|fnx|flag=br}}.<ref>{{cite web|url=http://www.sk-gaming.com/content/1870353-sk-gaming-brings-in-felps-as-csgo-fifth|date=2017-02-05|title=SK Gaming Brings in felps as CS:GO Fifth|author=[[Evgeni Chardakov]]|publisher='''SK Gaming'''}}</ref>
+}}
+}}
+{{TeamCard
+|team=Natus Vincere
+|p1=seized
+|p2=GuardiaN
+|p3=Edward
+|p4=flamie
+|p5=s1mple
+|c=Andi
+|qualifier=[[ELEAGUE/2017/Major|Atlanta Major 2017]]
+}}
+{{TeamCard
+|team=Gambit Esports
+|p1=Dosia
+|p2=AdreN |p2link=AdreN (Kazakh player)
+|p3=mou
+|p4=Zeus |p4link=Zeus (Ukrainian player)
+|p5=HObbit
+|c=kane
+|qualifier=[[ELEAGUE/2017/Major|Atlanta Major 2017]]
+}}
+{{TeamCard
+|team=North
+|p1=MSL
+|p2=k0nfig
+|p3=cajunb
+|p4=Magisk
+|p5=aizy
+|c=ruggah
+|qualifier=[[ELEAGUE/2017/Major|Atlanta Major 2017]]
+|inotes={{NoteBig
+|n1=February 8th - '''[[North]]''' acquire {{player|aizy|flag=dk}} from '''[[FaZe Clan]]'''.<ref name="North +aizy">{{cite web|url=https://www.facebook.com/notes/team-north/welcome-aizy/368530633528384|date=2017-02-08|title=Welcome aizy|author=[[North]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=FaZe Clan
+|p1=rain
+|p2=allu
+|p3=karrigan
+|p4=kioShiMa
+|p5=NiKo
+|c=RobbaN
+|qualifier=[[ELEAGUE/2017/Major|Atlanta Major 2017]]
+|inotes={{NoteBig
+|n1=February 8th - {{player|aizy|flag=dk}} is acquired by '''[[North]]'''.<ref name="North +aizy"/>
+|n2=February 9th - '''[[FaZe Clan]]''' acquire {{player|NiKo|flag=ba}} from '''[[mousesports]]'''.<ref name="FaZe +NiKo">{{cite web|url=https://twitter.com/FaZeClan/status/829737118192824321|title=FAZE CS:GO TRANSFER NEWS: FaZe Clan have purchased @mouzNiKo from @mousesports|author='''FaZe Clan'''}}</ref>
+}}
+}}
+{{TeamCard columns end}}
+
+===Challengers===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=mousesports
+|p1=chrisJ
+|p2=denis
+|p3=oskar
+|p4=loWel
+|p5=ropz
+|c=lmbt
+|qualifier=[[PGL/2017/Krakow/Offline Qualifier|Offline Qualifier]]
+|inotes={{NoteBig
+|n1=February 9th - {{player|NiKo|flag=ba}} is acquired by '''[[FaZe Clan]]'''.<ref name="FaZe +NiKo"/>
+}}
+}}
+{{TeamCard
+|team=G2 Esports
+|p1=shox
+|p2=bodyy
+|p3=NBK-
+|p4=kennyS
+|p5=apEX
+|c=SmithZz
+|qualifier=[[PGL/2017/Krakow/Offline Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=BIG
+|p1=gob b
+|p2=LEGIJA
+|p3=tabseN
+|p4=nex
+|p5=keev
+|c=kakafu
+|qualifier=[[PGL/2017/Krakow/Offline Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=Cloud9
+|image=Cloud9.png
+|p1=n0thing
+|p2=shroud
+|p3=Skadoodle
+|p4=Stewie2K |p4link=Stewie2k
+|p5=autimatic
+|c=valens
+|qualifier=[[PGL/2017/Krakow/Offline Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=PENTA Sports
+|notes=4
+|p1=kRYSTAL
+|p2=suNny
+|p3=HS
+|p4=innocent
+|p5=zehN
+|qualifier=[[PGL/2017/Krakow/Offline Qualifier|Offline Qualifier]]
+|inotes={{NoteBig
+|n1=June 28th - {{player|naSu|flag=fi}} will be unable to attend the event.<ref>{{cite web|url=http://www.is.fi/digitoday/esports/art-2000005271139.html|title=Suomalaiset vuoden tärkeimpään koitokseen – Valmentaja: ”Arpapeliä tämä on jos minulta kysytään”|trans_title=Finns heading for the year's biggest challenge - Coach: "This is a raffle in my opinion"|language={{Flag|fi}} Finnish|date=06-28-2017|author=Nico Hartikainen|publisher=Ilta-Sanomat Esports}}</ref>
+}}
+}}
+{{TeamCard
+|team=Immortals
+|p1=HEN1
+|p2=LUCAS1
+|p3=boltz
+|p4=steel |p4link=steel (Lucas Lopes)
+|p5=kNgV-
+|c=zakk
+|qualifier=[[PGL/2017/Krakow/Offline Qualifier|Offline Qualifier]]
+|inotes={{NoteBig
+|n1=February 5th - '''[[SK Gaming]]''' and '''[[Immortals]]''' swap {{player|felps|flag=br}} and {{player|fnx|flag=br}}.<ref>{{cite web|url=http://www.sk-gaming.com/content/1870353-sk-gaming-brings-in-felps-as-csgo-fifth|date=2017-02-05|title=SK Gaming Brings in felps as CS:GO Fifth|author=[[Evgeni Chardakov]]|publisher='''SK Gaming'''}}</ref>
+}}
+}}
+{{TeamCard
+|team=Vega Squadron
+|p1=mir
+|p2=chopper
+|p3=jR
+|p4=keshandr
+|p5=hutji
+|c=Lk-
+|qualifier=[[PGL/2017/Krakow/Offline Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=FlipSid3 Tactics
+|p1=B1ad3
+|p2=WorldEdit
+|p3=markeloff
+|p4=wayLander
+|p5=electronic
+|qualifier=[[PGL/2017/Krakow/Offline Qualifier|Offline Qualifier]]
+}}
+{{TeamCard columns end}}
+
+==Results==
+===Group Stage===
+{{SwissTableStart|rounds=5}}
+{{SwissTableRow |place=1 |gambit|win_m=3 |lose_m=0 |win_g=48 |lose_g=27 |diff=+21|bg=up
+|opponent1={{TeamIcon|mouz}} |result1=win|map1=Inferno
+|opponent2={{TeamIcon|g2}} |result2=win|map2=Cache
+|opponent3={{TeamIcon|vp}} |result3=win|map3=Train
+|opponent4={{TeamIcon|tbd}} |result4=|map4=
+|opponent5={{TeamIcon|tbd}} |result5=|map5=
+}}
+{{SwissTableRow |place=1 |big|win_m=3 |lose_m=0 |win_g=48 |lose_g=33 |diff=+15|bg=up
+|opponent1={{TeamIcon|faze}} |result1=win|map1=Inferno
+|opponent2={{TeamIcon|c9}} |result2=win|map2=Inferno
+|opponent3={{TeamIcon|sk}} |result3=win|map3=Inferno
+|opponent4={{TeamIcon|tbd}} |result4=|map4=
+|opponent5={{TeamIcon|tbd}} |result5=|map5=
+}}
+{{SwissTableRow |place=3 |sk|win_m=3 |lose_m=1 |win_g=62|lose_g=46 |diff=+16|bg=stayup
+|opponent1={{TeamIcon|penta}} |result1=win|map1=Inferno
+|opponent2={{TeamIcon|astralis}} |result2=win|map2=Inferno
+|opponent3={{TeamIcon|big}} |result3=lose|map3=Inferno
+|opponent4={{TeamIcon|imt}} |result4=win|map4=Overpass
+|opponent5={{TeamIcon|tbd}} |result5=|map5=
+}}
+{{SwissTableRow |place=3 |north|win_m=3 |lose_m=1 |win_g=63|lose_g=54 |diff=+9|bg=stayup
+|opponent1={{TeamIcon|c9}} |result1=lose|map1=Mirage
+|opponent2={{TeamIcon|penta}} |result2=win|map2=Mirage
+|opponent3={{TeamIcon|mouz}} |result3=win|map3=Cobblestone
+|opponent4={{TeamIcon|vp}} |result4=win|map4=Mirage
+|opponent5={{TeamIcon|tbd}} |result5=|map5=
+}}
+{{SwissTableRow |place=3 |astralis|win_m=3 |lose_m=1 |win_g=59 |lose_g=53 |diff=+6|bg=stayup
+|opponent1={{TeamIcon|imt}} |result1=win|map1=Overpass
+|opponent2={{TeamIcon|sk}} |result2=lose|map2=Inferno
+|opponent3={{TeamIcon|fnc}} |result3=win|map3=Nuke
+|opponent4={{TeamIcon|g2}} |result4=win|map4=Inferno
+|opponent5={{TeamIcon|tbd}} |result5=|map5=
+}}
+{{SwissTableRow |place=6 |vp|win_m=3 |lose_m=2 |win_g=73 |lose_g=55 |diff=+18|bg=stay
+|opponent1={{TeamIcon|vega}} |result1=win|map1=Nuke
+|opponent2={{TeamIcon|fnc}} |result2=win|map2=Cache
+|opponent3={{TeamIcon|gambit}} |result3=lose|map3=Train
+|opponent4={{TeamIcon|north}} |result4=lose|map4=Mirage
+|opponent5={{TeamIcon|c9}} |result5=win|map5=Train
+}}
+{{SwissTableRow |place=6 |imt|win_m=3 |lose_m=2|win_g=74 |lose_g=57 |diff=+17|bg=stay
+|opponent1={{TeamIcon|astralis}} |result1=lose|map1=Overpass
+|opponent2={{TeamIcon|vega}} |result2=win|map2=Train
+|opponent3={{TeamIcon|navi}} |result3=win|map3=Overpass
+|opponent4={{TeamIcon|sk}} |result4=lose|map4=Overpass
+|opponent5={{TeamIcon|f3}} |result5=win|map5=Train
+}}
+{{SwissTableRow |place=6 |fnc|win_m=3 |lose_m=2 |win_g=73 |lose_g=66 |diff=+7|bg=stay
+|opponent1={{TeamIcon|f3}} |result1=win|map1=Mirage
+|opponent2={{TeamIcon|vp}} |result2=lose|map2=Cache
+|opponent3={{TeamIcon|astralis}} |result3=lose|map3=Nuke
+|opponent4={{TeamIcon|navi}} |result4=win|map4=Mirage
+|opponent5={{TeamIcon|g2}} |result5=win|map5=Overpass
+}}
+{{SwissTableRow |place=9 |c9|win_m=2 |lose_m=3 |win_g=70 |lose_g=74 |diff=-4|bg=down
+|opponent1={{TeamIcon|north}} |result1=win|map1=Mirage
+|opponent2={{TeamIcon|big}} |result2=lose|map2=Inferno
+|opponent3={{TeamIcon|g2}} |result3=lose|map3=Cobblestone
+|opponent4={{TeamIcon|mouz}} |result4=win|map4=Train
+|opponent5={{TeamIcon|vp}} |result5=lose|map5=Train
+}}
+{{SwissTableRow |place=9 |f3|win_m=2 |lose_m=3 |win_g=59 |lose_g=71 |diff=-12|bg=down
+|opponent1={{TeamIcon|fnc}} |result1=lose|map1=Mirage
+|opponent2={{TeamIcon|navi}} |result2=lose|map2=Train
+|opponent3={{TeamIcon|faze}} |result3=win|map3=Mirage
+|opponent4={{TeamIcon|penta}} |result4=win|map4=Train
+|opponent5={{TeamIcon|imt}} |result5=lose|map5=Train
+}}
+{{SwissTableRow |place=9 |g2|win_m=2 |lose_m=3 |win_g=57 |lose_g=79|diff=-22|bg=down
+|opponent1={{TeamIcon|navi}} |result1=win|map1=Overpass
+|opponent2={{TeamIcon|gambit}} |result2=lose|map2=Cache
+|opponent3={{TeamIcon|c9}} |result3=win|map3=Cobblestone
+|opponent4={{TeamIcon|astralis}} |result4=lose|map4=Inferno
+|opponent5={{TeamIcon|fnc}} |result5=lose|map5=Overpass
+}}
+{{SwissTableRow |place=12 |navi|win_m=1 |lose_m=3 |win_g=52 |lose_g=57 |diff=-5|bg=down
+|opponent1={{TeamIcon|g2}} |result1=lose|map1=Overpass
+|opponent2={{TeamIcon|f3}} |result2=win|map2=Train
+|opponent3={{TeamIcon|imt}} |result3=lose|map3=Overpass
+|opponent4={{TeamIcon|fnc}} |result4=lose|map4=Mirage
+|opponent5={{TeamIcon|tbd}} |result5=|map5=
+}}
+{{SwissTableRow |place=12 |mouz|win_m=1 |lose_m=3 |win_g=55 |lose_g=66|diff=-11|bg=down
+|opponent1={{TeamIcon|gambit}} |result1=lose|map1=Inferno
+|opponent2={{TeamIcon|faze}} |result2=win|map2=Train
+|opponent3={{TeamIcon|north}} |result3=lose|map3=Cobblestone
+|opponent4={{TeamIcon|c9}} |result4=lose|map4=Train
+|opponent5={{TeamIcon|tbd}} |result5=|map5=
+}}
+{{SwissTableRow |place=12 |penta|win_m=1 |lose_m=3 |win_g=51 |lose_g=62 |diff=-11|bg=down
+|opponent1={{TeamIcon|sk}} |result1=lose|map1=Inferno
+|opponent2={{TeamIcon|north}} |result2=lose|map2=Mirage
+|opponent3={{TeamIcon|vega}} |result3=win|map3=Mirage
+|opponent4={{TeamIcon|f3}} |result4=lose|map4=Train
+|opponent5={{TeamIcon|tbd}} |result5=|map5=
+}}
+{{SwissTableRow |place=15 |faze|win_m=0 |lose_m=3 |win_g=33 |lose_g=51 |diff=-18|bg=down
+|opponent1={{TeamIcon|big}} |result1=lose|map1=Inferno
+|opponent2={{TeamIcon|mouz}} |result2=lose|map2=Train
+|opponent3={{TeamIcon|f3}} |result3=lose|map3=Mirage
+|opponent4={{TeamIcon|tbd}} |result4=|map4=
+|opponent5={{TeamIcon|tbd}} |result5=|map5=
+}}
+{{SwissTableRow |place=15 |vega|win_m=0 |lose_m=3 |win_g=22 |lose_g=48 |diff=-26|bg=down
+|opponent1={{TeamIcon|vp}} |result1=lose|map1=Nuke
+|opponent2={{TeamIcon|imt}} |result2=lose|map2=Train
+|opponent3={{TeamIcon|penta}} |result3=lose|map3=Mirage
+|opponent4={{TeamIcon|tbd}} |result4=|map4=
+|opponent5={{TeamIcon|tbd}} |result5=|map5=
+}}
+{{SwissTableEnd}}
+
+===Detailed Results===
+{{Toggle group start|state=hide}}
+====Round 1====
+
+{{Matchlist|id=W2LPONG6TS|width=350px|collapsed=false|title=Round 1 Matches
+|{{Match
+	|opponent1={{TeamOpponent|gambit}}|opponent2={{TeamOpponent|mouz}}
+	|date=July 16, 2017 - 11:00 {{abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=_Bv0FyMWKf8
+	|hltv=2312359
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=7|t1ct=9|t2t=2|t2ct=8
+		|stats=49658}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|fnc}}|opponent2={{TeamOpponent|f3}}
+	|date=July 16, 2017 - 13:00 {{abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=S8O-qKjYUH0
+	|hltv=2312360
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=9|t1ct=7|t2t=8|t2ct=4
+		|stats=49665}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|vp}}|opponent2={{TeamOpponent|vega}}
+	|date=July 16, 2017 - 14:40 {{abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=vmd7vtD2aBA
+	|hltv=2312361
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=t|t1t=13|t1ct=3|t2t=0|t2ct=2
+		|stats=49667}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|sk}}|opponent2={{TeamOpponent|penta}}
+	|date=July 16, 2017 - 15:55 {{abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=dIeW_ia6fh0
+	|hltv=2312362
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=6|t1ct=10|t2t=5|t2ct=8
+		|stats=49670}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|faze}}|opponent2={{TeamOpponent|big}}
+	|date=July 16, 2017 - 17:45 {{abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=d9MeQ-gkpcE
+	|hltv=2312363
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=1|t1ct=7|t2t=8|t2ct=8
+		|stats=49671}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|north}}|opponent2={{TeamOpponent|c9}}
+	|date=July 16, 2017 - 19:15 {{abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=PSmEUzvg7iQ
+	|hltv=2312364
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=7|t1ct=5|t2t=8|t2ct=8
+		|stats=49675}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|navi}}|opponent2={{TeamOpponent|g2}}
+	|date=July 16, 2017 - 20:55 {{abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=hVTQQvPZOl0
+	|hltv=2312365
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=ct|t1t=2|t1ct=12|t2t=3|t2ct=13
+		|stats=49678}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|astralis}}|opponent2={{TeamOpponent|imt}}
+	|date=July 16, 2017 - 22:15 {{abbr/CEST}}|finished=true
+	|stream=PGL
+	|hltv=2312366
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=ct|t1t=6|t1ct=9|t2t=6|t2ct=9
+		|o1t1firstside=t|o1t1t=1|o1t1ct=3|o1t2t=0|o1t2ct=2
+		|stats=49684|vod=https://www.youtube.com/watch?v=lJmCrwU7EhU}}
+}}
+}}
+
+====Round 2====
+{{Toggle group start|state=hide}}
+{{box|start|padding=2em}}
+=====High=====
+{{Matchlist|id=W1MIHHF91R|width=350px|collapsed=false|title=Round 2 High Matches
+|{{Match
+	|opponent1={{TeamOpponent|big}}|opponent2={{TeamOpponent|c9}}
+	|date=July 17, 2017 - 18:00 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=9MV8dVtMXTk
+	|hltv=2312372
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=12|t1ct=4|t2t=8|t2ct=3
+		|stats=49710}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|gambit}}|opponent2={{TeamOpponent|g2}}
+	|date=July 17, 2017 - 20:30 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=BuQxI6jsA0k
+	|hltv=2312373
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=t|t1t=10|t1ct=6|t2t=1|t2ct=5
+		|stats=49769}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|sk}}|opponent2={{TeamOpponent|astralis}}
+	|date=July 17, 2017 - 21:30 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=W-pd_REtHwk
+	|hltv=2312374
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=13|t1ct=3|t2t=6|t2ct=2
+		|stats=49724}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|vp}}|opponent2={{TeamOpponent|fnc}}
+	|date=July 17, 2017 - 23:15 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=KaI9Uts15os
+	|hltv=2312375
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=4|t1ct=12|t2t=3|t2ct=8
+		|stats=49728}}
+}}
+}}
+{{box|break|padding=2em}}
+
+=====Low=====
+{{Matchlist|id=EV6XTHH8N6|width=350px|collapsed=false|title=Round 2 Low Matches
+|{{Match
+	|opponent1={{TeamOpponent|penta}}|opponent2={{TeamOpponent|north}}
+	|date=July 17, 2017 - 11:00 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=iNHLjWDqO90
+	|hltv=2312368
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=8|t1ct=1|t2t=9|t2ct=7
+		|stats=49697}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|mouz}}|opponent2={{TeamOpponent|faze}}
+	|date=July 17, 2017 - 12:15 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=gSm_Bou-Hwk
+	|hltv=2312369
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=8|t1ct=7|t2t=8|t2ct=7
+		|o1t1firstside=ct|o1t1t=1|o1t1ct=3|o1t2t=0|o1t2ct=0
+		|stats=49701}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|f3}}|opponent2={{TeamOpponent|navi}}
+	|date=July 17, 2017 - 14:30 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=
+	|hltv=2312370
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=7|t1ct=2|t2t=8|t2ct=8
+		|stats=49706}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|imt}}|opponent2={{TeamOpponent|vega}}
+	|date=July 17, 2017 - 16:45 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=LkMv6ILPEzY
+	|hltv=2312371
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=10|t1ct=6|t2t=1|t2ct=5
+		|stats=49707}}
+}}
+}}
+{{box|end|padding=2em}}
+{{Toggle group end}}
+
+====Round 3====
+{{Toggle group start|state=hide}}
+{{box|start|padding=2em}}
+=====High=====
+{{Matchlist|id=GQ082Y2OO5|width=350px|collapsed=false|title=Round 3 High Matches
+|{{Match
+	|opponent1={{TeamOpponent|vp}}|opponent2={{TeamOpponent|gambit}}
+	|date=July 18, 2017 - 20:30 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=V8fWccmvEAw
+	|hltv=2312382
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=ct|t1t=4|t1ct=7|t2t=8|t2ct=8
+		|stats=49769}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|big}}|opponent2={{TeamOpponent|sk}}
+	|date=July 18, 2017 - 22:15 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=0gkbxJNe7wg
+	|hltv=2312383
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=5|t1ct=11|t2t=4|t2ct=10
+		|stats=49772}}
+}}
+}}
+{{box|break|padding=2em}}
+
+=====Mid=====
+{{Matchlist|id=OFL1EZ7TWY|width=350px|collapsed=false|title=Round 3 Mid Matches
+|{{Match
+	|opponent1={{TeamOpponent|mouz}}|opponent2={{TeamOpponent|north}}
+	|date=July 18, 2017 - 14:00 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=M0f8eNg25xM
+	|hltv=2312378
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=t|t1t=7|t1ct=8|t2t=7|t2ct=8
+		|o1t1firstside=ct|o1t1t=0|o1t1ct=0|o1t2t=3|o1t2ct=1
+		|stats=49755}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|navi}}|opponent2={{TeamOpponent|imt}}
+	|date=July 18, 2017 - 15:30 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=AUGXdswcBdw
+	|hltv=2312379
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=ct|t1t=4|t1ct=6|t2t=9|t2ct=7
+		|stats=49758}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|g2}}|opponent2={{TeamOpponent|c9}}
+	|date=July 18, 2017 - 17:00 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=CURcFTR9YJE
+	|hltv=2312380
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=8|t1ct=7|t2t=8|t2ct=7
+		|o1t1firstside=t|o1t1t=1|o1t1ct=3|o1t2t=0|o1t2ct=2
+		|stats=49759}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|fnc}}|opponent2={{TeamOpponent|astralis}}
+	|date=July 18, 2017 - 19:00 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=tsu1oXjmgAE
+	|hltv=2312381
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=4|t1ct=10|t2t=5|t2ct=11
+		|stats=49766}}
+}}
+}}
+{{box|break|padding=2em}}
+
+=====Low=====
+{{Matchlist|id=3EI2GDM1WJ|width=350px|collapsed=false|title=Round 3 Low Matches
+|{{Match
+	|opponent1={{TeamOpponent|vega}}|opponent2={{TeamOpponent|penta}}
+	|date=July 18, 2017 - 11:00 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=YN3uxhSAWMI
+	|hltv=2312376
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=3|t1ct=11|t2t=4|t2ct=12
+		|stats=49735}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|f3}}|opponent2={{TeamOpponent|faze}}
+	|date=July 18, 2017 - 12:35 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=qY911J1Nzd0
+	|hltv=2312377
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=11|t1ct=5|t2t=6|t2ct=4
+		|stats=49749}}
+}}
+}}
+{{box|end|padding=2em}}
+{{Toggle group end}}
+
+====Round 4====
+{{Toggle group start|state=hide}}
+{{box|start|padding=2em}}
+=====High=====
+{{Matchlist|id=BDUXV43R2U|width=350px|collapsed=false|title=Round 4 High Matches
+|{{Match
+	|opponent1={{TeamOpponent|g2}}|opponent2={{TeamOpponent|astralis}}
+	|date=July 19, 2017 - 15:30 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=89Md6iofQbU
+	|hltv=2312387
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=1|t1ct=5|t2t=10|t2ct=6
+		|stats=49797}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|north}}|opponent2={{TeamOpponent|vp}}
+	|date=July 19, 2017 - 17:00 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=5kX-Z5oVktU
+	|hltv=2312388
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=6|t1ct=10|t2t=5|t2ct=9
+		|stats=49798}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|sk}}|opponent2={{TeamOpponent|imt}}
+	|date=July 19, 2017 - 19:00 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=iGUf4FZ1_Mg
+	|hltv=2312389
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=ct|t1t=6|t1ct=10|t2t=5|t2ct=4
+		|stats=49803}}
+}}
+}}
+{{box|break|padding=2em}}
+
+=====Low=====
+{{Matchlist|id=K0KEIBIR6P|width=350px|collapsed=false|title=Round 4 Low Matches
+|{{Match
+	|opponent1={{TeamOpponent|mouz}}|opponent2={{TeamOpponent|c9}}
+	|date=July 19, 2017 - 10:00 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=43vsOC29R6U
+	|hltv=2312384
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=ct|t1t=3|t1ct=8|t2t=7|t2ct=9
+		|stats=49781}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|penta}}|opponent2={{TeamOpponent|f3}}
+	|date=July 19, 2017 - 11:30 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=jYXBr4En-Us
+	|hltv=2312385
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=ct|t1t=2|t1ct=11|t2t=4|t2ct=12
+		|stats=49786}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|navi}}|opponent2={{TeamOpponent|fnc}}
+	|date=July 19, 2017 - 13:30 {{Abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=5r-ogn9hqg0
+	|hltv=2312386
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=3|t1ct=9|t2t=6|t2ct=10
+		|stats=49792}}
+}}
+}}
+{{box|end|padding=2em}}
+{{Toggle group end}}
+
+====Round 5====
+{{Matchlist|id=HJMM3P41AM|width=350px|collapsed=false|title=Round 5 Matches
+|{{Match
+	|opponent1={{TeamOpponent|fnc}}|opponent2={{TeamOpponent|g2}}
+	|date=July 19, 2017 - 20:45 {{abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=wz1dLuU202A
+	|hltv=2312390
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=t|t1t=11|t1ct=5|t2t=6|t2ct=4
+		|stats=49809}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|vp}}|opponent2={{TeamOpponent|c9}}
+	|date=July 19, 2017 - 22:00 {{abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=J9F-OuA3-V4
+	|hltv=2312391
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=8|t1ct=8|t2t=3|t2ct=7
+		|stats=49812}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|f3}}|opponent2={{TeamOpponent|imt}}
+	|date=July 19, 2017 - 23:45 {{abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=PyjxswsNNOs
+	|hltv=2312392
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=5|t1ct=1|t2t=6|t2ct=10
+		|stats=49814}}
+}}
+}}
+{{Toggle group end}}
+<br/>
+
+===Playoffs===
+{{Bracket|Bracket/8|id=GFSP4OCPPB
+
+<!-- Quarterfinals -->
+|R1M1={{Match
+	|opponent1={{TeamOpponent|gambit|score=2}}|opponent2={{TeamOpponent|fnatic|score=0}}
+	|date=July 21, 2017 - 13:00 {{abbr/CEST}}|finished=true
+	|stream=pgl
+	|hltv=2312393
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=7|t1ct=9|t2t=6|t2ct=8
+		|stats=49873|vod=https://www.youtube.com/watch?v=UALegZw_oio}}
+	|map2={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=9|t1ct=7|t2t=8|t2ct=4
+		|stats=49874|vod=https://www.youtube.com/watch?v=RnY6Vq-3SkY}}
+	|map3={{Map|map=Overpass|finished=skip}}
+}}
+|R1M2={{Match
+	|opponent1={{TeamOpponent|sk|score=0}}|opponent2={{TeamOpponent|astralis|score=2}}
+	|date=July 21, 2017 - 17:15 {{abbr/CEST}}|finished=true
+	|stream=pgl
+	|hltv=2312394
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=t|t1t=7|t1ct=5|t2t=8|t2ct=8
+		|stats=49875|vod=https://www.youtube.com/watch?v=LUq86NUc-fc}}
+	|map2={{Map|map=Overpass|finished=true
+		|t1firstside=ct|t1t=1|t1ct=5|t2t=10|t2ct=6
+		|stats=49878|vod=https://www.youtube.com/watch?v=zrOoX3l03ZA}}
+	|map3={{Map|map=Mirage|finished=skip}}
+}}
+|R1M3={{Match
+	|opponent1={{TeamOpponent|big|score=1}}|opponent2={{TeamOpponent|imt|score=2}}
+	|date=July 21, 2017 - 20:25 {{abbr/CEST}}|finished=true
+	|stream=pgl
+	|hltv=2312395
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=t|t1t=3|t1ct=12|t2t=3|t2ct=12
+		|o1t1firstside=ct|o1t1t=3|o1t1ct=1|o1t2t=2|o1t2ct=0
+		|stats=49881|vod=https://www.youtube.com/watch?v=N6-ut47OylU}}
+	|map2={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=2|t1ct=5|t2t=3|t2ct=13
+		|stats=49887|vod=https://www.youtube.com/watch?v=pYDd7sS5xJI}}
+	|map3={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=7|t1ct=7|t2t=8|t2ct=8
+		|stats=49889|vod=https://www.youtube.com/watch?v=COzXmuLFtMc}}
+}}
+|R1M4={{Match
+	|opponent1={{TeamOpponent|north|score=0}}|opponent2={{TeamOpponent|vp|score=2}}
+	|date=July 22, 2017 - 13:00 {{abbr/CEST}}|finished=true
+	|stream=pgl
+	|hltv=2312396
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=t|t1t=4|t1ct=5|t2t=5|t2ct=11
+		|stats=49950|vod=https://www.youtube.com/watch?v=HjikTafuMKI}}
+	|map2={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=2|t1ct=8|t2t=7|t2ct=9
+		|stats=49951|vod=https://www.youtube.com/watch?v=ukmA3sZblc0}}
+	|map3={{Map|map=Mirage|finished=skip}}
+}}
+
+<!-- Semifinals -->
+|R2M1={{Match
+	|opponent1={{TeamOpponent|gambit|score=2}}|opponent2={{TeamOpponent|astralis|score=1}}
+	|date=July 22, 2017 - 15:30 {{abbr/CEST}}|finished=true
+	|stream=pgl
+	|hltv=2312397
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=ct|t1t=6|t1ct=10|t2t=5|t2ct=5
+		|stats=49952|vod=https://www.youtube.com/watch?v=PrS576tuq4U}}
+	|map2={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=3|t1ct=5|t2t=10|t2ct=6
+		|stats=49953|vod=https://www.youtube.com/watch?v=y8IHCLdX2B8}}
+	|map3={{Map|map=Train|finished=true
+		|t1firstside=ct|t1t=7|t1ct=9|t2t=6|t2ct=6
+		|stats=49954|vod=https://www.youtube.com/watch?v=gaIarMpfius}}
+}}
+|R2M2={{Match
+	|opponent1={{TeamOpponent|imt|score=2}}|opponent2={{TeamOpponent|vp|score=0}}
+	|date=July 22, 2017 - 19:45 {{abbr/CEST}}|finished=true
+	|stream=pgl
+	|hltv=2312398
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=11|t1ct=5|t2t=1|t2ct=4
+		|stats=49955|vod=https://www.youtube.com/watch?v=U3N-6L1p7co}}
+	|map2={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=5|t1ct=11|t2t=4|t2ct=7
+		|stats=49956|vod=https://www.youtube.com/watch?v=iOJDQ8FRQLk}}
+	|map3={{Map|map=Cobblestone|finished=skip}}
+}}
+
+<!-- Grand Final -->
+|R3M1={{Match
+	|opponent1={{TeamOpponent|gambit|score=2}}|opponent2={{TeamOpponent|imt|score=1}}
+	|date=July 23, 2017 - 17:00 {{abbr/CEST}}|finished=true
+	|stream=pgl
+	|hltv=2312399
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=1|t1ct=3|t2t=12|t2ct=4
+		|stats=49962|vod=https://www.youtube.com/watch?v=ttbe_A8Ee50}}
+	|map2={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=9|t1ct=7|t2t=5|t2ct=6
+		|stats=49966|vod=https://www.youtube.com/watch?v=sIQ1Eh11Quk}}
+	|map3={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=5|t1ct=11|t2t=4|t2ct=6
+		|stats=49967|vod=https://www.youtube.com/watch?v=w2MdCEZSBtw}}
+}}
+}}
+
+==Showmatch==
+===Participants===
+{{show match|date=2017-07-23|prizepool=0|name=PGL Major Kraków 2017 - Show Match}}
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Team Bardolph
+|image=James Head.png
+|p1=James|p1link=James Bardolph |p1team=faceit
+|p2=sapphiRe|p2team=dig
+|p3=natu|p3team=room on fire
+|p4=HenryG
+|p5=izak|p5team=izako boars
+}}
+{{TeamCard
+|team=Team ddk
+|image=Dan Head.png
+|p1=ddk|p1team=faceit
+|p2=Prius
+|p3=YNk|p3team=room on fire
+|p4=moses|p4team=room on fire
+|p5=Mantrousse
+|c=SirScoots|cflag=us
+}}
+{{TeamCard columns end}}
+<small>Rosters are decided by community suggestions submitted via reddit. <ref>{{cite web|url=https://www.reddit.com/r/GlobalOffensive/comments/6ncdso/pgl_major_krakow_showmatch_vote_who_you_want_to/|title=PGL Major Krakow Showmatch - Vote who you want to see play!|date=2017-07-15|author=Diana Petrescu}}</ref>
+</small>
+
+===Broadcast Talent===
+{{box|start|padding=2em}}
+{{broadcasterCard|position=Commentator
+|b1=Fifflaren
+|b2=SPUNJ
+}}
+{{box|break|padding=2em}}
+{{BroadcasterCard|position=Observer
+|b1=Semmler
+}}
+{{box|end}}
+{{box|start|padding=4em}}
+<h3>Results</h3>
+{{SingleMatch|id=Q4T6GYTH94
+|{{Match
+	|opponent1={{TeamOpponent|team bardolph}}|opponent2={{TeamOpponent|team ddk}}
+	|date=July 23, 2017 - 15:00 {{abbr/CEST}}|finished=true
+	|stream=PGL|vod=https://www.youtube.com/watch?v=pRu-qYvMWAo
+	|hltv=2312845
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=t|t1t=8|t1ct=4|t2t=9|t2ct=7
+		|stats=49958}}
+}}
+}}
+{{box|break}}
+===Prize Pool===
+{{prize pool start|noprize=y|tournament name=PGL Major Kraków 2017 - Show Match|lpdb_prefix=showmatch}}
+{{prize pool slot|place=w|team ddk|lastvs1=team bardolph |lastscore1=16 |lastvsscore1=12}}
+{{prize pool slot|place=l|team bardolph|lastvs1=team ddk |lastscore1=12 |lastvsscore1=16}}
+{{prize pool end}}
+{{box|end}}
+
+==Additional Content==
+<div>
+
+===Streams===
+{{ColumnStart|width=60em|padding=2em}}
+* {{Flag|usuk}} [https://www.twitch.tv/pgl PGL TV]
+* {{Flag|fr}} [https://www.twitch.tv/ogamingcs Ogaming TV]
+* {{Flag|ru}} [https://www.twitch.tv/starladder5 Starladder]
+* {{Flag|de}} [https://www.twitch.tv/99damage 99Damage]
+* {{Flag|cz}} [https://www.twitch.tv/hitpointcz HitpointCZ]
+* {{Flag|br}} [https://www.twitch.tv/bidado BiDa]
+* {{Flag|pl}} [https://www.twitch.tv/izakooo IzakOOO]
+* {{Flag|pt}} [https://www.twitch.tv/moreirajc Moreira]
+* {{Flag|hu}} [https://www.twitch.tv/spilertv SpilerTV]
+* {{Flag|se}} [https://www.twitch.tv/FragbiteLive Fragbite]
+* {{Flag|vn}} [https://www.twitch.tv/500anhem_vn 500Anhem]
+* {{Flag|cn}} [http://www.imbatv.cn/event/pgl/krakow ImbaTV]
+{{ColumnEnd}}
+
+===Previews===
+* {{ExternalMediaLink
+|date=2017-07-13
+|link=https://www.hltv.org/news/21002/pgl-major-krakow-preview-the-underdogs-1-3 
+|title=PGL Major Krakow preview: The Underdogs (1/3)
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV 
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2017-07-14
+|link=https://www.hltv.org/news/21017/pgl-major-krakow-the-rookies
+|title=PGL Major Krakow: The Rookies
+|by=LucasAM
+|of=HLTV 
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2017-07-14
+|link=https://www.hltv.org/news/21014/pgl-major-krakow-preview-the-mid-tier-2-3 
+|title=PGL Major Krakow preview: The Mid-tier (2/3)
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV 
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2017-07-15
+|link=https://www.hltv.org/news/21022/pgl-major-krakow-viewers-guide 
+|title=PGL Major Krakow viewer's guide
+|by=MIRAA
+|of=HLTV 
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2017-07-15
+|link=https://www.hltv.org/news/21016/pgl-major-krakow-preview-the-favorites-3-3 
+|title=PGL Major Krakow preview: The Favorites (3/3)
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV 
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2017-07-20
+|link=https://www.hltv.org/news/21103/pgl-major-krakow-playoffs-preview
+|title=PGL Major Krakow playoffs preview
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV 
+|type=preview
+}}
+
+===Conclusions===
+* {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.hltv.org/news/21129/adren-wins-pgl-major-mvp-award
+|title=AdreN wins PGL Major MVP award
+|by=MIRAA
+|of=HLTV 
+|type=conclusion
+}}
+* {{ExternalMediaLink
+|date=2017-07-25
+|link=https://www.hltv.org/news/21136/winners-and-losers-of-pgl-major-krakow
+|title=Winners and losers of PGL Major Krakow 
+|by=MIRAA
+|of=HLTV 
+|type=conclusion
+}}
+
+===Interviews===
+====HLTV.org====
+* {{TeamIcon|vega}} {{ExternalMediaLink
+|date=2017-07-14
+|link=https://www.hltv.org/news/21019/jr-reaching-the-major-feels-like-a-dream
+|title=jR: "Reaching the major feels like a dream"
+|by=MIRAA
+|of=HLTV
+|player=jR
+|type=interview
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2017-07-16
+|link=https://www.hltv.org/news/21037/hobbit-we-lost-every-online-match-and-practice
+|title=HObbit: "We lost every online match and practice"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=HObbit
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2017-07-16
+|link=https://www.hltv.org/news/21038/flusha-we-played-as-much-cs-as-possible
+|title=flusha: "We played as much CS as possible"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=flusha
+|type=interview
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2017-07-16
+|link=https://www.hltv.org/news/21046/kakafu-tabsens-drive-to-win-is-what-makes-him-a-really-good-player
+|title=kakafu: "tabseN's drive to win is what makes him a really good player"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=kakafu
+|type=interview
+}}
+* {{TeamIcon|g2e}} {{ExternalMediaLink
+|date=2017-07-16
+|link=https://www.youtube.com/watch?v=Gpe3n9Y1hQs
+|title=NBK-: "We were thrown off <nowiki>[</nowiki>by the veto<nowiki>]</nowiki>"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=NBK-
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2017-07-17
+|link=https://www.hltv.org/news/21059/edward-started-to-feel-overconfident-against-g2
+|title=Edward: "Started to feel overconfident <nowiki>[</nowiki>against G2<nowiki>]</nowiki>"
+|by=Professeur
+|of=HLTV
+|player=Edward
+|type=interview
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2017-07-17
+|link=https://www.hltv.org/news/21071/neo-bootcamp-after-cologne-was-probably-the-most-serious-weve-ever-had
+|title=NEO: "Bootcamp after Cologne was probably the most serious we've ever had"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=NEO
+|type=interview
+}}
+* {{TeamIcon|penta}} {{ExternalMediaLink
+|date=2017-07-18
+|link=https://www.youtube.com/watch?v=OT4Qi4vVylk
+|title=kRYSTAL: "We know we can compete, its just about finding the confidence"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=kRYSTAL
+|type=interview
+}}
+* {{TeamIcon|vega}} {{ExternalMediaLink
+|date=2017-07-18
+|link=https://www.hltv.org/news/21078/jr-we-still-have-to-gain-experience
+|title=jR: "We still have to gain experience"
+|by=Professeur
+|of=HLTV
+|player=jR
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2017-07-19
+|link=https://www.hltv.org/news/21088/stewie2k-wed-rather-not-play-the-brazilians
+|title=Stewie2K: "We'd rather not play the Brazilians"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Stewie2K
+|type=interview
+}}
+* {{TeamIcon|north}} {{ExternalMediaLink
+|date=2017-07-19
+|link=https://www.youtube.com/watch?v=S-va4s5YX9Y
+|title=k0nfig: "I think we approached <nowiki>[</nowiki>the BIG situation<nowiki>]</nowiki> the wrong way"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=k0nfig
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-07-19
+|link=https://www.youtube.com/watch?v=GjXkbspIpDA
+|title=dupreeh: "It felt like G2 were afraid of playing against us"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=dupreeh
+|type=interview
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2017-07-19
+|link=https://www.hltv.org/news/21096/fallen-i-feel-that-coldzera-really-wants-to-win-the-mvp
+|title=FalleN: "I feel that coldzera really wants to win <nowiki>[</nowiki>the MVP<nowiki>]</nowiki>"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=FalleN
+|type=interview
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2017-07-20
+|link=https://www.hltv.org/news/21101/pasha-were-feeling-this-beautiful-moment-like-in-2014
+|title=pasha: "We're feeling this beautiful moment like in 2014"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=pashaBiceps
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2017-07-20
+|link=https://www.hltv.org/news/21106/seized-i-think-roster-changes-are-necessary
+|title=seized: "I think roster changes are necessary"
+|by=MIRAA
+|of=HLTV
+|player=seized
+|type=interview
+}}
+* {{TeamIcon|penta}} {{ExternalMediaLink
+|date=2017-07-21
+|link=https://www.hltv.org/news/21112/hs-getting-to-the-major-is-going-to-get-us-out-there
+|title=HS: "Getting to the Major is going to get us out there"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=HS
+|type=interview
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2017-07-21
+|link=https://www.hltv.org/news/21115/adren-thanks-to-my-teammates-for-bringing-me-to-semis-now-its-my-turn
+|title=AdreN: "Thanks to my teammates for bringing me to semis, now it's my turn"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=AdreN (Kazakh player)
+|type=interview
+}}
+* {{TeamIcon|g2e}} {{ExternalMediaLink
+|date=2017-07-22
+|link=https://www.hltv.org/news/21110/shox-we-didnt-deserve-to-go-to-the-playoffs
+|title=shox: "We didn't deserve to go to the playoffs"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=shox
+|type=interview
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2017-07-22
+|link=https://www.hltv.org/news/21123/mou-im-not-sure-if-ill-be-able-to-sleep-tonight
+|title=mou: "I'm not sure if I'll be able to sleep tonight"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=mou
+|type=interview
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.youtube.com/watch?v=la8fHo8wP6I
+|title=AdreN: "After <nowiki>[</nowiki>Cobble<nowiki>]</nowiki>, I told myself 'It's a final bro, you have to step up'"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=AdreN (Kazakh player)
+|type=interview
+}}
+* {{TeamIcon|f3}} {{ExternalMediaLink
+|date=2017-07-24
+|link=https://www.hltv.org/news/21120/waylander-were-going-to-come-back-stronger-after-the-break
+|title=wayLander: "We're going to come back stronger after the break"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=wayLander
+|type=interview
+}}
+
+====PGL====
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2017-07-16
+|link=https://www.youtube.com/watch?v=bFMpnqKiHL8
+|title=PGL Major Kraków 2017 - Day 1 - AdreN - Gambit Esports - Live Interview
+|by=PGL
+|player=AdreN (Kazakh player)
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2017-07-16
+|link=https://www.youtube.com/watch?v=kD6mAztv7Sg
+|title=PGL Major Kraków 2017 - Day 1 - olofmeister - Fnatic - Live Interview
+|by=PGL
+|player=olofmeister
+|type=interview
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2017-07-16
+|link=https://www.youtube.com/watch?v=ROVNmCWmUmw
+|title=PGL Major Kraków 2017 - Day 1 - TaZ - Virtus.pro - Live Interview
+|by=PGL
+|player=TaZ
+|type=interview
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2017-07-16
+|link=https://www.youtube.com/watch?v=IIoYXmyFn7o
+|title=PGL Major Kraków 2017 - Day 1 - FalleN - SK Gaming - Winner Interview
+|by=PGL
+|player=FalleN
+|type=interview
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2017-07-16
+|link=https://www.youtube.com/watch?v=YIqdT9Orjrw
+|title=PGL Major Kraków 2017 - Day 1 - gob b - BIG - Live Interview
+|by=PGL
+|player=gob b
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2017-07-16
+|link=https://www.youtube.com/watch?v=gUoQRP-Aojc
+|title=PGL Major Kraków 2017 - Day 1 - n0thing - Cloud9 - Live Interview
+|by=PGL
+|player=n0thing
+|type=interview
+}}
+* {{TeamIcon|g2e}} {{ExternalMediaLink
+|date=2017-07-16
+|link=https://www.youtube.com/watch?v=Rkff7Y0fnE4
+|title=PGL Major Kraków 2017 - Day 1 -  kennyS - G2 Esports - Live Interview
+|by=PGL
+|player=kennyS
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-07-16
+|link=https://www.youtube.com/watch?v=0OMcu18ug5s
+|title=PGL Major Kraków 2017 - Day 1 - dupreeh - Astralis - Live Interview
+|by=PGL
+|player=dupreeh
+|type=interview
+}}
+* {{TeamIcon|north}} {{ExternalMediaLink
+|date=2017-07-17
+|link=https://www.youtube.com/watch?v=vZrtFYvo73Y
+|title=PGL Major Kraków 2017 - Day 2 - aizy - North - Live Interview
+|by=PGL
+|player=aizy
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2017-07-17
+|link=https://www.youtube.com/watch?v=T4snqAXhWMY
+|title=PGL Major Kraków 2017 - Day 2 - chrisJ - mousesports - Live Interview
+|by=PGL
+|player=chrisJ
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2017-07-17
+|link=https://www.youtube.com/watch?v=IWphrOT1ovw
+|title=PGL Major Kraków 2017 - Day 2 - GuardiaN - Natus Vincere - Winner Interview
+|by=PGL
+|player=GuardiaN
+|type=interview
+}}
+* {{TeamIcon|imt}} {{ExternalMediaLink
+|date=2017-07-17
+|link=https://www.youtube.com/watch?v=HeRBu3czp3g
+|title=PGL Major Kraków 2017 - Day 2 - steel - Immortals - Winner Interview
+|by=PGL
+|player=steel (Lucas Lopes)
+|type=interview
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2017-07-17
+|link=https://www.youtube.com/watch?v=NXZt0IySr0U
+|title=PGL Major Kraków 2017 - Day 2 - AdreN - Gambit - Winner Interview
+|by=PGL
+|player=AdreN (Kazakh player)
+|type=interview
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2017-07-17
+|link=https://www.youtube.com/watch?v=NXZt0IySr0U
+|title=PGL Major Kraków 2017 - Day 2 - FalleN - SK Gaming - Winner Interview
+|by=PGL
+|player=FalleN
+|type=interview
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2017-07-17
+|link=https://www.youtube.com/watch?v=p2wRFUQUF8Y
+|title=PGL Major Kraków 2017 - Day 2 - TaZ - Virtus.pro - Winner Interview
+|by=PGL
+|player=TaZ
+|type=interview
+}}
+* {{TeamIcon|penta}} {{ExternalMediaLink
+|date=2017-07-18
+|link=https://www.youtube.com/watch?v=9B6pc5ZLwSw
+|title=PGL Major Kraków 2017 - Day 3 - suNny - North - Winner Interview
+|by=PGL
+|player=suNny
+|type=interview
+}}
+* {{TeamIcon|north}} {{ExternalMediaLink
+|date=2017-07-18
+|link=https://www.youtube.com/watch?v=aBl3rdGjJiQ
+|title=PGL Major Kraków 2017 - Day 3 - Magisk - North - Winner Interview
+|by=PGL
+|player=Magisk
+|type=interview
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2017-07-18
+|link=https://www.youtube.com/watch?v=I0poNB4-oao
+|title=PGL Major Kraków 2017 - Day 3 - gob b - BIG - Winner Interview
+|by=PGL
+|player=gob b
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2017-07-19
+|link=https://www.youtube.com/watch?v=2im7uA0hlrk
+|title=PGL Major Kraków 2017 - Day 4 - n0thing - Cloud9 - Winner Interview
+|by=PGL
+|player=n0thing
+|type=interview
+}}
+* {{TeamIcon|f3}} {{ExternalMediaLink
+|date=2017-07-19
+|link=https://www.youtube.com/watch?v=wkNawhm8TCE
+|title=PGL Major Kraków 2017 - Day 4 - B1ad3 - Flipsid3 - Winner Interview
+|by=PGL
+|player=B1ad3
+|type=interview
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2017-07-19
+|link=https://www.youtube.com/watch?v=IMReT9hHpwg
+|title=PGL Major Kraków 2017 - Day 4 - JW - Fnatic - Winner Interview
+|by=PGL
+|player=JW
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-07-19
+|link=https://www.youtube.com/watch?v=AMJJJwOy_54
+|title=PGL Major Kraków 2017 - Day 4 - Kjaerbye - Astralis - Winner Interview
+|by=PGL
+|player=Kjaerbye
+|type=interview
+}}
+* {{TeamIcon|north}} {{ExternalMediaLink
+|date=2017-07-19
+|link=https://www.youtube.com/watch?v=uLG3nmIWF4s
+|title=PGL Major Kraków 2017 - Day 4 - Magisk - North - Winner Interview
+|by=PGL
+|player=Magisk
+|type=interview
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2017-07-19
+|link=https://www.youtube.com/watch?v=PQzfesarfWE
+|title=PGL Major Kraków 2017 - Day 4 - FalleN - SK Gaming - Winner Interview
+|by=PGL
+|player=FalleN
+|type=interview
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2017-07-19
+|link=https://www.youtube.com/watch?v=NHrai_opfbU
+|title=PGL Major Kraków 2017 - Day 4 - olofmeister - Fnatic - Winner Interview
+|by=PGL
+|player=olofmeister
+|type=interview
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2017-07-19
+|link=https://www.youtube.com/watch?v=Cyn8UYfIscA
+|title=PGL Major Kraków 2017 - Day 4 - TaZ - Virtus.pro - Winner Interview
+|by=PGL
+|player=TaZ
+|type=interview
+}}
+* {{TeamIcon|imt}} {{ExternalMediaLink
+|date=2017-07-20
+|link=https://www.youtube.com/watch?v=2zvxhu7HsXc
+|title=PGL Major Kraków 2017 - Day 4 - steel - Immortals - Winner Interview
+|by=PGL
+|player=steel (Lucas Lopes)
+|type=interview
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2017-07-21
+|link=https://www.youtube.com/watch?v=A7rS8fMvVOA
+|title=PGL Major Kraków 2017 - AdreN - Gambit - Interview
+|by=PGL
+|player=AdreN (Kazakh player)
+|type=interview
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2017-07-21
+|link=https://www.youtube.com/watch?v=BuHuJoCtM94
+|title=PGL Major Kraków 2017 - olofmeister - Fnatic - Interview
+|by=PGL
+|player=olofmeister
+|type=interview
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2017-07-21
+|link=https://www.youtube.com/watch?v=NrvLc6i-Dh0
+|title=PGL Major Kraków 2017 - TACO - SK Gaming - Interview
+|by=PGL
+|player=TACO
+|type=interview
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2017-07-21
+|link=https://www.youtube.com/watch?v=CrHWqbvrp0Y
+|title=PGL Major Kraków 2017 - Main Event - Day 1- AdreN - Gambit Esports - Winner Interview
+|by=PGL
+|player=AdreN (Kazakh player)
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-07-21
+|link=https://www.youtube.com/watch?v=UZzzCWq3AQY
+|title=PGL Major Kraków 2017 - Main Event - Day 1 - dev1ce - Astralis - Winner Interview
+|by=PGL
+|player=dev1ce
+|type=interview
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2017-07-21
+|link=https://www.youtube.com/watch?v=XRn4MyQYkWQ
+|title=PGL Major Kraków 2017 - gob b - BIG - Interview
+|by=PGL
+|player=gob b
+|type=interview
+}}
+* {{TeamIcon|imt}} {{ExternalMediaLink
+|date=2017-07-21
+|link=https://www.youtube.com/watch?v=8RS5nYK380Q
+|title=PGL Major Kraków 2017 - steel - Immortals - Interview
+|by=PGL
+|player=steel (Lucas Lopes)
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-07-22
+|link=https://www.youtube.com/watch?v=IJP89taeyyo
+|title=PGL Major Kraków 2017 - Kjaerbye - Astralis - Interview
+|by=PGL
+|player=Kjaerbye
+|type=interview
+}}
+* {{TeamIcon|north}} {{ExternalMediaLink
+|date=2017-07-22
+|link=https://www.youtube.com/watch?v=2t79oqcl5p0
+|title=PGL Major Kraków 2017 - k0nfig - North - Interview
+|by=PGL
+|player=k0nfig
+|type=interview
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=
+|link=
+|title=
+|by=PGL
+|type=
+}}
+-->
+
+===Videos and Photos===
+====Galleries====
+* {{ExternalMediaLink
+|date=2017-07-16
+|link=https://www.hltv.org/gallery/11042/pgl-major-krakow-2017-day-1
+|title=PGL Major Krakow 2017 - Day 1
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2017-07-17
+|link=https://www.hltv.org/gallery/11043/pgl-major-krakow-2017-day-2
+|title=PGL Major Krakow 2017 - Day 2
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2017-07-18
+|link=https://www.hltv.org/gallery/11045/pgl-major-krakow-2017-day-3
+|title=PGL Major Krakow 2017 - Day 3
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2017-07-19
+|link=https://www.hltv.org/gallery/11046/pgl-major-krakow-2017-day-4
+|title=PGL Major Krakow 2017 - Day 4
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2017-07-21
+|link=https://www.hltv.org/gallery/11047/pgl-major-krakow-2017-day-5
+|title=PGL Major Krakow 2017 - Day 5
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2017-07-22
+|link=https://www.hltv.org/gallery/11048/pgl-major-krakow-2017-day-6
+|title=PGL Major Krakow 2017 - Day 6
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.hltv.org/gallery/11049/pgl-major-krakow-2017-day-7
+|title=PGL Major Krakow 2017 - Day 7
+|by=HLTV
+|type=gallery
+}}
+
+====Highlights====
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2017-07-15
+|link=https://www.youtube.com/watch?v=rKY26U2yRqk
+|title=n0thing vs. North - 4K at PGL Major Krakow 2017
+|by=CSGOVideos
+|player=n0thing
+|type=highlight
+}}
+* {{TeamIcon|f3}} {{ExternalMediaLink
+|date=2017-07-16
+|link=https://www.youtube.com/watch?v=5b05iYTEcqs
+|title=Video: Play of the day - Day 1 (electronic)
+|by=PGL
+|player=electronic
+|type=highlight
+}}
+* {{TeamIcon|f3}} {{ExternalMediaLink
+|date=2017-07-16
+|link=https://www.youtube.com/watch?v=JnJ6vAFr4BE
+|title=electronic vs. fnatic 
+|by=proutounz
+|of=HLTV
+|player=electronic
+|type=highlight
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2017-07-17
+|link=https://www.youtube.com/watch?v=2IaVCKe63Q0
+|title=Video: Play of the day - Day 2 (coldzera & fer)
+|by=PGL
+|player=coldzera
+|player2=fer
+|type=highlight
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2017-07-17
+|link=https://www.youtube.com/watch?v=wD432KHXY8I
+|title=coldzera vs. PENTA 
+|by=Molen
+|of=HLTV
+|player=coldzera
+|type=highlight
+}}
+* {{TeamIcon|north}} {{ExternalMediaLink
+|date=2017-07-17
+|link=https://www.youtube.com/watch?v=yuQmbaO-mKc
+|title=k0nfig vs. PENTA SPORTS - 4K at PGL Major Krakow 2017
+|by=CSGOVideos
+|player=k0nfig
+|type=highlight
+}}
+* {{TeamIcon|north}} {{ExternalMediaLink
+|date=2017-07-17
+|link=https://www.youtube.com/watch?v=8uiyREzd4QU
+|title=Magisk vs. Cloud9 
+|by=STF
+|of=HLTV
+|player=Magisk
+|type=highlight
+}}
+* {{TeamIcon|imt}} {{ExternalMediaLink
+|date=2017-07-18
+|link=https://www.youtube.com/watch?v=wKJOxHoHNC0
+|title=Video: Play of the day - Day 3 (kNgV-)
+|by=PGL
+|player=kNgV-
+|type=highlight
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2017-07-18
+|link=https://www.youtube.com/watch?v=G6KA-Cn1Foo
+|title=pashaBiceps vs. North - 4K at PGL Major Krakow 2017
+|by=CSGOVideos
+|player=pashaBiceps
+|type=highlight
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2017-07-18
+|link=https://www.youtube.com/watch?v=-BV7j_GBd3U
+|title=Skadoodle vs. North 
+|by=Molen
+|of=HLTV
+|player=Skadoodle
+|type=highlight
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2017-07-18
+|link=https://www.youtube.com/watch?v=jclQgGIWU5Y
+|title=Skadoodle vs. BIG 
+|by=STF
+|of=HLTV
+|player=Skadoodle
+|type=highlight
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2017-07-18
+|link=https://www.youtube.com/watch?v=SVAoYm_SWdM
+|title=NBK- vs. fnatic - 4K at PGL Major Krakow 2017
+|by=CSGOVideos
+|player=NBK-
+|type=highlight
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2017-07-18
+|link=https://www.youtube.com/watch?v=yfAxxQ2Ta3o
+|title=coldzera vs BIG
+|by=Molen
+|of=HLTV
+|player=coldzera
+|type=highlight
+}}
+* {{TeamIcon|penta}} {{ExternalMediaLink
+|date=2017-07-19
+|link=https://www.youtube.com/watch?v=OT2xfy40RaM
+|title=PGL Major Kraków 2017 - Play of the Day 4 (zehN)
+|by=
+|of=HLTV
+|player=zehN
+|type=highlight
+}}
+* {{TeamIcon|f3}} {{ExternalMediaLink
+|date=2017-07-19
+|link=https://www.youtube.com/watch?v=vquCyF3vvOc
+|title=wayLander vs. PENTA 
+|by=STF
+|of=HLTV
+|player=wayLander
+|type=highlight
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2017-07-19
+|link=https://www.youtube.com/watch?v=RkDSDDbAKWc
+|title=HObbit vs. G2
+|by=Molen
+|of=HLTV
+|player=HObbit
+|type=highlight
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2017-07-19
+|link=https://www.youtube.com/watch?v=t4hIR-BmAZs
+|title=JW vs. Natus Vincere 
+|by=Molen
+|of=HLTV
+|player=JW
+|type=highlight
+}}
+* {{TeamIcon|penta}} {{ExternalMediaLink
+|date=2017-07-20
+|link=https://www.youtube.com/watch?v=v4nmQVGPPyE
+|title=zehN vs. FlipSid3 
+|by=Molen
+|of=HLTV
+|player=zehN 
+|type=highlight
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2017-07-20
+|link=https://www.youtube.com/watch?v=zmNYD9vudMk
+|title=Defining moments with flusha - fnatic vs. Natus Vincere - PGL Major Krakow 2017
+|by=
+|of=HLTV
+|player=flusha
+|type=highlight
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2017-07-21
+|link=https://www.youtube.com/watch?v=2cCUISHZoSI
+|title=Edward vs. Immortals
+|by=proutounz
+|of=HLTV
+|player=Edward 
+|type=highlight
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.youtube.com/watch?v=bPEqaLaPrEU
+|title=byali vs. North
+|by=STF
+|of=HLTV
+|player=byali 
+|type=highlight
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.youtube.com/watch?v=DIemwiAy6Lg
+|title=mou vs. Astralis
+|by=proutounz
+|of=HLTV
+|player=mou 
+|type=highlight
+}}
+* {{TeamIcon|imt}} {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.youtube.com/watch?v=KdCG3A3PY0U
+|title=PGL Major Kraków 2017 - Atomic Blonde - Play of the Day - Day 3
+|by=PGL
+|player=HEN1
+|type=highlight
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.youtube.com/watch?v=uH07o76wgeA
+|title=pashaBiceps vs. Immortals
+|by=STF
+|of=HLTV
+|player=pashaBiceps 
+|type=highlight
+}}
+* {{TeamIcon|hltv}} {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.youtube.com/watch?v=CjiVeyp6Gn0
+|title=Memories of Majors past
+|by=
+|of=HLTV
+|player=
+|type=highlight
+}}
+* {{TeamIcon|gambit}} {{TeamIcon|immortals}} {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.youtube.com/watch?v=xbO-INPT65k
+|title=Dosia and HEN1
+|by=proutounz
+|of=HLTV
+|player=Dosia 
+|player2=HEN1
+|type=highlight
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2017-07-24
+|link=https://www.youtube.com/watch?v=zdzC1jzwS6A
+|title=HObbit vs. Immortals
+|by=STF
+|of=HLTV
+|player=HObbit
+|type=highlight
+}}
+* {{TeamIcon|imt}} {{ExternalMediaLink
+|date=2017-07-25
+|link=https://www.youtube.com/watch?v=t1-bZwTXgPM
+|title=kNgV- vs. Gambit 
+|by=proutounz
+|of=HLTV
+|player=kNgV-
+|type=highlight
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2017-07-30
+|link=https://www.youtube.com/watch?v=Urh_sNnR1zE
+|title=AdreN - HLTV MVP by ZOWIE of PGL Major Krakow 2017
+|by=Molen
+|of=HLTV
+|player=AdreN_(Kazakh_player)
+|type=highlight
+}}
+* {{TeamIcon|PGL}} {{ExternalMediaLink
+|date=2017-07-31
+|link=https://www.youtube.com/watch?v=NBoUrnfrauI
+|title=Best of PGL Major Krakow 2017
+|by=STF
+|of=HLTV
+|player=
+|type=highlight
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2017-XX-XX
+|link=
+|title=
+|by=
+|of=HLTV.org
+|player=
+|type=highlight
+}}
+-->
+
+====Player Spotlights====
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2017-07-18
+|link=https://www.youtube.com/watch?v=7f1Nk_g--PA
+|title=PGL Major Kraków 2017 - Player Profile - rain - FaZe Clan
+|by=PGL
+|player=rain
+|type=playerspotlight 
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2017-07-19
+|link=https://www.youtube.com/watch?v=f1Rvwu4KD54
+|title=PGL Major Kraków 2017 - Player Profile - Snax - Virtus.pro
+|by=PGL
+|player=Snax
+|type=playerspotlight 
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-07-21
+|link=https://www.youtube.com/watch?v=pFI-aiQ3Rcg
+|title=PGL Major Kraków 2017 - Player Profile - Xyp9x - Astralis
+|by=PGL
+|player=Xyp9x
+|type=playerspotlight 
+}}
+* {{TeamIcon|north}} {{ExternalMediaLink
+|date=2017-07-22
+|link=https://www.youtube.com/watch?v=BU9lAParpF8
+|title=PGL Major Kraków 2017 - Player Profile - k0nfig - North
+|by=PGL
+|player=k0nfig
+|type=playerspotlight 
+}}
+
+===VODs===
+* {{TeamIcon|pgl}} {{ExternalMediaLink
+|date=2017-07-16
+|link=https://www.youtube.com/watch?v=I4hCmvjDav8
+|title=Thorin's Chronicles
+|of=PGL
+|by=Thorin
+|type=miscellaneous
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2017-07-16
+|link=https://www.youtube.com/watch?v=qC8i_lqrc0k
+|title=Thorin's Chronicles - BIG
+|of=PGL
+|by=Thorin
+|type=miscellaneous
+}}
+* {{TeamIcon|penta}} {{ExternalMediaLink
+|date=2017-07-17
+|link=https://www.youtube.com/watch?v=rNjZ_D38UGo
+|title=Thorin's Chronicles - Penta
+|of=PGL
+|by=Thorin
+|type=miscellaneous
+}}
+* {{TeamIcon|f3}} {{ExternalMediaLink
+|date=2017-07-17
+|link=https://www.youtube.com/watch?v=gxfUEuecWCA
+|title=Thorin's Chronicles - Flipsid3
+|of=PGL
+|by=Thorin
+|type=miscellaneous
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2017-07-17
+|link=https://www.youtube.com/watch?v=xBTVzsk1Juc
+|title=Thorin's Chronicles - Natus Vincere
+|of=PGL
+|by=Thorin
+|type=miscellaneous
+}}
+* {{TeamIcon|vega}} {{ExternalMediaLink
+|date=2017-07-17
+|link=https://www.youtube.com/watch?v=hXntqrfsZHM
+|title=Thorin's Chronicles - Vega
+|of=PGL
+|by=Thorin
+|type=miscellaneous
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2017-07-18
+|link=https://www.youtube.com/watch?v=fWvrbWMqago
+|title=Thorin's Chronicles - FaZe
+|of=PGL
+|by=Thorin
+|type=miscellaneous
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2017-07-19
+|link=https://www.youtube.com/watch?v=SsUD2d0QHq0
+|title=Thorin's Chronicles - mousesports
+|of=PGL
+|by=Thorin
+|type=miscellaneous
+}}
+* {{TeamIcon|g2e}} {{ExternalMediaLink
+|date=2017-07-20
+|link=https://www.youtube.com/watch?v=9QAUyTHtUHk
+|title=Thorin's Chronicles - G2
+|of=PGL
+|by=Thorin
+|type=miscellaneous
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2017-07-20
+|link=https://www.youtube.com/watch?v=1r376dWlt9M
+|title=Thorin's Chronicles - Cloud9
+|of=PGL
+|by=Thorin
+|type=miscellaneous
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2017-07-21
+|link=https://www.youtube.com/watch?v=Vui0tSK9npk
+|title=Thorin's Chronicles - Fnatic
+|of=PGL
+|by=Thorin
+|type=miscellaneous
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2017-07-21
+|link=https://www.youtube.com/watch?v=xpUbggvoFOU
+|title=Thorin's Chronicles - SK
+|of=PGL
+|by=Thorin
+|type=miscellaneous
+}}
+* {{TeamIcon|north}} {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.youtube.com/watch?v=0I7CwoE0EcQ
+|title=Thorin's Chronicles - North
+|of=PGL
+|by=Thorin
+|type=miscellaneous
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.youtube.com/watch?v=vUxnOB5DVmk
+|title=Thorin's Chronicles - Gambit
+|of=PGL
+|by=Thorin
+|type=miscellaneous
+}}
+* {{TeamIcon|imt}} {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.youtube.com/watch?v=2P79HjQT3Ag
+|title=Thorin's Chronicles - Immortals
+|of=PGL
+|by=Thorin
+|type=miscellaneous
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.youtube.com/watch?v=WmYwHQD3VFs
+|title=Thorin's Chronicles - Astralis
+|of=PGL
+|by=Thorin
+|type=miscellaneous
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.youtube.com/watch?v=BcGwaGN8kcQ
+|title=Thorin's Chronicles - Virtus.pro
+|of=PGL
+|by=Thorin
+|type=miscellaneous
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2017-07-21
+|link=https://www.youtube.com/watch?v=dbBh1GbR7Cc
+|title=PGL Major Kraków 2017 - Team Intro - Gambit
+|by=PGL
+|type=miscellaneous
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2017-07-21
+|link=https://www.youtube.com/watch?v=KLr1_qwFRC8
+|title=PGL Major Kraków 2017 - Team Intro - Fnatic
+|by=PGL
+|type=miscellaneous
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2017-07-21
+|link=https://www.youtube.com/watch?v=ALNOEYxSWmU
+|title=PGL Major Kraków 2017 - Team Intro - SK Gaming
+|by=PGL
+|type=miscellaneous
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-07-21
+|link=https://www.youtube.com/watch?v=xmCNUDgFkgE
+|title=PGL Major Kraków 2017 - Team Intro - Astralis
+|by=PGL
+|type=miscellaneous
+}}
+* {{TeamIcon|imt}} {{ExternalMediaLink
+|date=2017-07-21
+|link=https://www.youtube.com/watch?v=yr_44oQ20og
+|title=PGL Major Kraków 2017 - Team Intro - Immortals
+|by=PGL
+|type=miscellaneous
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2017-07-21
+|link=https://www.youtube.com/watch?v=GojSgFdnd0s
+|title=PGL Major Kraków 2017 - Team Intro - BIG
+|by=PGL
+|type=miscellaneous
+}}
+* {{TeamIcon|g2e}} {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.youtube.com/watch?v=36NZY2xhlr0
+|title=PGL Major Kraków 2017 - Team Intro - G2
+|by=PGL
+|type=miscellaneous
+}}
+* {{TeamIcon|f3}} {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.youtube.com/watch?v=gGSb4CHaJWg
+|title=PGL Major Kraków 2017 - Team Intro - Flipsid3
+|by=PGL
+|type=miscellaneous
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.youtube.com/watch?v=nrbtbL5_Tlg
+|title=PGL Major Kraków 2017 - Team Intro - FaZe Clan
+|by=PGL
+|type=miscellaneous
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.youtube.com/watch?v=bkn9Ib_WMbc
+|title=PGL Major Kraków 2017 - Team Intro - Cloud9
+|by=PGL
+|type=miscellaneous
+}}
+* {{TeamIcon|vega}} {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.youtube.com/watch?v=3OIyp-iKAUQ
+|title=PGL Major Kraków 2017 - Team Intro - Vega
+|by=PGL
+|type=miscellaneous
+}}
+* {{TeamIcon|penta}} {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.youtube.com/watch?v=VksAb5TiTnM
+|title=PGL Major Kraków 2017 - Team Intro - Penta
+|by=PGL
+|type=miscellaneous
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.youtube.com/watch?v=OZliG336cyc
+|title=PGL Major Kraków 2017 - Team Intro - NaVi
+|by=PGL
+|type=miscellaneous
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2017-07-23
+|link=https://www.youtube.com/watch?v=5Jg8OJZQX8M
+|title=PGL Major Kraków 2017 - Team Intro - mousesports
+|by=PGL
+|type=miscellaneous
+}}
+
+===Other Coverage===
+* {{Flag|usuk}} [https://www.hltv.org/events/2720/pgl-major-krakow-2017 HLTV.org]
+* {{Flag|se}} [http://fragbite.se/cs/event/4123/pgl-major-krakow-2017 Fragbite]
+* {{Flag|fr}} [https://flickshot.fr/flash/pgl-major-cracovie-les-matchs-du-swiss-system/575 Flickshot Groupes]
+* {{Flag|fr}} [https://flickshot.fr/flash/pgl-major-cracovie-les-playoffs/599 Flickshot Playoffs]
+* {{Flag|fr}} [http://www.vakarm.net/news/read/PGL-Major-G2-face-a-Na-Vi/8593 Vakarm Groups]
+* {{Flag|fr}} [http://www.vakarm.net/news/read/PGL-Major-L-arbre/8626 Vakarm Playoffs]
+* {{Flag|br}} [https://tecnohardclan.com/pgl-krakow-2017-major/ TecnoHard CS:GO News]
+* {{Flag|de}} [https://csgo.99damage.de/de/coverages/15378-pgl-major-krakow-2017 99Damage.de]
+* {{Flag|de}} [http://www.playnation.de/spiel/cs-go-pgl-major/id3081.html PlayNation.de]
+* {{Flag|de}} [http://www.readmore.de/coverages/3792-pgl-major-krakow-2017 readmore.de]
+
+===Country Representation===
+{| class="sortable wikitable" style="text-align:left;"
+!class="unsortable"|#
+! Country/Region
+! #P
+! ΔPrev. Major
+!class="unsortable"| [[Majors/players|Players]]
+|-
+| 1
+| {{Flag|dk}} [[:Category:Denmark|Denmark]]
+| 11
+| -1
+|[[device]], [[dupreeh]], [[Xyp9x]], [[Kjaerbye]], [[gla1ve]], [[MSL]], [[k0nfig]], [[cajunb]], [[Magisk]], [[aizy]], [[karrigan]]
+|-
+| 2
+| {{Flag|br}} [[:Category:Brazil|Brazil]]
+| 10
+| +5
+| [[FalleN]], [[fer]], [[coldzera]], [[TACO]], [[felps]], [[HEN1]], [[LUCAS1]], [[boltz]], [[steel_(Lucas_Lopes)|steel]], [[kNgV-]]
+|-
+| 3
+| {{Flag|ru}} [[:Category:Russia|Russia]]
+| 9
+| +4
+| [[seized]], [[flamie]], [[Dosia]], [[mir]], [[keshandr]], [[hutji]], [[chopper]], [[WorldEdit]], [[electronic]]
+|-
+| 4
+| {{Flag|fr}} [[:Category:France|France]]
+| 6
+| -4
+| [[kioShiMa]], [[shox]], [[bodyy]], [[NBK-]], [[kennyS]], [[apEX]]
+|-
+| 4
+| {{Flag|de}} [[:Category:Germany|Germany]]
+| 6
+| +4
+| [[denis]], [[kRYSTAL]], [[gob b]], [[tabseN]], [[nex]], [[keev]]
+|-
+| 4
+| {{Flag|pl}} [[:Category:Poland|Poland]]
+| 6
+| +1
+| [[TaZ]], [[NEO]], [[pashaBiceps]], [[Snax]], [[byali]], [[innocent]]
+|-
+| 4
+| {{Flag|ua}} [[:Category:Ukraine|Ukraine]]
+| 6
+| -1
+| [[Edward]], [[s1mple]], [[Zeus (Ukrainian player)|Zeus]],  [[jR]], [[B1ad3]], [[markeloff]]
+|-
+| 8
+| {{Flag|se}} [[:Category:Sweden|Sweden]]
+| 5
+| -5
+| [[olofmeister]], [[dennis]], [[KRIMZ]], [[JW]], [[flusha]] 
+|-
+| 9
+| {{Flag|fi}} [[:Category:Finland|Finland]]
+| 4
+| +2
+| [[allu]], [[suNny]], [[zehN]], [[wayLander]]
+|-
+| 9
+| {{Flag|us}} [[:Category:USA|USA]]
+| 4
+| -2
+| [[n0thing]], [[Skadoodle]], [[Stewie2K]], [[autimatic]]
+|-
+| 11
+| {{Flag|kz}} [[:Category:Kazakhstan|Kazakhstan]]
+| 3
+| 0
+| [[AdreN (Kazakh player)|AdreN]], [[mou]], [[HObbit]] 
+|-
+| 12
+| {{Flag|ee}} [[:Category:Estonia|Estonia]]
+| 2
+| +2
+| [[ropz]], [[HS]]
+|-
+| 13
+| {{Flag|ba}} [[:Category:Bosnia_and_Herzegovina|Bosnia & Herzegovina]]
+| 1
+| 0
+| [[NiKo]]
+|-
+| 13
+| {{Flag|ca}} [[:Category:Canada|Canada]]
+| 1
+| -1
+| [[shroud]]
+|-
+| 13
+| {{Flag|cz}} [[:Category:Czech_Republic|Czech Republic]]
+| 1
+| +1
+| [[oskar]]
+|-
+| 13
+| {{Flag|nl}} [[:Category:Netherlands|Netherlands]]
+| 1
+| 0
+| [[chrisJ]]
+|-
+| 13
+| {{Flag|no}} [[:Category:Norway|Norway]]
+| 1
+| -1
+| [[rain]]
+|-
+| 13
+| {{Flag|rs}} [[:Category:Serbia|Serbia]]
+| 1
+| +1
+| [[LEGIJA]]
+|-
+| 13
+| {{Flag|sk}} [[:Category:Slovakia|Slovakia]]
+| 1
+| -2
+| [[GuardiaN]]
+|-
+| 13
+| {{Flag|es}} [[:Category:Spain|Spain]]
+| 1
+| -1
+| [[loWel]]
+|-
+|}
+
+==References==
+{{Reflist}}
+<br>
+{{PGL Navbox}}

@@ -1,0 +1,240 @@
+{{Liquipedia links/FURIA Esports}}
+{{Tabs static
+|name1={{Team|furia}}
+|name2={{Team|furia academy}}
+|name3={{Team|furia female}}
+|This=1
+}}
+{{Tabs static
+|name1=Overview|link1=FURIA
+|name2=Results|link2=FURIA/Results
+|name3=Matches|link3=FURIA/Matches
+}}
+{{Infobox team
+|name=FURIA
+|image=FURIA Esports full lightmode.png
+|imagedark=FURIA Esports full darkmode.png
+|location=Brazil
+|location2=
+|region=South America
+|founders={{Flag|br}} Jaime Pádua<br>{{Flag|br}} André Akkari<br>{{Flag|br}} Cristian Guedes<br>{{Flag|br}} Nicholas Nogueira
+|ceo={{Flag|br}} André Akkari
+|manager={{Flag|br}} [[guerri]]<br>{{Flag|br}} Alexia Midori
+|coaches={{Flag|br}} [[sidde]]<br>{{Flag|kz}} [[KrizzeN]]
+|igl={{Flag|br}} [[FalleN]]
+|analysts={{flag|br}} [[msr]]
+|csgo=y
+|cs2=y
+|website=https://furia.gg
+|facebook=furiagg
+|youtube=channel/UCT1F3iuRk0j7owMzNC09q1w
+|twitter=furia
+|instagram=furiagg
+|tiktok=furiagg
+|twitch=furiatv
+|faceit=06024b78-e887-4b93-af82-7376adf42bb8
+|gamersclub=51765
+|privsteam=furiagg
+|created={{Org}}: 2017-08-10<br>{{CSGO}}: 2017-08-10
+}}
+
+
+'''FURIA''' (formerly stylized as '''FURIA Esports''') is a [[:Category:Brazil|Brazilian]] esports organization that was founded in August 2017.
+
+==Timeline==
+{{Tabs dynamic
+|name1=2017
+|name2=2018
+|name3=2019
+|name4=2020
+|name5=2021
+|name6=2022
+|name7=2023
+|name8=2024
+|name9=2025
+|name10=2026
+|This=10
+
+|content1=
+* August 10th - '''FURIA Esports''' sign [[spacca]], [[prd]], [[guerri]], [[caike]], [[VINI]] and [[Sllayer]], the latter as coach. <ref name="FURIA 2017">{{inside source|date=2023-08-28|source=guerri}}</ref>
+* October 2nd - '''FURIA Esports''' part ways with [[caike]]. <ref name="-caike">{{cite web|url=https://twitter.com/caike1c/status/916709224754896896|title=caike deixa o time|trans_title=caike leaves the squad|language={{Flag|br}} Portuguese|date=2017-10-02|author=[[caike]]}}</ref>
+* October 7th - '''FURIA Esports''' sign [[bld V]]. <ref name="+bld V">{{cite web|url=https://www.facebook.com/furiagg/photos/a.144392026109389.1073741828.129965370885388/178670696014855/?type=3&theater|title=Nossa nova lineup|trans_title=Our new lineup|language={{Flag|br}} Portuguese|date=2017-10-07|author='''FURIA Esports'''}}</ref><ref name="caike out">{{cite web|url=https://twitter.com/caike1c/status/916709224754896896|title=saída da Furia|trans_title=My way out of Furia|date=2017-10-07|author=[[caike]]}}</ref>
+* November 8th - '''FURIA Esports''' part ways with [[prd]] and [[Sllayer]] while signing [[yuurih]]. <ref name="-prd -Sllayer">{{cite web|url=https://twitter.com/furiagg/status/928262905644150785|title=Obrigado @Sllayercsgo e @prd_cs pelos serviços prestados|trans_title=Thanks @Sllayercsgo and @prd_cs for the services provided|date=2017-11-08|language={{Flag|br}} Portuguese|author='''FURIA Esports'''}}</ref><ref name="+yuurih">{{cite web|url=https://twitter.com/furiagg/status/928364804074622976|title=É oficial. O @yuurihfps agora é FURIA!!!|trans_title=It's official. @yuurihfps is now FURIA!!!|date=2017-11-08|language={{Flag|br}} Portuguese|author='''FURIA Esports'''}}</ref>
+
+|content2=
+* January 17th - '''FURIA Esports''' part ways with [[VINI]] and sign [[s1]] as his replacement. <ref name="-VINI 2018">{{cite web|url=https://twitter.com/furiagg/status/953755335143100417|title=infelizmente, por motivos particulares, o jogador @VINI_csgo está afastado da nossa equipe de CSGO|trans_title=Unfortunately, for private reasons, the Player @VINI_csgo has departed our CSGO team|language={{Flag|br}} Portuguese|date=2018-01-17|author='''FURIA Esports'''}}</ref><ref name="+s1">{{cite web|url=https://twitter.com/furiagg/status/953756074821259264|title=Por outro lado, gostaríamos de dar as boas vindas ao jogador @s1csgo para a nossa line principal|trans_title=On the other hand, we would like to welcome s1 to our roster|language={{Flag|br}} Portuguese|date=2018-01-17|author='''FURIA Esports'''}}</ref> 
+* February 2nd - '''FURIA Esports''' move [[guerri]] to a coaching position. <ref name="guerri (C)">{{cite web|url=https://twitter.com/furiagg/status/959454720078372865|title=Guerri agora é nosso Coach|trans_title=From now on, Guerri will be our coach|date=2018-02-02|language={{Flag|br}} Portuguese|author='''FURIA Esports'''}}</ref>
+* February 5th - '''FURIA Esports''' part ways with [[bld V]] and [[s1]]. <ref name="-bld V -s1">{{cite web|url=https://twitter.com/furiagg/status/960670022720016385|title=Os jogadores s1 e bld não fazem mais parte de nossa equipe principal de CSGO|trans_title=s1 and bld are no longer part of our main CSGO team|date=2018-02-05|language={{Flag|br}} Portuguese|author='''FURIA Esports'''}}</ref>
+* February 6th - '''FURIA Esports''' promote [[kscerato]] and [[VINI]] from [[FURIA Academy]] and acquire [[arT]] from [[INTZ eSports]]. <ref name="Feb 2018">{{cite web|url=https://twitter.com/furiagg/status/960925785086455808|title=A espera acabou!|trans_title=The mystery is over!|date=2018-02-06|language={{Flag|br}} Portuguese|author='''FURIA Esports'''}}</ref>
+* June 23rd - '''FURIA Esports''' announce they are relocating to Miami, United States after the [[Minor_Championship/2018/London/Americas|Americas Minor Championship - London 2018]]. <ref name="Furia to NA">{{cite web|url=https://www.hltv.org/news/24052/furia-announce-us-move|title=FURIA announce US move|date=2018-06-23|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+* October 2nd - '''FURIA Esports''' move [[spacca]] to a position within the organization and promote [[ableJ]] from the [[FURIA Academy|academy team]]. <ref name="-spacca">{{cite web|url=https://twitter.com/furiagg/status/1047127898338070542|date=2018-10-02|title=Obrigado, Spacca|trans_title=Thank you, Spacca|language={{Flag|br}} Portuguese|author='''FURIA Esports'''}}</ref><ref name="+ableJ">{{cite web|url=https://twitter.com/furiagg/status/1047172972786671617|date=2018-10-02|title=Bem-vindo @ableJfps!!|trans_title=Welcome ablej!!|language={{Flag|br}} Portuguese|author='''FURIA Esports'''}}</ref>
+
+|content3=
+* June 4th - '''FURIA Esports''' sign [[Swani]] as an analyst. <ref name="+Swani">{{cite web|url=https://twitter.com/SwaniiCS/status/1135968808324206592|title=#DiaDeFuria|date=2019-06-04|author=[[Swani]]}}</ref>
+* June 21st - '''FURIA Esports'''<nowiki>'</nowiki> players sign a five-year contract extension, keeping them tied to the organization until 2024. <ref>{{cite web|url=https://twitter.com/furiagg/status/1142195983775948805|title=We are delighted to announce that we renewed the CSGO team's contract for another 5 years|date=2019-06-21|author='''FURIA Esports'''}}</ref>
+* August 15th - '''FURIA Esports''' part ways with [[Swani]]. <ref name="-Swani">{{cite web|url=https://twitter.com/SwaniiCS/status/1161955769752985601|title=Leaving Furia to start working with G2|date=2019-08-15|author=[[Swani]]}}</ref>
+* September 23rd - '''FURIA Esports''' sign [[HEN1]] and bench [[ableJ]]. <ref name="ableJ benched; +HEN1">{{cite web|url=https://furia.gg/hen1-joins-furias-csgo-team|title=HEN1 joins Furia’s CS:GO team|date=2019-09-23|publisher='''FURIA Esports'''}}</ref>
+* October 9th - '''FURIA Esports''' demote [[ableJ]] to the [[FURIA Academy|academy team]]. <ref name="ableJ to furia academy">{{cite web|url=https://twitter.com/furiagg/status/1181962655789133824|title=ableJ is back! He will play for our academy team, FURIA Inagame|date=2019-10-09|author='''FURIA Esports'''}}</ref>
+
+|content4=
+* September 25th - '''FURIA Esports''' add [[ableJ]] as a streamer following his retirement from competitive ''[[Counter-Strike: Global Offensive]]''. <ref name="ableJ retires">{{cite web|url=https://twitter.com/ableJfps/status/1309574882523590656|title=Afastamento/Aposentadoria CS:GO competitivo|trans_title=Competitive CS:GO Detachment/Retirement|language={{Flag|br}} Portuguese|date=2020-09-25|author=[[ableJ]]}}</ref>
+
+|content5=
+* January 8th - '''FURIA Esports''' bench [[HEN1]] by mutual agreement. <ref name="HEN1 benched">{{cite web|url=https://twitter.com/FURIA/status/1347545438921125901|title=Following a request made by HEN1, the player will now be free to seek for new options alongside his brother and will remain on the bench while this process lasts|date=2021-01-08|author='''FURIA Esports'''}}</ref>
+* January 13th - '''FURIA Esports''' acquire [[Junior]] from [[Triumph]]. <ref name="+Junior">{{cite web|url=https://twitter.com/FURIA/status/1349400823139332101|title=O junin ta on! BEM-VINDO À FURIA, @1juniorcs!|trans_title=Junior is on! Welcome to FURIA, @1juniorcs!|language={{Flag|br}} Portuguese|date=2021-01-13|author='''FURIA Esports'''}}</ref>
+* January 14th - '''FURIA Esports''' promote [[honda]] from [[FURIA Academy]]. <ref name="+honda">{{cite web|url=https://twitter.com/FURIA/status/1349816054365577216|title=BEM-VINDO, @h0ndaog!|trans_title=WELCOME, @h0ndaog!|language={{Flag|br}} Portuguese|date=2021-01-14|author='''FURIA Esports'''}}</ref>
+* May 1st - '''FURIA Esports''' part ways with [[HEN1]]. <ref name="-HEN1">{{cite web|url=https://twitter.com/HEN1/status/1388330421268660225|title=Agradecer todos que torceram por mim na @FURIA, hoje oficialmente nao faco mais parte da organização|trans_title=I'd like to thank everyone who supported me at @FURIA, today I am officially no longer part of the organization|language={{Flag|br}} Portuguese|date=2021-05-01|author=[[HEN1]]}}</ref>
+* June 1st - '''FURIA Esports''' sign [[tacitus]] as an assistant coach. <ref name="+tacitus">{{cite web|url=https://twitter.com/furia/status/1399821500425904135|title=AGORA O @tacitusfps É FURIA!|trans_title=NOW @tacitusfps IS FURIOUS!|language={{Flag|br}} Portuguese|date=2021-06-01|author='''FURIA Esports'''}}</ref>
+* June 3rd - '''FURIA Esports''' bench [[Junior]]. <ref name="Junior bench">{{cite web|url=https://twitter.com/FURIA/status/1400538906647576576|title=An update regarding our CS:GO team in the words of the boss, guerri|language={{Flag|br}} Portuguese|date=2021-06-03|author='''FURIA Esports'''}}</ref>
+* August 23rd - '''FURIA Esports''' demote [[honda]] to [[FURIA Academy]] and promote [[drop]] as his replacement. <ref name="+drop">{{cite web|url=https://twitter.com/guerri/status/1429895550770499587|title=Como sempre faço, segue uma atualização sobre o nosso time|trans_title=As I always do, here's an update about our team|language={{Flag|br}} Portuguese|date=2021-08-23|author=[[guerri]]}}</ref>
+* November 25th - '''FURIA Esports''' bench [[VINI]]. <ref name="VINI bench">{{cite web|url=https://twitter.com/guerri/status/1463935067974209540|title=Eae galera!|language={{Flag|br}} Portuguese|trans_title=Hey people!|date=2021-11-25|author=[[guerri]]}}</ref>
+
+|content6=
+* January 6th - '''FURIA Esports''' acquire [[saffee]] from [[paiN Gaming]]. <ref name="+saffee">{{cite web|url=https://www.hltv.org/news/33070/furia-announce-addition-of-saffee|title=FURIA announce addition of saffee|date=2022-01-06|author=[[Nohte]]|publisher=[[HLTV]]}}</ref>
+* January 18th - [[junior]] is acquired by [[Complexity Gaming]]. <ref name="COL 2022">{{cite web|url=https://twitter.com/Complexity/status/1483499439667007492|title=A storied past renewed|author=[[Complexity Gaming]]|date=2022-01-18}}</ref>
+* February 18th - [[VINI]] is acquired by [[Imperial Esports]]. <ref name="last dance">{{cite web|url=https://www.hltv.org/news/33298/fallens-last-dance-goes-live-with-imperial|title=FalleN's Last Dance goes live with Imperial|date=2022-02-18|publisher=[[HLTV]]|author=[[Rizzolini]]}}</ref>
+* December 14th - '''FURIA Esports''' part ways with [[tacitus]]. <ref name="-tacitus">{{cite web|url=https://www.dust2.us/news/32762/furia-coach-officially-leaves|title=FURIA coach officially leaves|date=2022-12-14|publisher=[[Dust2.us]]|author=[[Ryan Friend]]}}</ref>
+|content7=
+* January 16th - '''FURIA Esports''' acquire [[sidde]] from [[ODDIK]] as the team's new assistant coach. <ref name="sidde furia">{{cite web|url=https://twitter.com/FURIA/status/1615080408647094272|title=Bora dar as boas vindas ao @siddecs!|trans_title=Let's welcome @siddecs!|language={{Flag|br}} Portuguese|date=2023-01-16|author='''FURIA Esports'''}}</ref>
+* June 27th - '''FURIA Esports''' bench [[drop]]. <ref name="bench drop">{{cite web|url=https://twitter.com/FURIA/status/1673817229618495488|title=Muito obrigado por tudo, dropcsgo_|trans_title=Thank you so much for everything, dropcsgo_|language={{Flag|br}} Portuguese|date=2023-06-27|author='''FURIA Esports'''}}</ref>
+* June 28th - '''FURIA Esports''' bench [[saffee]]. <ref name="bench saffee">{{cite web|url=https://twitter.com/FURIA/status/1674173682481258498|title=Muito obrigado por tudo, saffee. Estaremos torcendo por você!|trans_title=Thank you so much for everything, saffee. We will be rooting for you!|language={{Flag|br}} Portuguese|date=2023-06-28|author='''FURIA Esports'''}}</ref>
+* June 30th - [[drop]] and [[saffee]] are acquired by [[MIBR]]. <ref name="-drop -saffee">{{cite web|url=https://twitter.com/MIBR/status/1674847712120827904|title=Sejam bem-vindos à família, @dropcsgo_ e @saffeecsgo!|trans_title=Welcome to the family, @dropcsgo_ and @saffeecsgo!|language={{Flag|br}} Portuguese|date=2023-06-30|author=[[MIBR]]}}</ref>
+* July 3rd - '''FURIA Esports''' acquire [[FalleN]] and [[chelo]] from [[Imperial Esports]]. <ref name="+FalleN">{{cite web|url=https://twitter.com/FURIA/status/1675897194833149952|title=Vamos fazer história mais uma vez? Seja bem-vindo à FURIA, @FalleNCS!|trans_title=Shall we make history one more time? Welcome to FURIA, @FalleNCS!|language={{Flag|br}} Portuguese|date=2023-07-03|author='''FURIA Esports'''}}</ref><ref name="+chelo">{{cite web|url=https://twitter.com/FURIA/status/1675897194833149952|title=GRITA CHELO! Bem-vindo à FURIA, @chelok1ng!|trans_title=SCREAM CHELO! Welcome to FURIA, @chelok1ng!|language={{Flag|br}} Portuguese|date=2023-07-03|author='''FURIA Esports'''}}</ref>
+
+|content8=
+* April 16th - '''FURIA Esports''' bench [[arT]]. <ref name="arT bench">{{cite web|url=https://themove.gg/cs/furia-muda-guerri-sai-de-coach-para-novo-cargo-art-vai-ao-banco|title=FURIA muda: guerri sai de coach para novo cargo, arT vai ao banco|trans_title=FURIA changes: guerri moves from coach to new position, arT goes to the bench|language={{Flag|br}} Portuguese|date=2024-04-16|publisher=[[The Move]]|author=[[Victor Frascarelli]]}}</ref>
+* May 9th - [[arT]] is acquired by [[Fluxo]]. <ref name="-arT">{{cite web|url=https://twitter.com/fluxogg/status/1788698012979470718|title=Algumas (muitas) reuniões, correrias, assinaturas de contrato, trabalho e mais trabalho|language={{Flag|br}} Portuguese|trans_title=Some (many) meetings, hustle and bustle, contract signing, work and more work|date=2024-05-09|author=[[Fluxo]]}}</ref>
+* July 9th - '''FURIA Esports''' acquire [[skullz]] from [[Team Liquid]], move [[guerri]] to a Head of Esports position, promote [[sidde]] to head coach, and sign [[Lucid]] and [[innersh1ne]] as assistant coaches. Additionally, [[KSCERATO]] and [[yuurih]] sign a three-year contract extension with the organization, keeping them tied to the organization until mid-2027. <ref name="July 2024">{{cite web|url=https://themove.gg/esports/cs/cs-internacional/esportscscs-internacionalfuria-skullz-tecnico-renovacao-2|title=Em vídeo, FURIA anuncia skullz, nova comissão técnica e renovações|trans_title=In video, FURIA announces skullz, new technical committee and renewals|language={{Flag|br}} Portuguese|date=2024-07-09|publisher=[[The Move]]|author=[[Victor Frascarelli]]}}</ref>
+* December 31st - '''FURIA Esports''' part ways with [[innersh1ne]]. <ref name="-innersh1ne">{{cite web|url=https://themove.gg/esports/cs/definindo-o-foco-para-2025-furia-cs-muda-comiss%C3%A3o-t%C3%A9cnica|title=Definindo o foco para 2025, FURIA CS muda comissão técnica|trans_title=Setting its sights on 2025, FURIA CS changes its coaching staff|language={{Flag|br}} Portuguese|date=2024-12-19|publisher=[[The Move]]|author=[[Victor Frascarelli]]}}</ref>
+
+|content9=
+* January 15th - '''FURIA''' part ways with [[Lucid]] and sign [[Hepa]] as an assistant coach. <ref name="+hepa">{{cite web|url=https://themove.gg/esports/cs/cs-internacional/hepa-chega-na-furia-lucid-deixa-time-para-tornar-se-head-coach|title=Hepa chega na FURIA; Lucid deixa time para tornar-se Head Coach|trans_title=Hepa arrives at FURIA; Lucid leaves to become Head Coach|language={{Flag|br}} Portuguese|date=2025-01-15|publisher=[[The Move]]|author=[[Victor Frascarelli]]}}</ref>
+* April 11th - '''FURIA''' bench [[chelo]] and acquire [[molodoy]] from [[AMKAL ESPORTS]] as his replacement. <ref name="chelo bench">{{cite web|url=https://x.com/FURIA/status/1910710637333791084|title=A #FURIACS anuncia que o @chelok1ng deixará a lineup titular e será movido para o banco de reservas da equipe|trans_title=#FURIACS announces that @chelok1ng will be leaving the starting lineup and will be moved to the team's bench|language={{Flag|br}} Portuguese|date=2025-04-11|author='''FURIA'''}}</ref><ref name="+molodoy">{{cite web|url=https://x.com/FURIA/status/1910769948894572972|title=Welcome to #FURIACS, Danil @tvoy_molodoy Golubenko!|date=2025-04-11|author='''FURIA'''}}</ref>
+* April 22nd - '''FURIA''' bench [[skullz]] and add [[YEKINDAR]] as a stand-in until the end of the [[BLAST/Major/2025/Austin|Austin Major]]. <ref name="skullz bench">{{cite web|url=https://x.com/FURIA/status/1914710952706027654|title=O @skullzcs se despede da equipe titular da #FURIACS e será movido para banco de reservas|trans_title=@skullzcs says goodbye to the #FURIACS starting lineup and will be moved to the bench|language={{Flag|br}} Portuguese|date=2025-04-22|author='''FURIA'''}}</ref><ref name="+YEKINDAR">{{cite web|url=https://x.com/FURIA/status/1914726018440458417|title=Bem-vindo à #FURIACS, @yek1ndar !|trans_title=Welcome to #FURIACS, @yek1ndar !|language={{Flag|br}} Portuguese|date=2025-04-22|author='''FURIA'''}}</ref> 
+* April 30th - '''FURIA''' acquire [[KrizzeN]] from [[Monte]] as an assistant coach. <ref name="furia krizzen">{{cite web|url=https://x.com/FURIA/status/1917597193986310496|title=molodoy paved the way for KZ...|date=2025-04-30|author='''FURIA'''}}</ref>
+* July 1st - [[chelo]] is acquired by [[Imperial Esports]]. <ref name="-chelo">{{cite web|url=https://x.com/imperialesports/status/1940074083313455587|title=O bom filho à casa torna!|trans_title=The good son returns home!|language={{Flag|br}} Portuguese|date=2025-07-01|author=[[Imperial Esports]]}}</ref>
+* July 4th - '''FURIA''' sign [[YEKINDAR]] on a permanent basis. <ref name="+YEKINDAR perm">{{cite web|url=https://x.com/FURIA/status/1941150042577875435|title=Tivemos um período incrível com o stand-in relâmpago da #FURIACS, @yek1ndar|trans_title=We had an amazing time with #FURIACS' lightning stand-in, @yek1ndar|language={{Flag|br}} Portuguese|date=2025-07-04|author='''FURIA'''}}</ref> 
+* August 20th - [[skullz]] is acquired by [[Imperial Esports]]. <ref name="-skullz">{{cite web|url=https://x.com/FURIA/status/1958220024830738833|title=Hoje nos despedimos do @skullzcs na #FURIACS|trans_title=Today we say goodbye to @skullzcs at #FURIACS|language={{Flag|br}} Portuguese|date=2025-08-20|author='''FURIA'''}}</ref>
+
+|content10=
+* July 18th - '''FURIA''' part ways with [[Hepa]]. <ref name="-hepa">{{cite web|url=https://www.hltv.org/news/45124/short-news-week-28#f19|title=Short: Hepa leaves FURIA|date=2026-07-18|publisher=[[HLTV]]|author=[[MIRAA]]}}</ref>
+}}
+
+==Player Roster==
+{{tabs dynamic
+|name1={{GameNoLink/cs2}}&nbsp;CS2
+|name2={{GameNoLink/csgo}}&nbsp;CS:GO
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=br|id=yuurih|name=Yuri Boian|joindate=2017-11-08 <ref name="+yuurih"/>}}
+|{{Person|flag=br|id=KSCERATO|name=Kaike Cerato|joindate=2018-02-06 <ref name="Feb 2018"/>}}
+|{{Person|flag=br|id=FalleN|igl=y|name=Gabriel Toledo|joindate=2023-07-03 <ref name="+FalleN"/>}}
+|{{Person|flag=kz|id=molodoy|name=Danil Golubenko|joindate=2025-04-11 <ref name="+molodoy"/>}}
+|{{Person|flag=lv|id=YEKINDAR|name=Mareks Gaļinskis|joindate={{abbr|2025-04-22|Player was a stand-in from 2025-04-22 to 2025-07-04}} <ref name="+YEKINDAR"/><ref name="+YEKINDAR perm"/>}}
+|{{Person|flag=br|id=sidde|name=Sidnei Macedo|role=Coach|joindate=2024-07-09 <ref name="July 2024"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=br|id=skullz|name=Felipe Medeiros|joindate=2024-07-09 <ref name="July 2024"/>|inactivedate=2025-04-22 <ref name="skullz bench"/>|leavedate=2025-08-20 <ref name="-skullz"/>|newteam=imperial esports}}
+|{{Person|flag=br|id=chelo|name=Marcelo Cespedes|joindate=2023-07-03 <ref name="+chelo"/>|inactivedate=2025-04-11 <ref name="chelo bench"/>|leavedate=2025-07-01 <ref name="-chelo"/>|newteam=imperial esports}}
+|{{Person|flag=br|id=guerri|role=Coach|name=Nicholas Nogueira|joindate=2018-02-02 <ref name="guerri (C)"/>|leavedate=2024-07-09 <ref name="July 2024"/>|newteam=furia|newrole=Head of Esports}}
+|{{Person|flag=br|id=arT|name=Andrei Piovezan|igl=y|joindate=2018-02-06 <ref name="Feb 2018"/>|inactivedate=2024-04-16 <ref name="arT bench"/>|leavedate=2024-05-09 <ref name="-arT"/>|newteam=fluxo}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=br|id=kye|team=furia.a|name=Kayke Bertolucci|tournament={{LeagueIconSmall/esl pro league}} [[ESL/Pro League/Season 19|ESL Pro League Season 19]] <ref name="arT bench"/><br>{{LeagueIconSmall/global esports tour}} [[Global Esports Tour/2024/Rio de Janeiro|Global Esports Tour Rio de Janeiro 2024]] <ref name="arT bench"/>}}
+}}
+
+|content2=
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=br|id=saffee|name=Rafael Costa|joindate=2022-01-06 <ref name="+saffee"/>|inactivedate=2023-06-28 <ref name="bench saffee"/>|leavedate=2023-06-30 <ref name="-drop -saffee"/>|newteam=mibr}}
+|{{Person|flag=br|id=drop|name=André Abreu|joindate=2021-08-23 <ref name="+drop"/>|inactivedate=2023-06-27 <ref name="bench drop"/>|leavedate=2023-06-30 <ref name="-drop -saffee"/>|newteam=mibr}}
+|{{Person|flag=br|id=VINI|team=Last Dance|name=Vinicius Figueiredo|joindate=2018-02-06 <ref name="Feb 2018"/>|inactivedate=2021-11-25 <ref name="VINI bench"/> |leavedate=2022-02-18 <ref name="last dance"/>|newteam=imperial esports}}
+|{{Person|flag=us|id=junior|name=Paytyn Johnson|joindate=2021-01-08 <ref name="+Junior"/>|inactivedate=2021-06-03 <ref name="Junior bench"/>|leavedate=2022-01-18 <ref name="COL 2022"/>|newteam=col}}
+|{{Person|flag=br|id=honda|name=Lucas Honda|joindate=2021-01-14 <ref name="+honda"/>|leavedate=2021-08-23 <ref name="+drop"/>|newteam=furia academy}}
+|{{Person|flag=br|id=HEN1|name=Henrique Teles|joindate=2019-09-23 <ref name="ableJ benched; +HEN1"/>|inactivedate=2021-01-08 <ref name="HEN1 benched"/>|leavedate=2021-05-01 <ref name="-HEN1"/>|newteam=o plano}}
+|{{Person|flag=br|id=ableJ|name=Rinaldo Moda|joindate=2018-10-02 <ref name="+ableJ"/>|inactivedate=2019-09-23 <ref name="ableJ benched; +HEN1"/>|leavedate=2019-10-09 <ref name="ableJ to furia academy"/>|newteam=furia academy}}
+|{{Person|flag=br|id=spacca|name=Guilherme Spacca|joindate=2017-08-10 <ref name="FURIA 2017"/>|leavedate=2018-10-02 <ref name="-spacca"/>|newteam=furia esports|newrole=Publicist}}
+|{{Person|flag=br|id=bld V|name=Victor Junqueira|joindate=2017-10-07 <ref name="+bld V"/>|leavedate=2018-02-05 <ref name="-bld V -s1"/>|newteam=yeah! gaming}}
+|{{Person|flag=br|id=s1|name=Ricardo Shinji|joindate=2018-01-17 <ref name="+s1"/>|leavedate=2018-02-05 <ref name="-bld V -s1"/>|newteam=virtue gaming}}
+|{{Person|flag=br|id=guerri|igl=y|name=Nicholas Nogueira|joindate=2017-08-10 <ref name="FURIA 2017"/>|leavedate=2018-02-02 <ref name="guerri (C)"/>|newteam=furia esports|newrole=Coach}}
+|{{Person|flag=br|id=VINI|name=Vinicius Figueiredo|joindate=2017-08-10 <ref name="FURIA 2017"/>|leavedate=2018-01-17 <ref name="-VINI 2018"/>|newteam=furia academy}}
+|{{Person|flag=br|id=prd|name=Arthur Resende|joindate=2017-08-10 <ref name="FURIA 2017"/>|leavedate=2017-11-08 <ref name="-prd -Sllayer"/>|newteam=csbl}}
+|{{Person|flag=br|id=Sllayer|role=Coach|name=Bruno Silva|joindate=2017-08-10 <ref name="FURIA 2017"/>|leavedate=2017-11-08 <ref name="-prd -Sllayer"/>|newteam=select e-sports|newrole=Coach}}
+|{{Person|flag=br|id=caike|name=Caike Costa|joindate=2017-08-10 <ref name="FURIA 2017"/>|leavedate=2017-10-02 <ref name="-caike"/>|newteam=team one esports}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=br|id=André Akkari|team=FURIA Esports|role=Coach|name=André Akkari|tournament={{LeagueIconSmall/iem}} [[Intel_Extreme_Masters/2022/Rio|IEM Major Rio 2022]]}}
+{{Stand-in|flag=br|id=tacitus|team=FURIA Esports|role=Coach|name=Marcos Castilho|tournament={{LeagueIconSmall/pgl}} [[PGL/2022/Antwerp|PGL Major Antwerp 2022]]<br>{{LeagueIconSmall/pgl}} [[PGL/2022/Antwerp/Americas|PGL Major Antwerp 2022: American RMR]]<br>{{LeagueIconSmall/pgl}} [[PGL Major Stockholm 2021]]}}
+{{Stand-in|flag=br|id=guerri|team=FURIA Esports|name=Nicholas Nogueira|forflag=br|for=drop|forname=André Abreu|tournament={{LeagueIconSmall/epl}} [[ESL/Pro League/Season 14|ESL Pro League Season 14]] <ref>{{cite web|url=https://twitter.com/guerri/status/1430983840646971393|title=Não deu tempo de registrar o @dropcsgo_ e o @h0ndaog vai jogar a Pro League como despedida dele do time principal|trans_title=There was no time to register @dropcsgo_ and @h0ndaog will play the Pro League as his farewell to the senior team|language={{Flag|br}} Portuguese|date=2021-08-26|author=[[guerri]]}}</ref><ref>{{cite web|url=https://twitter.com/FURIA/status/1432766649468325893|title=Galera, conforme avisado, hondinha ia viajar pra jogar a EPL 14. Porém, a mãe dele, com quem teve contato, testou positivo pra Covid-19|trans_title=Guys, as informed, hondinha was going to travel to play the EPL 14. However, his mother, with whom he had contact, tested positive for Covid-19|language={{Flag|br}} Portuguese|date=2021-08-31|author='''FURIA Esports'''}}</ref>}}
+{{Stand-in|flag=br|id=guerri|team=FURIA|name=Nicholas Nogueira|forflag=br|for=HEN1|forname=Henrique Teles|tournament={{LeagueIconSmall/the summit}} [[Cs_summit/5|cs_summit 5]]}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=br|id=raizen|link=raizen (Brazilian owner)|name=Jaime Pádua|role=Co-Founder, Co-Owner|joindate=2017-08-10 <ref name="foundation">{{cite web|url=https://twitter.com/jaimepadua/status/1675927128980725766|title=In 2017, Akkari, Cris, guerri, and I created FURIA|date=2023-07-03|author=[[Jaime Pádua]]}}</ref><ref name="akkari ceo">{{cite web|url=https://x.com/jaimepadua/status/2088337266561183936|title=Depois de nove anos, decidi encerrar meu ciclo como executivo da @FURIA, mas sigo como sócio|language={{Flag|br}} Portuguese|trans_title=After nine years, I’ve decided to end my tenure as an executive at @FURIA, though I remain a partner|date=2026-08-14|author=[[Jaime Pádua]]}}</ref>}}
+|{{Person|flag=br|id=Akkari|name=André Akkari|link=wikipedia:André Akkari|role=Co-Founder, Co-Owner, {{abbr|CEO|Chief Executive Officer}}|joindate=2017-08-10 <ref name="foundation"/><ref name="akkari ceo"/>}}
+|{{Person|flag=br|id=|name=Cristian Guedes|role=Co-Founder, Co-Owner, Marketing & PR Manager|joindate=2017-08-10 <ref name="foundation"/>}}
+|{{Person|flag=br|id=guerri|name=Nicholas Nogueira|role=Co-Founder, Co-Owner, Head of Esports|joindate=2017-08-10 <ref name="foundation"/>}}
+|{{Person|flag=br|id=Alexia|name=Alexia Midori|role=Manager|joindate=2023-06-01 <ref name="Managers">{{inside source|date=2023-08-28|source=Alexia Midori}}</ref>}}
+|{{Person|flag=br|id=|name=Marta Minopolis|role=Sports Psychologist|joindate=2024-09-07 <ref>{{inside source|date=2024-10-17|source=Alexia Midori}}</ref>}}
+|{{Person|id=msr|flag=br|name=Leonardo Caixeta|role=Performance Analyst|joindate=2026-01-??}} 
+|{{Person|flag=kz|id=KrizzeN|name=Aidyn Tūrlybekov|role=Assistant Coach|joindate=2025-04-30 <ref name="furia krizzen"/>}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=es|id=Hepa|name=Juan Borges|role=Assistant Coach|joindate=2025-01-15 <ref name="+hepa"/>|leavedate=2026-07-18 <ref name="-hepa"/>}}
+|{{Person|flag=us|id=Lucid|name=Hunter Tucker|role=Assistant Coach|joindate=2024-07-09 <ref name="July 2024"/>|leavedate=2025-01-15 <ref name="+hepa"/>|newteam=marsborne|newrole=Coach}}
+|{{Person|flag=ru|id=innersh1ne|name=Viacheslav Britvin|role=Assistant Coach|joindate=2024-07-09 <ref name="July 2024"/>|leavedate=2024-12-31 <ref name="-innersh1ne"/>|newteam=nrg|newrole=Assistant Coach}}
+|{{Person|flag=br|id=Manulli|name=Leonardo Manulli|role=Manager|joindate=2023-06-01 <ref name="Managers">{{inside source|date=2023-08-28|source=Alexia Midori}}</ref>|leavedate=2024-10-16 <ref>{{cite web|url=https://x.com/Manulli2/status/1846628561953694188|title=Depois de muito trabalho e aprendizados, estou me desligando da @FURIA|trans_title=After a lot of work and learning, I'm leaving @FURIA|language={{Flag|br}} Portuguese|date=2024-10-16|author=[[Manulli]]}}</ref>|newteam=imp|newrole=Manager}}
+|{{Person|flag=br|id=sidde|name=Sidnei Macedo|role=Assistant Coach|joindate=2023-01-16 <ref name="sidde furia"/>|leavedate=2024-07-09 <ref name="July 2024"/>|newteam=furia|newrole=Coach}}
+|{{Person|flag=br|id=Bernardo|name=Marcos Bernardo|role=Esports Performance Coach|joindate=2018-11-01 <ref>{{cite web|url=https://www.facebook.com/marcos.bernardo/posts/pfbid0MZMswMpni2TGoZ3Z7QbgBS9j54z8f6C6wYa2hHeLwi1EyoosNVzhxnuMNhZNupNHl|title=Starting a new job at FURIA Esports|date=2018-11-01|author=[[Marcos Bernardo]]}}</ref>|leavedate=2023-03-31 <ref>{{cite web|url=https://www.facebook.com/marcos.bernardo/posts/pfbid02pdTBJTdAfdhFJf6wUmMBvB8HWfKdE7bZqpS1qgWG6GwRtGNvRnMRqbR2hVtxpdb5l|title=Ended working at FURIA Esports|date=2023-03-31|author=[[Marcos Bernardo]]}}</ref>|newteam=imp|newrole=Performance Director}}
+|{{Person|flag=br|id=TheDoc|name=Gilberto Nering Jr.|role=Sports Medicine Doctor|joindate=2020-07-??|leavedate=2022-07-??}}
+|{{Person|flag=br|id=tacitus|name=Marcos Castilho|role=Assistant Coach|joindate=2021-06-01 <ref name="+tacitus"/>|leavedate=2022-12-14 <ref name="-tacitus"/>|newteam=mibr|newrole=Strategic Coach}}
+|{{Person|flag=br|id=chivitz|manager=y|name=Felipe Chivitz|role=Player Manager|joindate=2019-08-14 <ref>{{cite web|url=https://twitter.com/fechivitz/status/1161755777851363328|date=2019-08-14|title=Hoje é o meu #DiaDeFURIA!|trans_title=Today is my #DiaDeFURIA!|language={{Flag|br}} Portuguese|author=[[chivitz]]}}</ref>|leavedate=2022-06-28 <ref>{{cite web|url=https://twitter.com/FURIA/status/1541868372807278594|title=Obrigado, @fechivitz!|trans_title=Thank you, @fechivitz!|language={{Flag|br}} Portuguese|date=2022-06-28|author='''FURIA Esports'''}}</ref>|newteam=retired}}
+|{{Person|flag=br|id=ableJ|name=Rinaldo Moda|role=Streamer|joindate=2020-09-25 <ref name="ableJ retires"/>|leavedate=2021-08-26 <ref>{{cite web|url=https://twitter.com/ableJfps/status/1430972644325740552|title=Iniciando no VALORANT|trans_title=Getting Started in VALORANT|language={{Flag|br}} Portuguese|date=2021-08-26|author=[[ableJ]]}}</ref>|newteam=retired}}
+|{{Person|flag=de|id=Swani|name=Jan Müller|role=Analyst|joindate=2019-06-04 <ref name="+Swani"/>|leavedate=2019-08-15 <ref name="-Swani"/>|newteam=g2e|newrole=Analyst}}
+|{{Person|flag=br|id=spacca|name=Guilherme Spacca|role=Publicist|joindate=2018-10-02 <ref name="-spacca"/>|leavedate=2019-02-02 <ref>{{cite web|url=https://twitter.com/spaccacsgo/status/1092507343772938246|title=Agora eu sou do time da @GamersClubBR|trans_title=Now I'm on the @GamersClubBR team|language={{Flag|br}} Portuguese|date=2019-02-02|author=[[spacca]]}}</ref>|newteam=Gamers Club|newrole=Organization}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=FURIA Esports}}
+|name2=Recent Matches|content2={{Team recent matches table|team=FURIA Esports}}
+}}
+
+==Interviews==
+*{{ExternalMediaLink
+|date=2019-06-26
+|link=https://www.hltv.org/n/27197
+|title=FURIA CEO: "This contract is an incentive and reflects the trust in our potential for the following years"
+|by=MIRAA
+|of=HLTV
+|type=interview
+}}
+
+==Gallery==
+===Rosters===
+====''Counter-Strike 2''====
+<gallery mode="packed-hover" heights="200px">
+FURIA at BLAST Rivals Fall 2025.jpg|FURIA upon winning [[BLAST/Rivals/2025/Fall|BLAST Rivals Fall 2025]]<br><small>From left to right:</small><br>[[YEKINDAR]] · [[KSCERATO]] · [[molodoy]] · [[sidde]] · [[FalleN]] · [[yuurih]]
+FURIA at Esports World Cup 2024.jpg|FURIA Esports at [[Esports World Cup/2024|Esports World Cup 2024]]<br><small>From left to right:</small><br>[[FalleN]] · [[chelo]] · [[KSCERATO]] · [[yuurih]] · [[skullz]]
+</gallery>
+
+====''Global Offensive''====
+<gallery mode="packed-hover" heights="200px">
+FURIA Esports @ PGL Antwerp 2022 AME RMR.jpg|FURIA Esports at [[PGL/2022/Antwerp/Americas|PGL Major Antwerp 2022: American RMR]]<br><small>From left to right:</small><br>[[KSCERATO]] ∙ [[drop]] ∙ [[tacitus]] ∙ [[saffee]] ∙ [[arT]] ∙ [[yuurih]]
+FURIA @ PGL Major Stockholm 2021.jpg|FURIA Esports at [[PGL/2021/Stockholm|PGL Major Stockholm 2021]]<br><small>From left to right:</small><br>[[drop]] ∙ [[tacitus]] ∙ [[arT]] ∙ [[yuurih]] ∙ [[KSCERATO]] ∙ [[VINI]]
+</gallery>
+
+==References==
+{{Reflist|2}}
+<br>
+{{Team roster}}

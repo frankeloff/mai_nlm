@@ -1,0 +1,1253 @@
+{{DISPLAYTITLE:DreamHack Winter 2013}}{{Liquipedia links|starcraft2=2013 DreamHack Open/Winter|dota2=DreamLeague/Kick-Off Season|arenafps=DreamHack/2013/Winter|fighters=DreamHack/2013/Winter}}
+{{Majors Navbox}}<br>
+{{Tabs static
+|name1=Main|link1=DreamHack/2013/Winter
+|name2=BYOC Qualifier|link2=DreamHack/2013/Winter/BYOC
+|name3=Online Qualifier|link3=DreamHack/2013/Winter/Qualifier
+}}
+{{Infobox league
+|publishertier=Major
+|series=DreamHack
+|name=DreamHack Winter 2013
+|image=DreamHack Winter 2013 lightmode.png
+|imagedark=DreamHack Winter 2013 darkmode.png
+|icon=DreamHack icon allmode.png
+|organizer=DreamHack
+|sponsor=[http://www.steelseries.com SteelSeries]
+|liquipediatier=S-Tier
+|game=csgo
+|type=Offline
+|country=Sweden
+|city=Jönköping
+|venue=[http://www.elmia.se Elmia]
+|prizepoolusd=250,000
+|sdate=2013-11-28
+|edate=2013-11-30
+|web= http://www.dreamhack.se
+|map1=Dust II
+|map2=Inferno
+|map3=Mirage
+|map4=Nuke
+|map5=Train
+|team_number=16
+|next=ESL/Major_Series_One/2014/Katowice{{!}}EMS Katowice 2014
+}}
+
+==About==
+===Broadcast Talent===
+{{Tabs dynamic|name1=English Broadcast|name2=Swedish Broadcast|This=1}}
+{{Tabs_dynamic/tab|1}}
+{{box|start|padding=2em}}
+{{BroadcasterCard
+|position=Host
+|b1=bsl
+|b2=SirScoots
+}}
+{{BroadcasterCard
+|position=Analyst
+|b1=Thorin
+}}
+{{box|break|padding=2em}}
+{{BroadcasterCard
+|position=Commentator
+|b1=dunN
+|b2=TosspoT
+|b3=lurppis
+|b4=Anders
+|b5=Semmler
+}}
+{{box|end}}
+
+{{Tabs_dynamic/tab|2}}
+{{box|start|padding=2em}}
+{{BroadcasterCard
+|position=Commentator
+|b1=THREAT
+|b2=vuggo
+}}
+{{box|end}}
+{{Tabs dynamic/end}}
+
+===Format===
+*'''Group Stage:'''
+** Four double-elimination format (GSL) groups
+*** Each group has 4 teams
+*** All matches are {{Abbr/Bo1}}
+** The top 2 teams from each group advance to the Playoffs
+
+*'''Playoffs:'''
+** Single-Elimination bracket
+** All matches are {{Abbr/Bo3}}
+
+===Prize Pool===
+$250,000 {{Abbr/USD}} are spread among the teams as seen below:
+{{prize pool start|cutafter=8|points=seed}}
+{{prize pool slot|place=1|usdprize=100,000|points=[[ESL/Major_Series_One/2014/Katowice|EMS One Katowice 2014]]|fnatic orig|lastvs1=nip|lastscore1=2|lastvsscore1=1}}
+{{prize pool slot|place=2|usdprize=50,000|points=[[ESL/Major_Series_One/2014/Katowice|EMS One Katowice 2014]]|nip|lastvs1=fnatic orig|lastscore1=1|lastvsscore1=2}}
+{{prize pool slot|place=3-4|usdprize=22,000|points=[[ESL/Major_Series_One/2014/Katowice|EMS One Katowice 2014]]
+|verygames|lastvs1=nip|lastscore1=1|lastvsscore1=2
+|complexity gaming orig|lastvs2=fnatic orig|lastscore2=0|lastvsscore2=2
+}}
+{{prize pool slot|place=5-8|usdprize=10,000|points=[[ESL/Major_Series_One/2014/Katowice|EMS One Katowice 2014]]
+|lgb|lastvs1=nip|lastscore1=1|lastvsscore1=2
+|cw|lastvs2=verygames|lastscore2=1|lastvsscore2=2
+|recursive esports|lastvs3=fnatic orig|lastscore3=1|lastvsscore3=2
+|astana dragons|lastvs4=complexity gaming orig|lastscore4=1|lastvsscore4=2
+}}
+{{prize pool slot|place=9-12|usdprize=2,000
+|clan-mystik|lastvs1=lgb|lastscore1=2|lastvsscore1=16|date1=2013-11-28
+|universal soldiers|lastvs2=recursive|lastscore2=13|lastvsscore2=16 |date2=2013-11-28
+|n!|lastvs3=verygames|lastscore3=9|lastvsscore3=16|date3=2013-11-29
+|reason|lastvs4=astana dragons|lastscore4=13|lastvsscore4=16 |date4=2013-11-29
+}}
+{{prize pool slot|place=13-16|usdprize=2,000
+|navi|lastvs1=lgb |lastscore1=13|lastvsscore1=16|date1=2013-11-28
+|ibuypower|lastvs2=recursive|lastscore2=8|lastvsscore2=16|date2=2013-11-28
+|xapso|lastvs3=n!|lastscore3=5|lastvsscore3=16|date3=2013-11-29
+|sk|lastvs4=reason|lastscore4=3|lastvsscore4=16|date4=2013-11-29
+}}
+{{Prize pool end}}
+
+==Participants==
+{{TeamCardToggleButton|playerinfo=true}}
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Ninjas in Pyjamas
+|p1=f0rest
+|p2=GeT_RiGhT
+|p3=Xizt
+|p4=Fifflaren
+|p5=friberg
+|qualifier=[[DreamHack/2013/Summer|DreamHack Summer #1]]
+}}
+{{TeamCard
+|team=n!faculty
+|p1=gla1ve
+|p2=karrigan
+|p3=cajunb
+|p4=Pimp
+|p5=raalz
+|qualifier=[[DreamHack/2013/Valencia|DreamHack Valencia #1]]
+}}
+{{TeamCard
+|team=SK Gaming
+|p1=pita
+|p2=twist
+|p3=xelos
+|p4=Delpan
+|p5=MODDII
+|qualifier=[[DreamHack/2013/Bucharest|DreamHack Bucharest #2]]
+}}
+{{TeamCard
+|team=Copenhagen Wolves
+|p1=FeTiSh
+|p2=dupreeh
+|p3=Xyp9x
+|p4=device
+|p5=Nico
+|c=3k2
+|qualifier=[[ESL Major Series One/Fall/Main_Event|EMS One Fall #3]]
+}}
+{{TeamCard
+|team=Universal Soldiers
+|p1=TaZ
+|p2=NEO
+|p3=pashaBiceps
+|p4=Snax
+|p5=byali
+|qualifier=[[ESL Major Series One/Fall/Main_Event|EMS One Fall #4]]
+}}
+{{TeamCard
+|team=Astana Dragons
+|p1=ANGE1
+|p2=Dosia
+|p3=AdreN|p3link=AdreN (Kazakh player)
+|p4=markeloff
+|p5=kUcheR
+|qualifier=Invited
+}}
+{{TeamCard
+|team=compLexity Gaming
+|p1=Hiko
+|p2=seang@res
+|p3=Semphis
+|p4=swag
+|p5=n0thing
+|qualifier=Invited
+}}
+{{TeamCard
+|team=VeryGames
+|p1=Ex6TenZ
+|p2=NBK-
+|p3=SmithZz
+|p4=ScreaM|p4link=ScreaM (Belgian Player)
+|p5=shox
+|qualifier=Invited
+}}
+{{TeamCard
+|team=Clan-Mystik
+|p1=HaRts
+|p2=ioRek
+|p3=kioShiMa
+|p4=KQLY
+|p5=apEX
+|qualifier=Invited
+}}
+{{TeamCard
+|team=Fnatic
+|p1=JW
+|p2=flusha
+|p3=schneider
+|p4=Devilwalk
+|p5=pronax
+|c=cArn
+|qualifier=Invited
+}}
+{{TeamCard
+|team=Team iBUYPOWER
+|p1=anger
+|p2=Skadoodle
+|p3=adreN |p3link=adreN (American player)
+|p4=AZK
+|p5=DaZeD
+|qualifier=Invited
+}}
+{{TeamCard
+|team=Natus Vincere
+|p1=Zeus|p1link=Zeus (Ukrainian player)
+|p2=starix
+|p3=ceh9
+|p4=seized
+|p5=kibaken
+|qualifier=[[TECHLABS_Cup/2013_Finals|TECHLABS Cup #3]]
+}}
+{{TeamCard
+|team=LGB eSports
+|p1=SKYTTEN
+|p2=eksem |p2link=Maikelele
+|p3=KRiMZ
+|p4=dennis
+|p5=olofm |p5link=olofmeister
+|qualifier=[[DreamHack/2013/Winter/Qualifier|Online Qualifier]]
+}}
+{{TeamCard
+|team=Recursive eSports
+|p1=Happy
+|p2=GMX
+|p3=kennyS
+|p4=Uzzziii
+|p5=Maniac
+|qualifier=[[DreamHack/2013/Winter/Qualifier|Online Qualifier]]
+|inotes={{NoteBig
+|n1=November 24th - '''[[WE GOT GAME]]''' are signed by '''[[Recursive eSports]].''' <ref>{{cite web|url=https://www.hltv.org/news/11726-recursive-to-support-wgg|title=Recursive to suppport WGG|date=2013-11-24|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=Xapso
+|p1=ultra
+|p2=centeks
+|p3=cadiaN
+|p4=aizy
+|p5=robiin
+|qualifier=[[DreamHack/2013/Winter/BYOC|BYOC Qualifier]]
+}}
+{{TeamCard
+|team=Reason Gaming
+|p1=MSL
+|p2=coloN
+|p3=smF
+|p4=EXR
+|p5=LOMME
+|qualifier=[[DreamHack/2013/Winter/BYOC|BYOC Qualifier]]
+}}
+{{TeamCard columns end}}
+
+==Results==
+==={{Stage|Group Stage}}===
+{{Toggle group start|state=show}}
+{{box|start|padding=2em}}
+====Group A====
+{{GroupTableStart| Group A |width=415px|date=November 28, 2013|show_p=true}}
+{{GroupTableSlot|{{Team|fnc}} |place=1|win_m=2|lose_m=0|win_r=32|lose_r=15|bg=u}}
+{{GroupTableSlot|{{Team|lgb}} |place=2|win_m=2|lose_m=1|win_r=46|lose_r=31|bg=u}}
+{{GroupTableSlot|{{Team|mystik}} |place=3|win_m=1|lose_m=2|win_r=24|lose_r=46|bg=d}}
+{{GroupTableSlot|{{Team|navi}} |place=4|win_m=0|lose_m=2|win_r=22|lose_r=32|bg=d}}
+{{GroupTableEnd}}
+{{Matchlist|id=Z9GWVZZV0U|width=415px|attached=true|collapsed=true|gsl=losersfirst|title=Group A Matches
+|{{Match
+	|opponent1={{TeamOpponent|fnc}}|opponent2={{TeamOpponent|navi}}
+	|date=November 28, 2013 - 11:00 {{Abbr/CET}}|finished=true
+	|vod=https://www.youtube.com/watch?v=UYxJpv3SjI0
+	|hltv=2279032
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=12|t1ct=4|t2t=6|t2ct=3
+		|stats=15816}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|mystik}}|opponent2={{TeamOpponent|lgb}}
+	|date=November 28, 2013 - 11:00 {{Abbr/CET}}|finished=true
+	|vod=https://www.youtube.com/watch?v=8ogtjWOfM6k
+	|hltv=2279033
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=8|t1ct=8|t2t=7|t2ct=7
+		|stats=15815}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|lgb}}|opponent2={{TeamOpponent|navi}}
+	|date=November 28, 2013 - 12:15 {{Abbr/CET}}|finished=true
+	|vod=https://www.youtube.com/watch?v=Q8WcwGHP82k
+	|hltv=2279182
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=7|t1ct=9|t2t=6|t2ct=7
+		|stats=15817}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|mystik}}|opponent2={{TeamOpponent|fnc}}
+	|date=November 28, 2013 - 12:15 {{Abbr/CET}}|finished=true
+	|vod=https://www.youtube.com/watch?v=7ahIH0G-uqo
+	|hltv=2279181
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=0|t1ct=6|t2t=9|t2ct=7
+		|stats=15818}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|mystik}}|opponent2={{TeamOpponent|lgb}}
+	|date=November 28, 2013 - 13:30 {{Abbr/CET}}|finished=true
+	|vod=
+	|hltv=2279185
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=2|t1ct=0|t2t=3|t2ct=13
+		|stats=15819}}
+}}
+}}
+{{box|break|padding=2em}}
+
+====Group B====
+{{GroupTableStart| Group B |width=415px|date=November 28, 2013|show_p=true}}
+{{GroupTableSlot|{{Team|nip}} |place=1|win_m=2|lose_m=0|win_r=32|lose_r=17|bg=u}}
+{{GroupTableSlot|{{Team|recursive}} |place=2|win_m=2|lose_m=1|win_r=45|lose_r=37|bg=u}}
+{{GroupTableSlot|{{Team|us}} |place=3|win_m=1|lose_m=2|win_r=33|lose_r=41|bg=d}}
+{{GroupTableSlot|{{Team|ibp}} |place=4|win_m=0|lose_m=2|win_r=17|lose_r=32|bg=d}}
+{{GroupTableEnd}}
+{{Matchlist|id=WHM32NCRCP|width=415px|attached=true|collapsed=true|gsl=losersfirst|title=Group B Matches
+|{{Match
+	|opponent1={{TeamOpponent|nip}}|opponent2={{TeamOpponent|recursive}}
+	|date=November 28, 2013 - 15:30 {{Abbr/CET}}|finished=true
+	|vod=https://www.youtube.com/watch?v=VKjVOR_LfkA
+	|hltv=2279034
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=5|t1ct=11|t2t=4|t2ct=9
+		|stats=15820}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|ibp}}|opponent2={{TeamOpponent|us}}
+	|date=November 28, 2013 - 15:45 {{Abbr/CET}}|finished=true
+	|vod=https://www.youtube.com/watch?v=dVkTnjHUcFo
+	|hltv=2279035
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=5|t1ct=4|t2t=6|t2ct=10
+		|stats=15821}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|ibp}}|opponent2={{TeamOpponent|recursive}}
+	|date=November 28, 2013 - 17:30 {{Abbr/CET}}|finished=true
+	|vod=https://www.youtube.com/watch?v=OVMcIqqbBdY
+	|hltv=2279195
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=3|t1ct=5|t2t=10|t2ct=6
+		|stats=15822}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|nip}}|opponent2={{TeamOpponent|us}}
+	|date=November 28, 2013 - 18:15 {{Abbr/CET}}|finished=true
+	|vod=https://www.youtube.com/watch?v=vU_oohJ9iZ0
+	|hltv=2279194
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=12|t1ct=4|t2t=1|t2ct=3
+		|stats=15823}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|us}}|opponent2={{TeamOpponent|recursive}}
+	|date=November 28, 2013 - 19:30 {{Abbr/CET}}|finished=true
+	|vod=https://www.youtube.com/watch?v=DJ6Xk_TfirI
+	|hltv=2279210
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=1|t1ct=12|t2t=3|t2ct=13
+		|stats=15824}}
+}}
+}}
+{{box|end}}
+
+{{box|start|padding=2em}}
+====Group C====
+{{GroupTableStart| Group C |width=415px|date=November 29, 2013|show_p=true}}
+{{GroupTableSlot|{{Team|col}} |place=1|win_m=2|lose_m=0|win_r=32|lose_r=19|bg=u}}
+{{GroupTableSlot|{{Team|vg}} |place=2|win_m=2|lose_m=1|win_r=46|lose_r=33|bg=u}}
+{{GroupTableSlot|{{Team|n!}} |place=3|win_m=1|lose_m=2|win_r=30|lose_r=37|bg=d}}
+{{GroupTableSlot|{{Team|xapso}} |place=4|win_m=0|lose_m=2|win_r=13|lose_r=32|bg=d}}
+{{GroupTableEnd}}
+{{Matchlist|id=6K5J627HH0|width=415px|attached=true|collapsed=true|gsl=losersfirst|title=Group C Matches
+|{{Match
+	|opponent1={{TeamOpponent|vg}}|opponent2={{TeamOpponent|xapso}}
+	|date=November 29, 2013 - 10:00 {{Abbr/CET}}|finished=true
+	|vod=
+	|hltv=2279251
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=8|t1ct=8|t2t=1|t2ct=7
+		|stats=15832}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|n!}}|opponent2={{TeamOpponent|col}}
+	|date=November 29, 2013 - 10:00 {{Abbr/CET}}|finished=true
+	|vod=
+	|hltv=2279036
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=5|t1ct=0|t2t=6|t2ct=10
+		|stats=15831}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|n!}}|opponent2={{TeamOpponent|xapso}}
+	|date=November 29, 2013 - 11:30 {{Abbr/CET}}|finished=true
+	|vod=
+	|hltv=2279266
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=10|t1ct=6|t2t=0|t2ct=5
+		|stats=15833}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|col}}|opponent2={{TeamOpponent|vg}}
+	|date=November 29, 2013 - 11:30 {{Abbr/CET}}|finished=true
+	|vod=
+	|hltv=2279265
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=7|t1ct=9|t2t=6|t2ct=8
+		|stats=15834}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|n!}}|opponent2={{TeamOpponent|vg}}
+	|date=November 29, 2013 - 13:00 {{Abbr/CET}}|finished=true
+	|vod=
+	|hltv=2279267
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=5|t1ct=4|t2t=11|t2ct=5
+		|stats=15835}}
+}}
+}}
+{{box|break|padding=2em}}
+
+====Group D====
+{{GroupTableStart| Group D |width=415px|date=November 29, 2013|show_p=true}}
+{{GroupTableSlot|{{Team|cphw}} |place=1|win_m=2|lose_m=0|win_r=32|lose_r=18|diff=+14|bg=u}}
+{{GroupTableSlot|{{Team|astana}} |place=2|win_m=2|lose_m=1|win_r=39|lose_r=40|diff=-1|bg=u}}
+{{GroupTableSlot|{{Team|reason}} |place=3|win_m=1|lose_m=2|win_r=40|lose_r=32|diff=+8|bg=d}}
+{{GroupTableSlot|{{Team|sk}} |place=4|win_m=0|lose_m=2|win_r=14|lose_r=32|diff=-18|bg=d}}
+{{GroupTableEnd}}
+{{Matchlist|id=HBZZ9KW19Z|width=415px|attached=true|collapsed=true|gsl=losersfirst|title=Group D Matches
+|{{Match
+	|opponent1={{TeamOpponent|astana}}|opponent2={{TeamOpponent|reason}}
+	|date=November 29, 2013 - 15:15 {{Abbr/CET}}|finished=true
+	|vod=
+	|hltv=2279253
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=7|t1ct=9|t2t=6|t2ct=5
+		|stats=15839}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|cw}}|opponent2={{TeamOpponent|sk}}
+	|date=November 29, 2013 - 15:15 {{Abbr/CET}}|finished=true
+	|vod=
+	|hltv=2279037
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=7|t1ct=9|t2t=6|t2ct=5
+		|stats=15837}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|sk}}|opponent2={{TeamOpponent|reason}}
+	|date=November 29, 2013 - 16:30 {{Abbr/CET}}|finished=true
+	|vod=
+	|hltv=2279280
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=1|t1ct=2|t2t=13|t2ct=3
+		|stats=15838}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|astana}}|opponent2={{TeamOpponent|cw}}
+	|date=November 29, 2013 - 16:30 {{Abbr/CET}}|finished=true
+	|vod=
+	|hltv=2279279
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=t|t1t=3|t1ct=4|t2t=4|t2ct=12
+		|stats=15840}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|astana}}|opponent2={{TeamOpponent|reason}}
+	|date=November 29, 2013 - 17:30 {{Abbr/CET}}|finished=true
+	|vod=
+	|hltv=2279294
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=t|t1t=4|t1ct=12|t2t=2|t2ct=11
+		|stats=15839}}
+}}
+}}
+{{box|end}}
+{{Toggle group end}}
+<br/>
+
+==={{Stage|Playoffs}}===
+{{Bracket|Bracket/8|id=NIHF6GZGMB
+<!-- Quarterfinals -->
+|R1M1={{Match
+	|opponent1={{TeamOpponent|lgb|score=1}}|opponent2={{TeamOpponent|nip|score=2}}
+	|date=November 28, 2013 - 22:45 {{Abbr/CET}}|finished=true
+	|hltv=2279213
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=12|t1ct=4|t2t=11|t2ct=3
+		|stats=15828}}
+	|map2={{Map|map=Train|finished=true
+		|t1firstside=ct|t1t=0|t1ct=9|t2t=6|t2ct=10
+		|stats=15829}}
+	|map3={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=3|t1ct=4|t2t=11|t2ct=5
+		|stats=15830}}
+}}
+|R1M2={{Match
+	|opponent1={{TeamOpponent|cw|score=1}}|opponent2={{TeamOpponent|vg|score=2}}
+	|date=November 29, 2013 - 20:00 {{Abbr/CET}}|finished=true
+	|hltv=2279295
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=5|t1ct=1|t2t=6|t2ct=10
+		|stats=15841|vod=https://www.youtube.com/watch?v=AXiK9oSjKks&%3F=}}
+	|map2={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=10|t1ct=6|t2t=0|t2ct=5
+		|stats=15842|vod=https://www.youtube.com/watch?v=AXiK9oSjKks&%3F=&t=49m48s}}
+	|map3={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=8|t1ct=4|t2t=9|t2ct=7
+		|stats=15843|vod=https://www.youtube.com/watch?v=AXiK9oSjKks&%3F=&t=1h44m10s}}
+}}
+|R1M3={{Match
+	|opponent1={{TeamOpponent|fnc|score=2}}|opponent2={{TeamOpponent|recursive|score=1}}
+	|date=November 28, 2013 - 22:30 {{Abbr/CET}}|finished=true
+	|hltv=2279219
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=4|t1ct=12|t2t=3|t2ct=6
+		|stats=15825|vod=https://www.youtube.com/watch?v=EFYbZswLEZ0}}
+	|map2={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=7|t1ct=6|t2t=8|t2ct=8
+		|stats=15826|vod=https://www.youtube.com/watch?v=EFYbZswLEZ0&t=55m27s}}
+	|map3={{Map|map=Train|finished=true
+		|t1firstside=ct|t1t=6|t1ct=10|t2t=5|t2ct=5
+		|stats=15827|vod=https://www.youtube.com/watch?v=EFYbZswLEZ0&t=1h56m15s}}
+}}
+|R1M4={{Match
+	|opponent1={{TeamOpponent|col|score=2}}|opponent2={{TeamOpponent|astana|score=1}}
+	|date=November 29, 2013 - 20:00 {{Abbr/CET}}|finished=true
+	|stream=
+	|hltv=2279297
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=3|t1ct=6|t2t=9|t2ct=7
+		|stats=15844|vod=https://www.youtube.com/watch?v=ZGAwJYUu1jM}}
+	|map2={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=7|t1ct=9|t2t=6|t2ct=1
+		|stats=15845|vod=https://www.youtube.com/watch?v=z6iwEwaHvoA}}
+	|map3={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=9|t1ct=7|t2t=6|t2ct=6
+		|stats=15846|vod=https://www.youtube.com/watch?v=PVv0aNyU0Z0}}
+}}
+
+<!-- Semifinals -->
+|R2M1={{Match
+	|opponent1={{TeamOpponent|nip|score=2}}|opponent2={{TeamOpponent|vg|score=1}}
+	|date=November 30, 2013 - 14:30 {{Abbr/CET}}|finished=true
+	|hltv=2279338
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=11|t1ct=5|t2t=10|t2ct=3
+		|stats=15849|vod=https://www.youtube.com/watch?v=snn59TmApaw}}
+	|map2={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=3|t1ct=3|t2t=4|t2ct=12
+		|stats=15850|vod=https://www.youtube.com/watch?v=7MsK_yfmq9Y}}
+	|map3={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=5|t1ct=11|t2t=4|t2ct=1
+		|stats=15851|vod=https://www.youtube.com/watch?v=Zb0qLnyb5Uw}}
+}}
+|R2M2={{Match
+	|opponent1={{TeamOpponent|fnc|score=2}}|opponent2={{TeamOpponent|col|score=0}}
+	|date=November 30, 2013 - 18:00 {{Abbr/CET}}|finished=true
+	|hltv=2279339
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=2|t1ct=14|t2t=1|t2ct=6
+		|stats=15852}}
+	|map2={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=10|t1ct=6|t2t=2|t2ct=5
+		|stats=15853}}
+	|map3={{Map|map=|finished=skip}}
+}}
+
+<!-- Grand Final -->
+|R3M1={{Match
+	|opponent1={{TeamOpponent|nip|score=1}}|opponent2={{TeamOpponent|fnc|score=2}}
+	|date=November 30, 2013 - 22:30 {{Abbr/CET}}|finished=true
+	|hltv=2279438
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=12|t1ct=2|t2t=13|t2ct=3
+		|stats=15854|vod=https://www.youtube.com/watch?v=Z4PM_yJ4Fok}}
+	|map2={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=5|t1ct=11|t2t=4|t2ct=2
+		|stats=15855|vod=https://www.youtube.com/watch?v=pZrpdN9TW_w}}
+	|map3={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=2|t1ct=0|t2t=3|t2ct=13
+		|stats=15856|vod=https://www.youtube.com/watch?v=aOzrngRbHgI}}
+}}
+}}
+
+=={{Stage|Showmatch}}==
+
+===Participants===
+{{show match|date=2013-11-30|prizepool=0|name=DreamHack Winter 2013 - Showmatch}}
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Team lurppis
+|p1=markeloff|p1team=astana
+|p2=Skadoodle|p2team=ibp
+|p3=anger|p3team=ibp
+|p4=pasha|p4team=universal soldiers
+|p5=KQLY|p5team=clan-mystik
+}}
+{{TeamCard
+|team=Team Thorin
+|p1=Dosia|p1team=astana
+|p2=kennyS|p2team=recursive esports
+|p3=TaZ|p3team=universal soldiers
+|p4=starix|p4team=navi
+|p5=Delpan|p5team=sk
+}}
+{{TeamCard columns end}}
+
+{{box|start|padding=2em}}
+
+===Results===
+{{SingleMatch|id=MUI6QDA57M
+|{{Match
+	|opponent1={{TeamOpponent|team lurppis|score=2}}|opponent2={{TeamOpponent|team thorin|score=0}}
+	|date=November 30, 2013 - 12:15 {{Abbr/CET}}|finished=true
+	|hltv=2279343
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=9|t1ct=7|t2t=1|t2ct=6
+		|stats=15847}}
+	|map2={{Map|map=Train SE|finished=true
+		|t1firstside=t|t1t=5|t1ct=11|t2t=3|t2ct=10
+		|stats=15848}}
+	|map3={{Map|map=|finished=skip}}
+}}
+}}
+{{box|break}}
+
+===Prize Pool===
+{{prize pool start|noprize=y|tournament name=DreamHack Winter 2013 - Showmatch|lpdb_prefix=showmatch}}
+{{prize pool slot|place=w|team lurppis|lastvs1=team thorin|lastscore1=2 |lastvsscore1=0}}
+{{prize pool slot|place=l|team thorin|lastvs1=team lurppis|lastscore1=0 |lastvsscore1=2}}
+{{prize pool end}}
+{{box|end}}
+
+==Additional Content==
+===Streams===
+* {{Flag|usuk}} [https://www.twitch.tv/dreamhackcs DreamHack CS]
+* {{Flag|usuk}} [https://www.twitch.tv/dreamhackcs2 DreamHack CS 2]
+* {{Flag|ru}} [https://www.twitch.tv/gsstudio_csgo GS Studio]
+* {{Flag|ro}} [https://www.twitch.tv/pgl PGL]
+* {{Flag|es}} [https://www.twitch.tv/estar_csgo eStar]
+* {{Flag|de}} [https://www.twitch.tv/99damage 99damage]
+* {{Flag|pl}} [https://www.twitch.tv/neog5 neoG5]
+* {{Flag|fr}} [https://www.twitch.tv/cndetmanu CndetMANU]
+* {{Flag|fr}} [https://www.twitch.tv/redacvakarm VaKarM]
+* {{Flag|fr}} [http://www.dailymotion.com/video/xxnk94_webtv-1-vakarm-live-csgo_videogames?start=1 VaKarM 2 (Dailymotion)]
+* {{Flag|pt}} [https://www.twitch.tv/fraglider Fraglíder]
+* {{Flag|br}} [https://www.twitch.tv/gamesacademy GamesAcademy]
+* {{Flag|se}} [http://www.tv6play.se/play/334663?autostart=true TV6 Play]
+
+===Previews===
+* {{ExternalMediaLink
+|date=2013-11-25
+|link=https://www.hltv.org/news/11683/dhw-team-introductions-1-4
+|title=DHW team introductions (1/4)
+|by=lurppis
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2013-11-26
+|link=https://www.hltv.org/news/11731/dhw-team-introductions-2-4
+|title=DHW team introductions (2/4)
+|by=lurppis
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2013-11-26
+|link=https://www.hltv.org/news/11717/dreamhack-winter-viewers-guide
+|title=DreamHack Winter viewer's guide
+|by=lurppis
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2013-11-26
+|link=https://www.hltv.org/news/11732/dhw-team-introductions-3-4
+|title=DHW team introductions (3/4)
+|by=lurppis
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2013-11-27
+|link=https://www.hltv.org/news/11737/dhw-team-introductions-4-4
+|title=DHW team introductions (4/4)
+|by=lurppis
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2013-11-27
+|link=https://www.hltv.org/news/11740/dhw-preview-groups-a-b
+|title=DHW preview: groups A & B
+|by=lurppis
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2013-11-28
+|link=https://www.hltv.org/news/11742/dhw-preview-groups-c-d
+|title=DHW preview: groups C & D
+|by=lurppis
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2013-11-30
+|link=https://www.hltv.org/news/11801/nip-versus-fnatic-preview
+|title=NiP versus fnatic preview
+|by=lurppis
+|of=HLTV
+|type=preview
+}}
+
+===Interviews===
+====HLTV.org====
+* {{TeamIcon|mystik}} {{ExternalMediaLink
+|date=2013-11-28
+|link=https://www.hltv.org/news/11751-iorek-20-times-harder-now
+|title=ioRek: "20 times harder now"
+|by=MIRAA
+|of=HLTV
+|player=ioRek
+|type=interview
+}}
+* {{TeamIcon|astana dragons}} {{ExternalMediaLink
+|date=2013-11-29
+|link=https://www.hltv.org/news/11771-markeloff-nip-is-a-better-matchup
+|title=markeloff: "NiP is a better matchup"
+|by=lurppis
+|of=HLTV
+|player=markeloff
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2013-11-30
+|link=https://www.youtube.com/watch?v=ug_lTRB_-RY
+|title=schneider: "We have evolved"
+|by=lurppis
+|of=HLTV
+|player=Znajder
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2013-12-01
+|link=https://www.youtube.com/watch?v=3hSeq2wPqSE
+|title=Devilwalk & pronax - "jw is one of a kind"
+|by=lurppis
+|of=HLTV
+|player=Devilwalk
+|player2=pronax 
+|type=interview
+}}
+
+====Esports Heaven====
+* {{TeamIcon|mystik}} {{ExternalMediaLink
+|date=2013-11-29
+|link=https://www.youtube.com/watch?v=oXPdZ4JDscQ
+|title=apEX Interview
+|by=Richard Lewis
+|of=Esports Heaven
+|player=apEX
+|type=interview
+}}
+* {{TeamIcon|recursive fr}} {{ExternalMediaLink
+|date=2013-11-29
+|link=https://www.youtube.com/watch?v=42hqdVNEyHI
+|title=Maniac Interview
+|by=Richard Lewis
+|of=Esports Heaven
+|player=Maniac
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2013-11-29
+|link=https://www.youtube.com/watch?v=4fygTzPUoNM
+|title=Devilwalk Interview
+|by=Richard Lewis
+|of=Esports Heaven
+|player=Devilwalk
+|type=interview
+}}
+* {{TeamIcon|csgo|host}} {{ExternalMediaLink
+|date=2013-11-29
+|link=https://www.youtube.com/watch?v=I62vwk-V7UA
+|title=SirScoots Interview
+|by=Richard Lewis
+|of=Esports Heaven
+|player=SirScoots
+|type=interview
+}}
+* {{TeamIcon|col}} {{ExternalMediaLink
+|date=2013-11-30
+|link=https://www.youtube.com/watch?v=oCAkI3PY4vY
+|title=Semphis Interview
+|by=Richard Lewis
+|of=Esports Heaven
+|player=Semphis
+|type=interview
+}}
+* {{TeamIcon|csgo|analyst}} {{ExternalMediaLink
+|date=2013-11-30
+|link=https://www.youtube.com/watch?v=uNrW9th3nO8
+|title=Thorin Interview
+|by=Richard Lewis
+|of=Esports Heaven
+|player=Thorin
+|type=interview
+}}
+* {{TeamIcon|vg}} {{ExternalMediaLink
+|date=2013-11-30
+|link=https://www.youtube.com/watch?v=27-dbzwrxAE
+|title=NBK Interview
+|by=Richard Lewis
+|of=Esports Heaven
+|player=NBK 
+|type=interview
+}}
+
+====ESEA.net====
+* {{TeamIcon|mystik}} {{ExternalMediaLink
+|date=2013-11-28
+|link=https://www.youtube.com/watch?v=87wXd-OXx-M
+|title=ioRek discusses DHW Group results
+|by=Jack Westerman
+|of=ESEA
+|player=ioRek
+|type=interview
+}}
+* {{TeamIcon|lgb}} {{ExternalMediaLink
+|date=2013-11-28
+|link=https://www.youtube.com/watch?v=16BJ60q0e1Q
+|title=eksem interviewed
+|by=missharvey
+|of=ESEA
+|player=Maikelele
+|type=interview
+}}
+* {{TeamIcon|ibp}} {{ExternalMediaLink
+|date=2013-11-28
+|link=https://www.youtube.com/watch?v=WQx70Lw7bYA
+|title=anger talks iBUYPOWER elimination
+|by=Jack Westerman
+|of=ESEA
+|player=anger
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2013-11-28
+|link=https://www.youtube.com/watch?v=klY5nVPsIdk
+|title=Fifflaren talks Group B win
+|by=Jack Westerman
+|of=ESEA
+|player=Fifflaren
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2013-11-28
+|link=https://www.youtube.com/watch?v=FP5o_gIivTU
+|title=Devilwalk Interview
+|by=Jack Westerman
+|of=ESEA
+|player=Devilwalk
+|type=interview
+}}
+* {{TeamIcon|col}} {{ExternalMediaLink
+|date=2013-11-29
+|link=https://www.youtube.com/watch?v=AIQAPYRx01M
+|title=Hiko talks Group C
+|by=Jack Westerman
+|of=ESEA
+|player=Hiko
+|type=interview
+}}
+* {{TeamIcon|recursive fr}} {{ExternalMediaLink
+|date=2013-11-29
+|link=https://www.youtube.com/watch?v=_HmAj5NKBMQ
+|title=kennyS French/English interview
+|by=missharvey
+|of=ESEA
+|player=kennyS
+|type=interview
+}}
+* {{TeamIcon|n!}} {{ExternalMediaLink
+|date=2013-11-29
+|link=https://www.youtube.com/watch?v=SPB_mnYgum0
+|title=Pimp talks n!faculty in Group C
+|by=missharvey
+|of=ESEA
+|player=Pimp
+|type=interview
+}}
+* {{TeamIcon|vg}} {{ExternalMediaLink
+|date=2013-11-29
+|link=https://www.youtube.com/watch?v=xpZka39fog0
+|title=NBK talks compLexity loss and Group C
+|by=Jack Westerman
+|of=ESEA
+|player=NBK
+|type=interview
+}}
+* {{TeamIcon|ad}} {{ExternalMediaLink
+|date=2013-11-29
+|link=https://www.youtube.com/watch?v=GGu17LYPujk
+|title=AdreN talks group + compLexity match
+|by=missharvey
+|of=ESEA
+|player=AdreN (Kazakh player)
+|type=interview
+}}
+* {{TeamIcon|col}} {{ExternalMediaLink
+|date=2013-11-29
+|link=https://www.youtube.com/watch?v=c1KD7G9-Kmk
+|title=Hiko After Defeating Astana Dragons
+|by=Jack Westerman
+|of=ESEA
+|player=Hiko 
+|type=interview
+}}
+* {{TeamIcon|vg}} {{ExternalMediaLink
+|date=2013-11-29
+|link=https://www.youtube.com/watch?v=6XSwzRmx7OY
+|title=NBK on win against Copenhagen Wolves
+|by=missharvey
+|of=ESEA
+|player=NBK
+|type=interview
+}}
+* {{TeamIcon|dreamhack}} {{ExternalMediaLink
+|date=2013-11-30
+|link=https://www.youtube.com/watch?v=aB3eFBZCh3s
+|title=DreamHack Head of eSports Greykarn Discusses $250,000 CS:GO Tournament
+|by=Jack Westerman
+|of=ESEA
+|player=Greykarn 
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2013-11-30
+|link=https://www.youtube.com/watch?v=rQivWbFN1jY
+|title=HeatoN interviewed at DreamHack
+|by=missharvey
+|of=ESEA
+|player=HeatoN
+|type=interview
+}}
+* {{TeamIcon|vg}} {{ExternalMediaLink
+|date=2013-11-30
+|link=https://www.youtube.com/watch?v=goKWdTbdNng
+|title=NBK on Semi-Finals loss to NiP
+|by=Jack Westerman
+|of=ESEA
+|player=NBK
+|type=interview
+}}
+* {{TeamIcon|col}} {{ExternalMediaLink
+|date=2013-11-30
+|link=https://www.youtube.com/watch?v=9WOLZY1m3Jw
+|title=Semphis on Dreamhack Semi-Finals match
+|by=Jack Westerman
+|of=ESEA
+|player=Semphis
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2013-11-30
+|link=https://www.youtube.com/watch?v=wvF8fA6KSwo
+|title=Devilwalk chat after semi-finals
+|by=missharvey
+|of=ESEA
+|player=Devilwalk
+|type=interview
+}}
+
+===Videos and Photos===
+====Galleries====
+*{{ExternalMediaLink
+|date=2013-11-28
+|link=https://www.hltv.org/gallery/5839/dreamhack-winter-2013-day-1
+|title=DreamHack Winter 2013 - Day 1
+|by=HLTV
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2013-11-29
+|link=https://www.hltv.org/gallery/5840/dreamhack-winter-2013-day-2
+|title=DreamHack Winter 2013 - Day 2
+|by=HLTV
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2013-11-30
+|link=https://www.hltv.org/gallery/5841/dreamhack-winter-2013-day-3
+|title=DreamHack Winter 2013 - Day 3
+|by=HLTV
+|type=gallery
+}}
+
+====Highlights====
+*{{TeamIcon|recursive}}{{ExternalMediaLink
+|date=2013-11-28
+|link=https://www.youtube.com/watch?v=E_YLdHLVgxw
+|title=kennyS vs. NiP
+|by=bboysmoke100
+|of=HLTV
+|player=kennyS 
+|type=highlight
+}}
+*{{TeamIcon|universal soldiers}}{{ExternalMediaLink
+|date=2013-11-28
+|link=https://www.youtube.com/watch?v=qNRoSacoEYY
+|title=Neo vs. iBUYPOWER
+|by=RuN
+|of=HLTV
+|player=NEO
+|type=highlight
+}}
+*{{TeamIcon|nip}}{{ExternalMediaLink
+|date=2013-11-28
+|link=https://www.youtube.com/watch?v=Egny142K9Jw
+|title=GeT_RiGhT vs. Universal Soldiers
+|by=MAKKU
+|of=HLTV
+|player=GeT_RiGhT 
+|type=highlight
+}}
+*{{TeamIcon|col}}{{ExternalMediaLink
+|date=2013-11-29
+|link=https://www.youtube.com/watch?v=yFmY5Ozyzn0
+|title=compLexity's winning moment vs. VeryGames
+|by=
+|of=HLTV
+|player=
+|type=highlight
+}}
+*{{TeamIcon|lgb}}{{ExternalMediaLink
+|date=2013-11-29
+|link=https://www.youtube.com/watch?v=7_Y4tY2JASY
+|title=olofm vs. NiP
+|by=bboysmoke100
+|of=HLTV
+|player=olofmeister
+|type=highlight
+}}
+*{{TeamIcon|vg}}{{ExternalMediaLink
+|date=2013-11-29
+|link=https://www.youtube.com/watch?v=VBmNY-_nzjU
+|title=shox vs. n!faculty
+|by=bboysmoke100
+|of=HLTV
+|player=shox 
+|type=highlight
+}}
+*{{TeamIcon|recursive}}{{ExternalMediaLink
+|date=2013-11-29
+|link=https://www.youtube.com/watch?v=JtcfjEl0dho
+|title=Maniac vs. UniversalSoldiers
+|by=bboysmoke100
+|of=HLTV
+|player=Maniac 
+|type=highlight
+}}
+*{{TeamIcon|fnc}}{{ExternalMediaLink
+|date=2013-11-29
+|link=https://www.youtube.com/watch?v=AwNi0qmIKPk
+|title=Devilwalk vs. Na`Vi
+|by=twirl
+|of=HLTV
+|player=Devilwalk 
+|type=highlight
+}}
+*{{TeamIcon|sk}}{{ExternalMediaLink
+|date=2013-11-30
+|link=https://www.youtube.com/watch?v=Jl-iQtbRNSI
+|title=Delpan vs. CPH Wolves
+|by=twirl
+|of=HLTV
+|player=Delpan 
+|type=highlight
+}}
+*{{TeamIcon|recursive}}{{ExternalMediaLink
+|date=2013-11-30
+|link=https://www.youtube.com/watch?v=PemUcmDELiY
+|title=GMX vs. fnatic
+|by=RuN
+|of=HLTV
+|player=GMX 
+|type=highlight
+}}
+*{{TeamIcon|nip}}{{ExternalMediaLink
+|date=2013-11-30
+|link=https://www.youtube.com/watch?v=uRYkNfZngU4
+|title=NiP's winning moment vs. VeryGames
+|by=
+|of=HLTV
+|player=
+|type=highlight
+}}
+*{{TeamIcon|cw}}{{ExternalMediaLink
+|date=2013-11-30
+|link=https://www.youtube.com/watch?v=tx6X5qr6AFM
+|title=Xyp9x vs. VeryGames
+|by=twirl
+|of=HLTV
+|player=Xyp9x 
+|type=highlight
+}}
+*{{TeamIcon|cw}}{{ExternalMediaLink
+|date=2013-11-30
+|link=https://www.youtube.com/watch?v=o0J6YT_5KzQ
+|title=Nico vs. Astana Dragons
+|by=twirl
+|of=HLTV
+|player=Nico 
+|type=highlight
+}}
+*{{TeamIcon|fnc}}{{ExternalMediaLink
+|date=2013-11-30
+|link=https://www.youtube.com/watch?v=R06U1yTtCCQ
+|title=flusha vs. NiP
+|by=twirl
+|of=HLTV
+|player=flusha 
+|type=highlight
+}}
+*{{TeamIcon|fnc}}{{ExternalMediaLink
+|date=2013-12-02
+|link=https://www.youtube.com/watch?v=oBAdsF_Hs_s
+|title=fnatic's winning moment
+|by=
+|of=HLTV
+|player=
+|type=highlight
+}}
+*{{TeamIcon|dreamhack}}{{ExternalMediaLink
+|date=2013-12-02
+|link=https://www.youtube.com/watch?v=KRdbNM8MCB0
+|title=DreamHack Winter 2013: Prize Ceremony
+|by=
+|of=HLTV
+|player=
+|type=highlight
+}}
+*{{TeamIcon|team thorin}}{{ExternalMediaLink
+|date=2013-12-03
+|link=https://www.youtube.com/watch?v=4hyJAkepjPQ
+|title=starix vs. Team lurppis
+|by=RuN
+|of=HLTV
+|player=starix 
+|type=highlight
+}}
+*{{TeamIcon|team lurppis}}{{ExternalMediaLink
+|date=2013-12-07
+|link=https://www.youtube.com/watch?v=XeremDuWjqs
+|title=pasha vs. Team Thorin
+|by=RuN
+|of=HLTV
+|player=pashaBiceps
+|type=highlight
+}}
+
+===Country Representation===
+{| class="sortable wikitable" style="text-align:left;"
+!class="unsortable"|#
+! Country/Region
+! #P
+!class="unsortable"| [[Majors/players|Players]]
+|-
+| 1
+| {{Flag|se}} [[:Category:Sweden|Sweden]]
+| 21
+| [[f0rest]], [[GeT_RiGhT]], [[Xizt]], [[friberg]], [[Fifflaren]], [[pita]], [[twist]], [[xelos]], [[Delpan]], [[MODDII]], [[JW]], [[flusha]], [[schneider]], [[Devilwalk]], [[pronax]], [[olofmeister]], [[eksem]], [[SKYTTEN]], [[dennis]], [[KRiMZ]], [[robiin]]
+|-
+| 2
+| {{Flag|dk}} [[:Category:Denmark|Denmark]]
+| 17
+| [[gla1ve]], [[karrigan]], [[cajunb]], [[Pimp]], [[raalz]], [[FeTiSh]], [[dupreeh]], [[Xyp9x]], [[Nico]], [[device]], [[cadiaN]], [[aizy]], [[MSL]], [[coloN]], [[smF]], [[EXR]], [[LOMME]]
+|-
+| 3
+| {{Flag|fr}} [[:Category:France|France]]
+| 12
+| [[NBK-]], [[SmithZz]], [[shox]], [[HaRts]], [[ioRek]], [[kioShiMa]], [[KQLY]], [[apEX]], [[Happy]], [[GMX]], [[kennyS]], [[Uzzziii]]
+|-
+| 4
+| {{Flag|us}} [[:Category:USA|USA]]
+| 8
+| [[Hiko]], [[n0thing]], [[swag]], [[seang@res]], [[DaZeD]], [[adreN (American player)|adreN]], [[anger]], [[Skadoodle]]
+|-
+| 5
+| {{Flag|pl}} [[:Category:Poland|Poland]]
+| 5
+| [[TaZ]], [[NEO]], [[pashaBiceps]], [[Snax]], [[byali]]
+|-
+| 5
+| {{Flag|ua}} [[:Category:Ukraine|Ukraine]]
+| 5
+| [[Zeus (Ukrainian player)|Zeus]], [[starix]], [[ceh9]], [[ANGE1]], [[markeloff]]
+|-
+| 7
+| {{Flag|ru}} [[:Category:Russia|Russia]]
+| 4
+| [[seized]], [[kibaken]], [[Dosia]], [[kUcheR]]
+|-
+| 8
+| {{Flag|be}} [[:Category:Belgium|Belgium]]
+| 2
+| [[Ex6TenZ]], [[ScreaM (Belgian player)|ScreaM]]
+|-
+| 8
+| {{Flag|ca}} [[:Category:Canada|Canada]]
+| 2
+| [[SEMPHIS]], [[AZK]]
+|-
+| 8
+| {{Flag|no}} [[:Category:Norway|Norway]]
+| 2
+| [[ultra]], [[centeks]]
+|-
+| 11
+| {{Flag|kz}} [[:Category:Kazakhstan|Kazakhstan]]
+| 1
+| [[AdreN (Kazakh player)|AdreN]]
+|-
+| 11
+| {{Flag|ch}} [[:Category:Switzerland|Switzerland]]
+| 1
+| [[Maniac]]
+|-
+|}
+
+==References==
+{{Reflist}}
+<br/>
+{{DH Navbox}}

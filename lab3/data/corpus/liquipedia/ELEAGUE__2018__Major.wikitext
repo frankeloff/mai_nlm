@@ -1,0 +1,2567 @@
+{{DISPLAYTITLE:ELEAGUE Major Boston 2018}}
+{{Majors Navbox}}
+{{ELEAGUE Navbox}}<br/>
+{{EL2018MajorTabs}}
+{{Infobox league
+|name=ELEAGUE Major Boston 2018
+|shortname=Boston Major 2018
+|series=ELEAGUE
+|valvemajor=true
+|image=ELEAGUE Major 2018 logo.png
+|icon=ELEAGUE-icon.png
+|organizer=ELEAGUE
+|sponsor=[http://www.dell.com/en-us/gaming/alienware?cs=19/ Alienware]<br>[https://www.hyperxgaming.com/us/ HyperX]<br>[https://www.airforce.com/ U.S. Air Force]<br>[https://www.boostmobile.com/ Boost Mobile]<br>[https://www.cheezit.com/en_US/products/cheez-it-grooves-original-cheddar-product.html/ Cheez-It Grooves]
+|type=Offline
+|liquipediatier=S-Tier
+|publishertier=Major
+|country=United States
+|country2=United States
+|city=Atlanta
+|city2=Boston
+|venue=[http://www.eleague.com/news/state-of-the-art-tournament-facility G-FUEL ELEAGUE Arena]
+|venuedesc=The New Challengers Stage)<br>(The New Legends Stage
+|venue2=[http://www.agganisarena.com/ Agganis Arena]
+|venue2desc=The New Champions Stage
+|format=
+|sdate=2018-01-12
+|edate=2018-01-28
+|web=http://www.eleague.com/major-2018
+|rulebook=http://cdn.eleague.com/img/ELEAGUE_Major_Boston_Rulebook.pdf
+|prizepoolusd=1,000,000
+|twitch=eleaguetv
+|youtube=ELEAGUE
+|twitter=ELEAGUETV
+|game=csgo
+|map1=Cache
+|map2=Cobblestone
+|map3=Inferno
+|map4=Mirage
+|map5=Nuke
+|map6=Overpass
+|map7=Train
+|team_number=23
+|previous=PGL/2017/Krakow{{!}}PGL Kraków 2017
+|next=FACEIT/2018/Major{{!}}FACEIT London 2018
+}}
+
+
+The '''ELEAGUE Major: Boston 2018''' is the 12th [[Valve]] sponsored [[Majors|Counter-Strike: Global Offensive Major Championship]] and the first of two in 2018. The tournament featured a $1,000,000 {{Abbr/USD}} prize pool as well as Valve's newly rebranded format and increase to 24 teams.
+
+==About==
+===Overview===
+Following their success with the '''[[ELEAGUE/2017/Major|ELEAGUE Major: Atlanta 2017]]''', Valve announced that ELEAGUE would return to host the third CS:GO '''Major Championship''' in North America, held in Boston, Massachusetts. The event featured a prize pool of $1,000,000 USD, which was fought over by 23 teams.
+
+A partially new format was announced by '''[[ELEAGUE]]''' & '''[[Valve]]''' on ''December 13th, 2017'', which brought in the Offline Qualifier as now part of the Major Championship and rebranded all the stages of the tournament. The offline qualifier was named '''The New Challengers''' Stage, the group stage was renamed to '''The New Legends''' Stage and the playoffs to '''The New Champions''' Stage. This increased the number of teams at the Major Championships from 16 to 24, with all 24 teams receiving stickers. <ref name="Major re-brand announcement"> {{cite web|url=https://www.hltv.org/news/22269/valve-revamps-major-stage-names-to-include-qualifier|author=Luis "[[MIRAA]]" Mira|publisher=[[HLTV]]|date=2017-12-13|title=Valve revamps Major stage names to include qualifier; all 24 teams to have stickers}}</ref>
+
+The '''New Challengers Stage''' ''(formerly the Offline Qualifier)'', lasting from January 12th to 15th, was held at the '''[http://www.eleague.com/news/state-of-the-art-tournament-facility ELEAGUE Arena]''' in Atlanta, Georgia, but was closed to spectators. The '''New Legends Stage''', taking place from January 19th to 22nd, was also held at the '''[http://www.eleague.com/news/state-of-the-art-tournament-facility ELEAGUE Arena]''' in Atlanta, Georgia. The '''New Champions Stage''' was held later at the '''[http://www.agganisarena.com/ Agganis Arena]''' in Boston, Massachusetts, starting on January 26th, and concluding with the grand final on January 28th, 2018. <ref name="Major announcement ELEAGUE"> {{cite web|url=http://www.eleague.com/major-2018/news/eleague-major-boston#SWdqJEqx9Zq5|author=ELEAGUE|publisher=[[ELEAGUE]]|date=2017-10-20|title=ELEAGUE Major Qualifier & Group stage competition to be Held at ELEAGUE Arena in Atlanta}}</ref><ref name="Major announcement HLTV">{{cite web|url=https://www.hltv.org/news/21146/next-major-to-be-held-in-2018|date=2017-07-26|author=Luis "[[MIRAA]]" Mira|publisher=[[HLTV]]|title=Next Major to be held in 2018}}</ref>
+
+===Broadcast Talent===
+{{Tabs dynamic|name1=English Broadcast|name2=Russian Broadcast|This=1}}
+{{Tabs_dynamic/tab|1}}
+{{box|start|padding=1em}}
+{{BroadcasterCard
+|position=Desk Host|lang=English
+|b1=Richard Lewis
+}}
+{{BroadcasterCard
+|position=Stage Host|lang=English
+|b1=Goldenboy |b1name=Alex Mendez |b1flag=us
+}}
+{{BroadcasterCard
+|position=Interviewer|lang=English
+|b1=Smix
+}}
+{{box|break|padding=2em}}
+{{BroadcasterCard
+|position=Analyst|lang=English
+|b1=moses
+|b2=YNk
+|b3=n0thing
+|b4=seang@res
+}}
+{{box|break|padding=2em}}
+{{BroadcasterCard
+|position=Commentator|lang=English
+|b1=HenryG
+|b2=Sadokist
+|b3=ddk
+|b4=James Bardolph
+|b5=Anders
+}}
+{{box|break|padding=2em}}
+{{BroadcasterCard
+|position=Observer|lang=English
+|b1=Prius
+|b2=sapphiRe
+|b3=
+}}
+{{box|end}}
+
+{{Tabs dynamic/tab|2}}
+{{BroadcasterCard|lang=Russian
+|position=Host
+|b1=Tonya
+}}
+{{broadcasterCard|lang=Russian
+|position=Analyst
+|b1=petr1k
+|b2=xaoc
+}}
+{{broadcasterCard|lang=Russian
+|position=Commentator
+|b1=HomeR
+|b2=KvaN
+|b3=LENINIW
+|b4=okrOha
+|b5=SL4M
+|b6=strike
+|b7=Tafa
+}}
+{{box|end}}
+{{Tabs dynamic/end}}
+
+{{box|end|padding=2em}}
+<small>'''Note:''' The Analysts & Commentators occasionally rotated roles on the desk.</small>
+<br>
+<small>'''Note:''' n0thing joined the analyst desk for the Legends stage. <ref>{{cite web|url=https://www.hltv.org/news/22522/n0thing-joins-eleague-major-talent-lineup|title=n0thing joins ELEAGUE Major talent lineup|date=2018-01-18|publisher=[[HLTV]]|author=[[BenjaCS]]}}</ref></small>
+<br>
+<small>'''Note:''' Goldenboy and seang@res joined broadcast talent for the Champions stage. <ref>{{cite web|url=https://www.dust2.us/News/598-seangres-joins-eleague-major-broadcast|title=seang@res joins ELEAGUE Major Broadcast|date=2018-01-23|publisher=[[Dust2.us]]|author=[[Michael "DuckMoriarty" Moriarty]]}}</ref></small>
+
+===Format===
+[[File:Swiss System Graphic.png|thumbnail|335px|A graphical explanation of the Swiss System format]]
+* '''The New Challengers Stage:''' ''January 12th - 15th, 2018 in {{Flag|us}} Atlanta''
+** ''Formerly the Major Offline Qualifier''
+** 16 Team Swiss System Format
+*** All matches are {{Abbr/Bo1}}
+*** Top 8 Teams proceed to ''The New Legends Stage''
+*** Bottom 8 Teams are eliminated
+<ul><ul><ul style="list-style-type:square"><small>
+<li><div style="max-width:565px">Due to '''[[100 Thieves]]''' not being able to attend the Major, a team that goes out with a record of 2-3 will still qualify for ''The New Legends Stage''. More information can be found [[#Replacement Team Determination|below]].</div></li>
+</small></ul></ul></ul>
+
+* '''The New Legends Stage:''' ''January 19th - 22nd, 2018 in {{Flag|us}} Atlanta''
+** ''Formerly called the Group Stage''
+** 16 Team Swiss System Format
+*** All matches are {{Abbr/Bo1}}
+*** Top 8 Teams proceed to ''The New Champions Stage''
+*** Bottom 8 Teams are eliminated
+
+* '''The New Champions Stage:''' ''January 26th - 28th, 2018 in {{Flag|us}} Boston''
+** ''Formerly called the Playoffs''
+** Single-Elimination Bracket
+** All matches ''(including the finals)'' are a {{Abbr/Bo3}} series
+
+===Prize Pool===
+$1,000,000 {{Abbr/USD}} are spread among the teams as seen below:
+{{prize pool start |cutafter=8 |localcurrency=seed }}
+{{prize pool slot|place=1 |usdprize=500,000 |localprize=[[FACEIT/2018/Major|FACEIT Major: London 2018]]<br>''{{Abbr/Legend}}''|c9 |lastvs1=faze |lastscore1=2 |lastvsscore1=1}}
+{{prize pool slot|place=2 |usdprize=150,000 |localprize=[[FACEIT/2018/Major|FACEIT Major: London 2018]]<br>''{{Abbr/Legend}}''|faze |lastvs1=c9 |lastscore1=1 |lastvsscore1=2}}
+{{prize pool slot|place=3-4 |localprize=[[FACEIT/2018/Major|FACEIT Major: London 2018]]<br>''{{Abbr/Legend}}''|usdprize=70,000 |date=2018-01-27
+|navi |lastvs1=faze |lastscore1=0 |lastvsscore1=2
+|sk |lastvs2=c9 |lastscore2=1 |lastvsscore2=2
+}}
+{{prize pool slot|place=5-8|localprize=[[FACEIT/2018/Major|FACEIT Major: London 2018]]<br>''{{Abbr/Legend}}''|usdprize=35,000
+|mouz |lastvs1=faze |lastscore1=0 |lastvsscore1=2 |date1=2018-01-26
+|qbf |lastvs2=navi |lastscore2=0 |lastvsscore2=2 |date2=2018-01-26
+|g2 |lastvs3=c9 |lastscore3=0 |lastvsscore3=2 |date3=2018-01-26
+|fnc |lastvs4=sk |lastscore4=1 |lastvsscore4=2 |date4=2018-01-27
+}}
+{{prize pool slot|place=9-11|localprize=[[FACEIT/2018/Major|FACEIT Major: London 2018]]<br>''{{Abbr/Challenger}}''|usdprize=8,750 |date=2018-01-22
+|gambit |lastvs1=fnc |lastscore1=2 |lastvsscore1=16
+|vega |lastvs2=c9 |lastscore2=4 |lastvsscore2=16
+|ss |lastvs3=mouz |lastscore3=13 |lastvsscore3=16
+}}
+{{prize pool slot|place=12-14 |localprize=[[FACEIT/2018/Major|FACEIT Major: London 2018]]<br>''{{Abbr/Challenger}}''|usdprize=8,750 |date=2018-01-22
+|big |lastvs1=ss |lastscore1=8 |lastvsscore1=16
+|astralis |lastvs2=c9 |lastscore2=6 |lastvsscore2=16
+|tl |lastvs3=vega|lastscore3=12 |lastvsscore3=16
+}}
+{{prize pool slot|place=15-16|localprize=[[FACEIT/2018/Major|FACEIT Major: London 2018]]<br>''{{Abbr/Challenger}}''|usdprize=8,750 |date=2018-01-21
+|north |lastvs1=big |lastscore1=12 |lastvsscore1=16
+|vp |lastvs2=c9 |lastscore2=7 |lastvsscore2=16
+}}
+{{prize pool slot|place=17|usdprize=0 |date=2018-01-15
+|avangar |lastvs1=tl |lastscore1=15 |lastvsscore1=19
+}}
+{{prize pool slot|place=18|usdprize=0 |date=2018-01-15
+|rng |lastvs1=avangar |lastscore1=10 |lastvsscore1=16
+}}
+{{prize pool slot|place=19-21|usdprize=0 |date=2018-01-15
+|sprout |lastvs1=rng |lastscore1=10 |lastvsscore1=16
+|team envy |lastvs2=qbf |lastscore2=12 |lastvsscore2=16
+|misfits |lastvs3=avangar |lastscore3=13 |lastvsscore3=16
+}}
+{{prize pool slot|place=22-23|usdprize=0 |date=2018-01-14
+|flash gaming |lastvs1=team envy |lastscore1=13 |lastvsscore1=16
+|f3 |lastvs2=avangar |lastscore2=7 |lastvsscore2=16
+}}
+{{Prize pool end}}
+<small>'''Note:''' No prize money is awarded to teams eliminated in the ''New Challengers Stage''.</small>
+
+==Participants==
+{{TeamCardToggleButton|playerinfo=true}}
+===The Current Legends===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Gambit Esports
+|p1=Dosia
+|p2=AdreN |p2link=AdreN (Kazakh player)
+|p3=mou
+|p4=Hobbit |p4link=HObbit
+|p5=fitch
+|c=Andi
+|qualifier=[[PGL/2017/Krakow|Kraków Major 2017]]
+|inotes={{NoteBig
+|n1=August 9th - {{player|Zeus|link=Zeus (Ukrainian player)|flag=ua}} and {{player|kane|flag=ua}} are acquired by '''[[Natus Vincere]]'''. <ref name="Zeus is back">{{cite web|url=http://read.navi-gaming.com/en/team_news/zeus_is_back_to_natus_vincere|date=2017-08-09|title=Zeus is back to Natus Vincere G2A!|publisher=[[Natus Vincere]]}}</ref>
+|n2=August 15th - '''[[Gambit Esports]]''' acquire {{player|fitch|flag=kz}} on a trial basis. <ref name="fitch trial">{{cite web|url=https://gambit.gg/news/official-statements/fitch-completes-gambit-csgo-roster|date=2017-08-15|title=Fitch completes Gambit CS:GO roster|publisher=[[Gambit Esports]]}}</ref>
+|n3=October 4th - '''[[Gambit Esports]]''' sign {{player|Andi|flag=ua}} as coach. <ref name="Andi joins">{{cite web|url=https://gambit.gg/news/official-statements/andi-to-coach-gambit-csgo|date=2017-10-04|title=Andi to coach Gambit CS:GO|publisher=[[Gambit Esports]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=Astralis
+|p1=device
+|p2=dupreeh
+|p3=Xyp9x
+|p4=Kjaerbye
+|p5=gla1ve
+|c=zonic
+|qualifier=[[PGL/2017/Krakow|Kraków Major 2017]]
+}}
+{{TeamCard
+|team=Virtus.pro
+|p1=TaZ
+|p2=NEO
+|p3=pashaBiceps
+|p4=Snax
+|p5=byali
+|c=kuben
+|qualifier=[[PGL/2017/Krakow|Kraków Major 2017]]
+}}
+{{TeamCard
+|team=Fnatic
+|p1=KRIMZ
+|p2=JW
+|p3=flusha
+|p4=Golden
+|p5=Lekr0
+|c=Jumpy
+|qualifier=[[PGL/2017/Krakow|Kraków Major 2017]]
+|inotes={{NoteBig
+|n1=August 20th - {{player|Golden|flag=se}} is promoted from '''[[Fnatic Rising]]''' to replace {{player|olofmeister|flag=se}} as the latter is acquired by '''[[FaZe Clan]]'''. <ref name="olof to faze and golden promoted">{{cite web|url=https://fnatic.com/articles/cs-go-roster-update-olofmeister-departs|title=CS:GO Roster Update: Olofmeister Departs.|author=Matthew |publisher=[[Fnatic]]}}</ref>
+|n2=August 21st - '''[[Fnatic]]''' swap {{player|dennis|flag=se}} with {{player|Lekr0|flag=se}} from '''[[GODSENT]]'''. <ref name="Lekr0 in dennis out">{{cite web|url=https://fnatic.com/articles/cs-go-roster-update-welcome-back-lekr0|date=2017-08-21|title=CS:GO Roster Update: Welcome Back, Lekr0!|author=Matthew|publisher=[[Fnatic]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=SK Gaming
+|p1=FalleN
+|p2=fer
+|p3=coldzera
+|p4=TACO
+|p5=felps
+|c=dead
+|qualifier=[[PGL/2017/Krakow|Kraków Major 2017]]
+}}
+{{TeamCard
+|team=BIG
+|p1=gob b
+|p2=LEGIJA
+|p3=tabseN
+|p4=nex
+|p5=keev
+|c=kakafu
+|qualifier=[[PGL/2017/Krakow|Kraków Major 2017]]
+}}
+{{TeamCard
+|team=North
+|p1=MSL
+|p2=k0nfig
+|p3=cajunb
+|p4=aizy
+|p5=valde
+|c=ruggah
+|qualifier=[[PGL/2017/Krakow|Kraków Major 2017]]
+|inotes={{NoteBig
+|n1=August 1st - '''[[North]]''' bench {{player|Magisk|flag=dk}}. <ref name="Magisk benched from North">{{cite web|url=https://twitter.com/Magiskb0Y/status/892394840314585088|date=2017-08-01|title=Im officialy benched from North|publisher=[[Magisk]]}}</ref>
+|n2=August 21st - '''[[North]]''' sign {{player|valde|flag=dk}}. <ref name="North acquire valde">{{cite web|url=https://www.facebook.com/thenorthishere/videos/471920353189411/|date=2017-08-21|title=North acquire valde|publisher=[[North]]}}</ref>
+}}
+}}
+<br>
+{{TeamCard columns end}}
+{{FormerParticipants|title=Forfeited Slot
+|{{TeamCard columns start|cols=1}}
+{{TeamCard|nostorage=true
+|team=Immortals
+|p1=HEN1
+|p2=LUCAS1
+|p3=boltz
+|p4=steel |p4link=steel (Lucas Lopes)
+|p5=kNgV-
+|qualifier=[[PGL/2017/Krakow|Kraków Major 2017]]
+|inotes={{NoteBig
+|n1=September 20th - '''[[Immortals]]''' part ways with {{player|kNgV-|flag=br}}. <ref name="kNg leaves">{{cite web|url=https://twitter.com/kngvito/status/910344846774341633|date=2017-09-20|title=I am no longer part of Immortals|author=Vito Giuseppe|publisher=Twitter}}</ref>
+|n2=September 22nd - '''[[Immortals]]''' bench {{player|HEN1|flag=br}} and {{player|LUCAS1|flag=br}}. <ref name="LUCAS1 HEN1 benched">{{cite web|url=https://www.hltv.org/news/21564/immortals-ceo-comments-on-team-issues|date=2017-09-22|title=Immortals CEO comments on team issues|author=Luis "MIRAA" Mira|publisher=HLTV.org}}</ref>
+|n3=December 12th - '''[[100 Thieves]]''' acquire the ex-Immortals roster.<ref name="100Thieves sign ex-Immortals">{{cite web |url=https://twitter.com/100Thieves/status/940780971485306880|title=We're proud to announce that 100 Thieves is officially entering into Counter-Strike: Global Offensive!|publisher='''100 Thieves''' |date=2017-12-12}}</ref>
+|n4=January 12th - '''[[100 Thieves]]''' announce their withdrawal from the Major due to "immigration issues". A replacement team will proceed to the ''New Legends Stage'' from the team(s) with the best 2-3 record(s) at the ''New Challengers Stage''. <ref name="100Thieves withdraw">{{cite web |url=https://twitter.com/100Thieves/status/952006025975967744|title=We are disappointed to share that due to immigration issues, the 100 Thieves CS:GO team will not be attending the upcoming Boston major.|publisher='''100 Thieves''' |date=2018-01-12}}</ref><ref name="ELEAGUE confirm 100Thieves withdraw">{{cite web |url=http://www.eleague.com/news/100Thieves-to-be-replaced|title=100Thieves to be Replaced in The ELEAGUE Major: Boston|publisher=ELEAGUE |date=2018-01-12}}</ref>
+}}
+}}{{TeamCard columns end}}
+}}
+<br>
+===The New Challengers===
+====Kraków's Fallen====
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Cloud9
+|p1=Skadoodle
+|p2=Stewie2K
+|p3=autimatic
+|p4=RUSH
+|p5=tarik
+|c=valens
+|qualifier=[[PGL/2017/Krakow|Kraków Major 2017]]
+|inotes={{NoteBig
+|n1=August 15th - '''[[Cloud9]]''' bench {{player|n0thing|flag=us}} and {{player|shroud|flag=ca}} and acquire {{player|RUSH|flag=us}} and {{player|tarik|flag=us}} from '''[[OpTic Gaming]]''' as their replacements. <ref name="RUSH and tarik join">{{cite web|url=http://cloud9.gg/news/rush-tarik-join|date=2017-08-15|title=Cloud9 Acquires RUSH, tarik as ESL One: NY Qualifiers Begin|publisher=Cloud9}}</ref>
+}}
+}}
+{{TeamCard
+|team=FlipSid3 Tactics
+|p1=B1ad3
+|p2=WorldEdit
+|p3=markeloff
+|p4=wayLander
+|p5=seized
+|qualifier=[[PGL/2017/Krakow|Kraków Major 2017]]
+|inotes={{NoteBig
+|n1=November 6th - '''[[Natus Vincere]]''' acquire {{player|electronic|flag=ru}} from, and loan {{player|seized|flag=ru}} to, '''[[FlipSid3 Tactics]]'''. <ref name="electronic to Na'Vi, seized to F3">{{cite web|url=http://read.navi-gaming.com/en/team_news/navi_reveal_new_csgo_roster|date=2017-11-06|title=NaVi.G2A reveal new CS:GO roster|publisher=[[Natus Vincere]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=G2 Esports
+|p1=shox
+|p2=bodyy
+|p3=NBK-
+|p4=kennyS
+|p5=apEX
+|c=SmithZz
+|qualifier=[[PGL/2017/Krakow|Kraków Major 2017]]
+}}
+{{TeamCard
+|team=Natus Vincere
+|p1=Edward
+|p2=flamie
+|p3=s1mple
+|p4=Zeus |p4link=Zeus (Ukrainian player)
+|p5=electronic
+|c=kane
+|qualifier=[[PGL/2017/Krakow|Kraków Major 2017]]
+|inotes={{NoteBig
+|n1=July 28th - '''[[Natus Vincere]]''' bench {{player|seized|flag=ru}} and {{player|GuardiaN|flag=sk}}. <ref name="seized and GuardiaN placed on transfer list">{{cite web|url=http://read.navi-gaming.com/en/team_news/seized_guardian_to_step_down|date=2017-07-28|title=Na`Vi.CS:GO roster changes|author=[[HarisPilton]]|publisher=[[Natus Vincere]]}}</ref>
+|n2=August 9th - '''[[Natus Vincere]]''' acquire {{player|Zeus|link=Zeus (Ukrainian player)|flag=ua}} and {{player|kane|flag=ua}} from '''[[Gambit Esports]]''', the latter as coach. Additionally, {{player|seized|flag=ru}} returns to the active roster. <ref name="Zeus is back">{{cite web|url=http://read.navi-gaming.com/en/team_news/zeus_is_back_to_natus_vincere|date=2017-08-09|title=Zeus is back to Natus Vincere G2A!|publisher=[[Natus Vincere]]}}</ref>
+|n3=October 17th - '''[[Natus Vincere]]''' bench {{player|seized|flag=ru}}. <ref name="seized steps down">{{cite web|url=https://www.hltv.org/news/21773/seized-steps-down-from-navi-active-roster|date=2017-10-17|title=seized steps from from Na`Vi active roster|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+|n4=November 6th - '''[[Natus Vincere]]''' acquire {{player|electronic|flag=ru}} from, and loan {{player|seized|flag=ru}} to, '''[[FlipSid3 Tactics]]'''. <ref name="electronic to Na'Vi, seized to F3">{{cite web|url=http://read.navi-gaming.com/en/team_news/navi_reveal_new_csgo_roster|date=2017-11-06|title=NaVi.G2A reveal new CS:GO roster|publisher=[[Natus Vincere]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=mousesports
+|p1=chrisJ
+|p2=oskar
+|p3=ropz
+|p4=suNny
+|p5=STYKO
+|c=lmbt
+|qualifier=[[PGL/2017/Krakow|Kraków Major 2017]]
+|inotes={{NoteBig
+|n1=August 2nd - '''[[mousesports]]''' release {{player|loWel|flag=es}}.<ref name="loWel released">{{cite web|url=https://twitter.com/mousesports/status/892761917655207937|date=2017-08-02|title=We say good bye to @mouzloWel & want to thank our Spanish rifler for all the effort he put in on and off the server|publisher=[[mousesports]]}}</ref>
+|n2=August 4th - '''[[mousesports]]''' acquire {{player|suNny|flag=fi}} from '''[[PENTA Sports]]'''. <ref name="suNny joins">{{cite web|url=http://www.mousesports.com/stories/welcome-sunny|date=2017-08-04|title=mousesports welcomes suNny|publisher=[[mousesports]]}}</ref>
+|n3=August 8th - '''[[mousesports]]''' release {{player|denis|flag=de}} and acquire {{player|STYKO|flag=sk}} from '''[[HellRaisers]]'''. <ref name="STYKO joins">{{cite web|url=http://www.mousesports.com/stories/welcome-styko|date=2017-08-04|title=mousesports welcomes STYKO|publisher=[[mousesports]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=Sprout
+|p1=kRYSTAL
+|p2=innocent
+|p3=zehN
+|p4=denis
+|p5=Spiidi
+|c=tow b
+|qualifier=[[PGL/2017/Krakow|Kraków Major 2017]]
+|inotes={{NoteBig
+|n1=August 4th - {{player|suNny|flag=fi}} is acquired by '''[[mousesports]]'''. <ref name="suNny joins"/>
+|n2=August 29th - {{player|HS|flag=ee}} is acquired by '''[[OpTic Gaming]]'''. <ref name="HS to OpTic">{{cite web|url=https://www.hltv.org/news/21332/official-hs-signs-for-optic|date=2017-08-29|title=Official: HS signs for OpTic|author=Lucas "[[LucasAM]]" Aznar Miles|publisher=[[HLTV]]}}</ref>
+|n3=October 4th - {{player|naSu|flag=fi}} is acquired by '''[[GODSENT]]'''. '''[[PENTA Sports]]''' also later announce that they have terminated the remaining player's contracts, who now go under the name of '''[[Seed]]'''. <ref name="naSu joins GODSENT">{{cite web|url=https://www.hltv.org/news/21650/nasu-joins-godsent-as-coach|date=2017-10-04|title=naSu joins GODSENT as coach|author=Zvonimir "[[Professeur]]" Burazin|publisher=[[HLTV]]}}</ref><ref name="PENTA release roster">{{cite web|url=https://www.hltv.org/news/21655/penta-release-roster|date=2017-10-04|title=PENTA release roster|author=Milan "[[Striker (Czech journalist)|Striker]]" Švejda|publisher=[[HLTV]]}}</ref>
+|n4=November 26th - '''[[Seed]]''' is acquired by '''[[Sprout]]'''. Additionally, {{player|Spiidi|flag=de}} is bought out of his contract from '''[[mousesports]]'''. <ref name="Seed signs with Sprout">{{cite web|url=https://www.hltv.org/news/22255/seed-sign-with-sprout|title=Seed sign with Sprout|date=2017-12-11|author=Luis "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref><ref name="spiidi joins sprout">{{cite web|url=https://www.hltv.org/news/22255/seed-sign-with-sprout|date=2017-12-11|title=Seed sign with Sprout|author=Luis "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=FaZe Clan
+|p1=rain
+|p2=karrigan
+|p3=NiKo
+|p4=GuardiaN
+|p5=olofmeister
+|c=RobbaN
+|qualifier=[[PGL/2017/Krakow|Kraków Major 2017]]
+|inotes={{NoteBig
+|n1=August 3rd - '''[[FaZe Clan]]''' bench {{player|allu|flag=fi}} and acquire {{player|GuardiaN|flag=sk}} from '''[[Natus Vincere]]''' as his replacement. <ref name="GuardiaN replaces allu">{{cite web|url=https://www.facebook.com/notes/1563985890342135/|date=2017-08-03|title=FaZe Clan Acquire GuardiaN|publisher=[[FaZe Clan]]}}</ref>
+|n2=August 20th - '''[[FaZe Clan]]''' bench {{player|kioShiMa|flag=fr}} and acquire {{player|olofmeister|flag=se}} from '''[[Fnatic]]''' as his replacement. <ref name="olofmeister replaces kioShiMa">{{cite web|url=https://www.facebook.com/notes/1583879301686127/|date=2017-08-20|title=FaZe Clan Acquire olofmeister|publisher=[[FaZe Clan]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=Vega Squadron
+|p1=mir
+|p2=chopper
+|p3=jR
+|p4=keshandr
+|p5=hutji
+|c=Fierce
+|qualifier=[[PGL/2017/Krakow|Kraków Major 2017]]
+|inotes={{NoteBig
+|n1=September 16th - '''[[Vega Squadron]]''' sign {{player|Fierce|flag=ru}} as coach. <ref name="Fierce to Vega">{{cite web|url=http://en.vega-squadron.com/news/vega-squadron-presents-csgo-team|date=2017-09-16|title=Fierce will be coaching Vega Squadron CS:GO team|author=German "[[Konservator]]" Gristel|publisher=[[Vega Squadron]]}}</ref>
+}}
+}}
+{{TeamCard columns end}}
+====The Minors' Champions====
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Space Soldiers
+|p1=XANTARES 
+|p2=ngiN
+|p3=paz
+|p4=MAJ3R 
+|p5=Calyx 
+|c=hardstyle
+|qualifier=[[Minor Championship/2018/Boston/Europe|Europe Minor #1]]
+}}
+{{TeamCard
+|team=Team Liquid
+|notes=13
+|p1=nitr0
+|p2=EliGE
+|p3=jdm64
+|p4=Twistzz
+|p5=zews
+|qualifier=[[Minor Championship/2018/Boston/Americas|Americas Minor #1]]
+|inotes={{NoteBig
+|n1=November 26th - {{player|zews|flag=br}} must play for '''[[Team Liquid]]''' due to {{player|steel|link=steel (Brazilian player)|flag=br}} being transferred to replace {{player|stanislaw|flag=ca}}, but not being able to participate due to playing with '''[[Immortals]]''' in the [[Minor_Championship/2018/Boston/Americas/Closed|Americas Minor Qualifier]].
+}}
+}}
+{{TeamCard
+|team=AVANGAR
+|p1=buster
+|p2=KrizzeN
+|p3=qikert
+|p4=dimasick
+|p5=Jame
+|c=dastan
+|qualifier=[[Minor Championship/2018/Boston/CIS|CIS Minor #1]]
+}}
+{{TeamCard
+|team=Renegades
+|p1=AZR
+|p2=jks
+|p3=USTILO
+|p4=Nifty
+|p5=NAF
+|c=kassad
+|qualifier=[[Minor Championship/2018/Boston/Asia|Asia Minor #1]]
+}}
+{{TeamCard
+|notes=21
+|team=Team Envy
+|p1=Happy 
+|p2=SIXER 
+|p3=RpK 
+|p4=xms 
+|p5=ScreaM |p5link=ScreaM (Belgian player)
+|c=maLeK 
+|qualifier=[[Minor Championship/2018/Boston/Europe|Europe Minor #2]]
+|inotes={{NoteBig
+|n1=January 15th - {{player|RpK|flag=fr}} will miss the event due to illness. Coach {{player|maLeK|flag=fr}} will stand in. <ref>{{cite web|url=https://www.hltv.org/news/22482/rpk-unable-to-play-malek-to-step-in-at-the-major-qualifier|title=RpK unable to play; maLeK to step in at the Major Qualifier|date=2018-01-15|author=Zvonimir "[[Professeur]]" Burazin}}</ref>
+}}
+}}
+{{TeamCard
+|team=Misfits Gaming
+|p1=seang@res
+|p2=SicK
+|p3=ShahZaM
+|p4=AmaNEk
+|p5=devoduvek
+|qualifier=[[Minor Championship/2018/Boston/Americas|Americas Minor #2]]
+}}
+{{TeamCard
+|team=Quantum Bellator Fire
+|p1=balblna
+|p2=Kvik
+|p3=jmqa
+|p4=waterfaLLZ
+|p5=Boombl4
+|c=iksou |cflag=ru
+|qualifier=[[Minor Championship/2018/Boston/CIS|CIS Minor #2]]
+}}
+{{TeamCard
+|team=Flash Gaming
+|p1=Summer
+|p2=Karsa
+|p3=LOVEYY
+|p4=Attacker
+|p5=kaze
+|c=z8z |cflag=cn
+|qualifier=[[Minor Championship/2018/Boston/Asia|Asia Minor #3]]
+|inotes={{NoteBig
+|n1=January 4th - '''[[TYLOO]]''' will be unable to attend the event due to visa issues. They are replaced by '''[[Flash Gaming]]''' from the [[Minor Championship/2018/Boston/Asia|Asia Minor]]. <ref name="flash gaming replace tyloo">{{cite web|url=https://twitter.com/ELEAGUETV/status/949022705185157122|date=2018-01-03|author=[[ELEAGUE]]}}</ref>
+}}
+}}
+{{TeamCard columns end}}
+{{FormerParticipants
+|{{TeamCard columns start|cols=4}}
+{{TeamCard|nostorage=true
+|team=TYLOO
+|p1=Mo
+|p2=DD
+|p3=somebody
+|p4=BnTeT
+|p5=bondik
+|qualifier=[[Minor Championship/2018/Boston/Asia|Asia Minor #2]]
+|inotes={{NoteBig
+|n1=November 9th - {{player|peacemaker|flag=br}} parts ways with '''[[TYLOO]]''' and joins '''[[Heroic]]''' on trial. <ref name="peacemaker leaves">{{cite web|url=https://www.hltv.org/news/21980/peacemaker-joins-heroic|date=2017-11-09|title=peacemaker Joins Heroic|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>
+|n2=December 15th - {{player|peacemaker|flag=br}} stands in for '''[[TYLOO]]''' as he was originally included in the roster before the November 10th cut-off date. <ref>{{cite web|url=http://heroic.gg/heroic-extends-contract-with-peacemaker/|title=Heroic Extends Contract with peacemaker|date=2017-12-15|publisher=[[Heroic]]}}</ref>
+|n3=January 4th - '''[[TYLOO]]''' will be unable to attend the event due to visa and internal issues. They are replaced by '''[[Flash Gaming]]''' from the [[Minor Championship/2018/Boston/Asia|Asia Minor]]. <ref name="flash gaming replace tyloo"/>
+}}
+}}
+{{TeamCard columns end}}
+}}
+
+==Results==
+{{box|start|padding=2em}}{{LPDB storage|false}}
+===New Challengers Stage===
+{{#section:ELEAGUE/2018/Major/Challengers Stage|Results}}
+&nbsp;''[[ELEAGUE/2018/Major/Challengers Stage|Click here for detailed results of '''The New Challengers Stage''' matches]]''
+{{box|break|padding=2em}}
+
+===New Legends Stage===
+{{#section:ELEAGUE/2018/Major/Legends Stage|Results}}
+&nbsp;''[[ELEAGUE/2018/Major/Legends Stage|Click here for detailed results of '''The New Legends Stage''' matches]]''
+{{LPDB storage|true}}{{box|end}}
+
+===New Champions Stage===
+{{ShowBracket|id=ZM573HHCHS}}
+
+==Pro-Am Challenge Showmatch==
+===Participants===
+{{show match|date=2018-01-28|prizepool=0|name=ELEAGUE Major: Boston 2018 - Pro-Am Challenge Showmatch}}
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=God Squad
+|image=God Squad.png
+|p1=JZFB |p1flag=uk |p1team=faceit
+|p2=sapphiRe |p2team=team dignitas female
+|p3=kennyS |p3team=g2
+|p4=apEX |p4team=g2
+|p5=YNk |p5team=room on fire
+}}
+{{TeamCard
+|team=Team Killz
+|image=Team Killz.png
+|p1=ddk |p1team=faceit
+|p2=Prius
+|p3=moses |p3team=room on fire
+|p4=Boombl4 |p4team=qbf
+|p5=jmqa |p5team=qbf
+}}
+{{TeamCard columns end}}
+{{box|start|padding=2em}}
+===Broadcast Talent===
+{{broadcasterCard|position=Commentator
+|b1=Richard Lewis
+|b2=HenryG
+}}
+{{box|break|padding=2em}}
+===Format===
+* Match ({{Abbr/Bo1}}) between teams with captains '''[[ddk]]''' & '''[[JZFB]]'''.
+* Captains recruit players from Major players and talent.
+* Map is decided by community vote on Twitter. <ref>{{cite web|url=https://twitter.com/ELEAGUETV/status/956633592360263681|title=Sunday kicks off at noon Eastern with the ELEAGUE Pro-Am Challenge!|date=2018-01-25|author=[[ELEAGUE]]}}</ref>
+{{box|end}}
+{{box|start|padding=2em}}
+===Results===
+{{SingleMatch|id=OWDBD8KGAQ
+|{{Match
+	|opponent1={{TeamOpponent|god squad}}|opponent2={{TeamOpponent|team killz}}
+	|date=January 28, 2018 - 12:25 {{Abbr/EST}}|finished=true
+	|twitch=eleaguetv|vod=https://www.youtube.com/watch?v=LH-Ro7uGI9w
+	|hltv=2318833
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=10|t1ct=6|t2t=9|t2ct=3
+		|stats=60214}}
+}}
+}}
+{{box|break}}
+
+===Prize Pool===
+{{prize pool start|noprize=y|tournament name=ELEAGUE Major: Boston 2018 - Pro-Am Challenge Showmatch|lpdb_prefix=showmatch}}
+{{prize pool slot|place=w|god squad|lastvs1=team killz|lastscore1=16|lastvsscore1=12}}
+{{prize pool slot|place=l|team killz|lastvs1=god squad|lastscore1=12|lastvsscore1=16}}
+{{prize pool end}}
+{{box|end}}
+
+==Additional Content==
+<div>
+===Streams===
+{{box|start|padding=1em}}
+* {{Flag|usuk}} [https://www.twitch.tv/eleaguetv ELEAGUE]
+* {{Flag|cn}} [http://www.huomao.com/926226 Huomao]
+* {{Flag|ru}} [https://www.twitch.tv/starladder5 Starladder]
+* {{Flag|de}} [https://www.twitch.tv/99damage 99Damage]
+* {{Flag|fr}} [https://www.twitch.tv/1PVcs 1PV]
+* {{Flag|br}} [https://www.twitch.tv/gamersclubcs Gamers Club]
+* {{Flag|pl}} [https://www.twitch.tv/gamertv_pl GamerTV]
+{{box|break|padding=1em}}
+* {{Flag|hu}} [https://www.twitch.tv/gamerhutv GamerHUTV]
+* {{Flag|es}} [https://www.twitch.tv/pituherranz Pitu Herranz]
+* {{Flag|pt}} [https://www.twitch.tv/moreirajc Moreira]
+* {{Flag|pt}} [https://www.twitch.tv/rtparena RTPArena]
+* {{Flag|cz}} [https://www.twitch.tv/hitpointcz Hitpoint]
+* {{Flag|tr}} [https://www.twitch.tv/wiizz wiizz]
+* {{Flag|ar}} [https://www.twitch.tv/tvbrekan Brekan]
+{{box|end}}
+
+===Previews===
+* {{ExternalMediaLink
+|date=2017-10-25
+|link=https://www.hltv.org/news/21799/road-to-eleague-major-the-minors
+|title=Road to ELEAGUE Major: The Minors
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2018-01-11
+|link=https://www.hltv.org/news/22415/eleague-major-main-qualifier-a-look-at-the-favorites
+|title=ELEAGUE Major Main Qualifier: A look at the favourites
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2018-01-17
+|link=https://www.hltv.org/news/22508/seven-key-storylines-of-the-eleague-major
+|title=Seven key storylines of the ELEAGUE Major
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2018-01-18
+|link=https://www.hltv.org/news/22514/10-things-you-should-know-for-the-eleague-major
+|title=10 things you should know for the ELEAGUE Major
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2018-01-18
+|link=http://www.espn.com/esports/story/_/id/22143437/eleague-major-new-legends-preview
+|title=Dark horses primed for 'New Legends' phase of ELeague Major
+|by=Sam Delorme
+|of=ESPN Esports
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2018-01-25
+|link=https://news.unikrn.com/article/eleague-boston-major-preview-mousesports-faze-clan-2018
+|title=ELEAGUE Boston Major Preview: Mousesports vs FaZe Clan
+|by=Dustin Steiner
+|of=Unikrn
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2018-01-25
+|link=https://news.unikrn.com/article/eleague-boston-major-preview-qbf-navi-quarterfinals
+|title=ELEAGUE Boston Major Preview: Na'vi vs Quantum Bellator Fire
+|by=Dustin Steiner
+|of=Unikrn
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2018-01-26
+|link=https://www.hltv.org/news/22610/eleague-major-quarter-finals-preview
+|title=ELEAGUE Major quarter-finals preview
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2018-01-26
+|link=https://www.hltv.org/news/22616/qbfire-an-unpredictable-journey
+|title=QB.Fire: An unpredictable journey
+|by=LucasAM
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2018-01-26
+|link=https://www.hltv.org/news/22617/shox-and-the-quest-to-rediscover-greatness
+|title=shox and the quest to rediscover greatness
+|by=MIRAA
+|of=HLTV
+|type=preview
+}}
+
+===Conclusions===
+* {{ExternalMediaLink
+|date=2018-01-29
+|link=https://www.hltv.org/news/22638/tarik-claims-eleague-major-mvp-award
+|title=tarik claims ELEAGUE Major MVP award
+|by=MIRAA
+|of=HLTV
+|type=conclusion
+}}
+* {{ExternalMediaLink
+|date=2018-01-29
+|link=https://www.hltv.org/news/22643/winners-and-losers-of-eleague-major-2018
+|title=Winners and losers of ELEAGUE Major 2018
+|by=Professeur
+|of=HLTV
+|type=conclusion
+}}
+* {{ExternalMediaLink
+|date=2018-02-01
+|link=https://www.hltv.org/news/22664/eleague-major-the-evps
+|title=ELEAGUE Major: the EVPs
+|by=MIRAA
+|of=HLTV
+|type=conclusion
+}}
+
+===Interviews===
+=====New Challengers Stage=====
+* {{TeamIcon|vega}} {{ExternalMediaLink
+|date=2018-01-12
+|link=https://www.hltv.org/news/22432/fierce-cis-teams-are-good-to-play-against-for-us-every-other-team-is-really-strong
+|title=Fierce: "Each team is really strong <nowiki>[</nowiki>... but<nowiki>]</nowiki> CIS teams are good to play against for us"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Fierce
+|type=interview
+}}
+* {{TeamIcon|misfits}} {{ExternalMediaLink
+|date=2018-01-13
+|link=https://www.youtube.com/watch?v=qkEG7vH9iQo
+|title=ShahZaM: "We're ready to take on anyone"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=ShahZaM
+|type=interview
+}}
+* {{TeamIcon|sprout}} {{ExternalMediaLink
+|date=2018-01-13
+|link=https://www.hltv.org/news/22439/denis-we-didnt-play-so-good-lately-but-i-wasnt-worried-at-all
+|title=denis: "We didn't play so good lately, but I wasn't worried at all"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=denis
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2018-01-13
+|link=https://www.youtube.com/watch?v=Ivz9HhsrUwU
+|title=apEX: "shox went back to a lurking role <nowiki>[</nowiki>...<nowiki>]</nowiki> we need him to be the star player"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=apEX
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-01-13
+|link=https://www.hltv.org/news/22444/s1mple-not-really-a-great-start-as-we-expected-but-its-only-the-beginning
+|title=s1mple: "Not really a great start as we expected, but it's only the beginning"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=s1mple
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-13
+|link=https://www.hltv.org/news/22445/tarik-people-on-the-outside-dont-know-what-skadoodle-contributes-to-our-team
+|title=tarik: "People on the outside don't know what Skadoodle contributes to our team"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=tarik
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2018-01-13
+|link=https://www.hltv.org/news/22449/zews-ive-just-been-trying-to-play-as-selfless-as-i-can-for-my-team
+|title=zews: "I've just been trying to play as selfless as I can for my team"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=zews
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2018-01-13
+|link=https://www.hltv.org/news/22453/styko-the-main-goal-is-to-gain-legends-spot-after-that-we-have-nothing-to-lose
+|title=STYKO: "The main goal is to gain Legends spot, after that we have nothing to lose"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=STYKO
+|type=interview
+}}
+* {{TeamIcon|ss}} {{ExternalMediaLink
+|date=2018-01-13
+|link=https://www.hltv.org/news/22456/xantares-being-here-is-an-entirely-different-experience-for-us
+|title=XANTARES: "Being here is an entirely different experience for us"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=XANTARES
+|type=interview
+}}
+* {{TeamIcon|rng}} {{ExternalMediaLink
+|date=2018-01-13
+|link=https://www.hltv.org/news/22458/jks-with-this-lineup-its-definitely-the-best-chance-to-advance-weve-had
+|title=jks: "With this lineup, it's definitely the best chance <nowiki>[</nowiki>to advance<nowiki>]</nowiki> we've had"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=jks
+|type=interview
+}}
+* {{TeamIcon|qbf}} {{ExternalMediaLink
+|date=2018-01-13
+|link=https://www.hltv.org/news/22460/waterfallz-against-flash-we-were-really-nervous-because-we-knew-that-we-could-win
+|title=waterfaLLZ: "Against Flash, we were really nervous, because we knew that we could win"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=waterfaLLZ
+|type=interview
+}}
+* {{TeamIcon|vega}} {{ExternalMediaLink
+|date=2018-01-14
+|link=https://www.hltv.org/news/22463/jr-some-teams-hate-practicing-against-us-they-sht-on-us-for-our-aggression
+|title=jR: "Some teams hate practicing against us, they sh*t on us for <nowiki>[</nowiki>our aggression<nowiki>]</nowiki>"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=jR
+|type=interview
+}}
+* {{TeamIcon|g2e}} {{ExternalMediaLink
+|date=2018-01-14
+|link=https://www.hltv.org/news/22474/shox-im-giving-way-more-responsibilites-to-the-players-so-that-i-can-focus-more-on-myself
+|title=shox: "I'm giving way more responsibilities to the players so that I can focus more on myself"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=shox
+|type=interview
+}}
+* {{TeamIcon|nv}} {{ExternalMediaLink
+|date=2018-01-15
+|link=https://www.youtube.com/watch?v=P3KBUFsElac
+|title=ScreaM: "RpK is really ill, he can't even walk"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=ScreaM (Belgian player)
+|type=interview
+}}
+* {{TeamIcon|avangar}} {{ExternalMediaLink
+|date=2018-01-15
+|link=https://www.hltv.org/news/22476/qikert-we-didnt-come-here-for-the-experience-we-came-here-to-win
+|title=qikert: "We didn't come here for the experience, we came here to win"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=qikert
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-15
+|link=https://www.hltv.org/news/22480/rush-were-all-peaking-as-individual-players
+|title=RUSH: "We're all peaking as individual players"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=RUSH
+|type=interview
+}}
+* {{TeamIcon|ss}} {{ExternalMediaLink
+|date=2018-01-15
+|link=https://www.hltv.org/news/22491/calyx-these-four-days-were-the-most-important-time-in-our-lives
+|title=Calyx: "These four days were the most important time in our lives"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Calyx
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2018-01-16
+|link=https://www.youtube.com/watch?v=Od9l_j6Pa-8
+|title=chrisJ: "We're not planning on practicing teams who will play at the Major"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=chrisJ
+|type=interview
+}}
+* {{TeamIcon|qbf}} {{ExternalMediaLink
+|date=2018-01-16
+|link=https://www.hltv.org/news/22498/kvik-we-knew-we-could-qualify-if-we-got-lucky-with-the-draws
+|title=Kvik: "We knew we could qualify if we got lucky with the draws"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Kvik
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-01-16
+|link=https://www.hltv.org/news/22500/flamie-our-cis-region-is-becoming-more-powerful
+|title=flamie: "Our <nowiki>[</nowiki>CIS<nowiki>]</nowiki> region is becoming more powerful"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=flamie
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2018-01-16
+|link=https://www.hltv.org/news/22507/nitr0-we-already-surpassed-our-goal-making-top-16
+|title=nitr0: "We already surpassed our goal making top 16"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=nitr0
+|type=interview
+}}
+
+=====New Legends Stage=====
+======HLTV======
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2018-01-18
+|link=https://www.hltv.org/news/22517/device-our-chances-at-the-major-are-really-good
+|title=device: "Our chances at the Major are really good"
+|by=Sander
+|of=HLTV
+|player=device
+|type=interview
+}}
+* {{TeamIcon|vega}} {{ExternalMediaLink
+|date=2018-01-19
+|link=https://www.hltv.org/news/22532/hutji-its-just-a-dream-for-us-to-go-to-playoffs-but-sometimes-dreams-come-true
+|title=hutji: "It's just a dream for us to go to playoffs, but sometimes dreams come true"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=hutji
+|type=interview
+}}
+* {{TeamIcon|qbf}} {{ExternalMediaLink
+|date=2018-01-19
+|link=https://www.hltv.org/news/22534/kvik-we-just-told-ourselves-that-vp-are-not-in-form
+|title=Kvik: "We just told ourselves that VP are not in form"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Kvik
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-01-19
+|link=https://www.hltv.org/news/22537/karrigan-vega-play-one-of-the-best-ct-sides-at-this-major
+|title=karrigan: "Vega play one of the best CT sides at this Major"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=karrigan
+|type=interview
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2018-01-20
+|link=https://www.hltv.org/news/22542/fitch-adren-is-the-star-of-the-team-again-he-feels-really-confident
+|title=fitch: "AdreN is the star of the team <nowiki>[</nowiki>again<nowiki>]</nowiki>, he feels really confident"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=fitch
+|type=interview
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2018-01-20
+|link=https://www.hltv.org/news/22545/coldzera-we-practiced-for-two-days-with-felps
+|title=coldzera: "We practiced for two days with felps"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=coldzera
+|type=interview
+}}
+* {{TeamIcon|ss}} {{ExternalMediaLink
+|date=2018-01-20
+|link=https://www.hltv.org/news/22550/maj3r-the-coordination-and-synergy-are-perfect-between-me-and-hardstyle
+|title=MAJ3R: "The coordination and synergy are perfect between me and hardstyle"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=MAJ3R
+|type=interview
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2018-01-21
+|link=https://www.hltv.org/news/22556/lekr0-played-only-cs-at-our-bootcamp-no-other-games
+|title=Lekr0: "Played only CS at our bootcamp no other games"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Lekr0
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-01-21
+|link=https://www.hltv.org/news/22557/edward-the-main-problem-vs-gambit-was-mental-preparation-we-just-fcked-up
+|title=Edward: "The main problem <nowiki>[</nowiki>vs. Gambit<nowiki>]</nowiki> was mental preparation, we just f*cked up"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Edward
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2018-01-21
+|link=https://www.hltv.org/news/22560/dupreeh-i-feel-i-keep-improving-with-the-awp
+|title=dupreeh: "I feel I keep improving <nowiki>[</nowiki>with the AWP<nowiki>]</nowiki>"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=dupreeh
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2018-01-21
+|link=https://www.hltv.org/news/22564/sunny-its-a-different-mindset-against-vega-you-have-to-be-ready-for-anything
+|title=suNny: "It's a different mindset against Vega; you have to be ready for anything"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=suNny
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2018-01-21
+|link=https://www.hltv.org/news/22569/kennys-the-pressure-is-off-our-shoulders
+|title=kennyS: "The pressure is off our shoulders"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=kennyS
+|type=interview
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2018-01-21
+|link=https://www.hltv.org/news/22571/gob-b-now-i-finally-feel-like-the-tournament-is-starting-for-us
+|title=gob b: "Now I finally feel like the tournament is starting for us"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=gob_b
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-01-22
+|link=https://www.hltv.org/news/22572/olofmeister-now-theres-only-one-goal-that-is-to-win
+|title=olofmeister: "Now there's only one goal, that is to win"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=olofmeister
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-22
+|link=https://www.hltv.org/news/22576/autimatic-we-prepared-a-lot-for-our-first-matches-almost-to-a-point-where-it-was-too-much
+|title=autimatic: "We prepared a lot <nowiki>[</nowiki>for our first matches<nowiki>]</nowiki>, almost to a point where it was too much"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=autimatic
+|type=interview
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2018-01-22
+|link=https://www.hltv.org/news/22577/adren-our-aggressive-style-against-sks-is-going-to-be-some-beautiful-cs
+|title=AdreN: "Our aggressive style against SK's is going to be some beautiful CS"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=AdreN (Kazakh player)
+|type=interview
+}}
+* {{TeamIcon|qbf}} {{ExternalMediaLink
+|date=2018-01-22
+|link=https://www.hltv.org/news/22583/waterfallz-i-just-cant-believe-whats-happening
+|title=waterfaLLZ: "I just can't believe what's happening"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=waterfaLLZ
+|type=interview
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2018-01-23
+|link=https://www.hltv.org/news/22589/coldzera-we-thought-gambit-would-pick-cache-against-us
+|title=coldzera: "We thought Gambit would pick Cache against us"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=coldzera
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-01-23
+|link=https://www.hltv.org/news/22590/s1mple-well-do-everything-to-prove-were-becoming-stronger
+|title=s1mple: "We'll do everything to prove we're becoming stronger"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=s1mple
+|type=interview
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2018-01-23
+|link=https://www.hltv.org/news/22593/jw-i-dont-think-we-can-change-team-things-here-its-all-about-being-on-fire-individually
+|title=JW: "I don't think we can change things here, it's all about being on fire individually"
+|by=LucasAM
+|of=HLTV
+|player=JW
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-23
+|link=https://www.hltv.org/news/22594/rush-my-ultimate-goal-was-legends-status-but-i-think-we-can-get-top-four
+|title=RUSH: "My ultimate goal was Legends status, but I think we can get top four"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=RUSH
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2018-01-23
+|link=https://www.hltv.org/news/22596/oskar-were-looking-forward-to-faze-and-to-our-revenge-for-cancun
+|title=oskar: "We're looking forward to FaZe and to our revenge for Cancun"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=oskar
+|type=interview
+}}
+
+======Unikrn======
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2018-01-12
+|link=https://www.youtube.com/watch?v=ZXzqhBmVSqk&ab_channel=Unikrn
+|title=Interview with BIG Clan's Sports Psychologist Nils Thomsen before the ELEAGUE Major
+|by=James Banks
+|of=Unikrn
+|type=interview
+}}
+* {{TeamIcon|vega}} {{ExternalMediaLink
+|date=2018-01-19
+|link=https://www.youtube.com/watch?v=CwHrsPXEx2E
+|title=LK-: "At first everyone was against us"
+|by=James Banks
+|of=Unikrn
+|player=Lk-
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2018-01-19
+|link=https://www.youtube.com/watch?v=hXUvIw9Pk8k
+|title=jdm64: "We have a little strategy behind it too with zews involved"
+|by=James Banks
+|of=Unikrn
+|player=jdm64
+|type=interview
+}}
+* {{TeamIcon|qbf}} {{ExternalMediaLink
+|date=2018-01-19
+|link=https://www.youtube.com/watch?v=IwEz-uTFX4o
+|title=kvik: "We are really confident that we can make it"
+|by=James Banks
+|of=Unikrn
+|player=Kvik
+|type=interview
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2018-01-19
+|link=https://www.youtube.com/watch?v=-u6vh6F5iY4
+|title=HObbit: "When we won the major, not Zeus won, we won the major"
+|by=James Banks
+|of=Unikrn
+|player=HObbit 
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-01-20
+|link=https://www.youtube.com/watch?v=wSlODVu8dqQ
+|title=Rain: "We hate scrimming against Vega & we always lose to them"
+|by=James Banks
+|of=Unikrn
+|player=rain
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2018-01-20
+|link=https://www.youtube.com/watch?v=aZ7I5oeTAGo
+|title=chrisJ: "We finally have the perfect role for everybody"
+|by=James Banks
+|of=Unikrn
+|player=chrisJ
+|type=interview
+}}
+* {{TeamIcon|qbf}} {{ExternalMediaLink
+|date=2018-01-20
+|link=https://www.youtube.com/watch?v=Ca-tXFy_qME
+|title=waterfaLLZ: "It's our dream, we are just chasing our dream"
+|by=James Banks
+|of=Unikrn
+|player=waterfaLLZ
+|type=interview
+}}
+* {{TeamIcon|spacesoldiers}} {{ExternalMediaLink
+|date=2018-01-21
+|link=https://www.youtube.com/watch?v=iOig_U1A2gQ
+|title=MAJ3R: "Every team don't have the best preparation for the major"
+|by=James Banks
+|of=Unikrn
+|player=MAJ3R
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-01-21
+|link=https://www.youtube.com/watch?v=07KtmdYRrw8
+|title=Edward: "We are still trying to find our amazing game"
+|by=James Banks
+|of=Unikrn
+|player=Edward
+|type=interview
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2018-01-21
+|link=https://www.youtube.com/watch?v=-0RwHatOfW0
+|title=Golden: "We hit a level we haven't had before, it feels good"
+|by=James Banks
+|of=Unikrn
+|player=Golden
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2018-01-21
+|link=https://www.youtube.com/watch?v=VVflWT5dHuw
+|title=Kjaerbye: "We know how to play them <nowiki>[</nowiki>fnatic<nowiki>]</nowiki>"
+|by=James Banks
+|of=Unikrn
+|player=Kjaerbye
+|type=interview
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2018-01-21
+|link=https://www.youtube.com/watch?v=SMYJ_CUWd7E
+|title=Felps: "I want to focus on the major & then look for a new team"
+|by=James Banks
+|of=Unikrn
+|player=felps
+|type=interview
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2018-01-22
+|link=https://www.youtube.com/watch?v=CaaCeMF6pQA
+|title=LEGIJA: "Our game plan didn't workout at all"
+|by=James Banks
+|of=Unikrn
+|player=LEGIJA
+|type=interview
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2018-01-22
+|link=https://www.youtube.com/watch?v=6ErTX7xmxME
+|title=gob b: "We still don't know what happened in the first two days"
+|by=James Banks
+|of=Unikrn
+|player=gob_b
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-22
+|link=https://www.youtube.com/watch?v=kYNdPAuLfh8
+|title=Rush: "I still have faith that we can make it through"
+|by=James Banks
+|of=Unikrn
+|player=RUSH
+|type=interview
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2018-01-22
+|link=https://www.youtube.com/watch?v=0cq1RCb-yiw
+|title=AdreN: "We got three in-game leaders but main boss is Dosia"
+|by=James Banks
+|of=Unikrn
+|player=AdreN (Kazakh player)
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2018-01-22
+|link=https://www.youtube.com/watch?v=ctg6lPJNX7w
+|title=ropz: "Honestly we didn't prepare that much for Vega"
+|by=James Banks
+|of=Unikrn
+|player=ropz
+|type=interview
+}}
+* {{TeamIcon|qbf}} {{ExternalMediaLink
+|date=2018-01-22
+|link=https://www.youtube.com/watch?v=8s2ELut1B9Q
+|title=Kvik: "It feels like the whole country is behind me"
+|by=James Banks
+|of=Unikrn
+|player=Kvik
+|type=interview
+}}
+* {{TeamIcon|spacesoldiers}} {{ExternalMediaLink
+|date=2018-01-22
+|link=https://www.youtube.com/watch?v=2Ze2yTQTBtg
+|title=ngiN: "We are still learning"
+|by=James Banks
+|of=Unikrn
+|player=ngiN
+|type=interview
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2018-01-23
+|link=https://news.unikrn.com/article/Fnatic-Krimz-Eleague-Boston-Major-Interview-Legends-CSGO
+|title=KRIMZ: "Golden gives us old guys motivation."
+|by=James Banks
+|of=Unikrn
+|player=KRIMZ
+|type=interview
+}}
+
+======Other======
+*{{TeamIcon|FaZe}}{{ExternalMediaLink
+|date=2018-01-20
+|link=https://www.playzone.cz/cs/clanek/guardian-gambit-je-nas-kryptonit
+|title=GuardiaN: Gambit? To je náš kryptonit
+|trans_title=GuardiaN: Gambit? That's our cryptonite
+|language=sk
+|by=Man1
+|of=PLAYzone
+|player=GuardiaN
+|type=interview
+}}
+
+=====New Champions Stage=====
+======HLTV======
+* {{TeamIcon|eleague}} {{ExternalMediaLink
+|date=2018-01-25
+|link=https://www.hltv.org/news/22604/eleague-major-media-day-faze-and-sk-the-players-favorites
+|title=ELEAGUE Major Media Day: FaZe and SK the players' favorites
+|by=LucasAM
+|of=HLTV
+|type=interview
+}}
+* {{TeamIcon|eleague}} {{ExternalMediaLink
+|date=2018-01-25
+|link=https://www.hltv.org/news/22606/eleague-major-media-day-press-conference
+|title=ELEAGUE Major Media Day: press conference
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-01-26
+|link=https://www.hltv.org/news/22624/guardian-i-think-mousesports-struggle-with-coming-back-into-the-game-when-theyre-out-of-timeouts
+|title=GuardiaN: "I think mousesports struggle with coming back into the game when they're out of timeouts"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=GuardiaN
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-01-26
+|link=https://www.hltv.org/news/22627/flamie-if-we-play-well-individually-i-think-we-have-a-good-chance-to-beat-faze
+|title=flamie: "If we play well individually, I think we have a good chance to beat <nowiki>[</nowiki>FaZe<nowiki>]</nowiki>"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=flamie
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-27
+|link=https://www.hltv.org/news/22629/stewie2k-i-personally-did-not-feel-overpass-would-be-this-easy
+|title=Stewie2K: "I personally did not feel <nowiki>[</nowiki>Overpass<nowiki>]</nowiki> would be this easy"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Stewie2K
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-01-28
+|link=https://www.hltv.org/news/22635/rain-i-want-to-play-cloud9-in-front-of-their-home-crowd
+|title=rain: "I want to play Cloud9 in front of their home crowd"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=rain
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-28
+|link=https://www.hltv.org/news/22636/valens-i-swapped-the-order-of-what-the-fnatic-and-sk-veto-should-have-been
+|title=valens: "I swapped the order of what the fnatic and SK <nowiki>[</nowiki>veto<nowiki>]</nowiki> should have been"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=valens
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-29
+|link=https://www.hltv.org/news/22639/tarik-im-normally-a-level-headed-player-but-i-was-losing-it-at-the-end-of-inferno
+|title=tarik: "I'm normally a level-headed player, but I was losing it <nowiki>[</nowiki>at the end of Inferno<nowiki>]</nowiki>"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=tarik
+|type=interview
+}}
+* {{TeamIcon|hltv}} {{ExternalMediaLink
+|date=2018-02-02
+|link=https://www.youtube.com/watch?v=FR-SAXauzUU
+|title=The Majors: Ideas for the future
+|by=
+|of=HLTV
+|player=
+|type=interview
+}}
+
+======Dust2.us======
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-27
+|link=https://www.dust2.us/News/623-cloud9-press-conference-quoti-think-this-is-where-weaposre-going-to-win-itquot
+|title=Cloud9 Press Conference: "I think this is where we're going to win it"
+|by=DuckMoriarty
+|of=Dust2.us
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-27
+|link=https://www.dust2.us/News/624-valens-quoti-think-it-means-the-world-to-skadoodlequot
+|title=valens: "I think it means the world to <nowiki>[</nowiki>Skadoodle<nowiki>]</nowiki>"
+|by=Tolkienfanatic
+|of=Dust2.us
+|player=valens
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-27
+|link=https://www.dust2.us/News/631-autimatic-quotnow-i-think-we-can-compete-against-any-top-team-any-timequot
+|title=autimatic: "Now I think we can compete against any top team, any time"
+|by=DuckMoriarty
+|of=Dust2.us
+|player=autimatic
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-28
+|link=https://www.dust2.us/News/638-skadoodle-quoti-donapost-mind-sacrificing-my-role-to-help-others-succeedquot
+|title=Skadoodle: "I don't mind sacrificing my role to help others succeed"
+|by=Storm
+|by_link=Storm (American journalist)
+|of=Dust2.us
+|player=Skadoodle
+|type=interview
+}}
+
+======Unikrn======
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-24
+|link=https://www.youtube.com/watch?v=jGMQC_d0ob4
+|title=Stewie2K: "We are the best lineup C9's ever had!"
+|by=James Banks
+|of=Unikrn
+|player=Stewie2K
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-01-24
+|link=https://www.youtube.com/watch?v=cxbeu3gQGEc
+|title=s1mple: "We had mental problems when we start losing"
+|by=James Banks
+|of=Unikrn
+|player=s1mple
+|type=interview
+}}
+* {{TeamIcon|eleague}} {{ExternalMediaLink
+|date=2018-01-25
+|link=https://news.unikrn.com/article/eleague-media-day-press-conference-transcript-csgo-2018
+|title=ELEAGUE Media Day: Teams Discuss Preparation for the Finals
+|by=James Banks
+|of=Unikrn
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2018-01-25
+|link=https://www.youtube.com/watch?v=fWJLNDB4WGg
+|title=ChrisJ: "I don't think anyone in FaZe is better than Oskar"
+|by=James Banks
+|of=Unikrn
+|player=ChrisJ
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-01-26
+|link=https://news.unikrn.com/article/faze-mousesports-suicide-map-1-boston-major
+|title=karrigan: "Maybe the Delay Got to Mousesports"
+|by=James Banks
+|of=Unikrn
+|player=karrigan
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-01-27
+|link=https://news.unikrn.com/article/navi-flamie-records-boston-major-press-conference-2018
+|title=flamie: "I need to play even better tomorrow"
+|by=James Banks
+|of=Unikrn
+|player=flamie
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-29
+|link=https://news.unikrn.com/article/c9-ELEAGUE-majors-winners
+|title=RUSH: "I think everyone lost their minds <nowiki>[</nowiki>in OT rounds<nowiki>]</nowiki>"
+|by=James Banks
+|of=Unikrn
+|player=RUSH
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-01-30
+|link=https://www.youtube.com/watch?v=9Pu1zvfB5dY
+|title=GuardiaN: "FaZe will be my last team before I retire."
+|by=James Banks
+|of=Unikrn
+|player=GuardiaN
+|type=interview
+}}
+* {{TeamIcon|ss}} {{ExternalMediaLink
+|date=2018-02-01
+|link=https://www.youtube.com/watch?v=g29hNaRMK9o
+|title=MAJ3R: "If it wasn't for a car accident, I wouldn't even be playing CS professionally"
+|by=James Banks
+|of=Unikrn
+|player=MAJ3R
+|type=interview
+}}
+
+======Dot Esports======
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2018-01-24
+|link=https://dotesports.com/counter-strike/news/fnatic-golden-interview-eleague-major-boston-2018-20490
+|title=Fnatic Golden: “FaZe is kinda our kryptonite right now”
+|by=Jamie Villanueva
+|of=Dot Esports
+|player=Golden
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-01-24
+|link=https://dotesports.com/counter-strike/news/navi-s1mple-interview-eleague-major-boston-2018-20496
+|title=Na’Vi s1mple: “We’re going to do everything that we can to show great Counter-Strike”
+|by=Jamie Villanueva
+|of=Dot Esports
+|player=s1mple
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2018-01-25
+|link=https://dotesports.com/counter-strike/news/mouz-chrisj-interview-eleague-major-boston-20520#list-1
+|title=Mouz ChrisJ on FaZe: “We feel really ready against them”
+|by=Jamie Villanueva
+|of=Dot Esports
+|player=ChrisJ
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2018-01-25
+|link=https://dotesports.com/counter-strike/news/g2-nbk-interview-eleague-major-csgo-20530
+|title=G2 NBK on their rematch with C9: We just have to prepare so we don't make any stupid mistakes
+|by=Jamie Villanueva
+|of=Dot Esports
+|player=NBK
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-01-26
+|link=https://dotesports.com/counter-strike/news/faze-karrigan-interview-semis-eleague-major-boston-20564
+|title=FaZe Karrigan at the ELEAGUE Major: Boston: “It was a shaky start for us”
+|by=Jamie Villanueva
+|of=Dot Esports
+|player=karrigan
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-01-27
+|link=https://dotesports.com/counter-strike/news/faze-guardian-interview-semis-eleague-major-boston-20593
+|title=FaZe GuardiaN: "We are more than ready to win the championship"
+|by=Jamie Villanueva
+|of=Dot Esports
+|player=GuardiaN
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-27
+|link=https://dotesports.com/counter-strike/news/c9-tarik-interview-semis-eleague-major-boston-20576#list-1
+|title=C9 Tarik: "Once we get momentum, we're unstoppable"
+|by=Jamie Villanueva
+|of=Dot Esports
+|player=tarik
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-28
+|link=https://dotesports.com/counter-strike/news/c9-rush-interview-semis-eleague-major-boston-20598
+|title=C9 RUSH: "No matter what happens, I think we're gonna win"
+|by=Jamie Villanueva
+|of=Dot Esports
+|player=RUSH
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-29
+|link=https://dotesports.com/counter-strike/news/C9-valens-interview-eleague-major-boston-grand-final-20609
+|title=C9 Valens when asked about the NA CS meme: “We hope to be an inspiration”
+|by=Jamie Villanueva
+|of=Dot Esports
+|player=valens
+|type=interview
+}}
+
+======Other======
+*{{TeamIcon|mouz}}{{ExternalMediaLink
+|date=2018-01-25
+|link=https://www.playzone.cz/cs/clanek/styko-mame-velku-sancu-na-finale
+|title=STYKO: Máme veľkú šancu na finále
+|trans_title=STYKO: We have a big chance to reach the final
+|language=sk
+|by=MrKenny
+|of=PLAYzone
+|player=STYKO
+|type=interview
+}}
+
+===Videos and Photos===
+====Galleries====
+{{box|start|padding=2em}}
+=====HLTV.org=====
+* {{ExternalMediaLink
+|date=2018-01-12
+|link=https://www.hltv.org/gallery/11220/eleague-major-2018-main-qualifier-day-1
+|title=ELEAGUE Major 2018 Main Qualifier - Day 1
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2018-01-13
+|link=https://www.hltv.org/gallery/11224/eleague-major-2018-main-qualifier-day-2
+|title=ELEAGUE Major 2018 Main Qualifier - Day 2
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2018-01-14
+|link=https://www.hltv.org/gallery/11225/eleague-major-2018-main-qualifier-day-3
+|title=ELEAGUE Major 2018 Main Qualifier - Day 3
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2018-01-15
+|link=https://www.hltv.org/gallery/11227/eleague-major-2018-main-qualifier-day-4
+|title=ELEAGUE Major 2018 Main Qualifier - Day 4
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2018-01-19
+|link=https://www.hltv.org/gallery/11231/eleague-major-2018-day-1
+|title=ELEAGUE Major 2018 - Day 1
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2018-01-20
+|link=https://www.hltv.org/gallery/11233/eleague-major-2018-day-2
+|title=ELEAGUE Major 2018 - Day 2
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2018-01-21
+|link=https://www.hltv.org/gallery/11234/eleague-major-2018-day-3
+|title=ELEAGUE Major 2018 - Day 3
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2018-01-22
+|link=https://www.hltv.org/gallery/11235/eleague-major-2018-day-4
+|title=ELEAGUE Major 2018 - Day 4
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2018-01-26
+|link=https://www.hltv.org/gallery/11238/eleague-major-2018-day-5
+|title=ELEAGUE Major 2018 - Day 5
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2018-01-27
+|link=https://www.hltv.org/gallery/11239/eleague-major-2018-day-6
+|title=ELEAGUE Major 2018 - Day 6
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2018-01-28
+|link=https://www.hltv.org/gallery/11240/eleague-major-2018-day-7
+|title=ELEAGUE Major 2018 - Day 7
+|by=HLTV
+|type=gallery
+}}
+{{box|break|padding=2em}}
+=====ELEAGUE=====
+* {{ExternalMediaLink
+|date=2018-01-12
+|link=http://www.eleague.com/major-2018/gallery/new_challengers_day_1
+|title=ELEAGUE Major Boston New Challengers Gallery
+|of=ELEAGUE
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2018-01-19
+|link=http://www.eleague.com/major-2018/gallery/new_legends
+|title=ELEAGUE Major Boston New Legends Gallery
+|of=ELEAGUE
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2018-01-26
+|link=http://www.eleague.com/major-2018/gallery/quarterfinals
+|title=ELEAGUE Major Boston Quarterfinals Gallery
+|of=ELEAGUE
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2018-01-27
+|link=http://www.eleague.com/major-2018/gallery/semifinals
+|title=ELEAGUE Major Boston Semifinals Gallery
+|of=ELEAGUE
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2018-01-28
+|link=http://www.eleague.com/major-2018/gallery/finals
+|title=ELEAGUE Major Boston Finals Gallery
+|of=ELEAGUE
+|type=gallery
+}}
+{{box|end}}
+
+====Highlights====
+* {{TeamIcon|avangar}} {{ExternalMediaLink
+|date=2018-01-13
+|link=https://www.youtube.com/watch?v=-yITqhjYQCk
+|title=buster vs. mousesports
+|by=Molen
+|of=HLTV
+|player=buster 
+|type=highlight
+}}
+* {{TeamIcon|ss}} {{ExternalMediaLink
+|date=2018-01-13
+|link=https://www.youtube.com/watch?v=ViyHViEZpy8
+|title=XANTARES vs. Sprout
+|by=filq
+|of=HLTV
+|player=XANTARES
+|type=highlight
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-01-14
+|link=https://www.youtube.com/watch?v=MBrHDUNmW08
+|title=flamie vs. QB. Fire
+|by=filq
+|of=HLTV
+|player=flamie 
+|type=highlight
+}}
+* {{TeamIcon|g2e}} {{ExternalMediaLink
+|date=2018-01-14
+|link=https://www.youtube.com/watch?v=d8bQULKmihA
+|title=shox vs. Flash
+|by=Molen
+|of=HLTV
+|player=shox 
+|type=highlight
+}}
+* {{TeamIcon|flash gaming}} {{ExternalMediaLink
+|date=2018-01-14
+|link=https://www.youtube.com/watch?v=ktRl1uuBmzY
+|title=AttackeR vs QB.Fire
+|by=Molen
+|of=HLTV
+|player=AttackeR 
+|type=highlight
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2018-01-15
+|link=https://www.youtube.com/watch?v=knF2wCu-kKc
+|title=chrisJ vs. Natus Vincere
+|by=Molen
+|of=HLTV
+|player=chrisJ 
+|type=highlight
+}}
+* {{TeamIcon|flash gaming}} {{ExternalMediaLink
+|date=2018-01-16
+|link=https://www.youtube.com/watch?v=SVV88oc-J2I
+|title=AttackeR vs. EnVyUs
+|by=filq
+|of=HLTV
+|player=AttackeR 
+|type=highlight
+}}
+* {{TeamIcon|avangar}} {{ExternalMediaLink
+|date=2018-01-16
+|link=https://www.youtube.com/watch?v=V970J51PPWU
+|title=buster vs. Misfits
+|by=djuhana
+|of=HLTV
+|player=buster 
+|type=highlight
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-01-16
+|link=https://www.youtube.com/watch?v=V_witwRWSgY
+|title=s1mple vs. Sprout
+|by=filq
+|of=HLTV
+|player=s1mple 
+|type=highlight
+}}
+* {{TeamIcon|rng}} {{ExternalMediaLink
+|date=2018-01-17
+|link=https://www.youtube.com/watch?v=ZKZnJ2zmK0U
+|title=NAF vs. AVANGAR
+|by=filq
+|of=HLTV
+|player=NAF 
+|type=highlight
+}}
+* {{TeamIcon|liquid}} {{ExternalMediaLink
+|date=2018-01-21
+|link=https://www.youtube.com/watch?v=1rMgpqzBNLw
+|title=zews vs. BIG
+|by=Molen
+|of=HLTV
+|player=zews 
+|type=highlight
+}}
+* {{TeamIcon|vega}} {{ExternalMediaLink
+|date=2018-01-21
+|link=https://www.youtube.com/watch?v=rDZPuBLJPyo
+|title=hutji vs. North
+|by=djuhana
+|of=HLTV
+|player=hutji 
+|type=highlight
+}}
+* {{TeamIcon|ss}} {{ExternalMediaLink
+|date=2018-01-21
+|link=https://www.youtube.com/watch?v=2BhZAPMBWDY
+|title=paz vs. Cloud9
+|by=Molen
+|of=HLTV
+|player=paz 
+|type=highlight
+}}
+* {{TeamIcon|liquid}} {{ExternalMediaLink
+|date=2018-01-22
+|link=https://www.youtube.com/watch?v=TmBJMFvJIdQ
+|title=nitr0 vs. G2
+|by=djuhana
+|of=HLTV
+|player=nitr0 
+|type=highlight
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2018-01-22
+|link=https://www.youtube.com/watch?v=Zne9hIQ1ZTU
+|title=chrisJ vs. Vega Squadron
+|by=Molen
+|of=HLTV
+|player=chrisJ 
+|type=highlight
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2018-01-23
+|link=https://www.youtube.com/watch?v=WI0DaQ3xoZk
+|title=KRIMZ vs. Astralis
+|by=djuhana
+|of=HLTV
+|player=KRIMZ 
+|type=highlight
+}}
+* {{TeamIcon|spacesoldiers}} {{ExternalMediaLink
+|date=2018-01-24
+|link=https://www.youtube.com/watch?v=UXNmmXogFSA
+|title=Calyx vs. BIG
+|by=Molen
+|of=HLTV
+|player=Calyx 
+|type=highlight
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2018-01-24
+|link=https://www.youtube.com/watch?v=0h9-AQxIgmM
+|title=chrisJ vs. QB.Fire
+|by=Molen
+|of=HLTV
+|player=chrisJ 
+|type=highlight
+}}
+* {{TeamIcon|spacesoldiers}} {{ExternalMediaLink
+|date=2018-01-25
+|link=https://www.youtube.com/watch?v=NWS1g5vCVBQ
+|title=paz vs. Gambit
+|by=Molen
+|of=HLTV
+|player=paz 
+|type=highlight
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2018-01-26
+|link=https://www.youtube.com/watch?v=cZXAiGjBt-w
+|title=Lekr0 vs. Gambit
+|by=filq
+|of=HLTV
+|player=Lekr0 
+|type=highlight
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2018-01-29
+|link=https://www.youtube.com/watch?v=qGgclUQnA7Q
+|title=KRiMZ vs. SK
+|by=djuhana
+|of=HLTV
+|player=KRiMZ 
+|type=highlight
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2018-01-29
+|link=https://www.youtube.com/watch?v=Ou_tBHP8kaE
+|title=Lekr0 vs. SK
+|by=djuhana
+|of=HLTV
+|player=Lekr0 
+|type=highlight
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-01-29
+|link=https://www.youtube.com/watch?v=x9RbxxS1xVg
+|title=NiKo vs. mousesports
+|by=djuhana
+|of=HLTV
+|player=NiKo 
+|type=highlight
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-01-30
+|link=https://www.youtube.com/watch?v=CjWLYnZ0p_A
+|title=GuardiaN vs. Cloud9
+|by=Djuhana
+|of=HLTV
+|player=GuardiaN 
+|type=highlight
+}}
+* {{TeamIcon|eleague}} {{ExternalMediaLink
+|date=2018-01-31
+|link=https://www.youtube.com/watch?v=VuY4_-i3LJk
+|title=ELEAGUE Major highlights
+|by=filq
+|of=HLTV
+|type=highlight
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-02-02
+|link=https://www.youtube.com/watch?v=T6o-I3D49yA
+|title=tarik - HLTV MVP by Betway of ELEAGUE Major 2018
+|by=djuhana
+|of=HLTV
+|player=tarik 
+|type=highlight
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-02-05
+|link=https://www.youtube.com/watch?v=4-eKJfAieto
+|title=flamie vs. QB.Fire - PotM - ELEAGUE Major 2018
+|by=filq
+|of=HLTV
+|player=flamie 
+|type=highlight
+}}
+* {{TeamIcon|eleague}} {{ExternalMediaLink
+|date=2018-12-07
+|link=https://www.youtube.com/watch?v=anlT7Rs-I5k
+|title=Top 10 Plays of ELEAGUE Major: Boston
+|of=ELEAGUE
+|type=highlight
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2018-XX-XX
+|link=
+|title=
+|by=
+|of=HLTV.org
+|type=
+}}
+-->
+
+====Player Spotlights====
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2018-01-20
+|link=https://www.youtube.com/watch?v=352bAogJzwI
+|title=gob b - Player Profile - ELEAGUE Major: Boston
+|of=ELEAGUE
+|player=gob b
+|type=playerspotlight 
+}}
+* {{TeamIcon|north}} {{ExternalMediaLink
+|date=2018-01-20
+|link=https://www.youtube.com/watch?v=mXm-OoHUbe8
+|title=valde - Player Profile - ELEAGUE Major: Boston
+|of=ELEAGUE
+|player=valde
+|type=playerspotlight 
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2018-01-21
+|link=https://www.youtube.com/watch?v=PnFPLUssIVQ
+|title=TACO - Player Profile - ELEAGUE Major: Boston
+|of=ELEAGUE
+|player=TACO
+|type=playerspotlight 
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=
+|link=
+|title=
+|of=ELEAGUE
+|player=
+|type=
+}}
+-->
+
+===VODs===
+=====New Challengers Stage=====
+* {{TeamIcon|eleague}} {{ExternalMediaLink
+|date=2018-01-09
+|link=https://www.youtube.com/watch?v=aF53Lls5LCA
+|title=The ELEAGUE Major: Boston - New Challengers stage first match-ups
+|of=ELEAGUE
+|type=miscellaneous
+}}
+
+=====New Legends Stage=====
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2018-01-20
+|link=https://www.youtube.com/watch?v=_8np8rfzitw
+|title=FalleN - Alienware Eye Tracking
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2018-01-21
+|link=https://www.youtube.com/watch?v=4L-9jfH2PjA
+|title=SK Mirage - Alienware Getting Technical
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-01-22
+|link=https://www.youtube.com/watch?v=odt0p35bJ9k
+|title=FaZe on Cache - Alienware Getting Technical
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|qbf}} {{ExternalMediaLink
+|date=2018-01-24
+|link=https://www.youtube.com/watch?v=ptKxN8GaUu4
+|title=jmqa  - Alienware Getting Technical
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2018-01-20
+|link=https://www.youtube.com/watch?v=n78IeUoLZLQ
+|title=Gambit on Nuke - Boost Mobile Switch Moment
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|qbf}} {{ExternalMediaLink
+|date=2018-01-21
+|link=https://www.youtube.com/watch?v=844TqXWmoRE
+|title=QBF - Boost Mobile Switch Moment
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-01-22
+|link=https://www.youtube.com/watch?v=QGvjkMDMxkE
+|title=FaZe Deags - Boost Mobile Switch Moment
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|qbf}} {{ExternalMediaLink
+|date=2018-01-24
+|link=https://www.youtube.com/watch?v=aYZVIbqR8d0
+|title=QBF Comeback - Boost Mobile Switch Moment
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|vega}} {{ExternalMediaLink
+|date=2018-01-20
+|link=https://www.youtube.com/watch?v=RRM2WGSmbUQ
+|title=mir - HyperX X-Factor
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|liquid}} {{ExternalMediaLink
+|date=2018-01-20
+|link=https://www.youtube.com/watch?v=KuDDSNif1X8
+|title=Nitr0 - HyperX X-Factor
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|qbf}} {{ExternalMediaLink
+|date=2018-01-21
+|link=https://www.youtube.com/watch?v=9GRbcYS-CXc
+|title=WaterfaLLZ - HyperX X-Factor
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2018-01-24
+|link=https://www.youtube.com/watch?v=nI8cyPgzdw0
+|title=TabseN - HyperX X-Factor
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-01-20
+|link=https://www.youtube.com/watch?v=YWaEWe7pIuQ
+|title=FaZe on Cache - U.S. Air Force Map Tactics
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2018-01-21
+|link=https://www.youtube.com/watch?v=YfA6FIHXxDk
+|title=Gambit on Nuke - U.S. Air Force Map Tactics
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|north}} {{ExternalMediaLink
+|date=2018-01-22
+|link=https://www.youtube.com/watch?v=2s0VpDUerAo
+|title=North on Train - U.S. Air Force Map Tactics
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-24
+|link=https://www.youtube.com/watch?v=TNhGEb-C50A
+|title=C9 on Mirage - U.S. Air Force Map Tactics
+|of=ELEAGUE
+|type=miscellaneous
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2017-07-XX
+|link=
+|title=
+|of=ELEAGUE
+|type=
+}}
+-->
+
+=====Champions Stage=====
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-01-28
+|link=https://www.youtube.com/watch?v=gFeAxCZ7uzQ
+|title=GuardiaN - Alienware Eye Tracker
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-29
+|link=https://www.youtube.com/watch?v=yrrH6oGCgIQ
+|title=C9 on Mirage - Alienware Getting Technical
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-01-30
+|link=https://www.youtube.com/watch?v=_7gKfj-kFLs
+|title=GuardiaN - Alienware Getting Technical
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-01-26
+|link=https://www.youtube.com/watch?v=18rSwN9tkKc
+|title=Niko Clutch - Boost Mobile Switch Moment
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-28
+|link=https://www.youtube.com/watch?v=qcmAnyOfKeg
+|title=C9 Eco - Boost Mobile Switch Moment
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-30
+|link=https://www.youtube.com/watch?v=59P6WxOTN1U
+|title=Tarik Ace - Boost Mobile Switch Moment
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-26
+|link=https://www.youtube.com/watch?v=UT2N3txPNLw
+|title=Home Crowd - HyperX X-Factor
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2018-01-28
+|link=https://www.youtube.com/watch?v=O3Ed_ufuQc8
+|title=Flusha - HyperX X-Factor
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-29
+|link=https://www.youtube.com/watch?v=6BXuzF-IwIQ
+|title=Stewie2K - HyperX X-Factor
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-01-26
+|link=https://www.youtube.com/watch?v=AUZBS7XOyR4
+|title=FaZe on Cache - U.S. Air Force Map Tactics
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-27
+|link=https://www.youtube.com/watch?v=ajV4yitJkXQ
+|title=C9 on Mirage - U.S. Air Force Map Tactics
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2018-01-28
+|link=https://www.youtube.com/watch?v=RGO24BTBFkc
+|title=SK on Overpass - U.S. Air Force Map Tactics
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-29
+|link=https://www.youtube.com/watch?v=R44SjkDR00o
+|title=C9 on Inferno - U.S. Air Force Map Tactics
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-31
+|link=https://www.youtube.com/watch?v=JmlKnKoXuLc
+|title=Skadoodle - U.S. Air Force MVP
+|of=ELEAGUE
+|type=miscellaneous
+}}
+* {{TeamIcon|eleague}} {{ExternalMediaLink
+|date=2018-01-29
+|link=https://www.youtube.com/watch?v=QokjSqH4rwc
+|title=The ELEAGUE Major: Boston Opening
+|of=ELEAGUE
+|type=miscellaneous
+}}
+
+===Interviews===
+=====New Challengers Stage=====
+
+=====New Legends Stage=====
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2018-01-20
+|link=https://www.youtube.com/watch?v=0IwhgRz0skA
+|title=TaZ - Cheez-It Crunch Time
+|of=ELEAGUE
+|player=TaZ 
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-01-21
+|link=https://www.youtube.com/watch?v=zu5le_6dKyY
+|title=Tarik - Cheez-It Crunch Time
+|of=ELEAGUE
+|player=tarik 
+|type=interview
+}}
+* {{TeamIcon|liquid}} {{ExternalMediaLink
+|date=2018-01-22
+|link=https://www.youtube.com/watch?v=02GIUL92t54
+|title=Zews - Cheez-It Crunch Time
+|of=ELEAGUE
+|player=Zews 
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2018-01-24
+|link=https://www.youtube.com/watch?v=CPktMJEZnww
+|title=ChrisJ - Cheez-It Crunch Time
+|of=ELEAGUE
+|player=chrisJ 
+|type=interview
+}}
+
+=====Champions Stage=====
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-01-27
+|link=https://www.youtube.com/watch?v=IN_km3jxySk
+|title=Niko - Cheez-It Crunch Time
+|of=ELEAGUE
+|player=NiKo
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-01-29
+|link=https://www.youtube.com/watch?v=VP53rWWOobA
+|title=GuardiaN - Cheez-It Crunch Time
+|of=ELEAGUE
+|player=GuardiaN 
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-01-31
+|link=https://www.youtube.com/watch?v=lDTRPIumcpw
+|title=olofmeister - Cheez-It Crunch Time
+|of=ELEAGUE
+|player=olofmeister 
+|type=interview
+}}
+
+===Other Coverage===
+* {{Flag|br}} [https://tecnohardclan.com/eleague-boston-major-2018-challenge-stage/ TecnoHard CS:GO News - Challengers Stage]
+* {{Flag|br}} [https://tecnohardclan.com/eleague-boston-major-2018-legends-stage/ TecnoHard CS:GO News - Legends & Championships Stages]
+</div>
+
+===Country Representation===
+{| class="sortable wikitable" style="text-align:left;"
+!class="unsortable"|#
+! Country/Region
+! #P
+! ΔPrev. Major
+!class="unsortable"| [[Majors/players|Players]]
+|-
+| 1
+| {{Flag|ru}} [[:Category:Russia|Russia]]
+| 14
+| +5
+| [[Dosia]], [[WorldEdit]], [[seized]], [[flamie]], [[electronic]], [[mir]], [[chopper]], [[keshandr]], [[hutji]], [[Jame]], [[balblna]], [[jmqa]], [[waterfaLLZ]], [[Boombl4]]
+|-
+| 2
+| {{Flag|us}} [[:Category:USA|USA]]
+| 12
+| +8
+| [[Skadoodle]], [[Stewie2K]], [[autimatic]], [[RUSH]], [[tarik]], [[nitr0]], [[EliGE]], [[jdm64]], [[Nifty]], [[seang@res]], [[SicK]], [[ShahZaM]]
+|-
+| 3
+| {{Flag|dk}} [[:Category:Denmark|Denmark]]
+| 11
+| 0
+| [[device]], [[dupreeh]], [[Xyp9x]], [[Kjaerbye]], [[gla1ve]], [[MSL]], [[k0nfig]], [[cajunb]], [[aizy]], [[valde]], [[karrigan]]
+|-
+| 3
+| {{Flag|fr}} [[:Category:France|France]]
+| 11
+| +5
+| [[shox]], [[bodyy]], [[NBK-]], [[kennyS]], [[apEX]], [[Happy]], [[SIXER]], [[RpK]], [[xms]], [[AmaNEk]], [[devoduvek]]
+|-
+| 5
+| {{Flag|kz}} [[:Category:Kazakhstan|Kazakhstan]]
+| 8
+| +5
+| [[AdreN (Kazakh player)|AdreN]], [[mou]], [[Hobbit]], [[fitch]], [[buster]], [[KrizzeN]], [[qikert]], [[dimasick]]
+|-
+| 6
+| {{Flag|de}} [[:Category:Germany|Germany]]
+| 7
+| +1
+| [[gob b]], [[tabseN]], [[nex]], [[keev]], [[kRYSTAL]], [[denis]], [[Spiidi]]
+|-
+| 7
+| {{Flag|br}} [[:Category:Brazil|Brazil]]
+| 6
+| -4
+|[[FalleN]], [[fer]], [[coldzera]], [[TACO]], [[felps]], [[zews]]
+|-
+| 7
+| {{Flag|se}} [[:Category:Sweden|Sweden]]
+| 6
+| +1
+| [[KRIMZ]], [[JW]], [[flusha]], [[Golden]], [[Lekr0]], [[olofmeister]]
+|-
+| 7
+| {{Flag|ua}} [[:Category:Ukraine|Ukraine]]
+| 6
+| 0
+| [[B1ad3]], [[markeloff]], [[Edward]], [[s1mple]], [[Zeus (Ukrainian player)|Zeus]], [[jR]]
+|-
+| 7
+| {{Flag|pl}} [[:Category:Poland|Poland]]
+| 6
+| 0
+| [[TaZ]], [[NEO]], [[pashaBiceps]], [[Snax]], [[byali]], [[innocent]]
+|-
+| 11
+| {{Flag|tr}} [[:Category:Turkey|Turkey]]
+| 5
+| +5
+| [[XANTARES]], [[paz]], [[ngiN]], [[MAJ3R]], [[Calyx]]
+|-
+| 12
+| {{Flag|cn}} [[:Category:China|China]]
+| 4
+| +4
+| [[Summer]], [[Karsa]], [[LOVEYY]], [[Attacker]]
+|-
+| 13
+| {{Flag|au}} [[:Category:Australia|Australia]]
+| 3
+| +3
+| [[AZR]], [[jks]], [[USTILO]]
+|-
+| 13
+| {{Flag|fi}} [[:Category:Finland|Finland]]
+| 3
+| -1
+| [[wayLander]], [[suNny]], [[zehN]]
+|-
+| 15
+| {{Flag|ca}} [[:Category:Canada|Canada]]
+| 2
+| +1
+| [[Twistzz]], [[NAF]]
+|-
+| 15
+| {{Flag|sk}} [[:Category:Slovakia|Slovakia]]
+| 2
+| +1
+| [[STYKO]], [[GuardiaN]]
+|-
+| 17
+| {{Flag|be}} [[:Category:Belgium|Belgium]]
+| 1
+| +1
+| [[ScreaM (Belgian_player)|ScreaM]]
+|-
+| 17
+| {{Flag|ba}} [[:Category:Bosnia_and_Herzegovina|Bosnia and Herzegovina]]
+| 1
+| 0
+| [[NiKo]]
+|-
+| 17
+| {{Flag|cz}} [[:Category:Czech_Republic|Czech Republic]]
+| 1
+| 0
+| [[oskar]]
+|-
+| 17
+| {{Flag|ee}} [[:Category:Estonia|Estonia]]
+| 1
+| -1
+| [[ropz]]
+|-
+| 17
+| {{Flag|lt}} [[:Category:Lithuania|Lithuania]]
+| 1
+| +1
+| [[Kvik]]
+|-
+| 17
+| {{Flag|my}} [[:Category:Malaysia|Malaysia]]
+| 1
+| +1
+| [[kaze]]
+|-
+| 17
+| {{Flag|nl}} [[:Category:Netherlands|Netherlands]]
+| 1
+| 0
+| [[chrisJ]]
+|-
+| 17
+| {{Flag|no}} [[:Category:Norway|Norway]]
+| 1
+| 0
+| [[rain]]
+|-
+| 17
+| {{Flag|rs}} [[:Category:Serbia|Serbia]]
+| 1
+| 0
+| [[LEGIJA]]
+|-
+|}
+
+==References==
+{{Reflist|2}}

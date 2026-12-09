@@ -1,0 +1,2318 @@
+{{DISPLAYTITLE:PGL Major Stockholm 2021}}
+{{Majors Navbox}}<br>
+{{PGL Major 2021 Tabs|1}}
+{{Infobox league
+|name=PGL Major Stockholm 2021
+|image=PGL Major Stockholm 2021 allmode.png
+|icon=PGL Major Stockholm 2021 allmode.png
+|organizer=PGL
+|series=
+|type=Offline
+|prizepoolusd=2,000,000
+|liquipediatier=S-Tier
+|publishertier=Major
+|country=Sweden
+|city=Stockholm
+|venue=[https://www.stockholmlive.com/en/avicii-arena Avicii Arena]
+|venuedesc=The New Champions Stage
+|venue2=[https://www.nordicchoicehotels.com/hotels/sweden/stockholm/quality-hotel-globe/ Quality Hotel™ Globe]
+|venue2desc=The New Challengers Stage & The New Legends Stage
+|sdate=2021-10-26
+|edate=2021-11-07
+|web=http://major.pglesports.com/
+|rulebook=
+|sponsor=[https://zowie.benq.com ZOWIE]<br>[https://secretlab.co Secretlab]<br>[https://www.bitget.com/en/ Bitget]<br>[https://skybox.gg/ Skybox]<br>[https://gg.bet/en GG.BET]
+|twitter=pglesports
+|facebook=pgl
+|instagram=pglesports
+|youtube=PGL
+|twitch=PGL
+|game=csgo
+|map1=Ancient
+|map2=Dust II
+|map3=Inferno
+|map4=Mirage
+|map5=Nuke
+|map6=Overpass
+|map7=Vertigo
+|team_number=24
+|previous=ESL/One/2020/Rio{{!}}<s>ESL One Rio 2020</s>
+|previous2=StarLadder/2019/Major{{!}}StarLadder Berlin 2019
+|next=PGL/2022/Antwerp{{!}}PGL Antwerp 2022
+}}
+
+==About==
+===Broadcast Talent===
+{{Tabs dynamic|name1=English Broadcast|name2=Russian Broadcast|name3=European Broadcasts|name4=Other Broadcasts|This=1}}
+{{Tabs dynamic/tab|1}}
+{{box|start|padding=2em}}
+{{broadcasterCard
+|position=Stage Host|lang=English
+|b1=Freya
+}}
+{{broadcasterCard
+|position=Desk Host|lang=English
+|b1=Richard Lewis
+}}
+{{broadcasterCard
+|position=Analyst|lang=English
+|b1=Thorin
+|b2=YNk
+|b3=Maniac
+|b4=Bleh
+}}
+{{box|break|padding=2em}}
+{{broadcasterCard
+|position=Commentator|lang=English
+|b1=Anders
+|b2=Semmler
+|b3=Machine
+|b4=SPUNJ
+|b5=James Bardolph
+|b6=ddk
+|b7=moses
+|b8=Sadokist
+}}
+{{box|break|padding=2em}}
+{{broadcasterCard
+|position=Interviewer|lang=English
+|b1=James Banks
+}}
+{{broadcasterCard
+|position=Observer
+|b1=encg
+|b2=Jak3y
+|b3=ItsRandall
+}}
+{{box|end}}
+
+{{Tabs dynamic/tab|2}}
+{{box|start|padding=2em}}
+{{broadcasterCard
+|position=Host|lang=Russian
+|b1=DonStepan
+}}
+{{broadcasterCard
+|position=Analyst|lang=Russian
+|b1=AdreN|b1link=AdreN (Kazakh player)
+|b2=petr1k
+|b3=kane
+|b4=Dosia
+}}
+{{box|break|padding=2em}}
+{{broadcasterCard
+|position=Commentator|lang=Russian
+|b1=yXo
+|b2=Enkanis
+|b3=strike
+|b4=SL4M
+|b5=Tafa
+|b6=KvaN
+}}
+{{box|end}}
+{{Tabs dynamic/tab|3}}
+{{box|start|padding=2em}}
+{{broadcasterCard
+|position=Commentator|lang=French
+|title='''French Commentators:'''
+|b1=Cnd
+|b2=Sr'K
+|b3=BENJ
+|b4=killazoo|b4flag=fr|b4name=Adrien Legarda
+|b5=aunni
+|b6=EVY|b6flag=fr|b6name=Paolo Berbudeau
+|b7=JunioR|b7flag=fr|b7name=Louis Vandendriessche
+|b8=Jawed
+|b9=pm
+|b10=Lambert
+|b11=Rabenas
+|b12=Carabon
+|b13=NAGU|b13flag=fr
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=German
+|title='''German Commentators:'''
+|b1=headshinsky
+|b2=Fippe
+|b3=Masterplay
+|b4=Theluchs4363
+|b5=slam
+|b6=DeSraY
+|b7=Knochen
+|b8=Zarin
+|b9=King Fini
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Spanish
+|title='''Spanish Commentators:'''
+|b1=Pitu Herranz
+|b2=X9nium
+|b3=Muit0
+|b4=MusambaN1
+|b5=Kairi
+|b6=Pulgago|b6name=Pablo Fernández|b6flag=es
+|b7=feR|b7name=Héctor Fernández Jiménez|b7flag=es
+|b8=Brandineli
+|b9=thinkii
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Portuguese
+|title='''Portuguese Commentators:'''
+|b1=BhT
+|b2=PIKA
+|b3=MaXm0sHe
+|b4=Moreira
+|b5=silv8
+|b6=ghazz
+|b7=Mucha
+|b8=zorlaK
+}}
+
+{{box|break|padding=2em}}
+{{broadcasterCard
+|position=Commentator|lang=Finnish
+|title='''Finnish Commentators:'''
+|b1=palvaila
+|b2=RobuJohnson
+|b3=Lapa
+|b4=Tombha
+|b5=Wabbit|b5link=Wabbit (Finnish commentator)
+|b6=Olvari
+|b7=Twista
+|b8=r0tta
+|b9=NiNLeX
+|b10=gaLezki
+|b11=lotibroS
+|b12=diSTURBED
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Danish
+|title='''Danish Commentators:'''
+|b1=JERN
+|b2=rizc
+|b3=torben
+|b4=Pimp
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Norwegian
+|title='''Norwegian Commentators:'''
+|b1=Landor
+|b2=zEVES 
+|b3=Warclown
+|b4=vENdetta
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Latvian
+|title='''Latvian Commentators:'''
+|b1=Emvy
+|b2=keen
+|b3=NyeR|b3name=Leons Ābele|b3flag=lv
+|b4=GekoNs
+|b5=mikeri
+|b6=S1D
+|b7=nobodijs
+|b8=ayriks|b8name=Sandis Rainskis|b8flag=lv
+|b9=hyskeee
+|b10=Independent
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Estonian
+|title='''Estonian Commentators:'''
+|b1=seep
+|b2=Mõngel
+|b3=Karl-Alari Varma|b3name=Karl-Alari Varma|b3flag=ee
+|b4=Mikael Meema|b4name=Mikael Meema|b4flag=ee
+|b5=Steven Tiirik|b5name=Steven Tiirik|b5flag=ee
+|b6=Aleks Lesk|b6name=Aleks Lesk|b6flag=ee
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Lithuanian
+|title='''Lithuanian Commentators:'''
+|b1=Sir Danny
+|b2=Laisvūnas|b2name=Laisvūnas Čekavičius|b2flag=lt
+|b3=JustSphex
+}}
+
+{{box|break|padding=2em}}
+{{broadcasterCard
+|position=Commentator|lang=Polish
+|title='''Polish Commentators:'''
+|b1=izak
+|b2=Saju
+|b3=Mad1|b3flag=pl|b3name=Radek Florkowski
+|b4=Swelder
+|b5=Domek|b5flag=pl |b5name=Dominik Nowakowski
+|b6=Hermes
+|b7=KubiK
+|b8=Morgen|b8flag=pl|b8name=Maciej Żuchowski
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Czech
+|title='''Czech Commentators:'''
+|b1=Joshua
+|b2=blade|b2link=blade (Czech player)
+|b3=sTORM
+|b4=Bananides
+|b5=Dev1
+|b6=Straty
+|b7=Roman Dufek|b7name=Roman Dufek|b7flag=cz
+|b8=KAPARZO
+|b9=Miley
+|b10=Xnapy|b10name=Petr Jirák|b10flag=cz
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Ukrainian
+|title='''Ukrainian Commentators:'''
+|b1=Loran
+|b2=Yukio|b2name=Andriy Kucherenko |b2flag=ua
+|b3=Petrovich|b3name=Roman Zhuravel |b3flag=ua
+|b4=Maimeiked|b4name=Vladislav Luzan |b4flag=ua 
+|b5=zbr4|b5name=Maksym Tereshchenko |b5flag=ua
+|b6=sadEAST|b6name=Bogdan Ehrlich |b6flag=ua
+|b7=Thunder
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Bulgarian
+|title='''Bulgarian Commentators:'''
+|b1=Tedd
+|b2=stoichkov9
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Serbian
+|title='''Serbian Commentators:'''
+|b1=Šaina|b1name=Miloš Šainović|b1flag=rs
+|b2=Njami|b2name=Minja Kefer|b2flag=rs
+|b3=Ljuba|b3name=Aleksa Šurlan|b3flag=rs
+|b4=Foky|b4name=Luka Stefanović|b4flag=rs
+|b5=Rema|b5name=Marko Stojmenović|b5flag=rs
+|b6=Redulj
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Hungarian
+|title='''Hungarian Commentators:'''
+|b1=dokiúr
+|b2=insect|b2name=Martin Fehér|b2flag=hu
+|b3=Benccce
+|b4=Zsokker
+|b5=mach0
+|b6=Balázs|b6flag=hu
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Romanian
+|title='''Romanian Commentators:'''
+|b1=Werty
+}}
+{{box|end}}
+
+{{Tabs dynamic/tab|4}}
+{{box|start|padding=2em}}
+{{broadcasterCard
+|position=Commentator|lang=Chinese
+|title='''Chinese Commentators:'''
+|b1=Alex
+|b2=Searph
+|b3=BanGa
+|b4=Peach
+|b5=Gum
+|b6=mito
+|b7=R1BORN
+|b8=Blueberry
+|b9=God Seven
+|b10=Shoushou
+|b11=666
+}}
+{{box|break|padding=2em}}
+{{broadcasterCard
+|title='''Brazilian Commentators:'''
+|position=Commentator|lang=Brazilian Portuguese
+|b1=gAuLeS
+|b2=Apoka
+|b3=FalleN
+|b4=mch
+|b5=Liminha
+|b6=Velho Vamp|b6flag=br|b6name=Victor Taube
+}}
+{{box|break|padding=2em}}
+{{broadcasterCard
+|title='''Vietnamese Commentators:'''
+|position=Commentator|lang=Vietnamese
+|b1=Huy Lova
+|b2=BAPJ
+|b3=Fujin
+|b4=Sinh Toxic |b4flag=vn |b4name=Nguyễn Lương Sinh
+|b5=VietOP |b5flag=vn |b5name=Đỗ Hoàng Việt
+|b6=Hana |b6flag=vn |b6name=Đinh Sơn Tùng
+|b7=Sammm |b7flag=vn |b7name=Nguyễn Hữu Hùng
+|b8=Hữu Nghĩa |b8flag=vn |b8name=Trần Hữu Nghĩa
+|b9=Teacher Minh |b9flag=vn |b9name=Nguyễn Quang Minh
+|b10=Bomman
+}}
+{{box|end}}
+{{Tabs dynamic/end}}
+
+===Format===
+[[File:Swiss System Graphic.png|thumbnail|335px|A graphical explanation of the Swiss System format]]
+* '''The New Challengers Stage:''' ''October 26th - 29th, 2021''
+** 16 Team Swiss System Format
+*** Elimination and Advancement matches are {{Abbr/Bo3}}
+*** All other matches are {{Abbr/Bo1}}
+*** The {{Abbr|Buchholz system|Ranking based on opponents' performance}} is used to seed matches from Round 3 to 5
+** Top 8 Teams proceed to ''The New Legends Stage''
+** Bottom 8 Teams are eliminated
+
+* '''The New Legends Stage:''' ''October 30th - November 2nd, 2021''
+** 16 Team Swiss System Format
+*** Elimination and Advancement matches are {{Abbr/Bo3}}
+*** All other matches are {{Abbr/Bo1}}
+*** The {{Abbr|Buchholz system|Ranking based on opponents' performance}} is used to seed matches from Round 3 to 5
+** Top 8 Teams proceed to ''The New Champions Stage''
+** Bottom 8 Teams are eliminated
+
+* '''The New Champions Stage:''' ''November 4th - 7th, 2021''
+** Single-Elimination bracket
+** All matches are {{Abbr/Bo3}}<!--
+
+--><br><br>
+{{GeneralCollapsibleStart|title=The initial seeding for all of the three Stages}}<div class="table-responsive">
+
+{| class="wikitable"
+|-
+!style="width:3em;text-align:center" | Seed
+!style="width:15em" | New Challengers Stage
+!style="width:15em" | New Legends Stage
+!style="width:15em" | New Champions Stage
+|-
+|style="text-align: center;" | #1
+|{{teamShort|spirit}}
+|{{teamShort|nip}}
+|{{teamShort|navi}}
+|-
+|style="text-align: center;" | #2
+|{{teamShort|astralis}}
+|{{teamShort|furia}}
+|{{teamShort|g2}}
+|-
+|style="text-align: center;" | #3
+|{{teamShort|pain}}
+|{{teamShort|navi}}
+|{{teamShort|heroic}}
+|-
+| style="text-align: center;" | #4
+|{{teamShort|ence}}
+|{{teamShort|vitality}}
+|{{teamShort|gambit}}
+|-
+|style="text-align: center;" | #5
+|{{teamShort|big}}
+|{{teamShort|liquid}}
+|{{teamShort|furia}}
+|-
+|style="text-align: center;" | #6
+|{{teamShort|movistar}}
+|{{teamShort|gambit}}
+|{{teamShort|vp}}
+|-
+|style="text-align: center;" | #7
+|{{teamShort|heroic}}
+|{{teamShort|g2}}
+|{{teamShort|nip}}
+|-
+|style="text-align: center;" | #8
+|{{teamShort|mouz}}
+|{{teamShort|eg}}
+|{{teamShort|vit}}
+|-
+|style="text-align: center;" | #9
+|{{teamShort|sharks esports}}
+|{{teamShort|faze}}
+|-
+|-
+|style="text-align: center;" | #10
+|{{teamShort|tyloo}}
+|{{teamShort|cphf}}
+|-
+|-
+|style="text-align: center;" | #11
+|{{teamShort|rng}}
+|{{teamShort|ence}}
+|-
+|-
+|style="text-align: center;" | #12
+|{{teamShort|entropiq}}
+|{{teamShort|entropiq}}
+|-
+|-
+|style="text-align: center;" | #13
+|{{teamShort|godsent}}
+|{{teamShort|vp}}
+|-
+|-
+|style="text-align: center;" | #14
+|{{teamShort|vp}}
+|{{teamShort|heroic}}
+|-
+|-
+|style="text-align: center;" | #15
+|{{teamShort|cphf}}
+|{{teamShort|astralis}}
+|-
+|-
+|style="text-align: center;" | #16
+|{{teamShort|faze}}
+|{{teamShort|mouz}}
+|-
+|}
+
+''How the seeding process works (if a team is still tied with others, the next step is applied):''
+* ''In the Challengers Stage''
+*# Challenger teams are seeded higher than Contender teams
+*# Teams are ordered by their overall placement from their respective Regional Major Rankings (1st place in a region higher than the 2nd placed teams from all other regions)
+*# Teams are ordered by the strength of their Region
+*## European teams are seeded higher than North American teams
+*## North American teams are seeded higher than CIS teams
+*## CIS teams are seeded higher than teams from South America, Asia and Oceania
+*## Teams from South America, Asia and Oceania are randomly ordered
+* ''In the Legends Stage''
+*# Legend teams are seeded higher than teams from the Challengers Stage
+** ''For Legend teams''
+**# Teams are ordered by their overall placement from their respective Regional Major Rankings (1st place in a region higher than the 2nd placed teams from all other regions)
+**# Teams are ordered by the strength of their Region
+**## European teams are seeded higher than North American teams
+**## North American teams are seeded higher than CIS teams
+** ''For teams from the Challengers Stage''
+**# Teams with a better record in the Challengers Stage are seeded higher (3-0 higher than 3-1)
+**# A team with a higher Buchholz score from the Challengers Stage is seeded higher
+**# A team with a higher seed from the Challengers Stage is seeded higher (Seed #1 from the Challengers Stage higher than Seed #2)
+* ''In the Champions Stage''
+*# Teams with a better record in the Legends Stage are seeded higher (3-0 higher than 3-1)
+*# A team with a higher Buchholz score from the Legends Stage is seeded higher
+*# A team with a higher seed from the Legends Stage is seeded higher (Seed #1 from the Legends Stage higher than Seed #2)
+
+</div>{{GeneralCollapsibleEnd}}
+{{GeneralCollapsibleStart|title=The veto process for the matches}}<div class="table-responsive">
+
+&nbsp;The higher seeded team can decide if they want to be '''Team A''' or '''Team B'''
+{{box|start|padding=2em}}
+:For {{Abbr/Bo1}} matches&#58;
+:# '''Team A''' removes a map
+:# '''Team A''' removes a map
+:# '''Team B''' removes a map
+:# '''Team B''' removes a map
+:# '''Team B''' removes a map
+:# '''Team A''' removes a map
+:# Remaining map will be played
+:#* Team B chooses the starting side
+{{box|break}}
+:For {{Abbr/Bo3}} matches&#58;
+:# '''Team A''' removes a map
+:# '''Team B''' removes a map
+:# '''Team A''' picks a map
+:#* Team B chooses the starting side
+:# '''Team B''' picks a map
+:#* Team A chooses the starting side
+:# '''Team B''' removes a map
+:# '''Team A''' removes a map
+:# Remaining map is the decider
+:#* Team B chooses the starting side
+{{box|end}}
+</div>{{GeneralCollapsibleEnd}}
+
+===Prize Pool===
+$2,000,000 {{Abbr/USD}} are spread among the teams as seen below:
+{{box|start|padding=2em}}
+{{TeamPrizePool|cutafter=8
+|tournament1={{PAGENAME}}/Challengers Stage
+|tournament2={{PAGENAME}}/Legends Stage
+|tournament3={{PAGENAME}}/Champions Stage
+|{{Slot|place=1|usdprize=1,000,000}}
+|{{Slot|place=2|usdprize=300,000}}
+|{{Slot|place=3-4|usdprize=140,000}}
+|{{Slot|place=5-8|usdprize=70,000}}
+|{{Slot|place=9-11|usdprize=17,500}}
+|{{Slot|place=12-14|usdprize=17,500}}
+|{{Slot|place=15-16|usdprize=17,500}}
+|{{Slot|place=17-19}}
+|{{Slot|place=20-22}}
+|{{Slot|place=23-24}}
+}}
+{{box|break}}
+{| class="wikitable infobox-icon-small" style="text-align:center; margin:0"
+! colspan="3" |Tournament Circuit Points
+|-
+!Place
+![[File:ESL 2019 icon.png|40x40px|link=ESL/Pro Tour|ESL Pro Tour]] Pro Tour
+![[File:BLAST Premier icon.png|40x40px|link=BLAST/Premier/2021/Leaderboard|BLAST Premier Circuit]] [[BLAST/Premier/2021/Leaderboard|BLAST Premier]]
+|-
+|{{Placement|1}}||1800 pts||[[BLAST/Premier/2021/World Final|World Final]]<hr>4000 pts
+|-
+|{{Placement|2}}||1400 pts||2000 pts
+|-
+|{{Placement|3-4}}||1100 pts||1250 pts
+|-
+|{{Placement|5-8}}||700 pts||375 pts
+|-
+|{{Placement|9-11}}||330 pts||-
+|-
+|{{Placement|12-14}}||200 pts||-
+|-
+|{{Placement|15-16}}||105 pts||-
+|-
+|{{Placement|17-19}}||60 pts||-
+|-
+|{{Placement|20-22}}||20 pts||-
+|}
+{{box|end}}
+
+==Participants==
+{{TeamCardToggleButton|playerinfo=true|p_extra=2|note='''Note:''' Based on Valve tournament rules, the registered coach also acts as the registered substitute for a team if they have not registered a separate substitute.}}
+===Legends===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Ninjas in Pyjamas
+|p1=REZ
+|p2=Plopski
+|p3=hampus
+|p4=device
+|p5=LNZ
+|s1=ztr|s1team=young ninjas|s1dnp=true
+|c=THREAT
+|qualifier=[[Regional Major Rankings/2021/Europe|European Major Rankings]]
+}}
+{{TeamCard
+|team=Team Vitality
+|p1=apEX
+|p2=ZywOo
+|p3=shox
+|p4=misutaaa
+|p5=Kyojin
+|s1=bodyy|s1team=dbl poney|s1dnp=true
+|c=XTQZZZ
+|qualifier=[[Regional Major Rankings/2021/Europe|European Major Rankings]]
+}}
+{{TeamCard
+|team=G2 Esports
+|p1=JACKZ
+|p2=AMANEK
+|p3=nexa
+|p4=huNter-
+|p5=NiKo
+|s1=kennyS|s1dnp=true
+|c=maLeK
+|qualifier=[[Regional Major Rankings/2021/Europe|European Major Rankings]]
+}}
+{{TeamCard
+|team=FURIA Esports
+|p1=yuurih
+|p2=arT
+|p3=VINI
+|p4=KSCERATO
+|p5=drop|p5flag=br
+|s1=decenty|s1flag=br|s1team=furia academy|s1dnp=true
+|c=tacitus
+|qualifier=[[Regional Major Rankings/2021/North America|NA Major Rankings]]
+}}
+{{TeamCard
+|team=Team Liquid
+|p1=EliGE
+|p2=NAF
+|p3=Stewie2K
+|p4=Grim
+|p5=FalleN
+|s1=pashaBiceps|s1dnp=true
+|c=jokasteve
+|qualifier=[[Regional Major Rankings/2021/North America|NA Major Rankings]]
+|inotes={{NoteBig
+|n1=October 18th - {{player|adreN|link=adreN (American player)|flag=us}} misses the event due to the birth of his son. As a result, {{player|jokasteve|flag=us}} steps in as coach. <ref>{{cite web|url=https://www.instagram.com/p/CVLt3rDgpZA/|title=I will be sitting out the major due to the upcoming timing of my son's birth. @jokasteve will be taking over the reigns while I'm gone|date=2021-10-18|author=[[adreN (American player)|adreN]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=Evil Geniuses
+|p1=Brehze
+|p2=CeRq
+|p3=stanislaw
+|p4=oBo
+|p5=MICHU
+|c=daps
+|qualifier=[[Regional Major Rankings/2021/North America|NA Major Rankings]]
+}}
+{{TeamCard
+|team=Natus Vincere
+|p1=s1mple
+|p2=electroNic |p2link=electronic
+|p3=Boombl4
+|p4=Perfecto
+|p5=b1t
+|c=B1ad3
+|qualifier=[[Regional Major Rankings/2021/CIS|CIS Major Rankings]]
+}}
+{{TeamCard
+|team=Gambit Esports
+|p1=nafany
+|p2=sh1ro
+|p3=interz
+|p4=Ax1Le
+|p5=HObbit
+|c=groove
+|qualifier=[[Regional Major Rankings/2021/CIS|CIS Major Rankings]]
+}}
+{{TeamCard columns end}}
+
+===Challengers===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Astralis
+|p1=dupreeh
+|p2=Xyp9x
+|p3=gla1ve
+|p4=Magisk
+|p5=Lucky |p5link=Lucky (Danish player)
+|s1=Bubzkji|s1dnp=true
+|c=zonic
+|qualifier=[[Regional Major Rankings/2021/Europe|European Major Rankings]]
+|inotes={{NoteBig
+|n1=October 13th - {{player|gla1ve|flag=dk}} is slotted in for {{player|Bubzkji|flag=dk}}. <ref>{{cite web|url=https://www.astralis.gg/post/major-line-up-gla1ve-is-back|title=Major Line-Up: gla1ve Is Back!|publisher=[[Astralis]]|date=2021-10-13}}</ref>
+}}
+}}
+{{TeamCard
+|team=ENCE
+|p1=doto
+|p2=Snappi
+|p3=Spinx
+|p4=dycha
+|p5=hades|p5link=hades (Polish player)
+|s1=allu|s1dnp=true
+|c=sAw
+|qualifier=[[Regional Major Rankings/2021/Europe|European Major Rankings]]
+}}
+{{TeamCard
+|team=BIG
+|p1=tabseN
+|p2=tiziaN
+|p3=syrsoN
+|p4=k1to
+|p5=gade
+|s1=Aqua|s1flag=de|s1team=big academy|s1dnp=true
+|c=LEGIJA
+|qualifier=[[Regional Major Rankings/2021/Europe|European Major Rankings]]
+}}
+{{TeamCard
+|team=Movistar Riders
+|p1=mopoz
+|p2=ALEX |p2link=ALEX (Spanish player)
+|p3=DeathZz
+|p4=SunPayus
+|p5=dav1g
+|c=bladE
+|qualifier=[[Regional Major Rankings/2021/Europe|European Major Rankings]]
+}}
+{{TeamCard
+|team=Heroic
+|p1=stavn
+|p2=cadiaN
+|p3=TeSeS
+|p4=refrezh
+|p5=sjuush
+|c=Xizt
+|qualifier=[[Regional Major Rankings/2021/Europe|European Major Rankings]]
+|inotes={{NoteBig
+|n1=October 20th - '''[[Heroic]]''' sign {{player|Xizt|flag=se}} as an analyst; he steps in as coach for the event. <ref>{{cite web|url=https://twitter.com/heroicgg/status/1450903558568742918|title=Welcome to the Heroic family @Xizt!|date=2021-10-20|author=[[Heroic]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=MOUZ
+|p1=ropz
+|p2=frozen
+|p3=Bymas
+|p4=acoR
+|p5=dexter
+|s1=JDC|s1team=mouz nxt|s1dnp=true
+|c=mithR
+|qualifier=[[Regional Major Rankings/2021/Europe|European Major Rankings]]
+}}
+{{TeamCard
+|team=paiN Gaming
+|p1=PKL
+|p2=biguzera
+|p3=hardzao
+|p4=NEKIZ
+|p5=saffee
+|c=felippe1 |cteam=imperial esports
+|qualifier=[[Regional Major Rankings/2021/North America|NA Major Rankings]]
+|inotes={{NoteBig
+|n1=October 19th - {{player|felippe1|flag=br}} is slotted in as a coach for '''[[paiN Gaming]]''' during the Major due to {{player|bruno|flag=br|link=bruno (Brazilian player)}} being banned from [[Banned_Players/Valve|Valve]] events. <ref>{{cite web|url=https://draft5.gg/noticia/felippe1-sera-o-treinador-da-pain-no-major-de-estocolmo|trans_title=felippe1 will coach paiN at the Stockholm Major|language={{Flag|br}} Portuguese|title=felippe1 será o treinador da paiN no Major de Estocolmo|publisher=[[Draft5]]|date=2021-10-19|author=[[Gabriel Melo]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=Team Spirit
+|p1=sdy
+|p2=chopper
+|p3=mir
+|p4=magixx
+|p5=degster
+|s1=Patsi|s1team=spirit academy|s1dnp=true
+|c=Certus
+|qualifier=[[Regional Major Rankings/2021/CIS|CIS Major Rankings]]
+}}
+{{TeamCard columns end}}
+
+===Contenders===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Copenhagen Flames
+|p1=Jabbi
+|p2=nicoodoz
+|p3=roeJ
+|p4=HooXi
+|p5=Zyphon
+|s1=NaToSaphiX|s1dnp=true
+|c=vorborg
+|qualifier=[[Regional Major Rankings/2021/Europe|European Major Rankings]]
+}}
+{{TeamCard
+|team=FaZe Clan
+|p1=rain
+|p2=olofmeister
+|p3=broky
+|p4=Twistzz
+|p5=karrigan
+|c=innersh1ne
+|qualifier=[[Regional Major Rankings/2021/Europe|European Major Rankings]]
+}}
+{{TeamCard
+|team=GODSENT
+|p1=TACO
+|p2=felps
+|p3=latto
+|p4=b4rtiN
+|p5=dumau
+|c=cky
+|qualifier=[[Regional Major Rankings/2021/North America|NA Major Rankings]]
+}}
+{{TeamCard
+|team=Entropiq
+|p1=El1an
+|p2=Lack1
+|p3=NickelBack
+|p4=Krad
+|p5=Forester
+|s1=flamie|s1dnp=true
+|c=hooch
+|qualifier=[[Regional Major Rankings/2021/CIS|CIS Major Rankings]]
+}}
+{{TeamCard
+|team=Virtus.pro
+|p1=buster
+|p2=Qikert
+|p3=Jame
+|p4=YEKINDAR
+|p5=FL1T
+|c=dastan
+|qualifier=[[Regional Major Rankings/2021/CIS|CIS Major Rankings]]
+|inotes={{NoteBig
+|n1=October 22nd - '''[[Virtus.pro]]''' replace {{player|SANJI|flag=uz}} with {{player|FL1T|flag=ru}} for the event. <ref>{{cite web|url=https://virtus.pro/en/articles/sostav-virtuspro-na-pgl-major-stockholm-2021|date=2021-10-22|title=Virtus.pro roster for PGL Major Stockholm 2021|publisher=[[Virtus.pro]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=Sharks Esports
+|p1=jnt
+|p2=pancc
+|p3=Lucaozy
+|p4=realziN
+|p5=zevy |p5link=zevy (Brazilian player)
+|c=coachi
+|qualifier=[[Regional Major Rankings/2021/South America|SA Major Rankings]]
+}}
+{{TeamCard
+|team=TYLOO
+|p1=somebody
+|p2=Summer
+|p3=Attacker
+|p4=SLOWLY
+|p5=DANK1NG
+|c=Karsa
+|qualifier=[[Regional Major Rankings/2021/Asia|Asian Major Rankings]]
+}}
+{{TeamCard
+|team=Renegades
+|p1=malta
+|p2=Sico
+|p3=INS
+|p4=Hatz
+|p5=aliStair
+|c=Kingfisher
+|qualifier=[[Regional Major Rankings/2021/Oceania|Oceanic Major Rankings]]
+}}
+{{TeamCard columns end}}
+
+==Results==
+===New Challengers Stage===
+{{ShowStandings|page=PGL/2021/Stockholm/Challengers Stage}}
+*''[[PGL/2021/Stockholm/Challengers Stage|Click here for detailed results of '''The New Challengers Stage''' matches]]''
+
+===New Legends Stage===
+{{ShowStandings|page=PGL/2021/Stockholm/Legends Stage}}
+*''[[PGL/2021/Stockholm/Legends Stage|Click here for detailed results of '''The New Legends Stage''' matches]]''
+
+===New Champions Stage===
+{{ShowBracket|id=S4Y6OM31OE}}
+
+==Showmatch==
+===Participants===
+{{show match|date=2021-11-07|prizepoolusd=0|name=PGL Major Stockholm 2021: Showmatch|tickername=PGL Stockholm Showmatch}}
+{{#vardefine:tournament_teamplayers_extra|0}}
+{{TeamCard columns start|cols=2}}
+{{TeamCard
+|team=Team GeT_RiGhT
+|p1=GeT_RiGhT|p1team=dig
+|p2=YEKINDAR|p2team=vp
+|p3=Zeus|p3link=Zeus (Ukrainian player)|p3team=pro100
+|p4=olofmeister|p4team=faze
+|p5=Fifflaren|p5team=dig
+}}
+{{TeamCard
+|team=Copenhagen Flames
+|p1=Jabbi
+|p2=nicoodoz
+|p3=roeJ
+|p4=HooXi
+|p5=Zyphon
+}}
+{{TeamCard columns end}}
+
+{{box|start|padding=2em}}
+
+===Broadcast Talent===
+{{broadcasterCard|position=Commentator
+|b1=moses
+|b2=ddk
+}}
+{{box|break|padding=2em}}
+
+===Format===
+* '''Showmatch:''' ''November 7th, 2021''
+** Single-Elimination match
+** Match is a {{Abbr/Bo1}} series
+{{box|end}}
+
+{{box|start|padding=2em}}
+
+===Results===
+{{SingleMatch|id=TERV9N36XW
+|{{Match
+	|opponent1={{TeamOpponent|team get_right}}|opponent2={{TeamOpponent|cph flames}}
+	|date=November 7, 2021 - 18:00 {{Abbr/CET}}|finished=true
+	|twitch=PGL|youtube=PGL|vod=
+	|hltv=2352728
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=11|t1ct=5|t2t=5|t2ct=4
+		|stats=129749}}
+}}
+}}
+{{box|break}}
+
+===Prize Pool===
+{{prize pool start|noprize=y|tournament name=PGL Major Stockholm 2021: Showmatch|lpdb_prefix=showmatch}}
+{{prize pool slot|place=w |team get_right|lastvs1=cphf |lastscore1=16 |lastvsscore1=9 }}
+{{prize pool slot|place=l |cphf |lastvs1=team get_right |lastscore1=9 |lastvsscore1=16 }}
+{{prize pool end}}
+{{box|end}}
+
+==Additional Content==
+<div>
+===Streams===
+<section begin="streams"/>{{box|start|padding=2em}}
+<section begin="streams-primary"/>{{Streams|title=Primary
+|lang1=usuk |twitch1=pgl |youtube1=PGL |ytmultiple1=true |steamtv1=csgo
+|lang2=ru |twitch2=weplaycsgo_ru |youtube2=channel/UCBiFae7FtktcnHAwmgUTOIg
+|lang3=br |twitch3=gaules
+|lang4=pl |twitch4=izakooo
+|lang5=es |twitch5=pituherranz
+|lang6=pt |twitch6=rtparenacsgo
+|lang7=de |twitch7=99damage
+|lang8=fr |twitch8=1pvcs
+|lang9=fi |twitch9=yleeurheilu
+|lang10=dk |stream10=https://play.tv2.dk/sport
+|lang11=no |stream11=https://play.tv2.no/sport
+|lang12=is |stream12=https://sjonvarp.stod2.is/live
+|lang13=cz |twitch13=turbokanal
+|lang14=hu |twitch14=leetesport
+|lang15=bg |twitch15=esportsbulgaria
+|lang16=ro |youtube16=channel/UCtUwFhZglTfnjDgxf87AImQ|2youtube16=channel/UCYol09C6vsIqr4kXbNfzygQ
+|lang17=rs |youtube17=channel/UCcXCrByXcMxVuM7iahySjNg
+|lang18=ua |twitch18=csgouesf_ua
+|lang19=lv |youtube19=channel/UCdv2CzFB_zMYfkOHdsU6PBg
+|lang20=lt |twitch20=sirdanny|2twitch20=esportsnamai
+|lang21=ee |twitch21=esport_eesti|facebook21=ESportMeedia
+|lang22=cn |huya22=213711|bilibili22=21495945|douyu22=6829849
+|lang23=vn |nimotv23=500bros
+|lang24=ph |youtube24=channel/UC9Nf3LbKrFmMM73pPYSVHug|facebook24=focusfiregaming
+|lang25=my |facebook25=eGGNetwork
+}}<section end="streams-primary"/>
+{{box|break}}
+{{Streams|title=Secondary
+|lang1=usuk |twitch1=pgl_csgo |youtube1=PGL |ytmultiple1=true |steamtv1=csgo
+|lang2=ru |twitch2=weplaycsgo_ru2
+|lang3=br |twitch3=gaulestv
+|lang4=pl|twitch4=esportnow
+|lang5=de|twitch5=99damage2
+|lang6=fr|twitch6=9pvcs
+|lang7=ua|twitch7=csgouesf_ua2
+|lang8=cn |huya8=18525082|bilibili8=21495949|douyu8=6830632
+}}
+{{box|end}}<section end="streams"/>
+
+===Articles===
+*{{TeamIcon|Movistar}}{{ExternalMediaLink
+|date=2021-10-25
+|link=https://www.hltv.org/news/32624/movistar-riders-turned-anxiety-into-joy-to-make-history-for-spain
+|title=Movistar Riders turned anxiety into joy to make history for Spain
+|by=LucasAM
+|of=HLTV
+|type=Interview
+}}
+*{{TeamIcon|}}{{ExternalMediaLink
+|date=2021-11-02
+|link=https://tips.gg/article/what-happened-to-4-times-major-winners-at-pgl-challengers-stage/
+|title=What happened to 4 times Major winners at PGL Challengers stage?
+|by=ptkovsky
+|of=Tips.GG
+|type=Miscellaneous
+}}
+
+===Previews===
+*{{ExternalMediaLink
+|date=2021-10-21
+|link=https://www.hltv.org/news/32593/astralis-at-the-stockholm-major-last-hurrah-or-new-dynasty
+|title=Astralis at the Stockholm Major: Last hurrah, or new dynasty?
+|by=King Dempz
+|of=HLTV
+|type=Preview
+}}
+*{{ExternalMediaLink
+|date=2021-10-22
+|link=https://www.hltv.org/news/32610/biggest-takeaways-from-lineups-submitted-for-pgl-major
+|title=Biggest takeaways from lineups submitted for PGL Major
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=Preview
+}}
+*{{ExternalMediaLink
+|date=2021-10-22
+|link=https://www.hltv.org/news/32611/the-final-guard-five-legacy-major-players-left-standing
+|title=The final guard: Five legacy Major players left standing
+|by=Nohte
+|of=HLTV
+|type=Preview
+}}
+*{{ExternalMediaLink
+|date=2021-10-22
+|link=https://www.hltv.org/news/32603/bringing-brazil-to-the-major-how-21-players-fought-their-way-to-the-biggest-stage
+|title=Bringing Brazil to the Major: How 21 players fought their way to the biggest stage
+|by=CarbonDogma
+|of=HLTV
+|type=Preview
+}}
+*{{ExternalMediaLink
+|date=2021-10-23
+|link=https://www.hltv.org/news/32617/pgl-major-stockholm-viewers-guide
+|title=PGL Major Stockholm viewer's guide
+|by=Professeur
+|of=HLTV
+|type=Preview
+}}
+*{{ExternalMediaLink
+|date=2021-10-24
+|link=https://www.hltv.org/news/32618/pgl-major-stockholm-preview-contenders
+|title=PGL Major Stockholm preview: Contenders
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=Preview
+}}
+*{{ExternalMediaLink
+|date=2021-10-24
+|link=https://www.hltv.org/news/32620/pgl-major-stockholm-in-numbers
+|title=PGL Major Stockholm in numbers
+|by=CarbonDogma
+|of=HLTV
+|type=Preview
+}}
+*{{ExternalMediaLink
+|date=2021-10-25
+|link=https://www.hltv.org/news/32625/pgl-major-stockholm-preview-challengers
+|title=PGL Major Stockholm preview: Challengers
+|by=Nohte
+|of=HLTV
+|type=Preview
+}}
+*{{ExternalMediaLink
+|date=2021-10-29
+|link=https://www.hltv.org/news/32626/pgl-major-stockholm-preview-legends
+|title=PGL Major Stockholm preview: Legends
+|by=Professeur
+|of=HLTV
+|type=Preview
+}}
+
+===Conclusions===
+*{{ExternalMediaLink
+|date=2021-11-03
+|link=https://tips.gg/article/pgl-stockholm-major-new-legends-stage-recap/
+|title=PGL Major Stockholm 2021: New Legends Stage recap
+|by=feaver
+|of=Tips.GG
+|type=conclusion
+}}
+*{{ExternalMediaLink
+|date=2021-11-06
+|link=https://tips.gg/article/pgl-major-stockholm-2021-new-champions-stage-heroic-g2-gambit-navi-to-semis/
+|title=PGL Major Stockholm 2021: New Champions Stage recap
+|by=ptkovsky
+|of=Tips.GG
+|type=conclusion
+}}
+*{{ExternalMediaLink
+|date=2021-11-07
+|link=https://www.hltv.org/news/32762/s1mple-adds-major-mvp-to-collection
+|title=s1mple adds Major MVP to collection
+|by=King Dempz
+|of=HLTV
+|type=conclusion
+}}
+
+===Interviews===
+=====New Challengers Stage=====
+======PGL======
+*{{TeamIcon|VP}}{{ExternalMediaLink
+|date=2021-10-27
+|link=https://youtu.be/-mKzMPYI2nQ
+|title=Lunchtime with Banks - VP's YEKINDAR
+|by=James Banks
+|of=PGL
+|player=YEKINDAR 
+|type=Interview
+}}
+*{{TeamIcon|Spirit}}{{ExternalMediaLink
+|date=2021-10-27
+|link=https://youtu.be/4mEEJ9-ARB4
+|title=Interview - degster
+|by=James Banks
+|of=PGL
+|player=degster 
+|type=Interview
+}}
+*{{TeamIcon|CPHF}}{{ExternalMediaLink
+|date=2021-10-27
+|link=https://youtu.be/PpMnkri_ab4
+|title=Interview - HooXi
+|by=James Banks
+|of=PGL
+|player=HooXi
+|type=Interview
+}}
+*{{TeamIcon|CPHF}}{{ExternalMediaLink
+|date=2021-10-27
+|link=https://youtu.be/f0RYj-Cdv4Q
+|title=Interview - roeJ
+|by=James Banks
+|of=PGL
+|player=roeJ
+|type=Interview
+}}
+*{{TeamIcon|Astralis}}{{ExternalMediaLink
+|date=2021-10-27
+|link=https://youtu.be/WLnQTYSFRiY
+|title=Interview - gla1ve
+|by=James Banks
+|of=PGL
+|player=gla1ve
+|type=Interview
+}}
+*{{TeamIcon|FaZe}}{{ExternalMediaLink
+|date=2021-10-28
+|link=https://youtu.be/5r9pb6c7Lag
+|title=Interview - Twistzz
+|by=James Banks
+|of=PGL
+|player=Twistzz
+|type=Interview
+}}
+*{{TeamIcon|FaZe}}{{ExternalMediaLink
+|date=2021-10-28
+|link=https://youtu.be/kLOOyM8O3cE
+|title=Interview - karrigan
+|by=James Banks
+|of=PGL
+|player=karrigan
+|type=Interview
+}}
+*{{TeamIcon|}}{{ExternalMediaLink
+|date=2021-10-29
+|link=https://youtu.be/GIUKT2D8ez0
+|title=Interview with CS 1.6 legend Tommy "Potti" Ingemarsson
+|by=James Banks
+|of=PGL
+|player=Potti
+|type=Interview
+}}
+
+======HLTV======
+*{{TeamIcon|Entropiq}}{{ExternalMediaLink
+|date=2021-10-19
+|link=https://youtu.be/nl3sJMeZHEA
+|title=Entropiq: "Our goal is to reach playoffs and show ourselves to the world"
+|language=ru
+|translation=usuk
+|by=Heccu
+|of=HLTV
+|player=El1an
+|player2=hooch
+|type=Interview
+}}
+*{{TeamIcon|RNG}}{{ExternalMediaLink
+|date=2021-10-20
+|link=https://www.hltv.org/news/32590/ins-everyone-is-living-and-breathing-cs-right-now
+|title=INS: "Everyone is living and breathing CS right now"
+|by=Shhleebo
+|of=HLTV
+|player=INS
+|type=Interview
+}}
+*{{TeamIcon|Spirit}}{{ExternalMediaLink
+|date=2021-10-26
+|link=https://www.hltv.org/news/32636/sdy-i-expected-us-to-do-better-but-were-making-progress-game-by-game
+|title=sdy: "I expected us to do better, but we're making progress game by game"
+|by=LucasAM
+|of=HLTV
+|player=sdy
+|type=Interview
+}}
+*{{TeamIcon|VP}}{{ExternalMediaLink
+|date=2021-10-26
+|link=https://www.hltv.org/news/32642/yekindar-on-faze-match-up-broky-is-my-friend-but-tomorrow-hes-my-enemy
+|title=YEKINDAR on FaZe match-up: "broky is my friend, but tomorrow he's my enemy"
+|by=LucasAM
+|of=HLTV
+|player=YEKINDAR
+|type=Interview
+}}
+*{{TeamIcon|ENCE}}{{ExternalMediaLink
+|date=2021-10-27
+|link=https://www.hltv.org/news/32645/snappi-its-positive-that-were-playing-poorly-and-still-winning
+|title=Snappi: "It's positive that we're playing poorly and still winning"
+|by=LucasAM
+|of=HLTV
+|player=Snappi
+|type=Interview
+}}
+*{{TeamIcon|FaZe}}{{ExternalMediaLink
+|date=2021-10-27
+|link=https://www.hltv.org/news/32649/karrigan-we-could-be-a-dark-horse-to-go-deep-in-this-tournament
+|title=karrigan: "We could be a dark horse to go deep in this tournament"
+|by=LucasAM
+|of=HLTV
+|player=karrigan
+|type=Interview
+}}
+*{{TeamIcon|CPH Flames}}{{ExternalMediaLink
+|date=2021-10-27
+|link=https://www.hltv.org/news/32653/roej-whatever-happens-now-we-can-be-nothing-but-proud-of-what-we-have-accomplished
+|title=roeJ: "Whatever happens now, we can be nothing but proud of what we have accomplished"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=roeJ
+|type=Interview
+}}
+*{{TeamIcon|Entropiq}}{{ExternalMediaLink
+|date=2021-10-28
+|link=https://youtu.be/LZ2f7nLHcgs
+|title=hooch: "We're still a young team which doesn't understand their full power"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=hooch
+|type=Interview
+}}
+*{{TeamIcon|Movistar}}{{ExternalMediaLink
+|date=2021-10-28
+|link=https://www.hltv.org/news/32662/alex-this-feels-real-now-were-playing-a-major-so-theres-more-pressure
+|title=alex: "This feels real now, we're playing a Major, so there's more pressure"
+|by=LucasAM
+|of=HLTV
+|player=ALEX (Spanish player)
+|type=Interview
+}}
+*{{TeamIcon|TYLOO}}{{ExternalMediaLink
+|date=2021-10-29
+|link=https://www.hltv.org/news/32670/tyloo-were-going-to-try-and-stay-in-europe
+|title=TYLOO: "We're going to try and stay in Europe"
+|by=LucasAM
+|of=HLTV
+|player=DANK1NG
+|player2=CruSad3
+|type=Interview
+}}
+
+======Fragbite======
+*{{TeamIcon|RNG}}{{ExternalMediaLink
+|date=2021-10-26
+|link=https://youtu.be/gD-gihh8BiQ
+|title=INS: "We have been grinding our asses off"
+|by=hallonkraem
+|of=Fragbite
+|player=INS
+|type=Interview
+}}
+*{{TeamIcon|Heroic}}{{ExternalMediaLink
+|date=2021-10-26
+|link=https://fragbite.se/cs/video/4120/xizt-berattar-det-ar-darfor-de-ville-ha-mig-har
+|title=Xizt berättar: "Det är därför de ville ha mig här"
+|trans_title=Xizt tells: "That's why they wanted me here"
+|language=se
+|by=hallonkraem
+|of=Fragbite
+|player=Xizt
+|type=Interview
+}}
+*{{TeamIcon|Entropiq}}{{ExternalMediaLink
+|date=2021-10-27
+|link=https://fragbite.se/cs/video/4122/hooch-you-should-never-underestimate-a-team-at-a-major
+|title=hooch: "Man ska aldrig underskatta ett lag i Majorn"
+|trans_title=hooch: "You should never underestimate a team at a Major"
+|by=hallonkraem
+|of=Fragbite
+|player=hooch
+|type=Interview
+}}
+*{{TeamIcon|Heroic}}{{ExternalMediaLink
+|date=2021-10-27
+|link=https://fragbite.se/cs/news/47432/sjuush-efter-forlusten-jag-ar-ledsen-men-imponerad-av-copenhagen-flames
+|title=sjuush efter förlusten: "Jag är ledsen men imponerad av Copenhagen Flames"
+|trans_title=sjuush after the loss: "I am sad but impressed by Copenhagen Flames"
+|by=hallonkraem
+|of=Fragbite
+|player=sjuush 
+|type=Interview
+}}
+*{{TeamIcon|FaZe}}{{ExternalMediaLink
+|date=2021-10-27
+|link=https://youtu.be/uJyG-aqwyMY
+|title=Olofmeister om att spela Major på hemmaplan
+|language=se
+|trans_title=Olofmeister about playing Major at home
+|by=hallonkraem
+|of=Fragbite
+|player=olofmeister 
+|type=Interview
+}}
+*{{TeamIcon|VP}}{{ExternalMediaLink
+|date=2021-10-28
+|link=https://fragbite.se/cs/video/4126/yekindar-berattar-darfor-bytte-vp-ut-en-spelare-precis-innan-majorn
+|title=YEKINDAR berättar: Därför bytte VP ut en spelare precis innan Majorn
+|trans_title=YEKINDAR says: That is why VP replaced a player just before the Major
+|by=hallonkraem
+|of=Fragbite
+|player=YEKINDAR
+|type=Interview
+}}
+*{{TeamIcon|Heroic}}{{ExternalMediaLink
+|date=2021-10-28
+|link=https://fragbite.se/cs/video/4127/teses-sjalvsaker-infor-odesmatchen-imorgon-blir-en-bra-dag
+|title=TeSeS självsäker inför ödesmatchen: "Imorgon blir en bra dag"
+|trans_title=TeSeS confident before the fatal match: "Tomorrow will be a good day"
+|by=hallonkraem
+|of=Fragbite
+|player=TeSeS
+|type=Interview
+}}
+*{{TeamIcon|Heroic}}{{ExternalMediaLink
+|date=2021-10-29
+|link=https://fragbite.se/cs/video/4129/refrezh-om-hunden-kaoset-jag-kande-hur-de-paverkade-dem
+|title=refrezh om HUNDEN-kaoset: "Jag kände hur de påverkade dem"
+|trans_title=refrezh on the HUNDEN situation: "I could feel how it was affecting them"
+|by=hallonkraem
+|of=Fragbite
+|player=refrezh
+|type=Interview
+}}
+*{{TeamIcon|RNG}}{{ExternalMediaLink
+|date=2021-10-29
+|link=https://fragbite.se/cs/video/4131/alistair-om-att-de-inte-fick-nagra-stickers-det-var-hjartskarande
+|title=aliStair om att de inte fick några stickers: "Det var hjärtskärande"
+|trans_title=aliStair about not getting any stickers: "It was heartbreaking"
+|by=hallonkraem
+|of=Fragbite
+|player=aliStair
+|type=Interview
+}}
+*{{TeamIcon|ENCE}}{{ExternalMediaLink
+|date=2021-10-29
+|link=https://fragbite.se/cs/video/4130/videointervju-ence-stjarnan-pratar-om-framgangarna-i-majorn
+|title=ENCE-stjärnan pratar om framgångarna i Majorn
+|trans_title=ENCE's star talks about the success at the Major
+|by=hallonkraem
+|of=Fragbite
+|player=Spinx
+|type=Interview
+}}
+
+======Other======
+*{{TeamIcon|VP}}{{ExternalMediaLink
+|date=2021-10-26
+|link=https://youtu.be/KnJH_tyumY8
+|title=Блиц-интервью с FL1T перед PGL Major
+|language=ru
+|trans_title=Blitz-interview with FL1T before the PGL Major
+|translation=usuk
+|by=
+|of=Virtus.pro
+|player=FL1T
+|type=Interview
+}}
+*{{TeamIcon|VP}}{{ExternalMediaLink
+|date=2021-10-26
+|link=https://youtu.be/XiDwX2y1z1o
+|title=Jame — о замене SANJI, зависимости от YEKINDAR и дропе гранат
+|language=ru
+|trans_title=Jame — about replacing SANJI, the dependence on YEKINDAR and grenade dropping
+|translation=usuk
+|by=def
+|of=Maincast
+|player=Jame
+|type=Interview
+}}
+
+=====New Legends Stage=====
+======HLTV======
+*{{TeamIcon|VIT}}{{ExternalMediaLink
+|date=2021-10-28
+|link=https://www.hltv.org/news/32656/zywoo-downplays-rivalry-with-s1mple-i-just-play-my-game-i-dont-care-about-others
+|title=ZywOo downplays rivalry with s1mple: "I just play my game, I don't care about others"
+|by=LucasAM
+|of=HLTV
+|player=ZywOo
+|type=Interview
+}}
+*{{TeamIcon|Heroic}}{{ExternalMediaLink
+|date=2021-10-29
+|link=https://www.hltv.org/news/32672/cadian-i-hate-it-when-people-feel-like-theyre-too-good-to-celebrate
+|title=cadiaN: "I hate it when people feel like they're too good to celebrate"
+|by=LucasAM
+|of=HLTV
+|player=cadiaN
+|type=Interview
+}}
+*{{TeamIcon|MOUZ}}{{ExternalMediaLink
+|date=2021-10-30
+|link=https://www.hltv.org/news/32677/dexter-i-feel-like-weve-improved-going-into-the-legends-stage
+|title=dexter: "I feel like we've improved going into the Legends Stage"
+|by=LucasAM
+|of=HLTV
+|player=dexter
+|type=Interview
+}}
+*{{TeamIcon|G2}}{{ExternalMediaLink
+|date=2021-10-30
+|link=https://www.hltv.org/news/32690/niko-navi-is-just-one-step-ahead-of-everyone-all-the-other-teams-are-very-beatable
+|title=NiKo: "NAVI is just one step ahead of everyone; all the other teams are very beatable"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=NiKo
+|type=Interview
+}}
+*{{TeamIcon|TL}}{{ExternalMediaLink
+|date=2021-10-30
+|link=https://www.hltv.org/news/32693/elige-theres-still-a-bit-of-a-disconnect-between-us-in-the-game-thats-our-big-challenge-to-be-able-to-win
+|title=EliGE: "There's still a bit of a disconnect between us in the game <nowiki>[...]</nowiki> that's our big challenge to be able to win"
+|by=LucasAM
+|of=HLTV
+|player=EliGE
+|type=Interview
+}}
+*{{TeamIcon|FURIA}}{{ExternalMediaLink
+|date=2021-10-31
+|link=https://www.hltv.org/news/32698/art-on-being-last-brazilian-team-at-major-theres-a-lot-of-pressure-and-responsibility
+|title=arT on being last Brazilian team at Major: "There's a lot of pressure and responsibility"
+|by=LucasAM
+|of=HLTV
+|player=arT
+|type=Interview
+}}
+*{{TeamIcon|Gambit}}{{ExternalMediaLink
+|date=2021-10-31
+|link=https://www.hltv.org/news/32700/hobbit-i-need-to-step-up-stay-calm-be-patient-and-cheer-my-guys-on
+|title=Hobbit: "I need to step up, stay calm, be patient and cheer my guys on"
+|by=LucasAM
+|of=HLTV
+|player=Hobbit
+|type=Interview
+}}
+*{{TeamIcon|VIT}}{{ExternalMediaLink
+|date=2021-10-31
+|link=https://youtu.be/MyJq9Y3veqQ
+|title=apEX: "I told ZywOo, if he's not there we're not going to qualify"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=apEX
+|type=Interview
+}}
+*{{TeamIcon|NAVI}}{{ExternalMediaLink
+|date=2021-10-31
+|link=https://www.hltv.org/news/32712/boombl4-its-the-best-year-for-navi-but-we-dont-want-to-stop-we-just-want-more
+|title=Boombl4: "It's the best year for NAVI, but we don't want to stop, we just want more"
+|by=LucasAM
+|of=HLTV
+|player=Boombl4
+|type=Interview
+}}
+*{{TeamIcon|VIT}}{{ExternalMediaLink
+|date=2021-11-02
+|link=https://youtu.be/aOgQ0L3P_hM
+|title=shox: "I'm really proud of the rookies that they fought against the fear"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=shox
+|type=Interview
+}}
+*{{TeamIcon|NIP}}{{ExternalMediaLink
+|date=2021-11-03
+|link=https://www.hltv.org/news/32738/device-we-believe-that-we-can-go-all-the-way-but-its-going-to-require-that-we-step-up
+|title=device: "We believe that we can go all the way, but it's going to require that we step up"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=device
+|type=Interview
+}}
+
+======Fragbite======
+*{{TeamIcon|CPHF}}{{ExternalMediaLink
+|date=2021-10-30
+|link=https://fragbite.se/cs/video/4136/hooxi-om-coachandringen-det-ar-fucking-dumt
+|title=HooXi om coachändringen: "Det är fucking dumt"
+|trans_title=HooXi on the coach change: "It's fucking stupid"
+|by=hallonkraem
+|of=Fragbite
+|player=HooXi
+|type=Interview
+}}
+*{{TeamIcon|Heroic}}{{ExternalMediaLink
+|date=2021-10-30
+|link=https://fragbite.se/cs/video/4137/cadian-ratt-tufft-att-mota-bade-s1mple-och-zywoo-pa-samma-dag
+|title=cadiaN: "Rätt tufft att möta både s1mple och ZywOo på samma dag"
+|trans_title=cadiaN: "Pretty tough to meet both s1mple and ZywOo on the same day"
+|by=hallonkraem
+|of=Fragbite
+|player=cadiaN
+|type=Interview
+}}
+*{{TeamIcon|nip}}{{ExternalMediaLink
+|date=2021-10-31
+|link=https://fragbite.se/cs/video/4138/rez-efter-superkrossen-vi-hoppades-pa-att-det-skulle-vara-en-tightare-match
+|title=REZ efter superkrossen: "Vi hoppades på att det skulle vara en tightare match"
+|trans_title=REZ after the supercross: "We hoped it would be a tighter match"
+|language=se
+|by=hallonkraem
+|of=Fragbite
+|player=REZ
+|type=Interview
+}}
+*{{TeamIcon|Heroic}}{{ExternalMediaLink
+|date=2021-10-31
+|link=https://fragbite.se/cs/video/4140/teses-om-chansen-till-slutspel-jag-kommer-nog-bajsa-pa-mig
+|title=TeSeS om chansen till slutspel: "Jag kommer nog bajsa på mig"
+|trans_title=TeSeS about the chance for playoffs: "I will probably poop on myself"
+|by=hallonkraem
+|of=Fragbite
+|player=TeSeS
+|type=Interview
+}}
+*{{TeamIcon|Furia}}{{ExternalMediaLink
+|date=2021-10-31
+|link=https://fragbite.se/cs/video/4141/art-efter-vinsten-mot-liquid-vi-ar-inte-glada-annu
+|title=arT efter vinsten mot Liquid: "Vi är inte glada ännu"
+|trans_title=arT after the win against Liquid: "We are not happy yet"
+|by=hallonkraem
+|of=Fragbite
+|player=arT
+|type=Interview
+}}
+*{{TeamIcon|Heroic}}{{ExternalMediaLink
+|date=2021-11-01
+|link=https://fragbite.se/cs/video/4145/xizt-det-kanns-helt-fantastiskt-javligt-skont-att-vara-tillbaka
+|title=Xizt: "Det känns helt fantastiskt, jävligt skönt att vara tillbaka"
+|trans_title=Xizt: "It feels absolutely fantastic, damn nice to be back"
+|language=se
+|by=hallonkraem
+|of=Fragbite
+|player=Xizt
+|type=Interview
+}}
+*{{TeamIcon|nip}}{{ExternalMediaLink
+|date=2021-11-01
+|link=https://fragbite.se/cs/video/4148/hampus-efter-vinsten-det-har-varit-det-storsta-malet-i-mitt-liv
+|title=hampus efter vinsten: "Det har varit det största målet i mitt liv"
+|trans_title=hampus after the win: "It has been the biggest goal of my life"
+|language=se
+|by=hallonkraem
+|of=Fragbite
+|player=hampus
+|type=Interview
+}}
+
+======Other======
+*{{TeamIcon|FaZe|2021-10-29}}{{ExternalMediaLink
+|date=2021-10-29
+|link=https://youtu.be/lRrPLICm7LA
+|title=innersh1ne (тренер FaZe Clan) — о первом LAN-опыте, силе olofmeister и дуэлях с NAVI
+|trans_title=innersh1ne (FaZe Clan coach) - about the first LAN experience, the power of olofmeister and duels with NAVI
+|language=ru
+|by=def
+|of=Maincast
+|player=Innersh1ne
+|type=Interview
+}}
+*{{TeamIcon|CPHF}}{{ExternalMediaLink
+|date=2021-10-29
+|link=https://pley.gg/news/roej-before-g2-are-afraid-anyone/
+|title=roeJ before G2: We are not afraid of anyone
+|by=Anders Frost
+|of=Pley.gg
+|player=roeJ
+|type=Interview
+}}
+*{{TeamIcon|CPHF}}{{ExternalMediaLink
+|date=2021-10-29
+|link=https://youtu.be/plLo6sYL6-0
+|title=CPH Flames: The biggest underdog story at the major <nowiki>|</nowiki> Interview w/ nicoodoz
+|by=Sara Miller
+|of=Jaxon
+|player=nicoodoz
+|type=Interview
+}}
+
+=====New Champions Stage=====
+======PGL======
+*{{TeamIcon|G2}}{{ExternalMediaLink
+|date=2021-11-05
+|link=https://youtu.be/OAyZ0y8IF-Y
+|title=Lunchtime with Banks - G2's NiKo (extended)
+|by=James Banks
+|of=PGL
+|player=NiKo 
+|type=Interview
+}}
+*{{TeamIcon|NAVI}}{{ExternalMediaLink
+|date=2021-11-05
+|link=https://youtu.be/kFNGOTHMIms
+|title=Lunchtime with Banks - NAVI's s1mple
+|by=James Banks
+|of=PGL
+|player=s1mple 
+|type=Interview
+}}
+*{{TeamIcon|FURIA}}{{ExternalMediaLink
+|date=2021-11-07
+|link=https://youtu.be/IaO58iABM0o
+|title=Lunchtime with Banks - FURIA's arT
+|by=James Banks
+|of=PGL
+|player=arT 
+|type=Interview
+}}
+
+======HLTV======
+*{{TeamIcon|Gambit}}{{ExternalMediaLink
+|date=2021-11-05
+|link=https://youtu.be/u4QuYFmyi4A
+|title=Hobbit: "Everyone's talking about NAVI winning this Major, but things don't always work like that"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Hobbit
+|type=Interview
+}}
+*{{TeamIcon|g2}}{{ExternalMediaLink
+|date=2021-11-06
+|link=https://youtu.be/CWxWRHq4hJQ
+|title=NiKo: "I've lost so many games like this, especially on Inferno, so winning this is special"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=NiKo
+|type=Interview
+}}
+*{{TeamIcon|heroic}}{{ExternalMediaLink
+|date=2021-11-07
+|link=https://youtu.be/o9JDBfdHQYQ
+|title=sjuush: "We knew that we could play well on LAN, we just had to show everyone that we could"
+|by=LucasAM
+|of=HLTV
+|player=sjuush
+|type=Interview
+}}
+*{{TeamIcon|NAVI}}{{ExternalMediaLink
+|date=2021-11-07
+|link=https://www.youtube.com/watch?v=fs9M7kP06-Y
+|title=s1mple: "I  tried to imagine us losing, and it was so terrible that I wanted to win even more"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=s1mple
+|type=Interview
+}}
+
+======Fragbite======
+*{{TeamIcon|NIP}}{{ExternalMediaLink
+|date=2021-11-04
+|link=https://fragbite.se/cs/video/4151/lnz-infor-slutspelet-det-har-varit-en-drom-sen-jag-borja-spela
+|title=LNZ inför slutspelet: "Det har varit en dröm sen jag börja spela"
+|trans_title=LNZ before the playoffs: "It has been a dream since I started playing"
+|language=se
+|by=hallonkraem
+|of=Fragbite
+|player=LNZ
+|type=Interview
+}}
+*{{TeamIcon|Heroic}}{{ExternalMediaLink
+|date=2021-11-04
+|link=https://fragbite.se/cs/video/4152/xizt-det-hade-vara-magiskt-att-mota-nip-i-globen
+|title=Xizt: "Det hade vara magiskt att möta NiP i Globen"
+|trans_title=Xizt: "It would have been magical to meet NiP in the Globe"
+|language=se
+|by=hallonkraem
+|of=Fragbite
+|player=Xizt
+|type=Interview
+}}
+*{{TeamIcon|DIG}}{{ExternalMediaLink
+|date=2021-11-05
+|link=https://fragbite.se/cs/video/4153/f0rest-jag-ska-vara-med-en-till-major-sa-ar-det-bara
+|title=f0rest: "Jag ska vara med en till Major, så är det bara"
+|language=se
+|trans_title=f0rest: "I'm gonna be part of one more Major, that's just how it's gonna be"
+|by=hallonkraem
+|of=Fragbite
+|player=f0rest
+|type=Interview
+}}
+*{{TeamIcon|NIP}}{{ExternalMediaLink
+|date=2021-11-05
+|link=https://fragbite.se/cs/video/4154/lnz-om-majordebuten-alskade-varje-sekund
+|title=LNZ om Majordebuten: "Älskade varje sekund"
+|trans_title=LNZ on the Major debut: "Loved every second"
+|language=se
+|by=hallonkraem
+|of=Fragbite
+|player=LNZ
+|type=Interview
+}}
+*{{TeamIcon|}}{{ExternalMediaLink
+|date=2021-11-06
+|link=https://fragbite.se/cs/video/4155/spunj-om-att-kommentera-majorn-jag-var-nervos-hela-dagen
+|title=SPUNJ om att kommentera Majorn: "Jag var nervös hela dagen"
+|trans_title=SPUNJ on casting at the Major: "I was nervous all day"
+|by=hallonkraem
+|of=Fragbite
+|player=SPUNJ
+|type=Interview
+}}
+*{{TeamIcon|NIP}}{{ExternalMediaLink
+|date=2021-11-07
+|link=https://fragbite.se/cs/video/4156/plopski-om-att-spela-framfor-hemmapubliken-en-av-de-maktigaste-kanslorna
+|title=Plopski om att spela framför hemmapubliken: "En av de mäktigaste känslorna"
+|trans_title=Plopski about playing in front of the home crowd: "One of the most powerful emotions"
+|language=se
+|by=hallonkraem
+|of=Fragbite
+|player=Plopski
+|type=Interview
+}}
+*{{TeamIcon|}}{{ExternalMediaLink
+|date=2021-11-07
+|link=https://fragbite.se/cs/video/4157/devilwalk-om-s1mple-memen-stor-chans-att-den-kommer-begravas
+|title=Devilwalk om s1mple-memen: "Stor chans att den kommer begravas"
+|trans_title=Devilwalk on the s1mple meme: "Great chance it will be buried"
+|language=se
+|by=hallonkraem
+|of=Fragbite
+|player=Devilwalk
+|type=Interview
+}}
+
+======Dexerto======
+*{{TeamIcon|heroic}}{{ExternalMediaLink
+|date=2021-11-04
+|link=https://youtu.be/QR69rw1Xz2w
+|title=CadiaN: "Holy **** My Team Is SO CLUTCH!"
+|by=
+|of=Dexerto
+|player=cadiaN
+|type=Interview
+}}
+*{{TeamIcon|vp}}{{ExternalMediaLink
+|date=2021-11-05
+|link=https://youtu.be/AwGv6DumSJo
+|title=YEKINDAR: "The Only Team That Can Beat NAVI Is Gambit"
+|by=
+|of=Dexerto
+|player=YEKINDAR
+|type=Interview
+}}
+*{{TeamIcon|g2}}{{ExternalMediaLink
+|date=2021-11-05
+|link=https://youtu.be/0fdiZvywsH4
+|title=Nexa: "NiKo vs dev1ce... You Know Who Showed Up!"
+|by=
+|of=Dexerto
+|player=nexa
+|type=Interview
+}}
+*{{TeamIcon|}}{{ExternalMediaLink
+|date=2021-11-05
+|link=https://youtu.be/rk75gnWI48Q
+|title=Machine Interview: Will s1mple FINALLY Win a Major?!
+|by=
+|of=Dexerto
+|player=Machine
+|type=Interview
+}}
+*{{TeamIcon|VIT}}{{ExternalMediaLink
+|date=2021-11-05
+|link=https://www.dexerto.com/csgo/vitality-star-shox-wants-to-break-csgos-age-limit-1691916/
+|title=Vitality star shox wants to “break” CS:GO’s age limit
+|by=MIRAA
+|of=Dexerto
+|player=shox
+|type=Interview
+}}
+*{{TeamIcon|}}{{ExternalMediaLink
+|date=2021-11-06
+|link=https://youtu.be/Z21-_vOjXFk
+|title="s1mple Doesn't Have to Save NAVI Anymore!" SPUNJ + Maniac Interview
+|by=
+|of=Dexerto
+|player=SPUNJ
+|player2=Maniac
+|type=Interview
+}}
+*{{TeamIcon|heroic}}{{ExternalMediaLink
+|date=2021-11-06
+|link=https://youtu.be/E17xbGfdzEs
+|title=Refrezh: "NiKo Is SO ANNOYING!"
+|by=
+|of=Dexerto
+|player=refrezh
+|type=Interview
+}}
+*{{TeamIcon|dig}}{{ExternalMediaLink
+|date=2021-11-07
+|link=https://www.youtube.com/watch?v=0Z5HJ-2B_Qs
+|title=GeT_RiGhT: "s1mple DESERVES This Major!"
+|by=
+|of=Dexerto
+|player=GeT_RiGhT
+|type=Interview
+}}
+
+===Videos and Photos===
+====Galleries====
+*{{ExternalMediaLink
+|date=2021-10-26
+|link=https://www.hltv.org/gallery/12221/pgl-major-stockholm-2021-challengers-stage-day-1
+|title=PGL Major Stockholm 2021 Challengers Stage - Day 1
+|by=HLTV
+|type=Gallery
+}}
+*{{ExternalMediaLink
+|date=2021-10-27
+|link=https://www.hltv.org/gallery/12223/pgl-major-stockholm-2021-challengers-stage-day-2
+|title=PGL Major Stockholm 2021 Challengers Stage - Day 2
+|by=HLTV
+|type=Gallery
+}}
+*{{ExternalMediaLink
+|date=2021-10-28
+|link=https://www.hltv.org/gallery/12224/pgl-major-stockholm-2021-challengers-stage-day-3
+|title=PGL Major Stockholm 2021 Challengers Stage - Day 3
+|by=HLTV
+|type=Gallery
+}}
+*{{ExternalMediaLink
+|date=2021-10-29
+|link=https://www.hltv.org/gallery/12225/pgl-major-stockholm-2021-challengers-stage-day-4
+|title=PGL Major Stockholm 2021 Challengers Stage - Day 4
+|by=HLTV
+|type=Gallery
+}}
+*{{ExternalMediaLink
+|date=2021-10-30
+|link=https://www.hltv.org/gallery/12226/pgl-major-stockholm-2021-day-1
+|title=PGL Major Stockholm 2021 - Day 1
+|by=HLTV
+|type=Gallery
+}}
+*{{ExternalMediaLink
+|date=2021-10-31
+|link=https://www.hltv.org/gallery/12227/pgl-major-stockholm-2021-day-2
+|title=PGL Major Stockholm 2021 - Day 2
+|by=HLTV
+|type=Gallery
+}}
+*{{ExternalMediaLink
+|date=2021-11-01
+|link=https://www.hltv.org/gallery/12228/pgl-major-stockholm-2021-day-3
+|title=PGL Major Stockholm 2021 - Day 3
+|by=HLTV
+|type=Gallery
+}}
+*{{ExternalMediaLink
+|date=2021-11-02
+|link=https://www.hltv.org/gallery/12229/pgl-major-stockholm-2021-day-4
+|title=PGL Major Stockholm 2021 - Day 4
+|by=HLTV
+|type=Gallery
+}}
+*{{ExternalMediaLink
+|date=2021-11-04
+|link=https://www.hltv.org/gallery/12231/pgl-major-stockholm-2021-day-5
+|title=PGL Major Stockholm 2021 - Day 5
+|by=HLTV
+|type=Gallery
+}}
+*{{ExternalMediaLink
+|date=2021-11-05
+|link=https://www.hltv.org/gallery/12232/pgl-major-stockholm-2021-day-6
+|title=PGL Major Stockholm 2021 - Day 6
+|by=HLTV
+|type=Gallery
+}}
+*{{ExternalMediaLink
+|date=2021-11-06
+|link=https://www.hltv.org/gallery/12233/pgl-major-stockholm-2021-day-7
+|title=PGL Major Stockholm 2021 - Day 7
+|by=HLTV
+|type=Gallery
+}}
+*{{ExternalMediaLink
+|date=2021-11-07
+|link=https://www.hltv.org/gallery/12234/pgl-major-stockholm-2021-day-8
+|title=PGL Major Stockholm 2021 - Day 8
+|by=HLTV
+|type=Gallery
+}}
+
+====Highlights====
+=====HLTV=====
+*{{TeamIcon|pain}}{{ExternalMediaLink
+|date=2021-10-26
+|link=https://youtu.be/rYETc9TNuAk
+|title=hardzao clutches 1v4 against Virtus.pro
+|by=FILQ
+|of=HLTV
+|player=hardzao
+|type=Highlight
+}}
+*{{TeamIcon|mouz}}{{ExternalMediaLink
+|date=2021-10-29
+|link=https://youtu.be/FcrDQtab40I
+|title=frozen gets an ace against BIG
+|by=FILQ
+|of=HLTV
+|player=frozen
+|type=Highlight
+}}
+*{{TeamIcon|g2}}{{ExternalMediaLink
+|date=2021-10-31
+|link=https://youtu.be/U9mCOzgx6s8
+|title=NiKo takes down five against Entropiq
+|by=FILQ
+|of=HLTV
+|player=NiKo
+|type=Highlight
+}}
+*{{TeamIcon|furia}}{{ExternalMediaLink
+|date=2021-11-01
+|link=https://youtu.be/S5d10gjrxnI
+|title=yuurih clutches 1v4 against Entropiq
+|by=FILQ
+|of=HLTV
+|player=yuurih
+|type=Highlight
+}}
+*{{TeamIcon|tl}}{{ExternalMediaLink
+|date=2021-11-01
+|link=https://youtu.be/Y-xY1XKx0h8
+|title=EliGE clutches 1v4 to ace FaZe
+|by=FILQ
+|of=HLTV
+|player=EliGE
+|type=Highlight
+}}
+*{{TeamIcon|cphf}}{{ExternalMediaLink
+|date=2021-11-02
+|link=https://youtu.be/faZI6DGb3cY
+|title=nicoodoz gets an ACE against Heroic
+|by=FILQ
+|of=HLTV
+|player=nicoodoz
+|type=Highlight
+}}
+*{{TeamIcon|vp}}{{ExternalMediaLink
+|date=2021-11-02
+|link=https://youtu.be/qNCl_7ijP6A
+|title=Jame traps MOUZ with 1v5 clutch
+|by=FILQ
+|of=HLTV
+|player=Jame
+|type=Highlight
+}}
+*{{TeamIcon|vit}}{{ExternalMediaLink
+|date=2021-11-02
+|link=https://youtu.be/xOZbafhEUSw
+|title=apEX 1v3s to keep Entropiq off map point
+|by=FILQ
+|of=HLTV
+|player=apEX
+|type=Highlight
+}}
+*{{TeamIcon|vit}}{{ExternalMediaLink
+|date=2021-11-02
+|link=https://youtu.be/JW8ANaQk8Jw
+|title=ZywOo gets an AWP ace against Entropiq
+|by=FILQ
+|of=HLTV
+|player=ZywOo
+|type=Highlight
+}}
+*{{TeamIcon|heroic}}{{ExternalMediaLink
+|date=2021-11-04
+|link=https://youtu.be/jdckem0Oslk
+|title=Clean 1v3 Deagle clutch from refrezh
+|by=FILQ
+|of=HLTV
+|player=refrezeh
+|type=Highlight
+}}
+*{{TeamIcon|navi}}{{ExternalMediaLink
+|date=2021-11-08
+|link=https://youtu.be/EJpK3TX_6aw
+|title=s1mple gets four AWP kills against G2
+|by=FILQ
+|of=HLTV
+|player=s1mple
+|type=Highlight
+}}
+*{{TeamIcon|navi}}{{ExternalMediaLink
+|date=2021-11-11
+|link=https://www.youtube.com/watch?v=-RHiZcaWLeI
+|title=s1mple - HLTV MVP by Bitskins of PGL Major Stockholm 2021
+|by=FILQ
+|of=HLTV
+|player=s1mple
+|type=Highlight
+}}
+
+=====Fragbite=====
+*{{TeamIcon|FaZe}}{{ExternalMediaLink
+|date=2021-10-26
+|link=https://youtu.be/lmUlAyVFrZ8
+|title=Olofmeister vs Team Spirit
+|by=hallonkraem
+|of=Fragbite
+|player=olofmeister
+|type=Highlight
+}}
+*{{TeamIcon|BIG}}{{ExternalMediaLink
+|date=2021-10-27
+|link=https://youtu.be/Td36gyevn7U
+|title=Tabsen 4k vs CPH Flames
+|by=hallonkraem
+|of=Fragbite
+|player=tabseN
+|type=Highlight
+}}
+*{{TeamIcon|FaZe}}{{ExternalMediaLink
+|date=2021-10-28
+|link=https://fragbite.se/cs/video/4124/video-se-rain-dra-arets-mest-stilrena-ace
+|title=Se rain dra årets mest stilrena ACE
+|trans_title=Watch rain draw this year's most stylish ACE
+|by=hallonkraem
+|of=Fragbite
+|player=rain
+|type=Highlight
+}}
+*{{TeamIcon|Spirit}}{{ExternalMediaLink
+|date=2021-10-28
+|link=https://fragbite.se/cs/video/4125/video-se-magixx-galna-1v3-mot-virtus-pro
+|title=Se Magixx galna 1v3 mot Virtus Pro
+|trans_title=Watch Magixx's crazy 1v3 against Virtus Pro
+|by=bru1ser
+|of=Fragbite
+|player=magixx
+|type=Highlight
+}}
+*{{TeamIcon|BIG}}{{ExternalMediaLink
+|date=2021-10-29
+|link=https://fragbite.se/cs/video/4128/video-k1to-med-ett-otroligt-usp-ace-mot-ence
+|title=k1to med ett otroligt USP-ACE mot ENCE
+|trans_title=k1to with an incredible USP-ACE against ENCE
+|by=hallonkraem
+|of=Fragbite
+|player=k1to
+|type=Highlight
+}}
+*{{TeamIcon|Spirit}}{{ExternalMediaLink
+|date=2021-10-30
+|link=https://fragbite.se/cs/video/4134/video-se-degsters-osannolika-1on4-mot-astralis
+|title=Se degsters osannolika 1on4 mot Astralis
+|trans_title=See degster's unlikely 1v4 against Astralis 
+|by=hallonkraem
+|of=Fragbite
+|player=degster
+|type=Highlight
+}}
+*{{TeamIcon|nip}}{{ExternalMediaLink
+|date=2021-10-31
+|link=https://fragbite.se/cs/video/4139/video-se-plopskis-otroliga-runda-mot-astralis
+|title=Se Plopskis otroliga runda mot Astralis
+|trans_title=See Plopski's incredible round against Astralis
+|by=hallonkraem
+|of=Fragbite
+|player=Plopski
+|type=Highlight
+}}
+*{{TeamIcon|Entropiq}}{{ExternalMediaLink
+|date=2021-11-01
+|link=https://fragbite.se/cs/video/4142/video-se-nickelbacks-dunderbara-usp-runda
+|title=Se NickelBacks dunderbara USP-runda
+|trans_title=See NickelBack's wonderful USP round
+|by=hallonkraem
+|of=Fragbite
+|player=NickelBack
+|type=Highlight
+}}
+*{{TeamIcon|tl}}{{ExternalMediaLink
+|date=2021-11-01
+|link=https://fragbite.se/cs/video/4143/video-se-elige-dra-ett-helt-sjukt-ace
+|title=Se EliGE dra ett helt sjukt ACE
+|trans_title=Watch EliGE pull a completely sick ACE
+|by=hallonkraem
+|of=Fragbite
+|player=EliGE
+|type=Highlight
+}}
+*{{TeamIcon|faze}}{{ExternalMediaLink
+|date=2021-11-01
+|link=https://fragbite.se/cs/video/4144/video-se-olofmeisters-otroliga-deagle-clutch
+|title=Se olofmeisters otroliga Deagle-clutch
+|trans_title=See olofmeister's incredible Deagle clutch
+|by=hallonkraem
+|of=Fragbite
+|player=olofmeister
+|type=Highlight
+}}
+*{{TeamIcon|copenhagen flames}}{{ExternalMediaLink
+|date=2021-11-02
+|link=https://fragbite.se/cs/video/4146/video-se-nicoodoz-helt-sinnessjuka-ace-med-awp
+|title=Se nicoodoz helt sinnessjuka ACE med AWP
+|trans_title=See nicoodoz completely insane ACE with AWP
+|by=hallonkraem
+|of=Fragbite
+|player=nicoodoz 
+|type=Highlight
+}}
+*{{TeamIcon|vp}}{{ExternalMediaLink
+|date=2021-11-02
+|link=https://fragbite.se/cs/video/4146/video-se-nicoodoz-helt-sinnessjuka-ace-med-awp
+|title=James galna 1v5 clutch mot MOUZ
+|trans_title=Jame's sick 1v5 clutch against MOUZ
+|by=bru1ser
+|of=Fragbite
+|player=Jame
+|type=Highlight
+}}
+
+===Country Representation===
+{| class="sortable wikitable" style="text-align:left;"
+!class="unsortable"|#
+! Country/Region
+! #P
+! ΔPrev. Major
+!class="unsortable"| [[Majors/players|Players]]
+|-
+| 1
+| {{Flag|br}} [[:Category:Brazil|Brazil]]
+| 21
+| +6
+| [[FalleN]], [[yuurih]], [[arT]], [[VINI]], [[KSCERATO]], [[drop]], [[PKL]], [[biguzera]], [[hardzao]], [[NEKIZ]], [[saffee]], [[TACO]], [[felps]], [[latto]], [[b4rtiN]], [[dumau]], [[jnt]], [[pancc]], [[Lucaozy]], [[realziN]], [[zevy (Brazilian player)|zevy]]
+|-
+| 2
+| {{Flag|dk}} [[:Category:Denmark|Denmark]]
+| 20
+| +9
+| [[dev1ce]], [[dupreeh]], [[Xyp9x]], [[gla1ve]], [[Magisk]], [[Lucky (Danish player)|Lucky]], [[Snappi]], [[gade]], [[stavn]], [[cadiaN]], [[TeSeS]], [[refrezh]], [[sjuush]],  [[acoR]], [[karrigan]], [[Jabbi]], [[nicoodoz]], [[roeJ]], [[HooXi]], [[Zyphon]]
+|-
+| 3
+| {{Flag|ru}} [[:Category:Russia|Russia]]
+| 17
+| +2
+| [[electronic]], [[Boombl4]], [[Perfecto]], [[nafany]], [[sh1ro]], [[interz]], [[Ax1Le]], [[chopper]], [[mir]], [[magixx]], [[degster]], [[El1an]], [[Nickelback]], [[Krad]], [[Forester]], [[Jame]], [[FL1T]]
+|-
+| 4
+| {{Flag|fr}} [[:Category:France|France]]
+| 7
+| -2
+| [[apEX]], [[ZywOo]], [[shox]], [[misutaaa]], [[Kyojin]], [[JaCkz]], [[AmaNEk]]
+|-
+| 5
+| {{Flag|au}} [[:Category:Australia|Australia]]
+| 5
+| -2
+| [[dexter]], [[malta]], [[INS]], [[Hatz]], [[aliStair]]
+|-
+| 5
+| {{Flag|cn}} [[:Category:China|China]]
+| 5
+| +2
+| [[somebody]], [[Summer]], [[Attacker]], [[SLOWLY]], [[DANK1NG]]
+|-
+| 5
+| {{Flag|es}} [[:Category:Spain|Spain]]
+| 5
+| +4
+| [[mopoz]], [[ALEX (Spanish player)|ALEX]], [[DeathZz]], [[SunPayus]], [[dav1g]]
+|-
+| 5
+| {{Flag|se}} [[:Category:Sweden|Sweden]]
+| 5
+| -1
+| [[REZ]], [[Plopski]], [[hampus]], [[LNZ]], [[olofmeister]]
+|-
+| 5
+| {{Flag|us}} [[:Category:USA|USA]]
+| 5
+| -4
+| [[EliGE]], [[Stewie2K]], [[Grim]], [[Brehze]], [[oBo]]
+|-
+| 10
+| {{Flag|de}} [[:Category:Germany|Germany]]
+| 4
+| +4
+| [[tabseN]], [[tiziaN]], [[syrsoN]], [[k1to]]
+|-
+| 10
+| {{Flag|kz}} [[:Category:Kazakhstan|Kazakhstan]]
+| 4
+| -1
+| [[Hobbit]], [[buster]], [[qikert]], [[Lack1]]
+|-
+| 12
+| {{Flag|ca}} [[:Category:Canada|Canada]]
+| 3
+| 0
+| [[NAF]], [[Twistzz]], [[stanislaw]]
+|-
+| 12
+| {{Flag|pl}} [[:Category:Poland|Poland]]
+| 3
+| +2
+| [[dycha]], [[hades]], [[MICHU]]
+|-
+| 12
+| {{Flag|ua}} [[:Category:Ukraine|Ukraine]]
+| 3
+| 0
+| [[s1mple]], [[B1T]], [[sdy]]
+|-
+| 15
+| {{Flag|ba}} [[:Category:Bosnia and Herzegovina|Bosnia and Herzegovina]]
+| 2
+| 0
+| [[huNter-]], [[NiKo]]
+|-
+| 15
+| {{Flag|lv}} [[:Category:Latvia|Latvia]]
+| 2
+| +2
+| [[broky]], [[YEKINDAR]]
+|-
+| 17
+| {{Flag|bg}} [[:Category:Bulgaria|Bulgaria]]
+| 1
+| 0
+| [[CeRq]]
+|-
+| 17
+| {{Flag|ee}} [[:Category:Estonia|Estonia]]
+| 1
+| 0
+| [[ropz]]
+|-
+| 17
+| {{Flag|fi}} [[:Category:Finland|Finland]]
+| 1
+| -5
+| [[doto]]
+|-
+| 17
+| {{Flag|il}} [[:Category:Israel|Israel]]
+| 1
+| +1
+| [[Spinx]]
+|-
+| 17
+| {{Flag|lt}} [[:Category:Lithuania|Lithuania]]
+| 1
+| -1
+| [[Bymas]]
+|-
+| 17
+| {{Flag|nz}} [[:Category:New Zealand|New Zealand]]
+| 1
+| -1
+| [[Sico]]
+|-
+| 17
+| {{Flag|no}} [[:Category:Norway|Norway]]
+| 1
+| -1
+| [[rain]]
+|-
+| 17
+| {{Flag|rs}} [[:Category:Serbia|Serbia]]
+| 1
+| -1
+| [[nexa]]
+|-
+| 17
+| {{Flag|sk}} [[:Category:Slovakia|Slovakia]]
+| 1
+| -1
+| [[frozen]]
+|-
+|}
+
+==References==
+{{Reflist}}
+<br>
+{{PGL Navbox}}

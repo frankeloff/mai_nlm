@@ -1,0 +1,255 @@
+{{Liquipedia links/The MongolZ}}
+{{Tabs static
+|name1={{Team|the mongolz}}
+|name2={{Team|the mongolz academy}}
+|This=1
+}}
+{{Tabs static
+|name1=Overview |link1=The MongolZ
+|name2=Results |link2=The MongolZ/Results
+|name3=Matches |link3=The MongolZ/Matches
+}}
+{{Infobox team
+|name=The MongolZ
+|region=Asia
+|image=The MongolZ 2024 03 allmode.png
+|location=Mongolia
+|igl={{Flag|mn}} [[bLitz]]
+|founders={{Flag|mn}} [[kaz]]<br>{{Flag|mn}} [[darkis]]
+|ceo={{Flag|mn}} [[kaz]]
+|manager={{Flag|mn}} Munkhkhishig Saruulgerel
+|coaches={{Flag|mn}} [[maaRaa]]
+|csgo=y
+|cs2=y
+|twitter=1mongolz
+|facebook=TheMongolZ
+|instagram=mongolz.gg
+|telegram=mongolzcs2
+|5ewin=TheMongolz_
+|web=https://www.mongolz.world/
+|faceit=e42d8383-ce8d-4c12-a7c3-744a2599f84f
+|youtube=@1Mongolz
+|youtube2=channel/UC59G6SyJsWl5AnXGty93gTA
+|created={{Org}}: 2013-08-20<br>{{CSGO}}: 2015-07-17
+|disbanded=
+}}
+
+
+'''The MongolZ''' is a [[:Category:Mongolia|Mongolian]] esports organization founded in 2013. They became the first Asian team to reach #1 in both the HLTV World Rankings and the Valve Regional Standings.
+
+They won [[Esports World Cup/2025|Esports World Cup 2025]] and became the first Asian team to reach a [[BLAST/Major/2025/Austin|Major Grand Final]], achieving this with the youngest average player age ever recorded in a Major final.
+
+==Timeline==
+{{Tabs dynamic
+|name1=2016
+|name2=2017
+|name3=2018
+|name4=2019
+|name5=2022
+|name6=2023
+|name7=2025
+|name8=2026
+|This=8
+|content1=
+* March 19th - '''The MongolZ''' replace [[ncl]] and [[Otgoo]] with [[element]] and [[kabal]]. <ref name="MongolZ switch two">{{cite web|archiveurl=https://web.archive.org/web/20160323035901/https://www.e-frag.net/news/events/1213/themongolz-change-two|archivedate=2016-03-23|url=https://www.e-frag.net/news/events/1213/themongolz-change-two|date=2016-03-19|title=The MongolZ change two|author=[[iAN]]|publisher=[[E-Frag]]}}</ref>
+* July 12th - [[Machinegun]] leaves '''The MongolZ''' to join [[Splyce]]. <ref name="Three players added to Splyce CS:GO roster">{{cite web|url=https://www.hltv.org/news/18258/splyce-complete-new-roster|title=Splyce complete new roster|date=2016-07-12|author=[[stich]]|publisher=[[HLTV]]}}</ref>
+* November 18th - [[Zilkenberg]] leaves '''The MongolZ'''. <ref name="Zilkenberg leaves">{{cite web|url=https://www.facebook.com/TheMongolZ/photos/a.801102386600098.1073741830.801059539937716/1244852012225131|title=Манай CS:GO багийн тоглогч Zilkenberg буюу Тэмүүлэн өнөөдөр албан ёсоор багаас гарсан бөгөөд|trans_title=Our CS:GO team player Zilkenberg or Temunun officially left the team today|language={{Flag|mn}} Mongolian|date=2016-07-18|author='''The MongolZ'''}}</ref>
+* December 13th - [[Machinegun]] re-joins the team. <ref name="Machinegun returns">{{cite web|url=https://www.facebook.com/TheMongolZ/photos/a.801102386600098.1073741830.801059539937716/1274253079285024|title=Machinegun returns to our CS:GO squad once again|date=2016-12-13|author='''The MongolZ'''}}</ref>
+
+|content2=
+* June 20th - [[Zilkenberg]] returns to '''The MongolZ''', replacing [[dobu]]. <ref name="Zilkenberg back, dobu out">{{cite web|url=https://www.hltv.org/news/20773/zilkenberg-returns-to-themongolz|date=2017-06-20|title=Zilkenberg returns to The MongolZ|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+* August 5th - [[Kabal]] leaves '''The MongolZ'''. <ref name="Kabal leaves">{{cite web|url=https://www.facebook.com/TheMongolZ/photos/a.813351432041860.1073741831.801059539937716/1516431858400477|title=Good luck further kabie!|date=2017-08-05|author='''The MongolZ'''}}</ref>
+* December 1st - [[Zilkenberg]] leaves '''The MongolZ'''. <ref name="MongolZ shuffle"/>
+* December 2nd - [[cTrl]] and [[cazze]] join '''The MongolZ''' while [[maaRaa]] replaces [[NokS]] as coach. <ref name="MongolZ shuffle">{{cite web|url=https://www.hltv.org/news/22174/zilkenberg-leaves-themongolz-prompting-roster-changes|title=Zilkenberg leaves TheMongolZ, prompting roster changes|date=2017-12-02|publisher=[[HLTV]]|author=[[BenjaCS]]}}</ref>
+
+|content3=
+* February 24th - [[Machinegun]] leaves the '''The MongolZ'''. <ref name="machinegun leaves">{{cite web|url=https://www.hltv.org/news/22887/machinegun-and-themongolz-part-ways|date=2018-02-24|title=Machinegun and TheMongolz parts ways|author=[[LucasAM]] |publisher=[[HLTV]]}}</ref>
+* September 19th - '''The MongolZ''' are signed by Chinese organization [[Storm Rider]]. <ref name="storm rider">{{cite web |url=https://www.hltv.org/news/24834/storm-rider-sign-themongolz-roster |title=Storm Rider sign The Mongolz roster|author=[[flam3z]]|date=2018-09-19|publisher=[[HLTV]]}}</ref>
+
+|content4=
+* May 5th - '''The MongolZ''' return with a lineup consisting of: [[Machinegun]], [[maaRaa]], [[neuz]], [[temk4wow]], and [[Annihilation]]. <ref name="The MongolZ return 2019">{{cite web |url=https://www.facebook.com/TheMongolZ/posts/2312176052159383|title=One last ride!!! Introducing our new lineup|author='''The MongolZ'''|date=2019-05-02}}</ref>
+
+|content5=
+* January 17th - '''The MongolZ''' return with a lineup consisting of [[ncl]], [[Tsogoo]], [[Machinegun]], [[MagnumZ]], [[starDUST]], and [[Noks]] as coach. <ref name="return 2022">{{cite web |url=https://www.facebook.com/TheMongolZ/posts/325467172919091|title=Зиак, Энэ оны эхний тэмцээнээр The MongolZ эргэн ирэлтээ зарлаж байгаадаа тун таатай байна|language={{Flag|mn}} Mongolian|trans_title=Yes, we're very pleased to announce The MongolZ's return for this year's competition|author='''The MongolZ''' |date=2022-01-17}}</ref>
+* May 3rd - '''The MongolZ''' acquire [[yAmi]] from [[D13]]. <ref name="-machinegun +yami">{{cite web|url=https://csgo.com.hk/2022/05/17/machinegun-retired-yami-to-the-mongolz/news/|title=Machinegun退役 yAmi加入The MongolZ|language={{Flag|hk}} Traditional Chinese|trans_title=Machinegun retires, yAmi joins The MongolZ|date=2022-05-17|author=[[LemonFox]]|publisher=[[TomorrowLAN]]}}</ref>
+* May 9th - [[Machinegun]] announces his retirement from ''[[Counter-Strike: Global Offensive]]''. <ref name="-machinegun +yami"/>
+* May 10th - [[Noks]] steps down the team. <ref name="+senzu"/>
+* June 6th - '''The MongolZ''' sign [[Senzu]] and part ways with [[starDUST]]. <ref name="+senzu">{{cite web|url=https://csgo.com.hk/2022/06/07/senzu-joins-the-mongolz-ar1ko-joins-the-shine/news/|title=Senzu加入The MongolZ ar1ko加盟The Shine|language={{Flag|hk}} Traditional Chinese|trans_title=Senzu joins The MongolZ ar1ko joins The Shine|date=2022-06-07|author=[[LemonFox]]|publisher=[[TomorrowLAN]]}}</ref>
+* July 25th - [[MagnumZ]] is acquired by [[Aravt]]. <ref name="-magnumz">{{cite web|url=https://www.facebook.com/photo/?fbid=439975758144242|date=2022-07-25|title=The MongolZ багт хүчин зүтгэж байсан MagnumZ нь манай багийн 5 дахь гишүүнээр нэгдэж байгааг дуулгахад таатай байна|language={{Flag|mn}} Mongolian|trans_title=We are pleased to announce that MagnumZ, formerly of The MongolZ, is joining our team as our 5th member|author=[[Aravt]]}}</ref>
+* August 1st - [[mzinho]] joins '''The MongolZ''' on trial.  <ref name="mzinho trial">{{cite web|url=https://csgo.com.hk/2022/08/09/the-mongolz-trial-training-mzinho/news/|date=2022-08-09 |trans_title=The MongolZ trial mzinho|language={{Flag|hk}} Traditional Chinese|title=The MongolZ 試訓mzinho|publisher=[[TomorrowLAN]]|author=[[LemonFox]]}}</ref>
+* August 10th - '''The MongolZ''' add [[PRISM]] as stand-in and part ways with [[mzinho]].  <ref name="prism -mzinho">{{cite web|url=https://csgo.com.hk/2022/08/16/the-transfer-and-transfer-news-august-14-to-august-15-spinx-is-transferred-to-vitality-top-nip-lineup-before-rmr-preselection/news/|date=2022-08-16|trans_title=Team transfer and transfer news (August 14th to August 15th)...|language={{Flag|hk}} Traditional Chinese|title=隊伍調動及轉會消息 (8月14日至8月15日)...|publisher=[[TomorrowLAN]]|author=[[LemonFox]]}}</ref>
+* October 17th - '''The MongolZ''''s lineup leaves to reform [[Mazaalai]]. <ref name="mazaalai 2022">{{cite web|url=https://csgo.com.hk/2022/10/19/the-mongolz-lineup-turned-to-mazalai/news/|date=2022-10-19 |title=The MongolZ陣容轉為Mazaalai|language={{Flag|hk}} Traditional Chinese |trans_title=The MongolZ lineup shifts to Mazaalai|publisher=[[TomorrowLAN]]|author=[[LemonFox]]}}</ref>
+
+|content6=
+* April 3rd - '''The MongolZ''' reform as an organization-less team with a roster consisting of: [[bLitz]], [[Techno4K]], [[Bart4k]], [[ANNIHILATION]], and [[hasteka]] after the lineup leaves [[IHC Esports]]. Additionally, [[maaRaa]] joins as coach. <ref name="the mongolz 2023">{{cite web|url=https://www.hltv.org/news/35905/former-ihc-players-revive-themongolz-ahead-of-rmr|title=Former IHC players revive TheMongolZ ahead of RMR|date=2023-04-03|publisher=[[HLTV]]|author=[[LucasAM]]}}</ref>
+* May 31st - '''The MongolZ''' replace [[Bart4k]] and [[ANNIHILATION]] with [[mzinho]] and [[910]]. <ref name="update 2023">{{cite web|url=https://www.hltv.org/news/36390/themongolz-replace-bart4k-and-annihilation|date=2023-05-31|title=TheMongolz replace Bart4k and ANNIHILATION|author=[[King Dempz]]|publisher=[[HLTV]]}}</ref>
+* September 4th - '''The MongolZ''' part ways with [[hasteka]]. <ref name="-hasteka">{{cite web|url=https://twitter.com/MongolzCs/status/1698681641907179742|date=2023-09-04|title=We announces the Hasteka officially leaving the team|author='''The MongolZ'''}}</ref>
+* September 7th - '''The MongolZ''' acquire [[Senzu]] from [[Team NKT]]. <ref name="+Senzu23">{{cite web|url=https://www.facebook.com/TheMongolZ/videos/644609094511620/|date=2023-09-07|title=WELCOME TO THE MONGOLZ|author='''The MongolZ'''}}</ref>
+
+|content7=
+* October 22nd - '''The MongolZ''' bench [[Senzu]]. <ref name="senzu bench">{{cite web|url=https://x.com/1mongolz/status/1981029679831425467|date=2025-10-22|title=Today, we made the difficult decision to move Senzu to the bench|author='''The MongolZ'''}}</ref>
+* December 31st - '''The MongolZ''' acquire [[cobrazera]] from [[The Huns Esports]]. <ref name="+cobra">{{cite web|url=https://x.com/1mongolz/status/2006399375556378918|date=2025-12-31|title=The Roster is Locked|author='''The MongolZ'''}}</ref>
+
+|content8=
+* February 13th - '''The MongolZ''' loan [[Senzu]] to [[Passion UA]]. <ref name="senzu loan">{{cite web|url=https://x.com/1mongolz/status/2022370565068304406|date=2026-02-13|title=On loan to Passion UA|author='''The MongolZ'''}}</ref>
+* April 27th - [[Senzu]]'s loan to [[Passion UA]] ends, '''The MongolZ''' loan him to [[BC.Game Esports]]. <ref name="senzu loan2">{{cite web|url=https://x.com/1mongolz/status/2048792109818208574|date=2026-04-27|title=On loan|author='''The MongolZ'''}}</ref>
+* June 23rd - [[Senzu]] is acquired by [[BC.Game Esports]] on a permanent basis. <ref name="-senzu">{{cite web|url=https://x.com/1mongolz/status/2069452780235018325|title=Senzu|date=2026-06-23|author='''The MongolZ'''}}</ref>
+* July 9th - [[mzinho]] is acquired by [[BC.Game Esports]]. <ref name="-mzinho">{{cite web|url=https://x.com/1mongolz/status/2075267046125011348|title=Thank you, mzinho|date=2026-07-09|author='''The MongolZ'''}}</ref>
+* July 12th - '''The MongolZ''' bench [[cobrazera]], acquire [[tikuak]] from [[Chinggis Warriors]], and promote [[DarkMeister]] from the [[The MongolZ Academy|academy team]]. <ref name="cobrazera bench">{{cite web|url=https://x.com/1mongolz/status/2076199929937310132|title=cobrazera has been moved to the bench and steps away from our active lineup|date=2026-07-12|author='''The MongolZ'''}}</ref><ref name="+tikuak +DarkMeister">{{cite web|url=https://x.com/1mongolz/status/2076271684416643414|title=Introducing the newest additions to The MongolZ CS2 roster from The MongolZ Academy|date=2026-07-12|author='''The MongolZ'''}}</ref>
+* September 15th - '''The MongolZ''' bench [[tikuak]] and [[DarkMeister]]. <ref name="tikuak darkmeister bench">{{cite web|url=https://x.com/1mongolz/status/2099830616854552802|title=DarkMeister and tikuak have been moved to the bench and step away from our active lineup|date=2026-09-15|author='''The MongolZ'''}}</ref>
+* September 27th - [[tikuak]] is acquired by [[Chinggis Warriors]]. <ref name="-tikuak">{{cite web|url=https://x.com/1mongolz/status/2104149067953733717|title=tikuak joins the Chinggis Warriors as of today|date=2026-09-27|author='''The MongolZ'''}}</ref>
+* October 5th - '''The MongolZ''' reinstate [[cobrazera]] to the active roster and acquire [[nin9]] from [[The Huns Esports]] to complete their lineup. <ref name="+nin9 +cobrazera">{{cite web|url=https://x.com/1mongolz/status/2107002854292468137|title=Introducing the newest addition to The MongolZ CS2 roster|date=2026-10-05|author='''The MongolZ'''}}</ref>
+}}
+
+==Player Roster==
+{{Tabs dynamic
+|name1={{GameNoLink/cs2}}&nbsp;CS2
+|name2={{GameNoLink/csgo}}&nbsp;CS:GO
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=mn|id=bLitz|name=Garidmagnai Byambasuren|igl=y|joindate=2023-04-03 <ref name="the mongolz 2023"/>}}
+|{{Person|flag=mn|id=Techno4K|name=Sodbayar Munkhbold|joindate=2023-04-03 <ref name="the mongolz 2023"/>}}
+|{{Person|flag=mn|id=910|name=Usukhbayar Banzragch|joindate=2023-05-31 <ref name="update 2023/>}}
+|{{Person|flag=mn|id=cobrazera|name=Anarbileg Uuganbayar|joindate={{abbr|2025-12-31|Was inactive from 2026-07-12 to 2026-10-05}} <ref name="+cobra"/><ref name="cobrazera bench"/><ref name="+nin9 +cobrazera"/>}}
+|{{Person|flag=mn|id=nin9|name=Yesuntumur Gantulga|joindate=2026-10-05 <ref name="+nin9 +cobrazera"/>}}
+|{{Person|flag=mn|id=maaRaa|role=Coach|name=Erdenedalai Bayanbat|joindate=2023-04-03 <ref name="the mongolz 2023"/>}}
+}}
+
+===Inactive===
+{{Squad|status=inactive
+|{{Person|flag=mn|id=DarkMeister|name=Ireedui Dugarsuren|joindate=2026-07-12 <ref name="+tikuak +DarkMeister/>|inactivedate=2026-09-15 <ref name="tikuak darkmeister bench"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=mn|id=tikuak|name=Zolbayar Chimedtseren|joindate=2026-07-12 <ref name="+tikuak +DarkMeister/>|inactivedate=2026-09-15 <ref name="tikuak darkmeister bench"/>|leavedate=2026-09-27 <ref name="-tikuak"/>|newteam=chinggis}}
+|{{Person|flag=mn|id=mzinho|name=Ayush Batbold|joindate=2023-05-31 <ref name="update 2023"/>|leavedate=2026-07-09 <ref name="-mzinho"/>|newteam=bc.game}}
+|{{Person|flag=mn|id=Senzu|team=bc.game|role=On Loan|name=Azbayar Munkhbold|joindate=2023-09-07 <ref name="+Senzu23"/>|inactivedate={{abbr|2025-10-22|Was on loan to Passion UA from 2026-02-13 to 2026-04-27}} <ref name="senzu bench"/><ref name="senzu loan"/><ref name="senzu loan2"/>|leavedate=2026-06-23 <ref name="-senzu"/>|newteam=bc.game}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=mn|id=cobrazera|team=mongolz|name=Anarbileg Uuganbayar|for=Techno4K|forflag=mn|forname=	Sodbayar Munkhbold|tournament={{LeagueIconSmall/fissure}} [[FISSURE/Playground/3|FISSURE Playground #3]] <ref>{{cite web|url=https://x.com/1mongolz/status/2095406456065659157|title=We will participate in “FISSURE Playground 3” with the following roster: bLitz, 910, tikuak, DarkMeister, and cobrazera|date=2026-09-03|author='''The MongolZ'''}}</ref>}}
+{{Stand-in|flag=mn|id=controlez|team=chinggis warriors|name=Unudelger Baasanjargal|tournament={{LeagueIconSmall/custom|StarLadder Budapest Major 2025 allmode.png|link=StarLadder/2025/Major}} [[StarLadder/2025/Major|StarLadder Budapest Major 2025]] <ref name="controlez major">{{cite web|url=https://t.me/mongolzcs2/2452|title=Тэмцээнүүдийн хуваарь|trans_title=Tournament schedules|language={{Flag|mn}} Mongolian|date=2025-10-30|author='''The MongolZ'''}}</ref><br>{{LeagueIconSmall/custom|BLAST Rivals icon allmode.png|link=BLAST/Rivals/2025/Fall}} [[BLAST/Rivals/2025/Fall|BLAST Rivals Fall 2025]] <ref name="controlez major"/><br>{{LeagueIconSmall/iem}} [[Intel Extreme Masters/2025/Chengdu|IEM Chengdu 2025]] <ref>{{cite web|url=https://x.com/1mongolz/status/1981354183384322259|title=We have decided that controlez will play as a stand-in for IEM Chengdu 2025|date=2025-10-23|author='''The MongolZ'''}}</ref>}}
+}}
+
+|content2=
+===Former===
+{{Tabs dynamic
+|name1=2023
+|name2=2022
+|name3=2019
+|name4=2015 – 2018
+|This=1
+
+|content1=
+{{Squad|status=former|title=Former Players
+|{{Person|flag=mn|id=hasteka|name=Chinguun Bayarmaa|joindate=2023-04-03 <ref name="the mongolz 2023"/>|leavedate=2023-09-04 <ref name="-hasteka"/>|newteam=Clutch Gaming}}
+|{{Person|flag=mn|id=ANNIHILATION|name=Tuvshintugs Nyamdorj|joindate=2023-04-03 <ref name="the mongolz 2023"/>|leavedate=2023-05-31 <ref name="update 2023"/>|newteam=atox esports 2024}}
+|{{Person|flag=mn|id=Bart4k|name=Baatarkhuu Batbold|joindate=2023-04-03 <ref name="the mongolz 2023"/>|leavedate=2023-05-31 <ref name="update 2023"/>|newteam=the huns}}
+}}
+
+|content2=
+{{Squad|status=former
+|{{Person|flag=mn|id=ncl|igl=yes|name=Bold Batsukh|joindate=2022-01-17 <ref name="return 2022"/> |leavedate=2022-10-17 <ref name="mazaalai 2022"/>|newteam=Mazaalai}}
+|{{Person|flag=mn|id=Tsogoo|name=Tsog Mashbat|joindate=2022-01-17 <ref name="return 2022"/>|leavedate=2022-10-17 <ref name="mazaalai 2022"/>|newteam=Mazaalai}}
+|{{Person|flag=mn|id=yAmi|name=Yalalt Oyunbileg|joindate=2022-05-03 <ref name="-machinegun +yami"/>|leavedate=2022-10-17 <ref name="mazaalai 2022"/>|newteam=Mazaalai}}
+|{{Person|flag=mn|id=Senzu|name=Azbayar Munkhbold|joindate=2022-06-06 <ref name="+senzu"/>|leavedate=2022-10-17 <ref name="mazaalai 2022"/>|newteam=Mazaalai}}
+|{{Person|flag=mn|id=PRISM|role=Stand-in|name=Irmuun Tuul|joindate=2022-08-10 <ref name="prism -mzinho"/>|leavedate=2022-10-17 <ref name="mazaalai 2022"/>|newteam=Mazaalai}}
+}}
+
+{{Squad|status=former|title=Former Players
+|{{Person|flag=mn|id=mzinho|role=Trial|name=Ayush Batbold|joindate=2022-08-01 <ref name="mzinho trial"/>|leavedate=2022-08-10 <ref name="prism -mzinho"/>|newteam=the mongolz}}
+|{{Person|flag=mn|id=MagnumZ|name=Telmen Khurelkhuu|joindate=2022-01-17 <ref name="return 2022"/>|leavedate=2022-07-25 <ref name="-magnumz"/>|newteam=aravt}}
+|{{Person|flag=mn|id=starDUST|name=Temuulen Erdenebayar|joindate=2022-01-17 <ref name="return 2022"/>|leavedate=2022-06-06 <ref name="+senzu"/>|newteam=clutch gaming}}
+|{{Person|flag=mn|id=Noks|role=Coach|name=Ganbileg Erdenebold|joindate=2022-01-17 <ref name="return 2022"/>|leavedate=2022-05-10 <ref name="+senzu"/>|newteam=}}
+|{{Person|flag=mn|id=Machinegun|name=Enkhtaivan Lkhagva|joindate=2022-01-17 <ref name="return 2022"/>|leavedate=2022-05-09 <ref name="-machinegun +yami"/>|newteam=retired}}
+}}
+
+|content3=
+{{Squad|status=former
+|{{Person|flag=mn|id=Machinegun|name=Enkhtaivan Lkhagva|joindate=2019-05-02 <ref name="The MongolZ return 2019"/>|leavedate=2019-??-??|newteam=mazaalai}}
+|{{Person|flag=mn|id=maaRaa|name=Erdenedalai Bayanbat|joindate=2019-05-02 <ref name="The MongolZ return 2019"/>|leavedate=2019-??-??|newteam=born in mn}}
+|{{Person|flag=mn|id=neuz|name=Uuganbayar Nyam-Otgon|joindate=2019-05-02 <ref name="The MongolZ return 2019"/>|leavedate=2019-??-??|newteam=august}}
+|{{Person|flag=mn|id=temk4wow|name=Temuulen Byambasuren|joindate=2019-05-02 <ref name="The MongolZ return 2019"/>|leavedate=2019-??-??|newteam=retired}}
+|{{Person|flag=mn|id=Annihilation|name=Tuvshintugs Nyamdorj|joindate=2019-05-02 <ref name="The MongolZ return 2019"/>|leavedate=2019-??-??|newteam=hooliganz (mongolian team)}}
+}}
+
+|content4=
+{{Squad|status=former
+|{{Person|flag=mn|id=Tsogoo|name=Tsog Mashbat|joindate=2015-07-17|leavedate=2018-09-19 <ref name="storm rider"/>|newteam=storm rider}}
+|{{Person|flag=mn|id=ncl|name=Bold Batsukh|joindate=2016-09-12|leavedate=2018-09-19 <ref name="storm rider"/>|newteam=storm rider}}
+|{{Person|flag=mn|id=maaRaa|name=Erdenedalai Bayanbat|joindate=2018-03-??|leavedate=2018-09-19 <ref name="storm rider"/>|newteam=storm rider}}
+|{{Person|flag=mn|id=nin9|name=Yesuntumur Gantulga|joindate=2018-05-02|leavedate=2018-09-19 <ref name="storm rider"/>|newteam=storm rider}}
+|{{Person|flag=mn|id=neuz|name=Uuganbayar Nyam-Otgon|joindate=2018-??-??|leavedate=2018-09-19 <ref name="storm rider"/>|newteam=storm rider}}
+}}
+
+{{Squad|status=former|title=Former Players
+|{{Person|flag=mn|id=BestronG|name=Khurts Artssed|joindate=2018-07-??|role=Coach|leavedate=2018-09-19 <ref name="storm rider"/>|newteam=storm rider}}
+|{{Person|flag=mn|id=temk4wow|name=Temuulen Byambasuren|joindate=2018-03-??|leavedate=2018-??-??|newteam=the mongolz}}
+|{{Person|flag=mn|id=hang4u|name=Khangai Munkhuu|joindate=2018-03-??|leavedate=2018-??-??|newteam=hooliganz (mongolian team)}}
+|{{Person|flag=mn|id=maaRaa|name=Erdenedalai Bayanbat|joindate=2017-12-02 <ref name="MongolZ shuffle"/>|role=Coach|leavedate=2018-03-??|newteam=the mongolz}}
+|{{Person|flag=mn|id=cazze|name=Telmen Nyamdorj|joindate=2017-12-02 <ref name="MongolZ shuffle"/>|leavedate=2018-02-??|newteam=retired}}  
+|{{Person|flag=mn|id=Machinegun|name=Enkhtaivan Lkhagva|joindate=2016-12-13 <ref name="Machinegun returns"/>|leavedate=2018-02-24 <ref name="machinegun leaves"/>|newteam=eclipse}}
+|{{Person|flag=mn|id=cTrl|name=Unudelger Baasanjargal|joindate=2017-11-28 <ref name="MongolZ shuffle"/>|leavedate=2017-12-??|newteam=2990 esports 2019}} 
+|{{Person|flag=mn|id=maaRaa|name=Erdenedalai Bayanbat|role=Backup|joindate=2016-09-12 <ref name="Zilkenberg back, dobu out"/>|leavedate=2017-12-02 <ref name="MongolZ shuffle"/>|newteam=the mongolz}}
+|{{Person|flag=mn|id=Noks|role=Coach|name=Ganbileg Erdenebold|joindate=2016-09-12 <ref name="Zilkenberg back, dobu out"/>|leavedate=2017-12-02 <ref name="MongolZ shuffle"/>|newteam=the mongolz|newrole=Coach}}
+|{{Person|flag=mn|id=Zilkenberg|name=Temuulen Battulga|joindate=2017-06-20 <ref name="Zilkenberg back, dobu out"/>|leavedate=2017-12-01 <ref name="MongolZ shuffle"/>|newteam=august}}
+|{{Person|flag=mn|id=Kabal|name=Bat-Enkh Batbayar|joindate=2016-09-12|leavedate=2017-08-05 <ref name="Kabal leaves"/>|newteam=5power club}}
+|{{Person|flag=mn|id=dobu|name=Gan-Erdene Batbold|joindate=2016-05-??|leavedate=2017-06-20 <ref name="Zilkenberg back, dobu out"/>|newteam=5power club}}
+|{{Person|flag=mn|id=Zilkenberg|name=Temuulen Battulga|joindate=2015-07-??|leavedate=2016-11-18 <ref name="Zilkenberg leaves"/>|newteam=kharum}}
+|{{Person|flag=mn|id=element|name=Erdenetsogt Tengis|joindate=2016-03-19 <ref name="MongolZ switch two"/>|leavedate=2016-08-??|newteam=kharum}}
+|{{Person|flag=mn|id=Machinegun|name=Enkhtaivan Lkhagva|joindate=2015-11-??|igl=yes|leavedate=2016-07-12 <ref name="Three players added to Splyce CS:GO roster"/>|newteam=splyce 2015}}
+|{{Person|flag=mn|id=maaRaa|role=Coach|name=Erdenedalai Bayanbat|joindate=2016-??-??|leavedate=2016-??-??|newteam=born in mn}}
+|{{Person|flag=mn|id=kabal|name=Bat-Enkh Batbayar|joindate=2016-03-19 <ref name="MongolZ switch two"/>|leavedate=2016-06-??|newteam=born in mn}}
+|{{Person|flag=mn|id=Otgoo|name=Otgonjargal Ganzorig|joindate=2015-07-??|leavedate=2016-03-19 <ref name="MongolZ switch two"/>|newteam=retired}}
+|{{Person|flag=mn|id=ncl|name=Bold Batsukh|joindate=2015-11-??|leavedate=2016-03-19 <ref name="MongolZ switch two"/>|newteam=mongolz}}
+|{{Person|flag=mn|id=fRost|name=Odbayar Altangerel|joindate=2015-07-??|leavedate=2015-11-??|newteam=savor the fear}}
+|{{Person|flag=mn|id=maaRaa|name=Erdenedalai Bayanbat|joindate=2015-07-??|leavedate=2015-11-??|newteam=the mongolz}}
+}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=mn|id=kaz|name=Bilguunbat Enkhbayar|role=Founder, CEO|joindate=2024-01-01 <ref name="owner">{{inside source|source=Winter}}</ref>}}
+|{{Person|flag=mn|id=darkis|name=Nasandelger Namsrai|role=Founder, COO|joindate=2024-01-01 <ref name="owner"/>}}
+|{{Person|flag=mn|id=Winter|name=Munkhkhishig Saruulgerel|role=Manager|joindate=2023-04-03 <ref name="the mongolz 2023"/>}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=true
+|name1=Achievements |content1={{Team achievements table|team=The MongolZ}}
+|name2=Recent Matches |content2={{Team recent matches table|team=The MongolZ}}
+}}
+
+==Trivia==
+*Declared as official athletes of Mongolia's national team. <ref>{{cite web|url=https://x.com/MESA_HQ/status/1895440991899066879|title=Say it louder! The National Team of MONGOLIA – “The MongolZ”|date=2025-02-28|author=[[MESA]]}}</ref>
+
+==Gallery==
+===Rosters===
+====''Counter-Strike 2''====
+<gallery mode="packed-hover" heights="200px">
+The MongolZ at Esports World Cup 2026.jpg|The MongolZ at [[Esports World Cup/2026|Esports World Cup 2026]]<br><small>From left to right:</small><br>[[tikuak]] ∙ [[Techno4K]] ∙ [[DarkMeister]] ∙ [[910]] ∙ [[bLitz]]
+The MongolZ at IEM Melbourne 2025.jpg|The MongolZ at [[Intel Extreme Masters/2025/Melbourne|IEM Melbourne 2025]]<br><small>From left to right:</small><br>[[Senzu]] ∙ [[mzinho]] ∙ [[910]] ∙ [[Techno4K]] ∙ [[bLitz]]
+The MongolZ at Skyesports Championship 2024.jpg|The MongolZ at [[Skyesports/Championship/2024|Skyesports Championship 2024]]<br><small>From left to right:</small><br>[[Techno4K]] ∙ [[bLitz]] ∙ [[Senzu]] ∙ [[maaRaa]] ∙ [[910]] ∙ [[mzinho]]
+</gallery>
+
+====''Global Offensive''====
+<gallery mode="packed-hover" heights="200px">
+MongolZ @ IEM Oakland 2017.jpg|The MongolZ at [[Intel Extreme Masters/Season XII/Oakland|IEM Oakland 2017]]<br><small>From left to right:</small><br>[[maaRaa]] ∙ [[Zilkenberg]] ∙ [[Tsogoo]] ∙ [[Machinegun]] ∙ [[ncl]]
+MongolZ @ IEM Katowice 2016.jpg|The MongolZ at [[Intel Extreme Masters/Season X/World Championship|IEM Katowice 2016]]<br><small>From left to right:</small><br>[[Tsogoo]] ∙ [[Machinegun]] ∙ [[ncl]] ∙ [[Zilkenberg]] ∙ [[otgoo]]
+</gallery>
+
+===Logos===
+<gallery mode="packed" heights="200px">
+The MongolZ lightmode.png|Original logo<br><small>(until June 12<sup>th</sup>, 2023)</small>
+The MongolZ 2023 allmode.png|Second logo<br><small>(until February 3<sup>rd</sup>, 2024)</small>
+The MongolZ 2024 allmode.png|Third logo<br><small>(until March 16<sup>th</sup>, 2024)</small>
+</gallery>
+
+==References==
+{{Reflist}}
+<br>
+{{Team roster}}

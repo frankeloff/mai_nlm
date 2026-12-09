@@ -1,0 +1,124 @@
+{{Liquipedia links/FlyQuest}}
+{{Tabs static
+|name1={{Team|flyquest}}
+|name2={{Team|flyquest red}}
+|This=1
+}}
+{{Tabs static
+|name1=Overview|link1=FlyQuest
+|name2=Results|link2=FlyQuest/Results
+|name3=Matches|link3=FlyQuest/Matches
+}}
+{{Infobox team
+|name=FlyQuest
+|image=FlyQuest 2021 full allmode.png
+|location=United States
+|location2=Australia
+|region=Oceania
+|founders={{Flag|us}} Wes Edens
+|igl={{Flag|au}} [[aliStair]]
+|coaches={{Flag|au}} [[AZR]]
+|manager={{Flag|au}} [[GoMeZ]]
+|cs2=y
+|ceo={{Flag|us}} Brian Anderson
+|website=https://flyquest.gg/
+|twitter=FlyQuestCS
+|facebook=FlyQuestSports
+|instagram=flyquest
+|youtube=Flyquest
+|faceit=1e92429e-dd68-4e09-bab3-3c26ebe276df
+|twitch=flyquest
+|tiktok=FlyQuest
+|created={{Org}}: 2017-01-06 <br>{{CS2}}: 2024-03-28
+}}
+
+
+'''FlyQuest''' is an [[:Category:America|American]] professional esports organization founded by [[:wikipedia:Milwaukee Bucks|Milwaukee Bucks]] owner [[:wikipedia:Wes Edens|Wes Edens]].
+
+==Timeline==
+{{Tabs dynamic
+|name1=2024
+|name2=2025
+|name3=2026
+|This=3
+
+|content1=
+* March 28th - '''FlyQuest''' enter ''[[Counter-Strike 2]]'' by signing [[Jeeves]], a roster consisting of: [[INS]], [[aliStair]], [[Liazz]], [[Vexite]], [[dexter]], and [[erkaSt]] as coach. <ref name="+Jeeves">{{cite web|url=https://twitter.com/FlyQuestCS/status/1773481183688724707|date=2024-03-28|title=Everyone's favorite Australian Counter-Strike team isn't going anywhere|author='''FlyQuest'''}}</ref>
+* June 13th - '''FlyQuest''' hire [[GoMeZ]] as a manager. <ref name="+gomez">{{cite web|url=https://x.com/FlyQuestCS/status/1801041796866142563|title=Need someone who can keep an eye on the boys|date=2024-06-12|author='''FlyQuest'''}}</ref>
+* September 11th - '''FlyQuest''' sign [[JTR]] as an assistant coach. <ref name="+JTR">{{cite web|url=https://x.com/JTR_cs/status/1833806469495419178|title=Happy to announce that I’ve joined @FlyQuest as an Assistant Coach!|date=2024-09-11|author=[[JTR]]}}</ref>
+* December 19th - '''FlyQuest''' bench [[aliStair]]. <ref name="aliStair bench">{{cite web|url=https://x.com/FlyQuestCS/status/1869658112363503928|title=Today we're announcing an update for our CS2 lineup|date=2024-12-19|author='''FlyQuest'''}}</ref>
+* December 30th - '''FlyQuest''' sign [[regali]]. <ref name="+regali">{{cite web|url=https://x.com/FlyQuestCS/status/1873662842672660485|title=Welcome @regali_cs as our new AWPer!|date=2024-12-30|author='''FlyQuest'''}}</ref>
+
+|content2=
+* January 4th - '''FlyQuest''' release [[aliStair]]. <ref name="-aliStair">{{cite web|url=https://x.com/FlyQuestCS/status/1875437007796646366|title=Today marks the release of @aliStair_CS|date=2025-01-04|author='''FlyQuest'''}}</ref>
+* March 14th - '''FlyQuest''' bench [[dexter]]. <ref name="dexter bench">{{cite web|url=https://x.com/FlyQuestCS/status/1900502187005841622|title=We’re announcing a change to our CS2 roster|date=2025-03-14|author='''FlyQuest'''}}</ref>
+* March 15th - '''FlyQuest''' sign [[nettik]]. <ref name="+nettik">{{cite web|url=https://x.com/FlyQuestCS/status/1900698598284677482|title=Meet the newest addition to our roster, @nettiknz|date=2025-03-15|author='''FlyQuest'''}}</ref>
+* April 19th - '''FlyQuest''' release [[dexter]]. <ref name="-dexter">{{cite web|url=https://x.com/FlyQuestCS/status/1913382040193413516|title=Today we say farewell to @dextersjourney|date=2025-04-19|author='''FlyQuest'''}}</ref>
+* July 9th - '''FlyQuest''' acquire [[jks]] from [[Team Liquid]]. <ref name="+jks">{{cite web|url=https://x.com/FlyQuestCS/status/1942887719937487255|title=Justice for @jks_CS|date=2025-07-09|author='''FlyQuest'''}}</ref>
+* July 11th - '''FlyQuest''' part ways with [[Liazz]]. <ref name="-Liazz">{{cite web|url=https://x.com/FlyQuestCS/status/1943581024836886961|title=Today we bid farewell to @liazzgo|date=2025-07-11|author='''FlyQuest'''}}</ref>
+* August 20th - '''FlyQuest''' bench [[erkaSt]]. <ref name="erkaSt bench">{{cite web|url=https://x.com/FlyQuestCS/status/1958088939488624729|title=Today we’ve decided to bench @erkaStCSGO as we move in a different direction|date=2025-08-20|author='''FlyQuest'''}}</ref>
+* October 26th - '''FlyQuest''' sign [[AZR]] as coach. <ref name="+azr">{{cite web|url=https://x.com/FlyQuestCS/status/1982358139044610419|title=Cheeky announcement before we play today|date=2025-10-26|author='''FlyQuest'''}}</ref>
+
+|content3=
+* January 4th - '''FlyQuest''' bench and transfer-list [[regali]] by mutual agreement. <ref name="bench regali">{{cite web|url=https://x.com/FlyQuestCS/status/2007759078278500478|title=Thank you, @regali_cs, for the journey we’ve shared and for everything you’ve achieved together with the boys|date=2026-01-04|author='''FlyQuest'''}}</ref>
+* January 5th - '''FlyQuest''' acquire [[story]] from [[SAW]]. <ref name="+story">{{cite web|url=https://x.com/FlyQuestCS/status/2008131564111286461|title=Welcome @storycs2_ as our new AWPer|date=2026-01-05|author='''FlyQuest'''}}</ref>
+* April 10th - '''FlyQuest''' release [[regali]]. <ref name="-regali">{{cite web|url=https://x.com/regali_cs/status/2042633562369774002|title=I am free agent and open to offers as of now|date=2026-04-10|author=[[regali]]}}</ref>
+* July 2nd - '''FlyQuest''' bench [[story]]. <ref name="story bench">{{cite web|url=https://x.com/FlyQuestCS/status/2072621338057990400|title=Today, we say thank you to @storycs2_, who is no longer part of our active lineup|date=2026-07-02|author='''FlyQuest'''}}</ref>
+* July 3rd - [[story]] is acquired by [[SAW]]. <ref name="-story">{{cite web|url=https://saw.gg/welcome-home-a-new-chapter-begins-for-saw-counter-strike/|title=Welcome home: A new chapter begins for SAW Counter-Strike|date=2026-07-03|author=[[SAW]]}}</ref>
+* August 12th - '''FlyQuest''' part ways with [[JTR]]. <ref name="Thank You JTR">{{cite web|url=https://x.com/FlyQuestCS/status/2087584943102726585|title=Today we bid farewell to our analyst, @JTR_cs|date=2026-08-12|author='''FlyQuest'''}}</ref>
+* September 2nd - '''FlyQuest''' sign [[aliStair]]. <ref name="+aliStair">{{cite web|url=https://x.com/FlyQuestCS/status/2094983964775617001|title=Welcome back @aliStair_CS|date=2026-09-02|author='''FlyQuest'''}}</ref>
+}}
+
+==Player Roster==
+===Active===
+{{Squad|status=active
+|{{Person|flag=au|id=INS|name=Joshua Potter|joindate=2024-03-28 <ref name="+Jeeves"/>}}
+|{{Person|flag=au|id=Vexite|name=Declan Portelli|joindate=2024-03-28 <ref name="+Jeeves"/>}}
+|{{Person|flag=nz|id=nettik|name=Corey Browne|joindate=2025-03-15 <ref name="+nettik"/>}}
+|{{Person|flag=au|id=jks|name=Justin Savage|joindate=2025-07-09 <ref name="+jks"/>}}
+|{{Person|flag=au|id=aliStair|igl=y|name=Alistair Johnston|joindate=2026-09-02 <ref name="+aliStair"/>}}
+|{{Person|flag=au|id=AZR|role=Coach|name=Aaron Ward|joindate=2025-10-26 <ref name="+azr"/>}}
+}}
+
+===Former===
+{{Squad|status=Former|title=Former Players
+|{{Person|flag=pt|id=story|name=João Vieira|joindate=2026-01-05 <ref name="+story"/>|inactivedate=2026-07-02 <ref name="story bench"/>|leavedate=2026-07-03 <ref name="-story"/>|newteam=saw}}
+|{{Person|flag=ro|id=regali|name=Iulian Harjău|joindate=2024-12-30 <ref name="+regali"/>|inactivedate=2026-01-04 <ref name="bench regali"/>|leavedate=2026-04-10 <ref name="-regali"/>|newteam=ef}}
+|{{Person|flag=mn|id=erkaSt|name=Erdenetsogt Gantulga|role=Coach|joindate=2024-03-28 <ref name="+Jeeves"/>|inactivedate=2025-08-20 <ref name="erkaSt bench"/>|leavedate=2025-??-??|newteam=nexvoid}}
+|{{Person|flag=au|id=Liazz|name=Jay Tregillgas|joindate=2024-03-28 <ref name="+Jeeves"/>|leavedate=2025-07-11 <ref name="-Liazz"/>|newteam=THUNDERdOWNUNDER}}
+|{{Person|flag=au|id=dexter|name=Christopher Nong|igl=y|joindate=2024-03-28 <ref name="+Jeeves"/>|inactivedate=2025-03-14 <ref name="dexter bench"/>|leavedate=2025-04-19 <ref name="-dexter"/>|newteam=THUNDERdOWNUNDER}}
+|{{Person|flag=au|id=aliStair|name=Alistair Johnston|joindate=2024-03-28 <ref name="+Jeeves"/>|inactivedate=2024-12-19 <ref name="aliStair bench"/>|leavedate=2025-01-04 <ref name="-aliStair"/>|newteam=semperfi esports}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=us|id=Wrongbutton|name=Brian Anderson|role={{abbr|CEO|Chief Executive Officer}}|joindate=2022-12-08 <ref>{{cite web|url=https://twitter.com/FlyQuest/status/1600901486023561216|title=Please join us in welcoming our new Chief Executive Officer, Brian Anderson!|date=2022-12-08|author='''FlyQuest'''}}</ref>}}
+|{{Person|flag=au|id=PapaSmithy|link=leagueoflegends:PapaSmithy|name=Christopher Smith|role=President & {{abbr|CGO|Chief Gaming Officer}}|joindate=2022-11-10 <ref>{{cite web|url=https://twitter.com/FlyQuest/status/1590744003347382272|title=Please welcome our new President and Chief Gaming Officer Chris "@PapaSmithy" Smith!|date=2022-11-10|author='''FlyQuest'''}}</ref>}}
+|{{Person|flag=ca|id=missharvey|name=Stephanie Harvey|role={{abbr|CCO|Chief Culture Officer}}|joindate=2023-06-01 <ref>{{cite web|url=https://twitter.com/missharvey/status/1664331407773032448|title=THIS IS US. WE ARE HERE TO STAY|date=2023-06-01|author=[[missharvey]]}}</ref>}}
+|{{Person|flag=us|id=PewPewU|link=smash:PewPewU|name=Kevin Toy|role=Esports Project Manager|joindate=2023-09-15 <ref>{{cite web|url=https://twitter.com/_PewPewU/status/1702838926220959976|title=So excited to announce that I have joined @FlyQuest as an Esports Project Manager to spearhead the FGC initiative among other projects!|date=2023-09-15|author=[[smash:PewPewU|PewPewU]]}}</ref>}}
+|{{Person|flag=us|id=|name=Andrew Barton|role=General Manager|joindate=2023-12-07 <ref>{{cite web|url=https://twitter.com/FlyQuest/status/1732852539823886617|title=The powerhouses at the helm of competitive|date=2023-12-07|author='''FlyQuest'''}}</ref>}}
+|{{Person|flag=au|id=GoMeZ|name=Chris Orfanellis|role=Manager|joindate=2024-06-13 <ref name="+gomez"/>}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=pt|id=JTR|name=Ricardo Júnior|role=Assistant Coach|joindate=2024-09-11 <ref name="+JTR"/>|leavedate=2026-08-07 <ref name="Thank You JTR"/>|newteam=fokus|newrole=Coach}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=true
+|name1=Achievements|content1={{Team achievements table|team=FlyQuest}}
+|name2=Recent Matches|content2={{Team recent matches table|team=FlyQuest}}
+}}
+
+==Gallery==
+===Rosters===
+<gallery mode="packed-hover" heights="200px">
+FlyQuest at Esports World Cup 2024.jpg|FlyQuest at [[Esports World Cup/2024|Esports World Cup 2024]]<br><small>From left to right:</small><br>[[aliStair]] · [[INS]] · [[Vexite]] · [[Liazz]] · [[dexter]]
+</gallery>
+
+==References==
+{{Reflist}}
+<br>
+{{Team roster}}

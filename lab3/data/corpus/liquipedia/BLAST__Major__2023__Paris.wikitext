@@ -1,0 +1,4465 @@
+{{DISPLAYTITLE:BLAST.tv Paris Major 2023}}
+{{Majors Navbox}}<br/>
+{{Paris Major 2023 Tabs|1}}
+{{Infobox league|darkmodeforced=true
+|name=BLAST.tv Paris Major 2023
+|tickername=BLAST Paris Major 2023
+|image=BLAST Paris Major 2023 lightmode.png
+|imagedark=BLAST Paris Major 2023 darkmode.png
+|icondarkmode=BLAST Paris Major 2023 icon darkmode.png
+|icon=BLAST Paris Major 2023 icon lightmode.png
+|shortname=Paris Major 2023
+|organizer=BLAST
+|type=Offline
+|prizepoolusd=1,250,000
+|liquipediatier=S-Tier
+|publishertier=Major
+|country=France
+|city=Paris
+|venue1=[https://www.accorarena.com/en Accor Arena]
+|venue1desc=Champions Stage
+|venue2=[https://www.espaceevenements-parcfloral.com/fr/hall-pinede Hall de la Pinède]
+|venue2desc=Challengers & Legends Stages
+|sdate=2023-05-08
+|edate=2023-05-21
+|web=https://blast.tv/major
+|rulebook=https://drive.google.com/file/d/17tuHg6VTdxJJRTpwObPAoL0MJ6l3-KZb
+|twitter=BLASTtv
+|facebook=BLASTPremier
+|instagram=BLASTPremier
+|youtube=BLASTPremier
+|twitch=BLASTPremier
+|sponsor=[https://unikrn.com/ unikrn Esports]<br>[https://www.ballantines.com/ Ballantine's]<br>[https://www.absolut.com/ Absolut]<br>[https://www.alpinecars.com/ Alpine Cars]<br>[https://www.jamesonwhiskey.com/ Jameson Irish Whiskey]<br>[https://zowie.benq.com/ ZOWIE]
+|game=csgo
+|map1=Ancient
+|map2=Anubis
+|map3=Inferno
+|map4=Mirage
+|map5=Nuke
+|map6=Overpass
+|map7=Vertigo
+|team_number=24
+|previous=Intel Extreme Masters/2022/Rio{{!}}IEM Rio 2022
+|next=PGL/2024/Copenhagen{{!}}PGL Copenhagen 2024
+}}
+
+==About==
+===Broadcast Talent===
+{{Tabs dynamic|name1=English Broadcast|name2=Russian Broadcast|name3=Ukrainian Broadcast|name4=European Broadcasts|name5=Asian Broadcasts|This=1}}
+{{Tabs_dynamic/tab|1}}
+{{box|start|padding=1em}}
+{{broadcasterCard
+|position=Desk Host|lang=English
+|b1=Freya
+|b2=Tech Girl
+}}
+{{broadcasterCard
+|position=Stage Host|lang=English
+|b1=Cnd
+}}
+{{broadcasterCard
+|position=Interviewer|lang=English
+|b1=Dinko
+|b2=CouldBeMassive
+|b3=James Banks
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|position=Analyst|lang=English
+|b1=Maniac
+|b2=Pimp
+|b3=Mauisnake
+|b4=mahone
+|b5=Professeur
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|position=Guest Analyst|lang=English
+|b1=GeT_RiGhT
+|b2=kennyS
+}}
+{{broadcasterCard
+|position=Overtime Host
+|b1=Jake Lucky |b1name=Jake Lucky |b1flag=us
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|position=Commentator|lang=English Primary
+|b1=SPUNJ
+|b2=Machine
+|b3=Anders
+|b4=moses
+|b5=JustHarry
+|b6=Hugo Byron
+|b7=Scrawny
+|b8=launders
+}}
+{{box|break}}
+{{broadcasterCard
+|position=Observer
+|b1=zarx
+|b2=jeyrazz
+|b3=shev
+|b4=Kejser
+|b5=pekz
+|b6=UnknownFME
+|b7=Pinqu
+}}
+{{box|end}}
+
+{{Tabs dynamic/tab|2}}
+{{box|start|padding=2em}}
+{{broadcasterCard
+|title='''Hosts/Commentators:'''
+|position=Host/Commentator|lang=Russian
+|b1=Merryf
+|b2=MintGod
+}}
+{{broadcasterCard
+|position=Analyst|lang=Russian
+|b1=AdreN|b1link=AdreN (Kazakh player)
+|b2=balblna
+|b3=hooch
+|b4=keeN
+|b5=waterfaLLZ
+}}
+{{box|break|padding=2em}}
+{{broadcasterCard
+|position=Commentator|lang=Russian
+|b1=Anishared
+|b2=Dima
+|b3=malik
+|b4=MPKBK
+|b5=PASHANOJ
+|b6=PCH3LK1N
+}}
+{{box|end}}
+
+{{Tabs dynamic/tab|3}}
+{{box|start|padding=1em}}
+{{broadcasterCard
+|title='''Hosts/Commentators:'''
+|position=Host/Commentator|lang=Ukrainian
+|b1=waishan|b1name=Yaroslav Pritula|b1flag=ua
+|b2=Shoker
+|b3=Loran
+|b4=KvaN 
+}}
+{{broadcasterCard
+|position=Analyst|lang=Ukrainian
+|b1=lmbt 
+|b2=Sergiz
+|b3=AiyvaN
+|b4=bondik
+|b5=Thunder
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|position=Interviewer|lang=Ukrainian
+|b1=Solodana|b1name=Anastasiia Solodenko|b1flag=ua
+}}
+{{broadcasterCard
+|position=Commentator|lang=Ukrainian
+|b1=HomeR
+|b2=ASkalone|b2flag=ua |b2name=Andriy Sukhetskyi
+|b3=SlaxerCast
+|b4=Yukio
+|b5=Bamb1ni|b5flag=ua
+|b6=UA_Mert|b6name=Viacheslav Rodous|b6flag=ua
+|b7=zbr4|b7name=Maksym Tereshchenko|b7flag=ua
+|b8=Serhman|b8name=Serhii Davydiuk|b8flag=ua
+|b9=ceh9 
+}}
+{{box|end}}
+
+{{Tabs dynamic/tab|4}}
+{{box|start|padding=2em}}
+{{broadcasterCard
+|position=Commentator|lang=Spanish
+|title='''Spanish Commentators:'''
+|b1=Pitu Herranz
+|b2=SOKER
+|b3=MusambaN1
+|b4=Brandineli
+|b5=JennyR|b5flag=es|b5name=Jennifer Rodriguez
+|b6=Pulgago
+|b7=x9nium
+|b8=feR
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Portuguese
+|title='''Portuguese Commentators:'''
+|b1=PIKA
+|b2=Iúri|b2flag=pt|b2name=Iúri Martins
+|b3=zorlaK
+|b4=BhT
+|b5=ghazz
+|b6=Archarom
+|b7=silv8
+|b8=TheRA1DER
+|b9=Sinon
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=French
+|title='''French Commentators:'''
+|b1=vARKA
+|b2=Cnd
+|b3=killazoo
+|b4=Cudder
+|b5=BENJ
+|b6=XTQZZZ
+|b7=Jawed
+|b8=KRL
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Hungarian
+|title='''Hungarian Commentators:'''
+|b1=leskisson
+|b2=Sc0rch
+|b3=shane|b3name=Dániel Pál|b3flag=hu|b3link=shane (Hungarian commentator)
+|b4=R3H4B
+|b5=sebi
+|b6=DogeFather
+|b7=LoyAL
+|b8=k1smagyar
+|b9=LiToNN
+|b10=SpeeDy
+|b11=JIB
+|b12=PiciBear
+}}<!--
+--><br><br>
+
+{{box|break|padding=2em}}
+{{broadcasterCard
+|position=Commentator|lang=Polish
+|title='''Polish Commentators:'''
+|b1=KubiK
+|b2=izak
+|b3=Swelder
+|b4=Mad1
+|b5=Hermes
+|b6=Urf
+|b7=MostoW
+|b8=Szeregowy
+|b9=Divox
+|b10=Troglodyta
+|b11=CHERRY5
+|b12=Duman|b12name=Piotr Dumanowski|b12flag=pl
+|b13=Snax
+|b14=GruBy
+|b15=darko
+|b16=Grashog
+|b17=Młoda
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Finnish
+|title='''Finnish Commentators:'''
+|b1=oonraimo
+|b2=allu
+|b3=Olvari
+|b4=wAlyyy
+|b5=peku
+|b6=sLowi
+|b7=r0tta
+|b8=Tombha
+|b9=Toivo
+|b10=gaLezki
+|b11=RobuJohnson
+|b12=disturbed
+|b13=lapa
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Slovenian
+|title='''Slovenian Commentators:'''
+|b1=saveeey
+|b2=CirmaN
+|b3=oversiard
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Italian
+|title='''Italian Commentators:'''
+|b1=Slimo0
+|b2=Fisic0|b2name=Carmine Lorusso|b2flag=it
+|b3=bibu
+|b4=DauD|b4name=Gabriele Mantovani|b4flag=it
+|b5=aLaaah|b5name=Alain Antoniazzi|b5flag=it
+|b6=heelsteffe|b6name=Stefano Maressa|b6flag=it
+|b7=Johnny
+|b8=AKirA
+|b9=Pata_Jones|b9name=Tommaso Manca|b9flag=it
+}}
+
+{{box|break|padding=2em}}
+{{broadcasterCard
+|position=Commentator|lang=German
+|title='''German Commentators:'''
+|b1=
+|b2=
+|b3=
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Swedish
+|title='''Swedish Commentators:'''
+|b1=kREATIV
+|b2=rdl
+|b3=slop3
+|b4=olofmeister
+|b5=friberg
+|b6=THREAT
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Serbian
+|title='''Serbian Commentators:'''
+|b1=Lesko
+|b2=Svojke
+|b3=ljaf
+|b4=V1dojevic
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Latvian
+|title='''Latvian Commentators:'''
+|b1=GekoNs
+|b2=Emvy
+|b3=Veneficus
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Estonian
+|title='''Estonian Commentators:'''
+|b1=Karl-Alari Varma
+|b2=Steven Tiirik|b2flag=ee|b2name=Steven Tiirik
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Lithuanian
+|title='''Lithuanian Commentators:'''
+|b1=Laisvūnas Čekavičius|b1flag=lt
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Turkish
+|title='''Turkish Commentators:'''
+|b1=Timurlengx
+|b2=Kediabi
+|b3=Voila
+|b4=stg
+|b5=r0wincy|b5flag=tr|b5name=Ebrar Gül
+|b6=Utimikk
+}}<!--
+--><br><br>
+{{broadcasterCard
+|position=Commentator|lang=Bulgarian
+|title='''Bulgarian Commentators:'''
+|b1=Tedd
+|b2=stoichkov9
+}}
+{{box|end}}
+
+{{Tabs dynamic/tab|5}}
+{{box|start|padding=2em}}
+{{broadcasterCard
+|position=Commentator|lang=Chinese
+|title='''Chinese Commentators:'''
+|b1=666
+|b2=BanGa
+|b3=ed101
+|b4=FIOURN|b4flag=cn
+|b5=璐宝|b5flag=cn
+}}
+{{box|break|padding=2em}}
+{{broadcasterCard
+|position=Commentator|lang=Filipino
+|title='''Filipino Commentators:'''
+|b1=
+|b2=
+|b3=
+}}
+{{box|break|padding=2em}}
+{{broadcasterCard
+|position=Commentator|lang=Hindi
+|title='''Hindi Commentators:'''
+|b1=Mamba|b1flag=in
+|b2=Lucif3r|b2name=Sanat Kumar|b2flag=in
+|b3=EupHorIa|b3name=Adarsh Singh|b3flag=in
+}}
+{{box|break|padding=2em}}
+{{broadcasterCard
+|position=Commentator|lang=Mongolian
+|title='''Mongolian Commentators:'''
+|b1=
+|b2=
+|b3=
+}}
+{{box|break|padding=2em}}
+{{broadcasterCard
+|position=Commentator|lang=Vietnamese
+|title='''Vietnamese Commentators:'''
+|b1=Fujin|b1flag=vn|b1name=Nguyễn Đăng Khánh
+|b2=Gary Lã|b2flag=vn|b2name=Lã Thành Đạt
+|b3=Hữu Nghĩa
+|b4=Hana
+|b5=VietOP
+|b6=Sammm
+|b7=Huy Lova
+|b8=BAPJ
+|b9=Tris
+|b10=Trọng Linh
+|b11=Bomman
+}}
+{{box|end}}
+{{Tabs dynamic/end}}
+
+===Format===
+<!--[[File:Swiss System Graphic.png|thumbnail|335px|A graphical explanation of the Swiss System format]]-->
+* '''The Challengers Stage:''' ''May 8th - 11th, 2023''
+** 16 Team Swiss System Format
+*** Elimination and Advancement matches are {{Abbr/Bo3}}
+*** All other matches are {{Abbr/Bo1}}
+** Top 8 Teams proceed to ''The Legends Stage''
+** Bottom 8 Teams are eliminated
+
+* '''The Legends Stage:''' ''May 13th - 16th, 2023''
+** 16 Team Swiss System Format
+*** Elimination and Advancement matches are {{Abbr/Bo3}}
+*** All other matches are {{Abbr/Bo1}}
+** Top 8 Teams proceed to ''The Champions Stage''
+** Bottom 8 Teams are eliminated
+
+* '''The Champions Stage:''' ''May 18th - 21st, 2023''
+** Single-Elimination bracket
+** All matches are {{Abbr/Bo3}}
+
+===Prize Pool===
+{{TeamPrizePool|prizesummary=true|cutafter=8
+|tournament1=#Challengers Stage|tournament2=#Legends Stage|tournament3=#Champions Stage
+|points=bpremier|points1link=BLAST/Premier/2023/Leaderboard
+|qualifies1=Intel Extreme Masters/2023/Cologne
+|qualifies2=BLAST/Premier/2023/World Final
+|{{Slot|place=1|usdprize=500,000|points=3500|qualified1=true|qualified2=true}}
+|{{Slot|place=2|usdprize=170,000|points=2750}}
+|{{Slot|place=3-4|usdprize=80,000|points=1775}}
+|{{Slot|place=5-8|usdprize=45,000|points=1050}}
+|{{Slot|place=9-11|usdprize=20,000}}
+|{{Slot|place=12-14|usdprize=20,000}}
+|{{Slot|place=15-16|usdprize=20,000}}
+|{{Slot|place=17-19|usdprize=10,000}}
+|{{Slot|place=20-22|usdprize=10,000}}
+|{{Slot|place=23-24|usdprize=10,000}}
+}}
+
+==Participants==
+{{TeamCardToggleButton|playerinfo=true|p_extra=2}}
+===Legends===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Natus Vincere
+|p1=s1mple
+|p2=electronic
+|p3=Perfecto
+|p4=b1t
+|p5=npl
+|c=B1ad3
+|qualifier=[[/Europe A|European RMR A]]
+}}
+{{TeamCard
+|team=9INE
+|p1=Goofy
+|p2=KEi
+|p3=Kylar
+|p4=mynio
+|p5=hades |p5link=hades (Polish player)
+|c=nawrot
+|qualifier=[[/Europe B|European RMR B]]
+}}
+{{TeamCard
+|team=FURIA Esports
+|p1=yuurih
+|p2=arT
+|p3=KSCERATO
+|p4=drop
+|p5=saffee
+|c=guerri
+|qualifier=[[/Americas|American RMR]]
+}}
+{{TeamCard
+|team=Fnatic
+|p1=KRIMZ
+|p2=mezii
+|p3=nicoodoz
+|p4=roeJ
+|p5=FASHR
+|c=keita
+|qualifier=[[/Europe A|European RMR A]]
+}}
+{{TeamCard
+|team=Heroic
+|p1=stavn
+|p2=cadiaN
+|p3=TeSeS
+|p4=sjuush
+|p5=jabbi
+|c=Xizt
+|qualifier=[[/Europe B|European RMR B]]
+}}
+{{TeamCard
+|team=Into The Breach
+|p1=Thomas
+|p2=CYPHER
+|p3=rallen
+|p4=volt
+|p5=CRUC1AL
+|c=Juve
+|qualifier=[[/Europe A|European RMR A]]
+}}
+{{TeamCard
+|team=Team Vitality
+|p1=apEX
+|p2=ZywOo
+|p3=dupreeh
+|p4=Magisk
+|p5=Spinx
+|c=zonic
+|qualifier=[[/Europe B|European RMR B]]
+}}
+{{TeamCard
+|team=Bad News Eagles
+|p1=SENER1
+|p2=gxx-
+|p3=juanflatroo
+|p4=sinnopsyy
+|p5=rigoN
+|c=Devilwalk
+|qualifier=[[/Europe A|European RMR A]]
+}}
+{{TeamCard columns end}}
+
+===Challengers===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Monte
+|p1=Woro2k
+|p2=BOROS
+|p3=DemQQ
+|p4=kRaSnaL
+|p5=sdy
+|c=
+|qualifier=[[/Europe B|European RMR B]]
+|inotes={{NoteBig
+|n1=May 5th - {{player|lmbt|flag=ua}} will miss the event as he is unable to leave Ukraine due to regulations. <ref>{{cite web|url=https://twitter.com/Monte_Esports/status/1654605260009230386|title=Sad news|date=2023-05-05|author=[[Monte]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=paiN Gaming
+|p1=biguzera
+|p2=hardzao
+|p3=NEKIZ
+|p4=zevy|p4link=zevy (Brazilian player)
+|p5=skullz
+|c=rikz
+|qualifier=[[/Americas|American RMR]]
+}}
+{{TeamCard
+|team=G2 Esports
+|p1=huNter-
+|p2=NiKo
+|p3=m0NESY
+|p4=jks
+|p5=HooXi
+|c=Swani
+|qualifier=[[/Europe B|European RMR B]]
+}}
+{{TeamCard
+|team=GamerLegion
+|p1=iM
+|p2=isak
+|p3=acoR
+|p4=siuhy
+|p5=Keoz
+|c=ashhh
+|qualifier=[[/Europe A|European RMR A]]
+}}
+{{TeamCard
+|team=FORZE Esports
+|p1=Jerry
+|p2=zorte
+|p3=shalfey
+|p4=Krad
+|p5=r3salt
+|c=Fierce
+|qualifier=[[/Europe B|European RMR B]]
+}}
+{{TeamCard
+|team=Apeks
+|p1=nawwk
+|p2=jkaem
+|p3=STYKO
+|p4=jL
+|p5=kyxsan
+|c=kuben
+|qualifier=[[/Europe A|European RMR A]]
+}}
+{{TeamCard
+|team=Ninjas in Pyjamas
+|p1=REZ
+|p2=Brollan
+|p3=Aleksib
+|p4=headtr1ck
+|p5=k0nfig
+|c=djL
+|qualifier=[[/Europe B|European RMR B]]
+}}
+{{TeamCard
+|team=OG
+|p1=flameZ
+|p2=NEOFRAG
+|p3=F1KU
+|p4=degster
+|p5=niko|p5link=niko (Danish player)
+|c=ruggah
+|qualifier=[[/Europe A|European RMR A]]
+}}
+{{TeamCard columns end}}
+
+===Contenders===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=ENCE
+|p1=Snappi
+|p2=dycha
+|p3=maden
+|p4=SunPayus
+|p5=NertZ
+|c=sAw
+|qualifier=[[/Europe B|European RMR B]]
+}}
+{{TeamCard
+|team=MOUZ
+|p1=frozen
+|p2=dexter
+|p3=torzsi
+|p4=JDC
+|p5=xertioN
+|c=sycrone
+|qualifier=[[/Europe A|European RMR A]]
+}}
+{{TeamCard
+|team=Team Liquid
+|p1=EliGE
+|p2=NAF
+|p3=oSee
+|p4=nitr0
+|p5=YEKINDAR
+|c=daps
+|qualifier=[[/Americas|American RMR]]
+}}
+{{TeamCard
+|team=Grayhound Gaming
+|p1=Sico
+|p2=INS
+|p3=aliStair	
+|p4=Liazz
+|p5=Vexite
+|qualifier=[[/Asia-Pacific|Asia-Pacific RMR]]
+}}
+{{TeamCard
+|team=Complexity Gaming
+|p1=JT |p1link=JT (South African player)
+|p2=FaNg
+|p3=floppy
+|p4=Grim
+|p5=hallzerk
+|c=T.c
+|qualifier=[[/Americas|American RMR]]
+}}{{TeamCard
+|team=The MongolZ
+|p1=bLitz
+|p2=Techno4K
+|p3=Bart4k
+|p4=ANNIHILATION
+|p5=sk0R |p5dnp=true <!--As their fifth from the qualifiers, sk0R has the invite-->
+|c=maaRaa
+|s1=hasteka |s1result=true
+|qualifier=[[/Asia-Pacific|Asia-Pacific RMR]]
+}}
+{{TeamCard
+|team=Fluxo
+|p1=felps
+|p2=Lucaozy
+|p3=v$m
+|p4=WOOD7
+|p5=history
+|c=zews
+|qualifier=[[/Americas|American RMR]]
+}}
+{{TeamCard
+|team=FaZe Clan
+|p1=rain
+|p2=broky
+|p3=Twistzz
+|p4=karrigan
+|p5=ropz
+|c=RobbaN
+|qualifier=[[/Europe/Decider|European RMR Decider]]
+}}
+{{TeamCard columns end}}
+
+==Results==
+==={{Stage|Challengers Stage}}===
+{{#section:BLAST/Major/2023/Paris/Challengers Stage|Results}}
+&nbsp;''[[BLAST/Major/2023/Paris/Challengers Stage|Click here for detailed results of '''The Challengers Stage''' matches]]''
+
+==={{Stage|Legends Stage}}===
+{{#section:BLAST/Major/2023/Paris/Legends Stage|Results}}
+&nbsp;''[[BLAST/Major/2023/Paris/Legends Stage|Click here for detailed results of '''The Legends Stage''' matches]]''
+
+==={{Stage|Champions Stage}}===
+{{Bracket|Bracket/8|id=z8GFN6kpnw
+<!-- Quarterfinals -->
+|R1M1={{Match
+	|opponent1={{TeamOpponent|heroic}}|opponent2={{TeamOpponent|faze}}
+	|date=May 18, 2023 - 15:00 {{Abbr/CEST}} |finished=true
+	|twitch=BLAST Premier|youtube=BLAST Premier
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=6|t1ct=10|t2t=5|t2ct=9
+		|stats=156933|vod=https://www.youtube.com/live/Dtsryf3Y3js?feature=share&t=5136}}
+	|map2={{Map|map=Overpass|finished=true
+		|t1firstside=t|t1t=5|t1ct=7|t2t=6|t2ct=10
+		|stats=156935|vod=https://www.youtube.com/live/Dtsryf3Y3js?feature=share&t=9561}}
+	|map3={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=4|t1ct=12|t2t=3|t2ct=3
+		|stats=156936|vod=https://www.youtube.com/live/Dtsryf3Y3js?feature=share&t=14147}}
+	|hltv=2364286
+	}}
+|R1M2={{Match
+	|opponent1={{TeamOpponent|gamerlegion}}|opponent2={{TeamOpponent|monte}}
+	|date=May 19, 2023 - 15:00 {{Abbr/CEST}} |finished=true
+	|twitch=BLAST Premier|youtube=BLAST Premier
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=9|t1ct=7|t2t=8|t2ct=2
+		|stats=156946|vod=https://www.youtube.com/live/14XOu6a6e5k?feature=share&t=5485}}
+	|map2={{Map|map=Overpass|finished=true
+		|t1firstside=t|t1t=12|t1ct=4|t2t=0|t2ct=3
+		|stats=156947|vod=https://www.youtube.com/live/14XOu6a6e5k?feature=share&t=9518}}
+	|map3={{Map|map=Vertigo|finished=skip}}
+	|hltv=2364287
+	}}
+|R1M3={{Match
+	|opponent1={{TeamOpponent|liquid}}|opponent2={{TeamOpponent|apeks}}
+	|date=May 19, 2023 - 17:55 {{Abbr/CEST}} |finished=true
+	|twitch=BLAST Premier|youtube=BLAST Premier
+	|map1={{Map|map=Ancient|finished=true
+		|t1firstside=ct|t1t=6|t1ct=4|t2t=11|t2ct=5
+		|stats=156948|vod=https://www.youtube.com/live/14XOu6a6e5k?feature=share&t=16179}}
+	|map2={{Map|map=Overpass|finished=true
+		|t1firstside=t|t1t=4|t1ct=7|t2t=5|t2ct=11
+		|stats=156950|vod=https://www.youtube.com/live/14XOu6a6e5k?feature=share&t=20554}}
+	|map3={{Map|map=Anubis|finished=skip}}
+	|hltv=2364288
+	}}
+|R1M4={{Match
+	|opponent1={{TeamOpponent|itb}}|opponent2={{TeamOpponent|vit}}
+	|date=May 18, 2023 - 19:15 {{Abbr/CEST}} |finished=true
+	|twitch=BLAST Premier|youtube=BLAST Premier
+	|map1={{Map|map=Vertigo|finished=true
+		|t1firstside=t|t1t=9|t1ct=2|t2t=10|t2ct=6
+		|stats=156937|vod=https://www.youtube.com/live/Dtsryf3Y3js?feature=share&t=20573}}
+	|map2={{Map|map=Anubis|finished=true
+		|t1firstside=ct|t1t=6|t1ct=6|t2t=9|t2ct=7
+		|stats=156938|vod=https://www.youtube.com/live/Dtsryf3Y3js?feature=share&t=25313}}
+	|map3={{Map|map=Mirage|finished=skip}}
+	|hltv=2364289
+	}}
+
+<!-- Semifinals -->
+|R2M1={{Match
+	|opponent1={{TeamOpponent|heroic}}|opponent2={{TeamOpponent|gamerlegion}}
+	|date=May 20, 2023 - 15:00 {{Abbr/CEST}} |finished=true
+	|twitch=BLAST Premier|youtube=BLAST Premier
+	|map1={{Map|map=Ancient|finished=true
+		|t1firstside=ct|t1t=11|t1ct=5|t2t=10|t2ct=3
+		|stats=156980|vod=https://www.youtube.com/live/9ELJf5aOkiA?feature=share&t=5157}}
+	|map2={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=6|t1ct=8|t2t=7|t2ct=9
+		|stats=156986|vod=https://www.youtube.com/live/9ELJf5aOkiA?feature=share&t=10151}}
+	|map3={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=1|t1ct=5|t2t=10|t2ct=6
+		|stats=156991|vod=https://www.youtube.com/live/9ELJf5aOkiA?feature=share&t=15015}}
+	|hltv=2364290
+	}}
+|R2M2={{Match
+	|opponent1={{TeamOpponent|apeks}}|opponent2={{TeamOpponent|vit}}
+	|date=May 20, 2023 - 19:35 {{Abbr/CEST}} |finished=true
+	|twitch=BLAST Premier|youtube=BLAST Premier
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=7|t1ct=7|t2t=8|t2ct=8
+		|stats=156992|vod=https://www.youtube.com/live/9ELJf5aOkiA?feature=share&t=22377}}
+	|map2={{Map|map=Vertigo|finished=true
+		|t1firstside=ct|t1t=7|t1ct=5|t2t=10|t2ct=6
+		|stats=156993|vod=https://www.youtube.com/live/9ELJf5aOkiA?feature=share&t=27316}}
+	|map3={{Map|map=Inferno|finished=skip}}
+	|hltv=2364291
+	}}
+
+<!-- Grand Final -->
+|R3M1={{Match
+	|opponent1={{TeamOpponent|gamerlegion}}|opponent2={{TeamOpponent|vit}}
+	|date=May 21, 2023 - 17:00 {{Abbr/CEST}} |finished=true
+	|twitch=BLAST Premier|youtube=BLAST Premier
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=t|t1t=4|t1ct=2|t2t=5|t2ct=11
+		|stats=157010|vod=https://www.youtube.com/live/y6Y0l1Y-PTo?feature=share&t=12759}}
+	|map2={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=3|t1ct=10|t2t=5|t2ct=11
+		|stats=157014|vod=https://www.youtube.com/live/y6Y0l1Y-PTo?feature=share&t=17069}}
+	|map3={{Map|map=Inferno|finished=skip}}
+	|hltv=2364292
+	}}
+}}
+
+=={{Stage|Showmatch}}==
+===Participants===
+{{show match|date=2023-05-21|prizepoolusd=0|name=BLAST.tv Paris Major 2023: Showmatch|tickername=BLAST Paris Major Showmatch}}
+{{TeamCard columns start|cols=2}}{{#vardefine:tournament_teamplayers_extra|1}}
+{{TeamCard
+|team=Team France
+|image=Team France BLAST allmode.png
+|p1=RpK
+|p2=JACKZ
+|p3=shox
+|p4=kennyS
+|p5=bodyy
+|c=Cnd
+}}
+{{TeamCard
+|team=BLAST Dream Team
+|p1=smooya
+|p2=s1mple
+|p3=GeT_RiGhT
+|p4=STYKO
+|p5=CYPHER
+|c=James Banks
+}}
+{{TeamCard columns end}}
+
+{{box|start|padding=2em}}
+
+===Broadcast Talent===
+{{broadcasterCard|position=Commentator
+|b1=Anders
+|b2=moses
+}}
+{{box|break|padding=2em}}
+
+===Format===
+* '''Showmatch:''' ''May 21st, 2023''
+** Single-Elimination match
+** Match is a {{Abbr/Bo1}} series
+{{box|end}}
+
+{{box|start|padding=2em}}
+===Results===
+{{SingleMatch|id=FhV3FsxJaQ
+|M1={{Match
+	|opponent1={{TeamOpponent|team france blast}}|opponent2={{TeamOpponent|blast dream team}}
+	|date=May 21, 2023 - 15:00 {{Abbr/CEST}} |finished=true
+	|twitch=BLAST Premier|youtube=BLAST Premier
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=4|t1ct=8|t2t=7|t2ct=9
+		|stats=|vod=https://youtu.be/A3YD_mU1Pb8?t=695}}
+	|hltv=2364293
+}}
+}}
+{{box|break}}
+
+===Prize Pool===
+{{prize pool start|noprize=y|tournament name=BLAST.tv Paris Major 2023: Showmatch|lpdb_prefix=showmatch}}
+{{prize pool slot|place=w |blast dream team |lastvs1=team france blast |lastscore1=16 |lastvsscore1=12 }}
+{{prize pool slot|place=l |team france blast |lastvs1=blast dream team |lastscore1=12 |lastvsscore1=16 }}
+{{prize pool end}}
+{{box|end}}
+
+==Additional Content==
+<div>
+===Streams===
+<section begin="streams"/>{{box|start|padding=2em}}
+<section begin="streams-primary"/>{{Streams|title=Primary
+|lang1=usuk|twitch1=blastpremier|youtube1=BLASTPremier|stream1=https://blast.tv/live/a|ytmultiple1=true
+|lang2=ru |twitch2=relog_ru
+|lang3=es|twitch3=pituherranz
+|lang4=pt|twitch4=rtparenacsgo
+|lang5=pl|twitch5=izakooo
+|lang6=de|twitch6=fragster_de_cs
+|lang7=fr|twitch7=mgg_fr
+|lang8=fi|twitch8=pelaajatcom
+|lang9=se|twitch9=esportstudion
+|lang10=hu|twitch10=esport1tv
+|lang11=bg|twitch11=esportsbulgaria
+|lang12=rs|twitch12=tvarenaesport|youtube12=channel/UC61WNEK07Mjo2SzlJnvFH4Q
+|lang13=si|twitch13=tvarenaesport_si|youtube13=channel/UCE1a0NLZ9pQ7KgYE_Kfi9PQ
+|lang14=it|twitch14=kniferound
+|lang15=ua|twitch15=csgomc_ua|youtube15=@CSGOVODsMaincastUA
+|lang16=ee|twitch16=esport_eesti
+|lang17=lt|twitch17=esportsnamai
+|lang18=lv|twitch18=lvbet_latvija|youtube18=channel/UC7m5JzxrEnXKsz_47R7zUmg
+|lang19=tr|twitch19=tivibuspor
+|lang20=in|twitch20=skyesportsofficial|youtube20=@SkyeSportsindia
+|lang21=mn|youtube21=channel/UCq3gcGeMyX6YJUQgl2dpx-w
+|lang22=vn|youtube22=500BROSCSGO|stream22=http://tv360.vn/
+|lang23=ph|youtube23=channel/UC9Nf3LbKrFmMM73pPYSVHug|facebook23=focusfiregaming
+}}<section end="streams-primary"/>
+{{box|break}}
+{{Streams|title=Secondary
+|lang1=usuk|twitch1=blast|youtube1=BLASTPremier|stream1=https://blast.tv/live/b|ytmultiple1=true
+|lang2=ru |twitch2=relog_ru2
+|lang3=pt|twitch3=rtparenacsgo2
+|lang4=pl|twitch4=esportnow
+|lang5=de|twitch5=fragster_de_cs2
+|lang6=fi|twitch6=yleeurheilu
+|lang7=ua|twitch7=csgomc_ua2
+}}
+{{box|end}}<section end="streams"/>
+
+===Articles===
+====HLTV====
+*{{TeamIcon|pain}}{{ExternalMediaLink
+|date=2023-05-05
+|link=https://www.hltv.org/n/36188
+|title=From Cash Cups to the Major, paiN's quest to join the world's elite continues in Paris
+|by=Sumljiv_Model
+|of=HLTV
+|type=miscellaneous
+}}
+*{{TeamIcon|monte}}{{ExternalMediaLink
+|date=2023-05-06
+|link=https://www.hltv.org/n/36192
+|title=BOROS proved doubters wrong at the RMR, now he's taking aim at the Major
+|by=Nohte
+|of=HLTV
+|player=BOROS
+|type=miscellaneous
+}}
+*{{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-06
+|link=https://www.hltv.org/n/36181
+|title=After withdrawing from competition 9 months ago, Apeks show no signs of slowing down
+|by=GSTK
+|of=HLTV
+|type=miscellaneous
+}}
+*{{TeamIcon|ence}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.hltv.org/n/36203
+|title=NertZ, Israel's latest sensation, is living a dream as he gears up for his first Major
+|by=King Dempz
+|of=HLTV
+|player=NertZ
+|type=miscellaneous
+}}
+
+====Dexerto====
+*{{TeamIcon|monte}}{{ExternalMediaLink
+|date=2023-05-05
+|link=https://www.dexerto.com/csgo/the-story-of-boros-fast-rise-and-the-road-to-the-blast-paris-csgo-major-2135925/
+|title=The story of BOROS’ fast rise and the road to the BLAST Paris CSGO Major
+|by=MIRAA
+|of=Dexerto
+|player=BOROS
+|type=miscellaneous
+}}
+*{{TeamIcon|fluxo}}{{ExternalMediaLink
+|date=2023-05-07
+|link=https://www.dexerto.com/csgo/how-vsm-persevered-through-a-ban-and-finally-reached-a-csgo-major-2137280/
+|title=How vsm persevered through a ban and finally reached a CSGO Major
+|by=MIRAA
+|of=Dexerto
+|player=v$m
+|type=miscellaneous
+}}
+
+===Previews===
+* {{ExternalMediaLink
+|date=2023-05-02
+|link=https://www.hltv.org/n/36174
+|title=Are we heading for a Rio Major repeat?
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2023-05-05
+|link=https://www.hltv.org/n/36186
+|title=The best players to have never won a CS:GO Major before Paris
+|by=LucasAM
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2023-05-06
+|link=https://www.hltv.org/n/36185
+|title=Visualized: Every team at the Paris Major
+|by=NER0
+|of=HLTV
+|type=preview
+}}
+<!--
+* {{ExternalMediaLink
+|date=2023-05-XX
+|link=
+|title=
+|by=
+|of=HLTV
+|type=preview
+}}
+-->
+
+===Conclusions===
+* {{ExternalMediaLink
+|date=2023-05-21
+|link=https://www.hltv.org/news/36341/zywoo-claims-blasttv-paris-major-mvp-medal
+|title=ZywOo claims BLAST.tv Paris Major MVP medal
+|by=Rizzolini
+|of=HLTV
+|type=conclusion
+}}
+* {{ExternalMediaLink
+|date=2023-05-25
+|link=https://www.hltv.org/news/36353/best-five-of-blasttv-major-paris-2023
+|title=Best five of BLAST.tv Major Paris 2023
+|by=NER0
+|of=HLTV
+|type=conclusion
+}}
+<!--
+* {{ExternalMediaLink
+|date=2023-05-XX
+|link=
+|title=
+|by=
+|of=HLTV
+|type=conclusion
+}}
+-->
+
+===Interviews===
+====Challengers Stage====
+=====HLTV=====
+* {{TeamIcon|faze}}{{ExternalMediaLink
+|date=2023-05-07
+|link=https://www.hltv.org/n/36198
+|title=karrigan: "We have to break all of the records and make sure CS:GO goes out with a bang"
+|by=LucasAM
+|of=HLTV
+|player=karrigan
+|type=interview
+}}
+* {{TeamIcon|liquid}}{{ExternalMediaLink
+|date=2023-05-07
+|link=https://www.hltv.org/n/36199
+|title=YEKINDAR: "People are going to notice a different style that we're going to play"
+|by=Nohte
+|of=HLTV
+|player=YEKINDAR
+|type=interview
+}}
+* {{TeamIcon|complexity}}{{ExternalMediaLink
+|date=2023-05-07
+|link=https://www.hltv.org/n/36200
+|title=hallzerk: "After that kick in the ass in Australia our practice has gone really well"
+|by=LucasAM
+|of=HLTV
+|player=hallzerk
+|type=interview
+}}
+* {{TeamIcon|nip}}{{ExternalMediaLink
+|date=2023-05-07
+|link=https://www.hltv.org/n/36201
+|title=k0nfig: "After my time in Astralis, I didn't expect to be at a Major for a long time"
+|by=Nohte
+|of=HLTV
+|player=k0nfig
+|type=interview
+}}
+* {{TeamIcon|pain}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.hltv.org/n/36207
+|title=NEKIZ: "We are hitting the same shots we hit back in the RMR"
+|by=Nohte
+|of=HLTV
+|player=NEKIZ
+|type=interview
+}}
+* {{TeamIcon|faze}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.hltv.org/n/36208
+|title=Twistzz: "I'm just happy to be here because people say we shouldn't even be here"
+|by=LucasAM
+|of=HLTV
+|player=Twistzz
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.hltv.org/n/36210
+|title=jkaem on Liquid veto: "I was 100% sure it was not going to be Ancient"
+|by=Nohte
+|of=HLTV
+|player=jkaem
+|type=interview
+}}
+* {{TeamIcon|g2}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.hltv.org/n/36215
+|title=huNter-: "CS:GO is a legendary game, I'm happy I'm a big part of it as are all of the players here"
+|by=LucasAM
+|of=HLTV
+|player=huNter-
+|type=interview
+}}
+* {{TeamIcon|monte}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.hltv.org/n/36217
+|title=sdy: "Overall I was already mid-round calling a lot before we switched the roles"
+|by=Nohte
+|of=HLTV
+|player=sdy
+|type=interview
+}}
+* {{TeamIcon|og}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://www.hltv.org/n/36221
+|title=flameZ: "We played NIP lots online and lost every match, but now we are in better shape"
+|by=LucasAM
+|of=HLTV
+|player=flameZ
+|type=interview
+}}
+* {{TeamIcon|complexity}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://www.hltv.org/n/36223
+|title=Grim: "I don't feel shaken at all, we know we can play way better"
+|by=Nohte
+|of=HLTV
+|player=Grim
+|type=interview
+}}
+* {{TeamIcon|forze}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://www.hltv.org/n/36225
+|title=Jerry on Monte revenge: "Here in a higher stage we are over them, so I'm feeling pretty good"
+|by=LucasAM
+|of=HLTV
+|player=Jerry
+|type=interview
+}}
+* {{TeamIcon|ence}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://www.hltv.org/n/36230
+|title=Snappi praises Maden: "He has played a phenomenal tournament so far"
+|by=LucasAM
+|of=HLTV
+|player=Snappi
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://www.hltv.org/n/36231
+|title=siuhy on beating ex MOUZ mates: "It hurts a lot to see my close friends struggle"
+|by=Nohte
+|of=HLTV
+|player=siuhy
+|type=interview
+}}
+* {{TeamIcon|liquid}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://www.hltv.org/n/36233
+|title=NAF: "We can't sit here and just roll over and die, we've got to win"
+|by=LucasAM
+|of=HLTV
+|player=NAF
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-10
+|link=https://www.hltv.org/n/36240
+|title=daps: "For this tournament YEKINDAR is IGL and nitr0 is second IGL <nowiki>[</nowiki>on some maps<nowiki>]</nowiki>"
+|by=LucasAM
+|of=HLTV
+|player=daps
+|type=interview
+}}
+* {{TeamIcon|faze}}{{ExternalMediaLink
+|date=2023-05-10
+|link=https://www.hltv.org/n/36243
+|title=rain on retirement rumors: "I'm not going anywhere"
+|by=Nohte
+|of=HLTV
+|player=rain
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-10
+|link=https://www.hltv.org/n/36246
+|title=jL: "Call me jLegend"
+|by=NER0
+|of=HLTV
+|player=jL
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-11
+|link=https://www.hltv.org/n/36250
+|title=Keoz: "I don't know how I still have my voice"
+|by=Nohte
+|of=HLTV
+|player=Keoz
+|type=interview
+}}
+* {{TeamIcon|monte}}{{ExternalMediaLink
+|date=2023-05-11
+|link=https://www.hltv.org/n/36254
+|title=kRasNaL: "FORZE wrote something like, 'what're are they doing, they are only running,' but suddenly they are running to airport and we're in Legends"
+|by=Nohte
+|of=HLTV
+|player=kRasNaL
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-11
+|link=https://www.hltv.org/n/36258
+|title=nitr0: "We play better versus the better teams and tend to make more mistakes versus the weaker teams"
+|by=LucasAM
+|of=HLTV
+|player=nitr0
+|type=interview
+}}
+
+=====Dust2.us=====
+* {{TeamIcon|col}}{{ExternalMediaLink
+|date=2023-05-07
+|link=https://www.dust2.us/news/35985/floppy-on-his-sticker-its-a-little-sus
+|title=floppy on his sticker: "It's a little sus"
+|by=Ryan Friend
+|of=Dust2.us
+|player=floppy
+|type=interview
+}}
+* {{TeamIcon|faze}}{{ExternalMediaLink
+|date=2023-05-07
+|link=https://www.dust2.us/news/35978/twistzz-on-burnout-exiting-rio-fast-may-have-been-for-the-best
+|title=Twistzz on burnout: "exiting Rio fast may have been for the best"
+|by=Arnie
+|of=Dust2.us
+|player=Twistzz
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.dust2.us/news/35996/nitr0-i-dont-see-a-world-where-we-start-slow-with-how-were-playing-right-now
+|title=nitr0: "I don't see a world where <nowiki>[</nowiki>we start slow<nowiki>]</nowiki> with how we're playing right now"
+|by=Ryan Friend
+|of=Dust2.us
+|player=nitr0
+|type=interview
+}}
+* {{TeamIcon|col}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.dust2.us/news/35988/grim-it-feels-weird-being-the-most-experienced
+|title=Grim: "It feels weird being the most experienced"
+|by=Arnie
+|of=Dust2.us
+|player=Arnie
+|type=interview
+}}
+* {{TeamIcon|col}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.dust2.us/news/35997/hallzerk-on-melbourne-loss-we-all-got-a-kick-in-the-ass
+|title=hallzerk on Melbourne loss: "we all got a kick in the ass"
+|by=Ryan Friend
+|of=Dust2.us
+|player=hallzerk
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.dust2.us/news/35998/yekindar-im-more-pushy-than-i-am-positive
+|title=YEKINDAR: "I'm more pushy than I am positive"
+|by=Arnie
+|of=Dust2.us
+|player=YEKINDAR
+|type=interview
+}}
+* {{TeamIcon|pain}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.dust2.us/news/36007/biguzera-faze-would-be-a-good-team-for-us-to-play
+|title=biguzera: "FaZe would be a good team for us to play"
+|by=Arnie
+|of=Dust2.us
+|player=biguzera
+|type=interview
+}}
+* {{TeamIcon|col}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.dust2.us/news/36031/jt-we-played-very-aggressive-and-i-dont-think-they-were-expecting-that
+|title=JT: "We played very aggressive and I don't think they were expecting that"
+|by=Arnie
+|of=Dust2.us
+|player=JT (South African player)
+|type=interview
+}}
+* {{TeamIcon|col}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.dust2.us/news/36039/fang-i-definitely-want-to-make-legends
+|title=FaNg: "I definitely want to make Legends"
+|by=Ryan Friend
+|of=Dust2.us
+|player=FaNg
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.dust2.us/news/36032/daps-we-dont-regret-the-map-choice-we-just-fcked-up-a-lot
+|title=daps: "We don't regret the map choice, we just f*cked up a lot"
+|by=Ryan Friend
+|of=Dust2.us
+|player=daps
+|type=interview
+}}
+* {{TeamIcon|col}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.dust2.us/news/36054/tc-were-ok-with-being-1-1
+|title=T.c: "We're ok with being 1-1"
+|by=Ryan Friend
+|of=Dust2.us
+|player=T.c
+|type=interview
+}}
+* {{TeamIcon|col}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://www.dust2.us/news/36089/hallzerk-if-we-dont-reset-it-will-go-bad
+|title=hallzerk: "If we don't reset, it will go bad"
+|by=Arnie
+|of=Dust2.us
+|player=hallzerk
+|type=interview
+}}
+* {{TeamIcon|pain}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://www.dust2.us/news/36097/nekiz-we-thought-they-would-not-want-to-play-nuke-again
+|title=NEKIZ: "We thought they would not want to play Nuke again"
+|by=Ryan Friend
+|of=Dust2.us
+|player=NEKIZ
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://www.dust2.us/news/36129/osee-today-was-not-a-chokequid-day
+|title=oSee: "Today was not a Chokequid day"
+|by=Ryan Friend
+|of=Dust2.us
+|player=oSee
+|type=interview
+}}
+* {{TeamIcon|col}}{{ExternalMediaLink
+|date=2023-05-10
+|link=https://www.dust2.us/news/36166/tc-i-wouldnt-even-give-us-a-3-10
+|title=T.c: "I wouldn't even give us a 3/10"
+|by=Ryan Friend
+|of=Dust2.us
+|player=T.c
+|type=interview
+}}
+* {{TeamIcon|faze}}{{ExternalMediaLink
+|date=2023-05-10
+|link=https://www.dust2.us/news/36170/twistzz-says-that-faze-was-relieved-to-make-legends-stage
+|title=Twistzz says that FaZe was "relieved" to make Legends Stage
+|by=Arnie
+|of=Dust2.us
+|player=Twistzz
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-11
+|link=https://www.dust2.us/news/36156/elige-on-facing-grayhound-i-think-its-a-good-matchup-for-us
+|title=EliGE on facing Grayhound: "I think it's a good matchup for us"
+|by=Arnie
+|of=Dust2.us
+|player=EliGE
+|type=interview
+}}
+* {{TeamIcon|pain}}{{ExternalMediaLink
+|date=2023-05-11
+|link=https://www.dust2.us/news/36208/nekiz-im-not-happy-but-im-ok
+|title=NEKIZ: "I'm not happy, but I'm ok"
+|by=Ryan Friend
+|of=Dust2.us
+|player=NEKIZ
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-11
+|link=https://www.dust2.us/news/36224/naf-if-im-not-really-getting-my-kills-im-not-doing-my-job
+|title=NAF: "If I'm not really getting my kills, I'm not doing my job"
+|by=Arnie
+|of=Dust2.us
+|player=NAF
+|type=interview
+}}
+* {{TeamIcon|col}}{{ExternalMediaLink
+|date=2023-05-12
+|link=https://www.dust2.us/news/36211/messioso-player-changes-are-always-on-the-mind
+|title=messioso: "Player changes are always on the mind"
+|by=Ryan Friend
+|of=Dust2.us
+|player=messioso
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-12
+|link=https://www.dust2.us/news/36228/styko-i-feel-that-we-are-better-than-a-lot-of-the-partner-teams
+|title=STYKO: "I feel that we are better than a lot of <nowiki>[</nowiki>the partner teams<nowiki>]</nowiki>"
+|by=Ryan Friend
+|of=Dust2.us
+|player=STYKO
+|type=interview
+}}
+
+=====Dust2.dk=====
+* {{TeamIcon|}}{{ExternalMediaLink
+|date=2023-05-07
+|link=https://www.dust2.dk/nyheder/35994/pimp-spaar-heroic-til-at-loefte-trofaeet
+|title=Pimp spår Heroic til at løfte trofæet
+|language=dk
+|trans_title=Pimp predicts Heroic to lift the trophy
+|by=mad0
+|of=Dust2.dk
+|player=Pimp
+|type=interview
+}}
+* {{TeamIcon|g2}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.dust2.dk/nyheder/36047/det-er-jo-to-pligtsejre
+|title="Det er jo to pligtsejre"
+|language=dk
+|trans_title="It's two mandatory victories"
+|by=JSand
+|of=Dust2.dk
+|player=HooXi
+|type=interview
+}}
+* {{TeamIcon|ence}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.dust2.dk/nyheder/36059/snappi-om-god-start-det-fjerner-noget-pres
+|title=Snappi om god start: "Det fjerner noget pres"
+|language=dk
+|trans_title=Snappi on a good start: "It takes some pressure off"
+|by=mad0
+|of=Dust2.dk
+|player=Snappi
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.dust2.dk/nyheder/36060/jeg-tror-ikke-at-der-er-nogen-der-undervurderer-os-nu
+|title="Jeg tror ikke, at der er nogen, der undervurderer os nu"
+|language=dk
+|trans_title="I don't think anyone is underestimating us now"
+|by=JSand
+|of=Dust2.dk
+|player=mithR
+|type=interview
+}}
+* {{TeamIcon|og}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.dust2.dk/nyheder/36073/usikker-fremtid-det-er-bare-majoren-ud-indtil-videre
+|title=Usikker fremtid: "Det er bare majoren ud indtil videre"
+|language=dk
+|trans_title=Uncertain future: "It's just the major out for now"
+|by=mad0
+|of=Dust2.dk
+|player=niko (Danish player)
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://www.dust2.dk/nyheder/36066/mithr-afviser-ikke-comeback-til-tier-1
+|title=mithR afviser ikke comeback til tier 1
+|language=dk
+|trans_title=mithR is not ruling out a comeback to tier 1
+|by=JSand
+|of=Dust2.dk
+|player=mithR
+|type=interview
+}}
+* {{TeamIcon|nip}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://www.dust2.dk/nyheder/36098/k0nfig-inden-naeste-kamp-man-vil-jo-helst-undgaa-faze
+|title=k0nfig inden næste kamp: "Man vil jo helst undgå FaZe"
+|language=dk
+|trans_title=k0nfig before the next match: "You'd rather avoid FaZe"
+|by=JSand
+|of=Dust2.dk
+|player=k0nfig
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://www.dust2.dk/nyheder/36105/jeg-vil-ikke-vaere-urealistisk-og-sige-at-vi-vinder-majoren
+|title="Jeg vil ikke være urealistisk og sige, at vi vinder majoren"
+|trans_title="I don't want to be unrealistic and say we'll win the major"
+|by=JSand
+|of=Dust2.dk
+|player=jkaem
+|type=interview
+}}
+* {{TeamIcon|ence}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://www.dust2.dk/nyheder/36116/snappi-jeg-troede-at-den-var-tabt
+|title=Snappi: "Jeg troede, at den var tabt"
+|language=dk
+|trans_title=Snappi: "I thought it was lost"
+|by=JSand
+|of=Dust2.dk
+|player=Snappi
+|type=interview
+}}
+* {{TeamIcon|mouz}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://www.dust2.dk/nyheder/36121/hudloest-aerlig-sycrone-det-er-helt-fair-at-vi-er-ude
+|title=Hudløst ærlig sycrone: "Det er helt fair, at vi er ude"
+|language=dk
+|trans_title=Brutally honest sycrone: "It's totally fair that we're out"
+|by=-repseJ
+|of=Dust2.dk
+|player=sycrone
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-10
+|link=https://www.dust2.dk/nyheder/36159/acor-afsloerer-hemmeligheden-bag-det-hoeje-niveau
+|title=acoR afslører hemmeligheden bag det høje niveau
+|language=dk
+|trans_title=acoR reveals the secret of the high level
+|by=JSand
+|of=Dust2.dk
+|player=acoR
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-10
+|link=https://www.dust2.dk/nyheder/36167/efter-skraekstart-vi-foeler-endelig-vi-er-med-i-turneringen
+|title=Efter skrækstart: "Vi føler endelig, vi er med i turneringen"
+|trans_title=After horror start: "We finally feel we are in the tournament"
+|by=JSand
+|of=Dust2.dk
+|player=daps
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-10
+|link=https://www.dust2.dk/nyheder/36177/apeks-er-ikke-et-plejehjem
+|title=Apeks er ikke et plejehjem
+|language=dk
+|trans_title=Apeks is not a nursing home
+|by=JSand
+|of=Dust2.dk
+|player=mithR
+|type=interview
+}}
+* {{TeamIcon|}}{{ExternalMediaLink
+|date=2023-05-11
+|link=https://www.dust2.dk/nyheder/36199/foelte-presset-inden-den-afgoerende-kamp
+|title=Følte presset inden den afgørende kamp
+|language=dk
+|trans_title=Felt the pressure before the decisive match
+|by=JSand
+|of=Dust2.dk
+|player=acoR
+|type=interview
+}}
+* {{TeamIcon|monte}}{{ExternalMediaLink
+|date=2023-05-11
+|link=https://www.dust2.dk/nyheder/36212/sender-stikpille-til-forze-det-er-karma
+|title=Sender stikpille til FORZE: "Det er karma"
+|trans_title=Sends suppository to FORZE: "It's karma"
+|by=JSand
+|of=Dust2.dk
+|player=
+|type=interview
+}}
+
+=====Dust2.com.br=====
+* {{TeamIcon|fluxo}}{{ExternalMediaLink
+|date=2023-05-07
+|link=https://www.dust2.com.br/noticias/35983/jogando-1-major-history-relembra-origem-humilde-sinto-que-agora-eu-venci
+|title=Jogando 1º Major, history relembra origem humilde: "Sinto que agora eu venci"
+|language=ptbr
+|trans_title=Playing 1st Major, history remembers humble beginnings: "I feel that now I won"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=history
+|type=interview
+}}
+* {{TeamIcon|pain}}{{ExternalMediaLink
+|date=2023-05-07
+|link=https://www.dust2.com.br/noticias/35989/nekiz-sobre-volta-por-cima-na-pain-jamais-imaginei
+|title=NEKIZ sobre volta por cima na paiN: "Jamais imaginei"
+|language=ptbr
+|trans_title=NEKIZ on coming back on top of paiN: "I never imagined"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=NEKIZ
+|type=interview
+}}
+* {{TeamIcon|pain}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.dust2.com.br/noticias/36009/skullz-diz-que-pain-ja-conhecia-jogo-do-fluxo
+|title=skullz diz que paiN "já conhecia" jogo do Fluxo
+|language=ptbr
+|trans_title=skullz says that paiN "already knew" Fluxo's game
+|by=Roque Marques
+|of=Dust2.com.br
+|player=skullz
+|type=interview
+}}
+* {{TeamIcon|faze}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.dust2.com.br/noticias/36016/ropz-sobre-pain-nao-vamos-subestima-los-e-nem-superestima-los
+|title=ropz sobre paiN: "Não vamos subestimá-los e nem superestimá-los"
+|trans_title=ropz on paiN: "Let's not underestimate or overestimate them"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=ropz
+|type=interview
+}}
+* {{TeamIcon|pain}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.dust2.com.br/noticias/36050/rikz-ve-pain-nem-perto-do-100-contra-a-faze-nao-mereciamos
+|title=rikz vê paiN "nem perto do 100%" contra a FaZe: "Não merecíamos"
+|language=ptbr
+|trans_title=rikz sees paiN "not even close to 100%" against FaZe: "We didn't deserve it"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=rikz
+|type=interview
+}}
+* {{TeamIcon|fluxo}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.dust2.com.br/noticias/36064/lucaozy-sobre-1-dia-de-major-nao-e-a-gente-jogando-aqui
+|title=Lucaozy sobre 1º dia de Major: "Não é a gente jogando aqui"
+|language=ptbr
+|trans_title=Lucaozy on day 1 of Major: "It's not us playing here"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=Lucaozy
+|type=interview
+}}
+* {{TeamIcon|pain}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://www.dust2.com.br/noticias/36094/biguzera-explica-europain-tem-muito-conceito-que-falta-nos-times-brasileiros
+|title=biguzera explica "EuropaiN": "Tem muito conceito que falta nos times brasileiros"
+|language=ptbr
+|trans_title=biguzera explains "EuropaiN": "There's a lot of concept that Brazilian teams lack"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=biguzera
+|type=interview
+}}
+* {{TeamIcon|fluxo}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://www.dust2.com.br/noticias/36132/felps-se-culpa-por-derrota-e-deixa-futuro-do-fluxo-em-aberto
+|title=felps se culpa por derrota e deixa futuro do Fluxo em aberto
+|language=ptbr
+|trans_title=felps blames himself for defeat and leaves Fluxo's future open
+|by=Roque Marques
+|of=Dust2.com.br
+|player=felps
+|type=interview
+}}
+* {{TeamIcon|pain}}{{ExternalMediaLink
+|date=2023-05-11
+|link=https://www.dust2.com.br/noticias/36210/hardzao-lamenta-eliminacao-mas-ressalta-mental-nao-nos-abalamos-com-derrotas
+|title=hardzao lamenta eliminação, mas ressalta mental: "Não nos abalamos com derrotas"
+|language=ptbr
+|trans_title=hardzao regrets elimination, but stresses mentally: "We are not shaken by defeats"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=hardzao
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-11
+|link=https://www.dust2.com.br/noticias/36222/osee-conta-o-que-disse-a-zevy-apos-eliminacao
+|title=oSee conta o que disse a zevy após eliminação
+|trans_title=oSee tells what he said to zevy after elimination
+|by=Roque Marques
+|of=Dust2.com.br
+|player=oSee
+|type=interview
+}}
+
+=====Dust2.in=====
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://www.dust2.in/news/36111/jkaem-on-g2-loss-main-problem-today-was-that-we-were-playing-scared
+|title=jkaem on G2 loss: "Main problem today was that we were playing scared"
+|by=AdiC
+|of=Dust2.in
+|player=jkaem
+|type=interview
+}}
+
+=====Fragbite=====
+* {{TeamIcon|nip}}{{ExternalMediaLink
+|date=2023-05-07
+|link=https://fragbite.se/cs/video/4444/rez-infor-majorn-jag-ar-inte-den-spelaren-jag-var-forut
+|title=REZ inför Majorn: "Jag är inte den spelaren jag var förut"
+|language=se
+|trans_title=REZ before the Major: "I'm not the player I used to be"
+|by=Hallonkraem
+|of=Fragbite
+|player=REZ
+|type=interview
+}}
+* {{TeamIcon|col}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://fragbite.se/cs/news/51911/hallzerk-hyllar-de-gamla-svenska-lagkamraterna-de-ar-legender-av-spelet
+|title=hallzerk hyllar de gamla svenska lagkamraterna: "De är legender av spelet"
+|language=se
+|trans_title=hallzerk pays tribute to his old Swedish teammates: "They are legends of the game"
+|by=Hallonkraem
+|of=Fragbite
+|player=hallzerk
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://fragbite.se/cs/video/4445/isak-sjalvsaker-infor-majorn-tror-det-kommer-ga-annu-battre-nu
+|title=isak självsäker inför Majorn: "Tror det kommer gå ännu bättre nu"
+|language=se
+|trans_title=isak confident before the Major: "I think it will go even better now"
+|by=Hallonkraem
+|of=Fragbite
+|player=isak
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://fragbite.se/cs/video/4446/nawwk-om-kanslan-att-antligen-kvala-till-en-major-det-gar-inte-beskriva
+|title=nawwk om känslan att äntligen kvala till en Major: "Det går inte beskriva"
+|language=se
+|trans_title=nawwk on the feeling of finally qualifying for a Major: "It can't be described"
+|by=Hallonkraem
+|of=Fragbite
+|player=nawwk
+|type=interview
+}}
+* {{TeamIcon|nip}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://fragbite.se/cs/video/4447/brollan-det-ar-inget-problem-att-snacka-engelska-nu
+|title=Brollan: "Det är inget problem att snacka engelska nu"
+|language=se
+|trans_title=Brollan: "It's no problem to speak English now"
+|by=Hallonkraem
+|of=Fragbite
+|player=Brollan
+|type=interview
+}}
+* {{TeamIcon|nip}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://fragbite.se/cs/video/4448/djl-spelar-man-i-nip-sa-ska-man-vara-en-contender-for-att-vinna
+|title=djL: "Spelar man i NIP så ska man vara en contender för att vinna"
+|language=se
+|trans_title=djL: "If you play in NIP, you have to be a contender to win"
+|by=Hallonkraem
+|of=Fragbite
+|player=djL
+|type=interview
+}}
+* {{TeamIcon|nip}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://fragbite.se/cs/video/4449/aleksib-efter-sjuka-comebacken-vi-kunde-ha-forlorat-denna-match-16-4
+|title=Aleksib efter sjuka comebacken: "Vi kunde ha förlorat denna match 16-4"
+|trans_title=Aleksib after the sick comeback: "We could have lost this match 16-4"
+|by=Hallonkraem
+|of=Fragbite
+|player=Aleksib
+|type=interview
+}}
+* {{TeamIcon|g2}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://fragbite.se/cs/video/4450/niko-om-sista-chansen-att-vinna-en-csgo-major-det-ar-ingen-press-an
+|title=NiKo om sista chansen att vinna en CS:GO-Major: "Det är ingen press än"
+|trans_title=NiKo on the last chance to win a CS:GO Major: "There's no pressure yet"
+|by=Hallonkraem
+|of=Fragbite
+|player=NiKo
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-10
+|link=https://fragbite.se/cs/video/4451/yekindar-delar-pa-igl-ansvaret-i-liquid-den-som-kanner-det-mer-callar
+|title=YEKINDAR delar på IGL-ansvaret i Liquid: "Den som känner det mer callar"
+|trans_title=YEKINDAR shares the IGL responsibility in Liquid: "The one who knows it more calls"
+|by=Hallonkraem
+|of=Fragbite
+|player=YEKINDAR
+|type=interview
+}}
+* {{TeamIcon|faze}}{{ExternalMediaLink
+|date=2023-05-10
+|link=https://fragbite.se/cs/video/4452/robban-jag-spenderar-mer-tid-med-det-har-laget-an-med-min-familj
+|title=RobbaN: "Jag spenderar mer tid med det här laget än med min familj"
+|language=se
+|trans_title=RobbaN: "I spend more time with this team than with my family"
+|by=Hallonkraem
+|of=Fragbite
+|player=RobbaN
+|type=interview
+}}
+* {{TeamIcon|nip}}{{ExternalMediaLink
+|date=2023-05-11
+|link=https://fragbite.se/cs/video/4453/k0nfig-om-hans-svenska-jag-kan-forsta-helt-och-hallet
+|title=k0nfig om hans svenska: "Jag kan förstå helt och hållet"
+|trans_title=k0nfig about his Swedish: "I can fully understand"
+|by=Hallonkraem
+|of=Fragbite
+|player=k0nfig
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-11
+|link=https://fragbite.se/cs/video/4454/isak-om-att-antligen-ta-sig-till-legends-stage-kommer-njuta-av-varje-match
+|title=isak om att äntligen ta sig till Legends Stage: "Kommer njuta av varje match"
+|language=se
+|trans_title=isak on finally making it to the Legends Stage: 'Will enjoy every match'
+|by=Hallonkraem
+|of=Fragbite
+|player=isak
+|type=interview
+}}
+* {{TeamIcon|nip}}{{ExternalMediaLink
+|date=2023-05-12
+|link=https://fragbite.se/cs/video/4455/nip-chefen-i-tuff-intervju-sveriges-mentalitet--ar-inte-helt-ratt-for-vad-som-kravs
+|title=NIP-chefen i tuff intervju: "Sveriges mentalitet […] är inte helt rätt för vad som krävs"
+|language=se
+|trans_title=The head of NIP in a tough interview: "Sweden's mentality <nowiki>[</nowiki>…<nowiki>]</nowiki> is not quite right for what is required"
+|by=Hallonkraem
+|of=Fragbite
+|player=calc
+|type=interview
+}}
+
+=====VaKarM.net=====
+* {{TeamIcon|faze}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.youtube.com/watch?v=AOQuizoD4yM
+|title=ropz (FaZe) : "Je pense qu'on est dans les 5 favoris mais définitivement pas les favoris"
+|trans_title=ropz (FaZe): "I think we are in the 5 favorites but definitely not the favorites"
+|by=Csstufffr
+|of=VaKarM.net
+|player=ropz
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.youtube.com/watch?v=E--jkgwy0t4
+|title=siuhy (GamerLegion) : "Keoz apporte beaucoup de choses"
+|trans_title=siuhy (GamerLegion): "Keoz brings a lot of things"
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=siuhy
+|type=interview
+}}
+* {{TeamIcon|grayhound}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.youtube.com/watch?v=0DcqhHjrEYM
+|title=aliStair (Grayhound) : "On vise le Tier 1 maintenant"
+|trans_title=aliStair (Grayhound): "We're aiming for Tier 1 now"
+|by=Csstufffr
+|of=VaKarM.net
+|player=aliStair
+|type=interview
+}}
+* {{TeamIcon|ence}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://www.youtube.com/watch?v=GtCtRsqQNs4
+|title=SunPayus (ENCE) : "Je ne suis pas encore à 100% de mon potentiel"
+|trans_title=SunPayus (ENCE): "I'm not at 100% of my potential yet"
+|by=Csstufffr
+|of=VaKarM.net
+|player=SunPayus
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-10
+|link=https://www.youtube.com/watch?v=yit3RvXwJCQ
+|title=Keoz (GamerLegion) : "Peu importe l'adversaire, on va l'arracher"
+|language=fr
+|trans_title=Keoz (GamerLegion): "Whatever the opponent, we will tear it away"
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=Keoz
+|type=interview
+}}
+* {{TeamIcon|pain}}{{ExternalMediaLink
+|date=2023-05-10
+|link=https://www.youtube.com/watch?v=bm1CC9EBiFk
+|title=NEKIZ (paiN) : "Quand j'ai été bench, tout le monde m'a oublié au Brésil"
+|trans_title=NEKIZ (paiN): "When I was bench, everyone forgot me in Brazil"
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=NEKIZ
+|type=interview
+}}
+* {{TeamIcon|monte}}{{ExternalMediaLink
+|date=2023-05-10
+|link=https://www.youtube.com/watch?v=M2G5IAT_wto
+|title=sdy (Monte) : "BOROS a un grand futur devant lui"
+|trans_title=sdy (Monte): "BOROS has a great future in front of him"
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=sdy
+|type=interview
+}}
+* {{TeamIcon|g2}}{{ExternalMediaLink
+|date=2023-05-11
+|link=https://www.youtube.com/watch?v=bVNpGPHMBbE
+|title=Swani (G2) : "On casse beaucoup de briques !"
+|trans_title=Swani (G2): "We're breaking a lot of bricks!"
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=Swani
+|type=interview
+}}
+* {{TeamIcon|faze}}{{ExternalMediaLink
+|date=2023-05-12
+|link=https://www.youtube.com/watch?v=cEfOHp1SaFo
+|title=RobbaN (FaZe) : "Sur la scène tout peut arriver, c'est là qu'on veut être"
+|trans_title=RobbaN (FaZe): "On stage anything can happen, that's where we want to be"
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=RobbaN
+|type=interview
+}}
+
+=====BLAST=====
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-01
+|link=https://blast.tv/article/csgo/liquid-nitr0-interview-major
+|title=NITR0: "NO CLEAR FAVOURITE IN THE GAME RIGHT NOW"
+|by=
+|of=BLAST
+|player=nitr0
+|type=interview
+}}
+* {{TeamIcon|mouz}}{{ExternalMediaLink
+|date=2023-05-03
+|link=https://blast.tv/article/csgo/dexter-interview-csgo-major
+|title=DEXTER: "WE FEEL UNSATISFIED, WE’RE QUITE INCONSISTENT WITH OUR BASE LEVEL FROM MY PERSPECTIVE"
+|by=
+|of=BLAST
+|player=dexter
+|type=interview
+}}
+* {{TeamIcon|ence}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://blast.tv/article/csgo/ence-snappi-major-interview
+|title=ENCE LEADER SNAPPI ON WHY ENCE CAN WIN THE MAJOR - AND WHO IS THE BEST DANISH IGL
+|by=
+|of=BLAST
+|player=Snappi
+|type=interview
+}}
+* {{TeamIcon|pain}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://blast.tv/article/csgo/major-biguzera-pain-interview
+|title=PAIN LEADER BIGUZERA: "WE ARE AT THE SAME LEVEL AS FURIA"
+|by=
+|of=BLAST
+|player=biguzera
+|type=interview
+}}
+* {{TeamIcon|faze}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://blast.tv/article/csgo/major-faze-twistzz-interview
+|title=FAZE TWISTZZ: "WE'RE ALWAYS THE FAVOURITE WHEN WE'RE FULLY PREPARED"
+|by=
+|of=BLAST
+|player=Twistzz
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://blast.tv/article/csgo/major-acor-siuhy-interview
+|title=GAMERLEGION STARS SIUHY AND ACOR: WHY TIER-ONE TEAMS ARE SCARED OF TIER-TWO
+|by=
+|of=BLAST
+|player=siuhy
+|player2=acoR
+|type=interview
+}}
+* {{TeamIcon|mouz}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://blast.tv/article/csgo/mouz-frozen-major-interview
+|title=FROZEN ON MOUZ' ROUGH START TO THE YEAR... AND WHY THE YOUNG TEAM WILL PERFORM IN PARIS
+|by=
+|of=BLAST
+|player=frozen
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://blast.tv/article/csgo/apeks-jl-styko-interview
+|title=APEKS STARS JL AND STYKO ON THEIR RUN TO 2-0 IN THE CHALLENGERS STAGE
+|by=
+|of=BLAST
+|player=STYKO
+|player2=jL
+|type=interview
+}}
+* {{TeamIcon|ence}}{{ExternalMediaLink
+|date=2023-05-08
+|link=https://blast.tv/article/csgo/dycha-interview
+|title=ENCE PLAYERS DYCHA AND NERTZ ON THEIR SOLID FIRST DAY SHOWING
+|by=
+|of=BLAST
+|player=dycha
+|player2=NertZ
+|type=interview
+}}
+* {{TeamIcon|nip}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://blast.tv/article/csgo/nip-aleksib-major-interview
+|title=GROWING PAINS: ALEKSIB ON WHY NIP ARE READY TO BE MAJOR STARS ONCE AGAIN
+|by=
+|of=BLAST
+|player=Aleksib
+|type=interview
+}}
+* {{TeamIcon|og}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://blast.tv/article/csgo/og-f1ku-neofrag-interview
+|title=NEOFRAG: "NEXA A BETTER IGL, BUT NIKO IS ON THE SAME LEVEL IN SOME WAYS"
+|by=
+|of=BLAST
+|player=F1KU
+|player2=NEOFRAG
+|type=interview
+}}
+* {{TeamIcon|nip}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://blast.tv/article/csgo/nip-rez-interview
+|title=REZ AFTER WIN VS. OG: "THEY PLAYED WELL BUT WE ALWAYS KNEW WHAT THEY WERE GOING TO DO"
+|by=
+|of=BLAST
+|player=REZ
+|type=interview
+}}
+* {{TeamIcon|forze}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://blast.tv/article/csgo/Jerry-Major-Interview
+|title=JERRY ON BUILDING A TEAM, HIS ROLE AS A LEADER AND THE NEW META
+|by=
+|of=BLAST
+|player=Jerry
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://blast.tv/article/csgo/Jkaem-Major-Interview
+|title=JKAEM: "THEY OUTPLAYED US ON INFERNO, WE HAD NO CHANCE."
+|by=
+|of=BLAST
+|player=jkaem
+|type=interview
+}}
+* {{TeamIcon|g2}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://blast.tv/article/csgo/HooXi-on-going-three-zero
+|title=HOOXI: "I KNOW THAT MY MOM AND SISTER ARE ALWAYS WATCHING AND THEY LIKE WHEN THE SCORE IS LIKE THIS!"
+|by=
+|of=BLAST
+|player=HooXi
+|type=interview
+}}
+* {{TeamIcon|og}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://blast.tv/article/csgo/niko-on-falling-one-two
+|title=NIKO AFTER FALLING 1-2: "IN BO3S, WE ARE JUST BETTER"
+|by=
+|of=BLAST
+|player=niko (Danish player)
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-09
+|link=https://blast.tv/article/csgo/NAF-WTF-are-we-doing
+|title=NAF: "WHY THE F*CK ARE WE DOING THE THINGS THAT WE'RE DOING?"
+|by=
+|of=BLAST
+|player=NAF
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-10
+|link=https://blast.tv/article/csgo/acoR-after-going-two-two
+|title=ACOR: "I WANT TO BE THE BEST SO I'LL DO WHATEVER I CAN TO BE THE BEST."
+|by=
+|of=BLAST
+|player=acoR
+|type=interview
+}}
+* {{TeamIcon|grayhound}}{{ExternalMediaLink
+|date=2023-05-10
+|link=https://blast.tv/article/csgo/liazz-and-aliStair-bringing-pride-back
+|title=LIAZZ AND ALISTAIR ON BRINGING PRIDE BACK TO THE AUSSIE SCENE
+|by=
+|of=BLAST
+|player=aliStair
+|player2=Liazz
+|type=interview
+}}
+* {{TeamIcon|ence}}{{ExternalMediaLink
+|date=2023-05-10
+|link=https://blast.tv/article/csgo/Maden-on-three-zero
+|title=MADEN ON GOING 3-0, HIS 1V4 AND THE CHANCE TO GO TO DISNEYLAND
+|by=
+|of=BLAST
+|player=maden
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-10
+|link=https://blast.tv/article/csgo/nitr0-on-two-two
+|title=NITR0 AFTER GOING 2-2: "I FEEL LIKE WE'RE GETTING INTO OUR GROOVE AND WARMING UP"
+|by=
+|of=BLAST
+|player=nitr0
+|type=interview
+}}
+* {{TeamIcon|og}}{{ExternalMediaLink
+|date=2023-05-11
+|link=https://blast.tv/article/csgo/og-ruggah-interview-csgomajor
+|title=OG COACH RUGGAH AFTER MAJOR ELIMINATION: "INEXPERIENCE HIT US LIKE A TRUCK AT THIS EVENT"
+|by=
+|of=BLAST
+|player=ruggah
+|type=interview
+}}
+* {{TeamIcon|monte}}{{ExternalMediaLink
+|date=2023-05-11
+|link=https://blast.tv/article/csgo/demqqs-amazing-feeling
+|title=DEMQQ "CANNOT DESCRIBE THIS FEELING" AFTER QUALIFYING WITH MONTE
+|by=
+|of=BLAST
+|player=DemQQ
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-11
+|link=https://blast.tv/article/csgo/Isak-on-going-through
+|title=ISAK FEELING "INCREDIBLE" AS GAMERLEGION PROGRESS TO LEGENDS
+|by=
+|of=BLAST
+|player=isak
+|type=interview
+}}
+* {{TeamIcon|forze}}{{ExternalMediaLink
+|date=2023-05-11
+|link=https://blast.tv/article/csgo/Zorte-on-elimination
+|title=ZORTE: "I'M HAPPY THAT I COULD SHOW A GOOD PERFORMANCE HERE, BUT IT'S NOT ENOUGH"
+|by=
+|of=BLAST
+|player=zorte
+|type=interview
+}}
+* {{TeamIcon|pain}}{{ExternalMediaLink
+|date=2023-05-11
+|link=https://blast.tv/article/csgo/nekiz-feeling-okay
+|title=NEKIZ "FEELING OKAY" AFTER "COMPLETE STOMP"
+|by=
+|of=BLAST
+|player=NEKIZ
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-11
+|link=https://blast.tv/article/csgo/Yekindar-after-making-legends
+|title=YEKINDAR: "WE NEED TO FOCUS UP AND PLAY EVEN BETTER IF WE WANT TO COMPETE IN THE LEGENDS STAGE"
+|by=
+|of=BLAST
+|player=YEKINDAR
+|type=interview
+}}
+
+====Legends Stage====
+=====HLTV=====
+* {{TeamIcon|monte}}{{ExternalMediaLink
+|date=2023-05-12
+|link=https://www.hltv.org/n/36253
+|title=DemQQ: "Our goal is to make the playoffs and show what we can do"
+|by=LucasAM
+|of=HLTV
+|player=DemQQ
+|type=interview
+}}
+* {{TeamIcon|furia}}{{ExternalMediaLink
+|date=2023-05-12
+|link=https://www.hltv.org/n/36261
+|title=KSCERATO on FURIA's new style: "I like to play like this because I'm not a guy who goes aggressive so much"
+|by=Nohte
+|of=HLTV
+|player=KSCERATO
+|type=interview
+}}
+* {{TeamIcon|vitality}}{{ExternalMediaLink
+|date=2023-05-12
+|link=https://www.hltv.org/n/36257
+|title=apEX: "It's going to be a crazy Major, I have no doubts about that, I need to be a part of that"
+|by=Nohte
+|of=HLTV
+|player=apEX
+|type=interview
+}}
+* {{TeamIcon|heroic}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.hltv.org/n/36269
+|title=TeSeS: "We were one of the teams that chose to not bootcamp because of the travel schedule"
+|by=Nohte
+|of=HLTV
+|player=TeSeS
+|type=interview
+}}
+* {{TeamIcon|liquid}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.hltv.org/n/36271
+|title=YEKINDAR: "We always believed in ourselves, even when we started 0-2"
+|by=LucasAM
+|of=HLTV
+|player=YEKINDAR
+|type=interview
+}}
+* {{TeamIcon|bad news eagles}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.hltv.org/n/36276
+|title=rigoN: "It's our third Major, we want to go to this arena"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=rigoN
+|type=interview
+}}
+* {{TeamIcon|vitality}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://www.hltv.org/n/36279
+|title=dupreeh: "Rio gave me more confidence in my own abilities"
+|by=Nohte
+|of=HLTV
+|player=dupreeh
+|type=interview
+}}
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://www.hltv.org/n/36281
+|title=CRUC1AL: "I believe in my teammates, in myself, and as long as everyone does that we can beat anyone"
+|by=LucasAM
+|of=HLTV
+|player=CRUC1AL
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://www.hltv.org/n/36284
+|title=ZywOo: "When I play in front of the French crowd it will be the best feeling"
+|by=LucasAM
+|of=HLTV
+|player=ZywOo
+|type=interview
+}}
+* {{TeamIcon|g2}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://www.hltv.org/n/36290
+|title=HooXi on going down 0-2: "We got hit a little bit by the nerves, the pressure"
+|by=Nohte
+|of=HLTV
+|player=HooXi
+|type=interview
+}}
+* {{TeamIcon|faze}}{{ExternalMediaLink
+|date=2023-05-15
+|link=https://www.hltv.org/n/36296
+|title=karrigan: "Beating Bad News Eagles now is slaying our demons"
+|by=Nohte
+|of=HLTV
+|player=karrigan
+|type=interview
+}}
+* {{TeamIcon|monte}}{{ExternalMediaLink
+|date=2023-05-15
+|link=https://www.hltv.org/n/36297
+|title=Woro2k: "First we need to believe and after that you can do everything"
+|by=LucasAM
+|of=HLTV
+|player=Woro2k
+|type=interview
+}}
+* {{TeamIcon|g2}}{{ExternalMediaLink
+|date=2023-05-15
+|link=https://www.hltv.org/n/36301
+|title=NiKo: "I did not deserve to win a Major in CS:GO"
+|by=Nohte
+|of=HLTV
+|player=NiKo
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-16
+|link=https://www.hltv.org/n/36305
+|title=isak: "Everyone is just so happy, we still can't believe it happened since we were so down"
+|by=LucasAM
+|of=HLTV
+|player=isak
+|type=interview
+}}
+* {{TeamIcon|faze}}{{ExternalMediaLink
+|date=2023-05-16
+|link=https://www.hltv.org/n/36307
+|title=karrigan on beating NAVI: "It literally felt like a playoff game"
+|by=LucasAM
+|of=HLTV
+|player=karrigan
+|type=interview
+}}
+* {{TeamIcon|into the breach}}{{ExternalMediaLink
+|date=2023-05-16
+|link=https://www.hltv.org/n/36309
+|title=Thomas on CRUC1AL & CYPHER performances: "Christ, is this how it feels to be carried?"
+|by=Nohte
+|of=HLTV
+|player=Thomas
+|type=interview
+}}
+* {{TeamIcon|nip}}{{ExternalMediaLink
+|date=2023-05-16
+|link=https://www.hltv.org/news/36313/k0nfig-we-did-not-trust-the-players-and-only-trusted-the-stratbook
+|title=k0nfig: "<nowiki>[</nowiki>We did<nowiki>]</nowiki> not trust the players and only trusted the stratbook"
+|by=Nohte
+|of=HLTV
+|player=k0nfig
+|type=interview
+}}
+
+=====Dust2.us=====
+* {{TeamIcon|furia}}{{ExternalMediaLink
+|date=2023-05-12
+|link=https://www.dust2.us/news/36242/kscerato-we-need-to-focus-individually-because-it-is-a-different-playstyle-that-we-are-playing-right-now
+|title=KSCERATO: "We need to focus individually because it is a different playstyle that we are playing right now"
+|by=Ryan Friend
+|of=Dust2.us
+|player=KSCERATO
+|type=interview
+}}
+* {{TeamIcon|furia}}{{ExternalMediaLink
+|date=2023-05-12
+|link=https://www.dust2.us/news/36260/art-my-work-here-is-very-clear
+|title=arT: "My work here is very clear"
+|by=Ryan Friend
+|of=Dust2.us
+|player=arT
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.dust2.us/news/36290/elige-on-facing-navi-i-feel-confident-to-win
+|title=EliGE on facing NAVI: "I feel confident to win"
+|by=Ryan Friend
+|of=Dust2.us
+|player=EliGE
+|type=interview
+}}
+* {{TeamIcon|furia}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.dust2.us/news/36284/drop-we-need-to-be-more-confident-and-peek-them
+|title=drop: "We need to be more confident and peek them"
+|by=Ryan Friend
+|of=Dust2.us
+|player=drop
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.dust2.us/news/36317/osee-when-you-love-to-play-this-game-it-doesnt-matter-you-just-scream
+|title=oSee: "When you love to play this game it doesn't matter, you just scream"
+|by=Ryan Friend
+|of=Dust2.us
+|player=oSee
+|type=interview
+}}
+* {{TeamIcon|furia}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://www.dust2.us/news/36347/guerri-we-have-the-mappool-and-the-mindset-to-come-back
+|title=guerri: "We have the mappool and the mindset to come back"
+|by=Arnie
+|of=Dust2.us
+|player=guerri
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://www.dust2.us/news/36390/yekindar-we-played-the-best-team-in-the-world-and-its-ok-to-lose
+|title=YEKINDAR: "We played the best team in the world and it's OK to lose"
+|by=Ryan Friend
+|of=Dust2.us
+|player=YEKINDAR
+|type=interview
+}}
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://www.dust2.us/news/36365/cypher-on-playing-bo3s-its-for-sure-going-to-be-harder
+|title=CYPHER on playing BO3s: "It's for sure going to be harder"
+|by=Ryan Friend
+|of=Dust2.us
+|player=CYPHER
+|type=interview
+}}
+* {{TeamIcon|faze}}{{ExternalMediaLink
+|date=2023-05-15
+|link=https://www.dust2.us/news/36421/ropz-on-bne-match-up-its-like-a-clash-of-styles
+|title=ropz on BNE match-up: "It's like a clash of styles"
+|by=Arnie
+|of=Dust2.us
+|player=ropz
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-15
+|link=https://www.dust2.us/news/36435/osee-a-lot-of-the-work-i-put-in-is-paying-off
+|title=oSee: "A lot of the work I put in is paying off"
+|by=Ryan Friend
+|of=Dust2.us
+|player=oSee
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-15
+|link=https://www.dust2.us/news/36444/nitr0-its-a-completely-different-game-when-you-are-igling
+|title=nitr0: "It's a completely different game when you are IGLing"
+|by=Arnie
+|of=Dust2.us
+|player=nitr0
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-15
+|link=https://www.dust2.us/news/36455/naf-after-my-first-game-i-needed-to-find-a-come-to-god-moment
+|title=NAF: "After my first game... I needed to find a come-to-God moment"
+|by=Ryan Friend
+|of=Dust2.us
+|player=NAF
+|type=interview
+}}
+* {{TeamIcon|faze}}{{ExternalMediaLink
+|date=2023-05-16
+|link=https://www.dust2.us/news/36465/robban-i-think-the-stage-is-where-we-belong
+|title=RobbaN: "I think <nowiki>[</nowiki>the stage<nowiki>]</nowiki> is where we belong"
+|by=Arnie
+|of=Dust2.us
+|player=NAF
+|type=interview
+}}
+
+=====Dust2.dk=====
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.dust2.dk/nyheder/36257/magisk-det-er-en-fordel-at-moede-g2-i-foerste-kamp
+|title=Magisk: "Det er en fordel at møde G2 i første kamp"
+|language=dk
+|trans_title=Magisk: "It's an advantage to face G2 in the first match"
+|by=mad0
+|of=Dust2.dk
+|player=Magisk
+|type=interview
+}}
+* {{TeamIcon|fnc}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.dust2.dk/nyheder/36264/klar-til-majoren-de-sidste-to-uger-har-vaeret-de-bedste
+|title=Klar til majoren: "De sidste to uger har været de bedste"
+|language=dk
+|trans_title=Ready for the major: "The last two weeks have been the best"
+|by=JSand
+|of=Dust2.dk
+|player=nicoodoz
+|type=interview
+}}
+* {{TeamIcon|g2}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.dust2.dk/nyheder/36262/heroic-er-hooxis-stoerste-konkurrent
+|title=Heroic er HooXis største konkurrent
+|language=dk
+|trans_title=Heroic is HooXi's biggest competitor
+|by=mad0
+|of=Dust2.dk
+|player=HooXi
+|type=interview
+}}
+* {{TeamIcon|heroic}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.dust2.dk/nyheder/36289/heroic-kaptajn-med-hovedpine-det-startede-allerede-inden-kampen
+|title=Heroic-kaptajn med hovedpine: "Det startede allerede inden kampen"
+|language=dk
+|trans_title=Heroic captain with headache: "It already started before the game"
+|by=JSand
+|of=Dust2.dk
+|player=cadiaN
+|type=interview
+}}
+* {{TeamIcon|fnc}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.dust2.dk/nyheder/36310/roej-jeg-er-kun-bange-for-heroic
+|title=roeJ: "Jeg er kun bange for Heroic"
+|language=dk
+|trans_title=roeJ: "I'm only afraid of Heroic"
+|by=mad0
+|of=Dust2.dk
+|player=roeJ
+|type=interview
+}}
+* {{TeamIcon|heroic}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.dust2.dk/nyheder/36321/storroser-cadian-han-er-en-vanvittig-god-kaptajn
+|title=Storroser cadiaN: "Han er en vanvittig god kaptajn"
+|language=dk
+|trans_title=Storroser cadiaN: "He is a crazy good captain"
+|by=JSand
+|of=Dust2.dk
+|player=jabbi
+|type=interview
+}}
+* {{TeamIcon|g2}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.dust2.dk/nyheder/36328/positiv-hooxi-vi-kan-stadig-vinde-hele-lortet
+|title=Positiv HooXi: "Vi kan stadig vinde hele lortet"
+|language=dk
+|trans_title=Positive HooXi: "We can still win the whole shit"
+|by=JSand
+|of=Dust2.dk
+|player=HooXi
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://www.dust2.dk/nyheder/36324/zonic-afsloerer-tager-inspiration-fra-astralis-tiden
+|title=zonic afslører: Tager inspiration fra Astralis-tiden
+|language=dk
+|trans_title=zonic reveals: Taking inspiration from the Astralis era
+|by=JSand
+|of=Dust2.dk
+|player=zonic
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://www.dust2.dk/nyheder/36352/acor-om-staerk-start-vi-har-laert-lidt-af-vores-fejl
+|title=acoR om stærk start: " Vi har lært lidt af vores fejl"
+|language=dk
+|trans_title=acoR on strong start: "We have learned a bit from our mistakes"
+|by=mad0
+|of=Dust2.dk
+|player=acoR
+|type=interview
+}}
+* {{TeamIcon|nip}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://www.dust2.dk/nyheder/36354/hudloest-aerlig-det-goer-lidt-ondt-paa-sjaelen
+|title=Hudløst ærlig: "Det gør lidt ondt på sjælen"
+|language=dk
+|trans_title=Barely honest: "It hurts the soul a little"
+|by=JSand
+|of=Dust2.dk
+|player=k0nfig
+|type=interview
+}}
+* {{TeamIcon|ence}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://www.dust2.dk/nyheder/36358/det-er-fucking-frustrerende
+|title="Det er fucking frustrerende"
+|language=dk
+|trans_title="It's fucking frustrating"
+|by=JSand
+|of=Dust2.dk
+|player=Snappi
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://www.dust2.dk/nyheder/36373/dupreeh-alt-kan-ske-i-slutspillet
+|title=dupreeh: "Alt kan ske i slutspillet"
+|language=dk
+|trans_title=dupreeh: "Anything can happen in the playoffs"
+|by=JSand
+|of=Dust2.dk
+|player=dupreeh
+|type=interview
+}}
+* {{TeamIcon|heroic}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://www.dust2.dk/nyheder/36370/stavn-aabner-op-man-kan-helt-klart-kalde-os-en-familie
+|title=stavn åbner op: "Man kan helt klart kalde os en familie"
+|language=dk
+|trans_title=stavn opens up: "You can definitely call us a family"
+|by=-repseJ
+|of=Dust2.dk
+|player=stavn
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-15
+|link=https://www.dust2.dk/nyheder/36252/mouz-havde-mulighed-for-at-komme-i-semifinalen
+|title="MOUZ havde mulighed for at komme i semifinalen"
+|language=dk
+|trans_title="MOUZ had the opportunity to reach the semi-finals"
+|by=mad0
+|of=Dust2.dk
+|player=Magisk
+|type=interview
+}}
+* {{TeamIcon|ence}}{{ExternalMediaLink
+|date=2023-05-15
+|link=https://www.dust2.dk/nyheder/36415/skuffet-generelt-spiller-vi-uden-selvtillid-i-dag
+|title=Skuffet: "Generelt spiller vi uden selvtillid i dag"
+|language=dk
+|trans_title=Disappointed: "Generally we play without confidence today"
+|by=JSand
+|of=Dust2.dk
+|player=Snappi
+|type=interview
+}}
+* {{TeamIcon|faze}}{{ExternalMediaLink
+|date=2023-05-15
+|link=https://www.dust2.dk/nyheder/36422/karrigan-efter-sejr-jeg-er-bare-glad-for-at-vi-kan-overleve-saa-laenge
+|title=karrigan efter sejr: "Jeg er bare glad for, at vi kan overleve så længe"
+|language=dk
+|trans_title=karrigan after win: "I'm just glad we can survive this long"
+|by=JSand
+|of=Dust2.dk
+|player=karrigan
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-15
+|link=https://www.dust2.dk/nyheder/36408/vitality-dansker-jeg-troede-presset-ville-vaere-stoerre
+|title=Vitality-dansker: "Jeg troede, presset ville være større"
+|language=dk
+|trans_title=Vitality Dane: "I thought the pressure would be greater"
+|by=JSand
+|of=Dust2.dk
+|player=dupreeh
+|type=interview
+}}
+* {{TeamIcon|fnc}}{{ExternalMediaLink
+|date=2023-05-15
+|link=https://www.dust2.dk/nyheder/36437/nicoodoz-om-hooxi-jeg-har-ondt-af-ham
+|title=nicoodoz om HooXi: "Jeg har ondt af ham"
+|language=dk
+|trans_title=nicoodoz on HooXi: "I feel sorry for him"
+|by=JSand
+|of=Dust2.dk
+|player=nicoodoz
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-16
+|link=https://www.dust2.dk/nyheder/36452/taarevaedet-acor-det-er-svaert-at-beskrive-foelelserne
+|title=Tårevædet acoR: "Det er svært at beskrive følelserne"
+|language=dk
+|trans_title=Tear-soaked acoR: "It's hard to describe the feelings"
+|by=unclejakes
+|of=Dust2.dk
+|player=acoR
+|type=interview
+}}
+* {{TeamIcon|faze}}{{ExternalMediaLink
+|date=2023-05-16
+|link=https://www.dust2.dk/nyheder/36466/efter-vanvittigt-comeback-jeg-tror-altid-paa-det
+|title=Efter vanvittigt comeback: "Jeg tror altid på det"
+|language=dk
+|trans_title=After crazy comeback: "I always believe it"
+|by=JSand
+|of=Dust2.dk
+|player=karrigan
+|type=interview
+}}
+* {{TeamIcon|fnc}}{{ExternalMediaLink
+|date=2023-05-16
+|link=https://www.dust2.dk/nyheder/36480/roej-er-mega-skuffet
+|title=roeJ er mega skuffet
+|language=dk
+|trans_title=roeJ is very disappointed
+|by=JSand
+|of=Dust2.dk
+|player=roeJ
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-17
+|link=https://www.dust2.dk/nyheder/36503/det-vildeste-comeback-jeg-nogensinde-har-vaeret-vidne-til
+|title="Det vildeste comeback, jeg nogensinde har været vidne til"
+|language=dk
+|trans_title="The wildest comeback I've ever witnessed"
+|by=rask
+|of=Dust2.dk
+|player=mithR
+|type=interview
+}}
+
+=====Dust2.com.br=====
+* {{TeamIcon|furia}}{{ExternalMediaLink
+|date=2023-05-12
+|link=https://www.dust2.com.br/noticias/36241/kscerato-sobre-fase-da-furia-criamos-confianca-so-precisamos-colocar-em-pratica
+|title=KSCERATO sobre fase da FURIA: "Criamos confiança, só precisamos colocar em prática"
+|language=ptbr
+|trans_title=KSCERATO on FURIA phase: "We build confidence, we just need to put it into practice"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=KSCERATO
+|type=interview
+}}
+* {{TeamIcon|furia}}{{ExternalMediaLink
+|date=2023-05-12
+|link=https://www.dust2.com.br/noticias/36244/bootcamp-foi-um-dos-melhores-se-nao-o-melhor-da-furia-diz-saffee
+|title=Bootcamp "foi um dos melhores, se não o melhor" da FURIA, diz saffee
+|language=ptbr
+|trans_title=Bootcamp "was one of the best, if not the best" at FURIA, says saffee
+|by=Roque Marques
+|of=Dust2.com.br
+|player=saffee
+|type=interview
+}}
+* {{TeamIcon|furia}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.dust2.com.br/noticias/36281/drop-explica-derrota-da-furia-na-1-rodada-do-major
+|title=drop explica derrota da FURIA na 1ª rodada do Major
+|language=ptbr
+|trans_title=drop explains FURIA's defeat in the 1st round of the Major
+|by=Roque Marques
+|of=Dust2.com.br
+|player=drop
+|type=interview
+}}
+* {{TeamIcon|furia}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.dust2.com.br/noticias/36323/nao-deu-nada-certo-no-1-mapa-no-2-nos-perdemos-no-caminho-diz-yuurih
+|title="Não deu nada certo no 1º mapa, no 2º nos perdemos no caminho", diz yuurih
+|language=ptbr
+|trans_title="Nothing worked on the 1st map, on the 2nd we got lost on the way", says yuurih
+|by=Roque Marques
+|of=Dust2.com.br
+|player=yuurih
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://www.dust2.com.br/noticias/36363/quem-e-juve-treinador-portugues-da-sensacao-do-major
+|title=Quem é Juve, treinador português da sensação do Major
+|language=ptbr
+|trans_title=Who is Juve, Portuguese coach of the sensation of the Major
+|by=Roque Marques
+|of=Dust2.com.br
+|player=Juve
+|type=interview
+}}
+* {{TeamIcon|furia}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://www.dust2.com.br/noticias/36386/guerri-sobre-trocas-muito-cedo-para-afirmar
+|title=guerri sobre trocas: "Muito cedo para afirmar"
+|language=ptbr
+|trans_title=guerri on exchanges: "Too early to say"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=guerri
+|type=interview
+}}
+* {{TeamIcon|monte}}{{ExternalMediaLink
+|date=2023-05-15
+|link=https://www.dust2.com.br/noticias/36423/carrasco-no-major-sdy-da-dicas-para-times-brasileiros
+|title=Carrasco no Major, sdy dá dicas para times brasileiros
+|trans_title=Executioner at the Major, sdy gives tips to Brazilian teams
+|by=Roque Marques
+|of=Dust2.com.br
+|player=sdy
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-15
+|link=https://www.dust2.com.br/noticias/36439/serie-contra-o-fluxo-foi-ponto-de-virada-para-liquid-diz-yekindar
+|title=Série contra o Fluxo foi ponto de virada para Liquid, diz YEKINDAR
+|trans_title=Series against the Fluxo was turning point for Liquid, says YEKINDAR
+|by=Roque Marques
+|of=Dust2.com.br
+|player=YEKINDAR
+|type=interview
+}}
+
+=====Fragbite=====
+* {{TeamIcon|fnc}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://fragbite.se/cs/video/4457/krimz-direkt-efter-overtidsforlusten-jag-har-inte-spelat-det-basta-pa-sistone
+|title=KRIMZ direkt efter övertidsförlusten: "Jag har inte spelat det bästa på sistone"
+|language=se
+|trans_title=KRIMZ right after the overtime loss: "I haven't been playing my best lately"
+|by=Hallonkraem
+|of=Fragbite
+|player=KRIMZ
+|type=interview
+}}
+* {{TeamIcon|nip}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://fragbite.se/cs/video/4458/brollan-om-fnatic-det-kanns-ganska-konstigt-att-spela-mot-dem-fortfarande
+|title=Brollan om Fnatic: "Det känns ganska konstigt att spela mot dem fortfarande"
+|language=se
+|trans_title=Brollan on Fnatic: "It still feels quite strange to play against them"
+|by=Hallonkraem
+|of=Fragbite
+|player=Brollan
+|type=interview
+}}
+* {{TeamIcon|bne}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://fragbite.se/cs/video/4459/devilwalk-vi-ar-ett-lag-som-vaxer-och-vaxer-varje-match
+|title=Devilwalk: "Vi är ett lag som växer och växer varje match"
+|language=se
+|trans_title=Devilwalk: "We are a team that grows and grows every game"
+|by=Hallonkraem
+|of=Fragbite
+|player=Devilwalk
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://fragbite.se/cs/video/4460/zywoo-om-att-spela-framfor-hemmapubliken-vill-inte-satta-mer-press-pa-mig-sjalv
+|title=ZywOo om att spela framför hemmapubliken: "Vill inte sätta mer press på mig själv"
+|trans_title=ZywOo on playing in front of the home crowd: "Don't want to put more pressure on myself"
+|by=Hallonkraem
+|of=Fragbite
+|player=ZywOo
+|type=interview
+}}
+* {{TeamIcon|heroic}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://fragbite.se/cs/video/4461/xizt-vi-kommer-inte-forlora-tva-ganger-i-rad-i-en-final-mot-vitality-det-hander-inte
+|title=Xizt: "Vi kommer inte förlora två gånger i rad i en final mot Vitality, det händer inte"
+|language=se
+|trans_title=Xizt: "We won't lose twice in a row in a final against Vitality, it won't happen"
+|by=Hallonkraem
+|of=Fragbite
+|player=Xizt
+|type=interview
+}}
+* {{TeamIcon|nip}}{{ExternalMediaLink
+|date=2023-05-15
+|link=https://fragbite.se/cs/video/4462/headtr1ck-om-att-ga-med-i-nip-det-var-ett-mirakel-for-mig
+|title=headtr1ck om att gå med i NIP: "Det var ett mirakel för mig"
+|trans_title=headtr1ck on joining NIP: "It was a miracle for me"
+|by=Hallonkraem
+|of=Fragbite
+|player=headtr1ck
+|type=interview
+}}
+* {{TeamIcon|g2}}{{ExternalMediaLink
+|date=2023-05-15
+|link=https://fragbite.se/cs/video/4463/hunter-efter-elimineringen-fran-sista-csgo-majorn-vi-fortjanade-inte-att-ga-vidare
+|title=huNter- efter elimineringen från sista CS:GO-Majorn: "Vi förtjänade inte att gå vidare"
+|trans_title=huNter- after the elimination from the last CS:GO Major: "We didn't deserve to move on"
+|by=Hallonkraem
+|of=Fragbite
+|player=huNter-
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-16
+|link=https://fragbite.se/cs/video/4464/isak-efter-succen-jag-vet-inte-hur-det-hande-jag-ar-bara-har
+|title=isak efter succén: "Jag vet inte hur det hände, jag är bara här"
+|language=se
+|trans_title=isak after the success: "I don't know how it happened, I'm just here"
+|by=Hallonkraem
+|of=Fragbite
+|player=isak
+|type=interview
+}}
+* {{TeamIcon|faze}}{{ExternalMediaLink
+|date=2023-05-16
+|link=https://fragbite.se/cs/video/4465/robban-efter-supermatchen-mot-navi-det-kandes-som-en-final
+|title=RobbaN efter supermatchen mot Navi: "Det kändes som en final"
+|language=se
+|trans_title=RobbaN after the super match against Navi: "It felt like a final"
+|by=Hallonkraem
+|of=Fragbite
+|player=RobbaN
+|type=interview
+}}
+* {{TeamIcon|nip}}{{ExternalMediaLink
+|date=2023-05-16
+|link=https://fragbite.se/cs/video/4467/rez-efter-de-blivit-utslagna-av-nawwk-det-gor-sjukt-ont
+|title=REZ efter de blivit utslagna av nawwk: "Det gör sjukt ont"
+|language=se
+|trans_title=REZ after being knocked out by nawwk: "It really hurts"
+|by=Hallonkraem
+|of=Fragbite
+|player=REZ
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-16
+|link=https://fragbite.se/cs/video/4468/nawwk-efter-han-slagit-ut-nip-och-tagit-sig-till-slutspel-100-karma
+|title=nawwk efter han slagit ut NIP och tagit sig till slutspel: "100% karma"
+|language=se
+|trans_title=nawwk after knocking out NIP and making the playoffs: "100% karma"
+|by=Hallonkraem
+|of=Fragbite
+|player=nawwk
+|type=interview
+}}
+
+=====VaKarM.net=====
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.youtube.com/watch?v=r6esbSdLxZ4
+|title=YEKINDAR (Liquid) : "J'ai un rôle différent dans l'équipe avec plus de responsabilités"
+|trans_title=YEKINDAR (Liquid): "I have a different role in the team with more responsibilities"
+|by=Csstufffr
+|of=VaKarM.net
+|player=YEKINDAR
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.youtube.com/watch?v=TOkxGjAOnLY
+|title=apEX (Vitality) : G2, pas G2, on s'en bat les c*******"
+|language=fr
+|trans_title=apEX (Vitality): G2, not G2, who cares?
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=apEX
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.youtube.com/watch?v=9Vp6_HzoYM0
+|title=STYKO (Apeks) : "On va se rendre au Legends Stage en tant que dangereux outsider"
+|trans_title=STYKO (Apeks): "We will go to the Legends Stage as a dangerous outsider"
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=STYKO
+|type=interview
+}}
+* {{TeamIcon|heroic}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.youtube.com/watch?v=He0PYxoEXUs
+|title=sjuush (Heroic) : "On a beaucoup parlé des finales de Katowice et Rio"
+|trans_title=sjuush (Heroic): "We talked a lot about the finals in Katowice and Rio"
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=sjuush
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://www.youtube.com/watch?v=m9NohuWRqyY
+|title=Magisk (Vitality) : "On essaie de rester dans notre bulle"
+|trans_title=Magisk (Vitality): "We try to stay in our bubble"
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=Magisk
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://www.youtube.com/watch?v=NDTRhCgLnCg
+|title=ZywOo (Vitality) : "J'espère que l'arène va exploser à la fin"
+|language=fr
+|trans_title=ZywOo (Vitality): "I hope the arena will explode at the end"
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=ZywOo
+|type=interview
+}}
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-15
+|link=https://www.youtube.com/watch?v=_z8saoDo_xY
+|title=Thomas (Into The Breach) : "Beaucoup d'équipes T1 commencent à paniquer quand on prend l'avantage"
+|trans_title=Thomas (Into The Breach): "A lot of T1 teams start to panic when we take the lead"
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=Thomas
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-15
+|link=https://www.youtube.com/watch?v=ofBtmA0fb50
+|title=acoR (GamerLegion) : "Il fait froid dans la salle le matin"
+|trans_title=acoR (GamerLegion): "It's cold in the room in the morning"
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=acoR
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-16
+|link=https://www.youtube.com/watch?v=LDyKpqjDZ_o
+|title=Keoz (GamerLegion) : "Je m'y attendais, je sais de quoi on est capable"
+|language=fr
+|trans_title=Keoz (GamerLegion): "I expected it, I know what we are capable of"
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=Keoz
+|type=interview
+}}
+* {{TeamIcon|faze}}{{ExternalMediaLink
+|date=2023-05-17
+|link=https://www.youtube.com/watch?v=zCjvdwbeQtw
+|title=rain (FaZe) : "Le calendrier s'est empiré"
+|language=fr
+|trans_title=rain (FaZe): "The calendar got worse"
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=rain
+|type=interview
+}}
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-17
+|link=https://www.youtube.com/watch?v=Etmty_K9GBA
+|title=Juve (Into the Breach) : "Il a seulement 20 ans et il joue comme s'il était en LAN avec ses potes !"
+|language=fr
+|trans_title=Juve (Into the Breach): "He's only 20 years old and he plays like he's on a LAN with his friends!"
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=Juve
+|type=interview
+}}
+
+=====BLIX.GG=====
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-12
+|link=https://blix.gg/news/cypher-i-would-love-to-play-in-front-of-a-crowd
+|title=CYPHER: "I would love to be able to play in front of a crowd. That's my goal, obviously– other than winning."
+|by=AN1MO
+|of=BLIX.GG
+|player=CYPHER
+|type=interview
+}}
+
+=====UKCSGO=====
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-12
+|link=https://www.youtube.com/watch?v=oZFe0-VJEzY
+|title=CRUC1AL on Endpoint: "I guess I wasn't the problem"
+|by=Dafydd
+|of=UKCSGO
+|player=CRUC1AL
+|type=interview
+}}
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://ukcsgo.com/thomas-if-the-lord-lets-us-line-it-up-properly-we-definitely-have-a-shot-at-going-through/
+|title=Thomas: “If the Lord lets us line it up properly, we definitely have a shot at going through”
+|by=Joshampton
+|of=UKCSGO
+|player=Thomas
+|type=interview
+}}
+* {{TeamIcon|ence}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://ukcsgo.com/nertz-snappi-is-a-top-three-igl-in-the-world-in-my-opinion/
+|title=NertZ: “Snappi is a top three <nowiki>[</nowiki>IGL<nowiki>]</nowiki> in the world in my opinion.”
+|by=Dafydd
+|of=UKCSGO
+|player=NertZ
+|type=interview
+}}
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.youtube.com/watch?v=pBNPOXYjt-E
+|title=CYPHER on Into the Breach's chances at the Major
+|by=Dafydd
+|of=UKCSGO
+|player=CYPHER
+|type=interview
+}}
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://ukcsgo.com/cypher-on-his-thoughts-at-match-point/
+|title=CYPHER on his thoughts at match-point: “Don’t do a FaZe Clan in Boston”
+|by=Dafydd
+|of=UKCSGO
+|player=CYPHER
+|type=interview
+}}
+* {{TeamIcon|fnc}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.youtube.com/watch?v=7y61pfup8Kc
+|title=mezii interview at BLAST.tv Paris Major
+|by=Dafydd
+|of=UKCSGO
+|player=mezii
+|type=interview
+}}
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://ukcsgo.com/thomas-unlucky-on-the-diamond-coins-my-friends/
+|title=Thomas: “Unlucky on the diamond coins my friends”
+|by=Dafydd
+|of=UKCSGO
+|player=Thomas
+|type=interview
+}}
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://ukcsgo.com/volt-now-we-have-just-got-to-see-how-far-we-can-go/
+|title=volt: “Now we have just got to see how far we can go”
+|by=Dafydd
+|of=UKCSGO
+|player=volt
+|type=interview
+}}
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://www.youtube.com/watch?v=nwjyhHSoaI8
+|title=rallen: "I think tomorrow is the day"
+|by=Dafydd
+|of=UKCSGO
+|player=rallen
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-15
+|link=https://ukcsgo.com/daps-into-the-breach-can-aim-they-can-fuck-you-when-they-want-too/
+|title=daps: “<nowiki>[</nowiki>Into the Breach<nowiki>]</nowiki> can aim, they can fuck you when they want too”
+|by=Dafydd
+|of=UKCSGO
+|player=daps
+|type=interview
+}}
+* {{TeamIcon|fnc}}{{ExternalMediaLink
+|date=2023-05-16
+|link=https://www.youtube.com/watch?v=jm7QgXt0mw8
+|title=mezii on playing ITB: "It's going to be like an old UK LAN"
+|by=Dafydd
+|of=UKCSGO
+|player=mezii
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-16
+|link=https://ukcsgo.com/ash-it-literally-doesnt-feel-real/
+|title=ash: “It literally doesn’t feel real”
+|by=Dafydd
+|of=UKCSGO
+|player=ashhh
+|type=interview
+}}
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-17
+|link=https://ukcsgo.com/cypher-my-throats-gone-im-fucking-dying-i-cant-believe-it/
+|title=CYPHER: “My throat’s gone. I’m fucking dying. I can’t believe it.”
+|by=Joshampton
+|of=UKCSGO
+|player=CYPHER
+|type=interview
+}}
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-17
+|link=https://ukcsgo.com/volt-i-dont-know-what-happened-after-the-first-map-some-divine-intervention/
+|title=volt: “I don’t know what happened after the first map, some divine intervention”
+|by=Dafydd
+|of=UKCSGO
+|player=volt
+|type=interview
+}}
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-17
+|link=https://ukcsgo.com/juve-in-theory-we-were-the-worst-team-at-the-legends-stage/
+|title=Juve: “In theory we were the worst team [at the Legends stage]”
+|by=Tom Coles
+|of=UKCSGO
+|player=Juve
+|type=interview
+}}
+
+=====INSITE=====
+* {{TeamIcon|monte}}{{ExternalMediaLink
+|date=2023-05-12
+|link=https://www.youtube.com/watch?v=qdtgd6vxf7I
+|title="It was a hard way to get there but we made it 3-2" - kRaSnal
+|by=GrimyRannarr
+|of=INSITE
+|player=kRaSnaL
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-12
+|link=https://www.youtube.com/watch?v=zpfrY0Lzis8
+|title="It's not going to be as forgiving in the next stage" - NAF
+|by=GrimyRannarr
+|of=INSITE
+|player=NAF
+|type=interview
+}}
+* {{TeamIcon|faze}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.youtube.com/watch?v=mv5l1zd-MM0
+|title="The loss to MOUZ kind of shut everyone down a bit" - rain
+|by=GrimyRannarr
+|of=INSITE
+|player=rain
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.youtube.com/watch?v=_oZh17W0Mp4
+|title="Going through the Challengers stage really warmed us up" - daps
+|by=GrimyRannarr
+|of=INSITE
+|player=daps
+|type=interview
+}}
+* {{TeamIcon|ence}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.youtube.com/watch?v=DOMqujv7xZQ
+|title="We were using Brazy Party to find mistakes" - Snappi
+|by=GrimyRannarr
+|of=INSITE
+|player=Snappi
+|type=interview
+}}
+* {{TeamIcon|9ine}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://www.youtube.com/watch?v=N2E1gKbiOqM
+|title="People were hyping us and in our heads we didn't expect that" - mynio
+|by=GrimyRannarr
+|of=INSITE
+|player=mynio
+|type=interview
+}}
+* {{TeamIcon|monte}}{{ExternalMediaLink
+|date=2023-05-15
+|link=https://www.youtube.com/watch?v=_H_2cDr3b10
+|title="I can't describe how happy I am" - BOROS
+|by=GrimyRannarr
+|of=INSITE
+|player=BOROS
+|type=interview
+}}
+* {{TeamIcon|fnc}}{{ExternalMediaLink
+|date=2023-05-15
+|link=https://www.youtube.com/watch?v=m716IEvwcno
+|title="It's those seconds of timings you cannot miss" - nicoodoz
+|by=GrimyRannarr
+|of=INSITE
+|player=nicoodoz
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-16
+|link=https://www.youtube.com/watch?v=WuU2lSLnivI
+|title="No one believed in us" - iM
+|by=GrimyRannarr
+|of=INSITE
+|player=iM
+|type=interview
+}}
+
+=====BLAST=====
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-03
+|link=https://blast.tv/article/csgo/volt-interview-csgo-major
+|title=VOLT: "WE MADE HISTORY QUALIFYING FOR THE MAJOR, WE CAN MAKE HISTORY AGAIN"
+|by=AN1MO
+|of=BLAST
+|player=volt
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-12
+|link=https://blast.tv/article/csgo/vitality-spinx-interview-major
+|title=VITALITY'S YOUNG STAR SPINX: “WE DIDN’T PEAK AT IEM RIO"
+|by=AN1MO
+|of=BLAST
+|player=Spinx
+|type=interview
+}}
+* {{TeamIcon|fnc}}{{ExternalMediaLink
+|date=2023-05-12
+|link=https://blast.tv/article/csgo/fnatic-mezii-interview-csgomajor
+|title=FNATIC LEADER MEZII POSITIVE FOR LEGENDS: "WE CAN MAKE IT TO THE PLAYOFFS AND EVEN GO FURTHER"
+|by=AN1MO
+|of=BLAST
+|player=mezii
+|type=interview
+}}
+* {{TeamIcon|navi}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://blast.tv/article/csgo/s1mple-I-still-feel-I-did-a-lot
+|title=S1MPLE: "STILL FEELS <nowiki>[</nowiki>HE<nowiki>]</nowiki> DID A LOT FOR THIS GAME"
+|by=AN1MO
+|of=BLAST
+|player=s1mple
+|type=interview
+}}
+* {{TeamIcon|heroic}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://blast.tv/article/csgo/heroic-jabbi-major-interview
+|title=JABBI HAPPY WITH TOUGH OPENER: "WE HAVE A GOOD READ ON FAZE"
+|by=AN1MO
+|of=BLAST
+|player=Jabbi
+|type=interview
+}}
+* {{TeamIcon|bne}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://blast.tv/article/csgo/juanflatroo-ENCE-get-smashed
+|title=JUANFLATROO: "<nowiki>[</nowiki>ENCE ARE<nowiki>]</nowiki> GONNA GET SMASHED" IF THEY UNDERESTIMATE BNE
+|by=AN1MO
+|of=BLAST
+|player=juanflatroo
+|type=interview
+}}
+* {{TeamIcon|g2}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://blast.tv/article/csgo/NiKo-not-going-to-fail
+|title=NIKO: "I'M NOT GOING TO FAIL THIS TIME"
+|by=AN1MO
+|of=BLAST
+|player=NiKo
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://blast.tv/article/csgo/STYKO-Best-CS-Ever-Played
+|title=STYKO: WE ARE DEFINITELY PLAYING THE BEST COUNTER-STRIKE WE'VE EVER PLAYED
+|by=AN1MO
+|of=BLAST
+|player=STYKO
+|type=interview
+}}
+* {{TeamIcon|furia}}{{ExternalMediaLink
+|date=2023-05-13
+|link=https://blast.tv/article/csgo/arT-I-don't-really-care
+|title=ART "I DON'T REALLY CARE WHAT PEOPLE SAY IF THEY DON'T WATCH THE GAME CLOSELY"
+|by=AN1MO
+|of=BLAST
+|player=arT
+|type=interview
+}}
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://blast.tv/article/csgo/CYPHER-over-the-moon
+|title=CYPHER: I AM F*CKING OVER THE MOON
+|by=AN1MO
+|of=BLAST
+|player=CYPHER
+|type=interview
+}}
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://blast.tv/article/csgo/CRUC1AL-always-had-faith
+|title=CRUC1AL: “I ALWAYS HAD FAITH IN MYSELF AND I KEPT BELIEVING"
+|by=AN1MO
+|of=BLAST
+|player=CRUC1AL
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://blast.tv/article/csgo/jL-I-Know-I-Shoot-Better
+|title=JL: "I KNOW I SHOOT BETTER THAN THESE GUYS"
+|by=AN1MO
+|of=BLAST
+|player=jL
+|type=interview
+}}
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://blast.tv/article/csgo/volt-easier-to-play-versus-tier-one
+|title=VOLT: "I ACTUALLY THINK IT'S EASIER TO PLAY AGAINST THESE TIER 1 TEAMS"
+|by=AN1MO
+|of=BLAST
+|player=volt
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://blast.tv/article/csgo/apEX-the-plan-is-working
+|title=APEX: "WE SEE THE PLAN IS WORKING"
+|by=AN1MO
+|of=BLAST
+|player=apEX
+|type=interview
+}}
+* {{TeamIcon|9ine}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://blast.tv/article/csgo/Kylar-We-Crumbled
+|title=KYLAR: "INDIVIDUALS FAILED AND WE CRUMBLED."
+|by=AN1MO
+|of=BLAST
+|player=Kylar
+|type=interview
+}}
+* {{TeamIcon|faze}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://blast.tv/article/csgo/ropz-do-not-give-a-f
+|title=ROPZ: "MY THOUGHTS WERE "DON'T GIVE A F*CK AND SHOOT HARD."
+|by=AN1MO
+|of=BLAST
+|player=ropz
+|type=interview
+}}
+* {{TeamIcon|g2}}{{ExternalMediaLink
+|date=2023-05-14
+|link=https://blast.tv/article/csgo/hunter-it-went-fast-honestly
+|title=HUNTER-: "IT WENT FAST HONESTLY, IT’S FURIA"
+|by=AN1MO
+|of=BLAST
+|player=huNter-
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-16
+|link=https://blast.tv/article/csgo/apeks-execute-comeback
+|title=NAWWK: "IT WAS DESTINY FOR ME TO KNOCK THEM OUT"
+|by=AN1MO
+|of=BLAST
+|player=kyxsan
+|player2=nawwk
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-17
+|link=https://blast.tv/article/csgo/Magisk-nothing-to-lose
+|title=MAGISK: "THEY HAVE NOTHING TO LOSE AND WE HAVE EVERYTHING TO LOSE"
+|by=AN1MO
+|of=BLAST
+|player=Magisk
+|type=interview
+}}
+
+====Champions Stage====
+=====HLTV=====
+* {{TeamIcon|heroic}}{{ExternalMediaLink
+|date=2023-05-18
+|link=https://www.hltv.org/n/36324
+|title=cadiaN: "The crowd can cheer for who they want, we're just going to play and win"
+|by=Nohte
+|of=HLTV
+|player=cadiaN
+|type=interview
+}}
+* {{TeamIcon|vitality}}{{ExternalMediaLink
+|date=2023-05-20
+|link=https://www.hltv.org/n/36335
+|title=Magisk: "We cannot underestimate GamerLegion"
+|by=LucasAM
+|of=HLTV
+|player=Magisk
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-20
+|link=https://www.hltv.org/n/36333
+|title=siuhy: "We've all grown really fast and quickly understood what is needed in tier one"
+|by=Nohte
+|of=HLTV
+|player=siuhy
+|type=interview
+}}
+* {{TeamIcon|vitality}}{{ExternalMediaLink
+|date=2023-05-21
+|link=https://www.hltv.org/n/36342
+|title=ZywOo after Paris Major victory: "It’s the best thing I've ever felt"
+|by=LucasAM
+|of=HLTV
+|player=ZywOo 
+|type=interview
+}}
+* {{TeamIcon|vitality}}{{ExternalMediaLink
+|date=2023-05-21
+|link=https://www.hltv.org/n/36343
+|title=dupreeh: "It's not like I'm done winning just because I win my fifth Major"
+|by=Nohte
+|of=HLTV
+|player=dupreeh
+|type=interview
+}}
+
+=====Dust2.us=====
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-18
+|link=https://www.dust2.us/news/36476/itbs-juve-i-just-want-them-to-enjoy-it
+|title=ITB's Juve: "I just want them to enjoy it"
+|by=Arnie
+|of=Dust2.us
+|player=Juve
+|type=interview
+}}
+* {{TeamIcon|heroic}}{{ExternalMediaLink
+|date=2023-05-18
+|link=https://www.dust2.us/news/36537/xizt-on-heroic-being-villains-in-the-beginning-it-was-really-hard
+|title=Xizt on Heroic being villains: "In the beginning it was really hard"
+|by=Arnie
+|of=Dust2.us
+|player=Xizt
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-19
+|link=https://www.dust2.us/news/36573/elige-you-just-got-to-keep-getting-better
+|title=EliGE: "You just got to keep getting better"
+|by=Ryan Friend
+|of=Dust2.us
+|player=EliGE
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-19
+|link=https://www.dust2.us/news/36578/naf-our-own-plays-just-cost-us-in-the-end
+|title=NAF: "Our own plays <nowiki>[</nowiki>...<nowiki>]</nowiki> just cost us in the end"
+|by=Ryan Friend
+|of=Dust2.us
+|player=NAF
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-20
+|link=https://www.dust2.us/news/36579/osee-we-just-faltered-in-a-lot-of-clutch-situations
+|title=oSee: "We just faltered in a lot of clutch situations"
+|by=Ryan Friend
+|of=Dust2.us
+|player=oSee
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-20
+|link=https://www.dust2.us/news/36572/jl-all-the-pressure-is-on-them
+|title=jL: "All the pressure is on them"
+|by=Arnie
+|of=Dust2.us
+|player=jL
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-20
+|link=https://www.dust2.us/news/36595/ash-its-just-magic
+|title=ash: "It's just magic"
+|by=Arnie
+|of=Dust2.us
+|player=ashhh
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-21
+|link=https://www.dust2.us/news/36609/spinx-we-dont-underestimate-anyone
+|title=Spinx: “We don’t underestimate anyone”
+|by=Arnie
+|of=Dust2.us
+|player=Spinx
+|type=interview
+}}
+* {{TeamIcon|bne}}{{ExternalMediaLink
+|date=2023-05-21
+|link=https://www.dust2.us/news/36592/kayjay-i-love-working-with-these-guys-so-the-money-doesnt-bother-me
+|title=KayJay: "I love working with these guys so the money doesn't bother me"
+|by=Ryan Friend
+|of=Dust2.us
+|player=KayJay
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-21
+|link=https://www.dust2.us/news/36621/jkaem-on-apeks-run-i-would-say-its-my-greatest-achievement
+|title=jkaem on Apeks' run: "I would say it's my greatest achievement"
+|by=Ryan Friend
+|of=Dust2.us
+|player=jkaem
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-21
+|link=https://www.dust2.us/news/36637/magisk-on-winning-in-paris-it-couldnt-get-more-special-than-that
+|title=Magisk on winning in Paris: "It couldn't get more special than that"
+|by=Ryan Friend
+|of=Dust2.us
+|player=Magisk
+|type=interview
+}}
+
+=====Dust2.dk=====
+* {{TeamIcon|heroic}}{{ExternalMediaLink
+|date=2023-05-18
+|link=https://www.dust2.dk/nyheder/36536/inden-kampen-siger-vi-til-os-selv-at-vi-godt-kan-vaere-skurkene
+|title="Inden kampen siger vi til os selv, at vi godt kan være skurkene"
+|language=dk
+|trans_title="Before the match, we tell ourselves that we can be the villains"
+|by=JSand
+|of=Dust2.dk
+|player=sjuush
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-19
+|link=https://www.dust2.dk/nyheder/36554/vitality-dansker-om-hjemmepublikum-det-er-en-speciel-foelelse
+|title=Vitality-dansker om hjemmepublikum: "Det er en speciel følelse"
+|language=dk
+|trans_title=Vitality Dane on home crowd: "It's a special feeling"
+|by=rask
+|of=Dust2.dk
+|player=Magisk
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-19
+|link=https://www.dust2.dk/nyheder/36564/acor-jeg-kunne-overhovedet-ikke-roere-mig
+|title=acoR: "Jeg kunne overhovedet ikke røre mig"
+|language=dk
+|trans_title=acoR: "I couldn't move at all"
+|by=JSand
+|of=Dust2.dk
+|player=acoR
+|type=interview
+}}
+* {{TeamIcon|heroic}}{{ExternalMediaLink
+|date=2023-05-20
+|link=https://www.dust2.dk/nyheder/36598/efter-semifinalen-loesningen-er-ikke-at-skifte-ud
+|title=Efter semifinalen: "Løsningen er ikke at skifte ud"
+|language=dk
+|trans_title=After the semi-final: "The solution is not to change"
+|by=mad0
+|of=Dust2.dk
+|player=sjuush
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-20
+|link=https://www.dust2.dk/nyheder/36599/acor-teaser-omkring-loenninger-paa-cs-scenen
+|title=acoR teaser omkring lønninger på CS-scenen
+|language=dk
+|trans_title=acoR teaser about salaries on the CS scene
+|by=-repseJ
+|of=Dust2.dk
+|player=acoR
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-20
+|link=https://www.dust2.dk/nyheder/36611/mithr-bange-for-ban-jeg-gider-ikke-at-staa-oppe-foran
+|title=mithR bange for ban: "Jeg gider ikke at stå oppe foran"
+|language=dk
+|trans_title=mithR afraid of ban: "I don't want to stand up in front"
+|by=-repseJ
+|of=Dust2.dk
+|player=mithR
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-21
+|link=https://www.dust2.dk/nyheder/36613/zonic-heroic-har-fortjent-at-vinde-en-major
+|title=zonic: "Heroic har fortjent at vinde en major"
+|language=dk
+|trans_title=zonic: "Heroic deserved to win a major"
+|by=unclejakes
+|of=Dust2.dk
+|player=zonic
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-21
+|link=https://www.dust2.dk/nyheder/36641/femdobbelt-majorvinder-det-er-dejligt-at-have-noget-for-sig-selv
+|title=Femdobbelt majorvinder: "Det er dejligt at have noget for sig selv"
+|language=dk
+|trans_title=Five-time major winner: "It's nice to have something for yourself"
+|by=unclejakes
+|of=Dust2.dk
+|player=dupreeh
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-21
+|link=https://www.dust2.dk/nyheder/36640/efter-sejr-paa-hjemmebanen-det-kommer-jeg-helt-sikkert-aldrig-til-at-glemme
+|title=Efter sejr på hjemmebanen: "Det kommer jeg helt sikkert aldrig til at glemme"
+|language=dk
+|trans_title=After victory at home: "I will certainly never forget that"
+|by=JSand
+|of=Dust2.dk
+|player=Magisk
+|type=interview
+}}
+
+=====Dust2.com.br=====
+* {{TeamIcon|heroic}}{{ExternalMediaLink
+|date=2023-05-18
+|link=https://www.dust2.com.br/noticias/36538/heroic-e-consistente-porque-nao-subestima-ninguem-diz-stavn
+|title=Heroic é consistente porque não subestima ninguém, diz stavn
+|trans_title=Heroic is consistent because they don't underestimate anyone, says stavn
+|by=Roque Marques
+|of=Dust2.com.br
+|player=stavn
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-19
+|link=https://www.dust2.com.br/noticias/36575/elige-tudo-que-fizemos-esse-ano-foi-para-vencer-o-major-e-naoconseguimos
+|title=EliGE: "Tudo que fizemos esse ano foi para vencer o Major e não conseguimos"
+|trans_title=EliGE: "Everything we did this year was to win the Major and we didn't do it"
+|by=vhporto
+|of=Dust2.com.br
+|player=EliGE
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-20
+|link=https://www.dust2.com.br/noticias/36600/im-vai-encarar-final-do-major-como-so-mais-um-jogo-na-faceit
+|title=iM vai encarar final do Major como "só mais um jogo na FACEIT"
+|trans_title=iM will see the Major final as "just another game on FACEIT"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=iM
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-21
+|link=https://www.dust2.com.br/noticias/36638/dupreeh-sobre-5-titulo-de-major-ainda-nao-entendi-o-que-fiz
+|title=dupreeh sobre 5º título de Major: "Ainda não entendi o que fiz"
+|trans_title=dupreeh on 5th Major title: "I still don't understand what I did"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=dupreeh
+|type=interview
+}}
+
+=====Fragbite=====
+* {{TeamIcon|faze}}{{ExternalMediaLink
+|date=2023-05-18
+|link=https://fragbite.se/cs/video/4469/robban-efter-forlusten-mot-heroic-det-ar-tomt
+|title=RobbaN efter förlusten mot Heroic: "Det är tomt"
+|language=se
+|trans_title=RobbaN after the loss against Heroic: "It's empty"
+|by=Hallonkraem
+|of=Fragbite
+|player=RobbaN
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-18
+|link=https://fragbite.se/cs/video/4470/spinx-om-att-spela-framfor-hemmapubliken-det-kanns-fantastiskt
+|title=Spinx om att spela framför hemmapubliken: "Det känns fantastiskt"
+|trans_title=Spinx on playing in front of the home crowd: "It feels amazing"
+|by=Hallonkraem
+|of=Fragbite
+|player=Spinx
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-19
+|link=https://fragbite.se/cs/video/4471/isak-efter-kvartsfinalsvinsten-jag-vet-inte-riktigt-hur-vi-ar-har
+|title=isak efter kvartsfinalsvinsten: "Jag vet inte riktigt hur vi är här"
+|language=se
+|trans_title=isak after the quarter-final win: "I don't really know how we are here"
+|by=Hallonkraem
+|of=Fragbite
+|player=isak
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-19
+|link=https://fragbite.se/cs/video/4472/nawwk-kaxig-efter-kvartsfinalen-vi-ar-har-for-att-vinna
+|title=nawwk kaxig efter kvartsfinalen: "Vi är här för att vinna"
+|language=se
+|trans_title=nawwk cocky after the quarter-finals: "We're here to win"
+|by=Hallonkraem
+|of=Fragbite
+|player=nawwk
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-20
+|link=https://fragbite.se/cs/video/4474/isak-efter-han-tagit-sig-till-final-i-majorn-jag-fick-ont-i-magen
+|title=isak efter han tagit sig till final i Majorn: "Jag fick ont i magen"
+|language=se
+|trans_title=isak after he reached the final in the Major: "I got a stomach ache"
+|by=Hallonkraem
+|of=Fragbite
+|player=isak
+|type=interview
+}}
+* {{TeamIcon|heroic}}{{ExternalMediaLink
+|date=2023-05-20
+|link=https://fragbite.se/cs/news/52023/xizt-efter-den-overraskande-forlusten-vi-tappade-momentum-flera-ganger
+|title=Xizt efter den överraskande förlusten: "Vi tappade momentum flera gånger"
+|language=se
+|trans_title=Xizt after the surprising loss: "We lost momentum several times"
+|by=Hallonkraem
+|of=Fragbite
+|player=Xizt
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-20
+|link=https://fragbite.se/cs/video/4475/zywoo-jag-har-inte-ord-som-kan-beskriva-mina-kanslor
+|title=ZywOo: "Jag har inte ord som kan beskriva mina känslor"
+|language=se
+|trans_title=ZywOo: "I have no words to describe my feelings"
+|by=Hallonkraem
+|of=Fragbite
+|player=ZywOo
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-21
+|link=https://fragbite.se/cs/video/4477/nawwk-efter-uttaget-ur-majorn-vi-ar-anda-valdigt-nojda
+|title=nawwk efter uttåget ur Majorn: "Vi är ändå väldigt nöjda"
+|language=se
+|trans_title=nawwk after the exit from the Major: "We are still very satisfied"
+|by=Hallonkraem
+|of=Fragbite
+|player=nawwk
+|type=interview
+}}
+
+=====VaKarM.net=====
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-18
+|link=https://www.youtube.com/watch?v=6CaxI0SISfw
+|title=Magisk (Vitality) : "Ils en avaient dans le paquet"
+|trans_title=Magisk (Vitality): "They had some in the package"
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=Magisk
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-19
+|link=https://www.youtube.com/watch?v=1zwUXRPypto
+|title=Keoz (GamerLegion) : "Entendre mon nom ça m'a totalement boosté"
+|language=fr
+|trans_title=Keoz (GamerLegion): “Hearing my name totally boosted me”
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=Keoz
+|type=interview
+}}
+* {{TeamIcon|heroic}}{{ExternalMediaLink
+|date=2023-05-19
+|link=https://www.youtube.com/watch?v=z4s042uZVr4
+|title=stavn (Heroic) : "C'est toujours rassurant de voir qu'on peut tous step up"
+|trans_title=stavn (Heroic): "It's always reassuring to see that we can all step up"
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=stavn
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-20
+|link=https://www.youtube.com/watch?v=B3OQ9vhw6xw
+|title=kyxsan (Apeks) : "Je suis impatient de jouer contre Vitality"
+|trans_title=kyxsan (Apeks): "I can't wait to play against Vitality"
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=kyxsan
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-20
+|link=https://www.youtube.com/watch?v=GR0snNO1xnA
+|title=Keoz (GamerLegion) : "Mon coach m'a dit de jouer avec mon public, de profiter"
+|language=fr
+|trans_title=Keoz (GamerLegion): "My coach told me to play with my audience, to enjoy"
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=Keoz
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-20
+|link=https://www.youtube.com/watch?v=Y-1OM7gEWD0
+|title=ZywOo (Vitality) : "Tu profites vraiment du public au moment de l'entrée"
+|language=fr
+|trans_title=ZywOo (Vitality): "You really take advantage of the audience when you enter"
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=ZywOo
+|type=interview
+}}
+* {{TeamIcon|}}{{ExternalMediaLink
+|date=2023-05-21
+|link=https://www.youtube.com/watch?v=w5otJVPF59Q
+|title=shox, interview autour de Nakama et son avenir
+|language=fr
+|trans_title=shox, interview about Nakama and his future
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=shox
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-21
+|link=https://www.youtube.com/watch?v=52MN5lUFsvU
+|title=apEX (Vitality) : "Je n'ai pas pu retenir mes larmes"
+|language=fr
+|trans_title=apEX (Vitality): "I couldn't hold back my tears"
+|by=LaTarTiNe
+|of=VaKarM.net
+|player=apEX
+|type=interview
+}}
+
+=====INSITE=====
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-18
+|link=https://www.youtube.com/watch?v=2YU27PRWG7g
+|title="There's no easy teams in the legends stage." - Juve
+|by=GrimyRannarr
+|of=INSITE
+|player=Juve
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-19
+|link=https://www.youtube.com/watch?v=_4NH5qMGpU8&pp=ygUIaW5zaXRlY3M%3D
+|title="It felt amazing just to get to Legends Stage." - Keoz
+|by=GrimyRannarr
+|of=INSITE
+|player=Keoz
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-19
+|link=https://www.youtube.com/watch?v=2cv8pXFKi4c
+|title="we have no pressure, we already passed our expectations" - jL
+|by=GrimyRannarr
+|of=INSITE
+|player=jL
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-20
+|link=https://www.youtube.com/watch?v=a7nan9GdHzM
+|title="IM has such an unbreakable confidence" - Ash
+|by=GrimyRannarr
+|of=INSITE
+|player=ashhh
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-20
+|link=https://www.youtube.com/watch?v=wjjdJZqJLVQ
+|title="Before every game we talk about courage" - Zwyoo
+|by=GrimyRannarr
+|of=INSITE
+|player=ZywOo
+|type=interview
+}}
+* {{TeamIcon|}}{{ExternalMediaLink
+|date=2023-05-21
+|link=https://www.youtube.com/watch?v=WNYbkyZL_GU&pp=ygUIaW5zaXRlY3M%3D
+|title="Seeing the crowd made a dream become a reality" - shox
+|by=GrimyRannarr
+|of=INSITE
+|player=shox
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-21
+|link=https://www.youtube.com/watch?v=il_gRSVbCCU
+|title="It feels amazing to play in an arena where you only feel love" - Magisk
+|by=GrimyRannarr
+|of=INSITE
+|player=Magisk
+|type=interview
+}}
+
+=====BLAST=====
+* {{TeamIcon|heroic}}{{ExternalMediaLink
+|date=2023-05-18
+|link=https://blast.tv/article/csgo/major-heroic-win-faze
+|title=CADIAN AFTER 2-1 WIN VS FAZE: "TEAM REALLY DELIVERED"
+|by=
+|of=BLAST
+|player=cadiaN
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-18
+|link=https://blast.tv/article/csgo/vitality-overpower-ITB
+|title=MAGISK: "IT'S ONE THING TO TALK ABOUT THE PRESSURE AND ANOTHER TO BE IN IT."
+|by=
+|of=BLAST
+|player=Magisk
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-19
+|link=https://blast.tv/article/csgo/iM-owned-everyone
+|title=IM: "I JUST OWNED EVERYONE"
+|by=
+|of=BLAST
+|player=iM
+|player2=siuhy
+|type=interview
+}}
+* {{TeamIcon|tl}}{{ExternalMediaLink
+|date=2023-05-19
+|link=https://blast.tv/article/csgo/nitr0-deserves-major
+|title=NITR0: "I DO FEEL LIKE WE DESERVE A MAJOR"
+|by=
+|of=BLAST
+|player=nitr0
+|player2=NAF
+|type=interview
+}}
+* {{TeamIcon|apeks}}{{ExternalMediaLink
+|date=2023-05-19
+|link=https://blast.tv/article/csgo/jkaem-and-jl-on-apeks-win
+|title=JKAEM: "WE HAD EVERY COUNTER THAT IT WAS POSSIBLE TO HAVE."
+|by=
+|of=BLAST
+|player=jkaem
+|player2=jL
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-20
+|link=https://blast.tv/article/csgo/GamerLegion-soar-to-the-final
+|title=KEOZ: "IT FEELS JUST LIKE HOME"
+|by=
+|of=BLAST
+|player=Keoz
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-20
+|link=https://blast.tv/article/csgo/ZywOo-on-Vitality-win
+|title=ZYWOO: "I THOUGHT RIO WAS INSANE BUT BEING ON HOME SOIL... IT'S REALLY NICE"
+|by=
+|of=BLAST
+|player=ZywOo
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-21
+|link=https://blast.tv/article/csgo/Congratulations-to-Vitality
+|title=MAGISK: "IT’S SOMETHING WE’RE GOING TO REMEMBER FOR THE REST OF OUR LIVES"
+|by=
+|of=BLAST
+|player=Magisk
+|player2=zonic
+|player3=dupreeh
+|type=interview
+}}
+
+=====Players=====
+* {{TeamIcon|}}{{ExternalMediaLink
+|date=2023-05-19
+|link=https://players.com.ua/en/news/exclusive-james-banks-on-the-first-day-of-quarter-finals-monte-and-vitality/
+|title=EXCLUSIVE: James Banks on the first day of quarter-finals, Monte and Vitality
+|by=Alex Kharchenko
+|of=Players
+|player=James Banks
+|type=interview
+}}
+* {{TeamIcon|monte}}{{ExternalMediaLink
+|date=2023-05-19
+|link=https://players.com.ua/news/eksklyuziv-woro2k-mi-prosto-sami-sebe-peregrali/
+|title=ЕКСКЛЮЗИВ: Woro2k: «Ми просто самі себе переграли»
+|language=ua
+|trans_title=EXCLUSIVE: Woro2k: "We just beat ourselves"
+|by=Alex Kharchenko
+|of=Players
+|player=Woro2k
+|type=interview
+}}
+* {{TeamIcon|monte}}{{ExternalMediaLink
+|date=2023-05-19
+|link=https://players.com.ua/en/news/exclusive-krasnal-on-his-emotions-loss-of-his-peak-and-cs2/
+|title=EXCLUSIVE: kRaSnal on his emotions, loss of Monte's pick and CS2
+|by=Alex Kharchenko
+|of=Players
+|player=kRaSnaL
+|type=interview
+}}
+* {{TeamIcon|gamerlegion}}{{ExternalMediaLink
+|date=2023-05-20
+|link=https://players.com.ua/en/news/nicolas-keoz-dgus-when-we-made-it-to-the-playoffs-we-understood-that-three-more-games-and-we-are-fucking-winners-of-the-major/
+|title=Nicolas Keoz Dgus: "When we made it to the playoffs, we understood that three more games and we are fucking winners of the major!
+|by=Alex Kharchenko
+|of=Players
+|player=Keoz
+|type=interview
+}}
+* {{TeamIcon|itb}}{{ExternalMediaLink
+|date=2023-05-21
+|link=https://players.com.ua/en/news/exclusive-thomas-into-the-breach-i-predict-gamerlegion-will-win-21-in-this-final/
+|title=EXCLUSIVE: Thomas, Into the Breach: “I predict, GamerLegion will win 2:1 in this final”
+|by=Alex Kharchenko
+|of=Players
+|player=Thomas
+|type=interview
+}}
+* {{TeamIcon|navi}}{{ExternalMediaLink
+|date=2023-05-21
+|link=https://players.com.ua/en/news/exclusive-s1mple-i-think-public-will-help-vitality-win/
+|title=EXCLUSIVE: s1mple: "I think public will help Vitality win"
+|by=Alex Kharchenko
+|of=Players
+|player=s1mple
+|type=interview
+}}
+* {{TeamIcon|vit}}{{ExternalMediaLink
+|date=2023-05-21
+|link=https://players.com.ua/en/news/exclusive-vitalitys-coach-zonic-on-his-emotions-tier-2-teams-monte-and-cs2/
+|title=EXCLUSIVE: Vitality’s coach zonic on his emotions, Tier 2 teams, Monte and CS2
+|by=Alex Kharchenko
+|of=Players
+|player=zonic
+|type=interview
+}}
+
+===Videos and Photos===
+====Galleries====
+* {{ExternalMediaLink
+|date=2023-05-07
+|link=https://www.hltv.org/gallery/12472/blasttv-paris-major-2023-challengers-stage-media-day
+|title=BLAST.tv Paris Major 2023 Challengers Stage - Media Day
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2023-05-08
+|link=https://www.hltv.org/gallery/12473/blasttv-paris-major-2023-challengers-stage-day-1
+|title=BLAST.tv Paris Major 2023 Challengers Stage - Day 1
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2023-05-09
+|link=https://www.hltv.org/gallery/12474/blasttv-paris-major-2023-challengers-stage-day-2
+|title=BLAST.tv Paris Major 2023 Challengers Stage - Day 2
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2023-05-10
+|link=https://www.hltv.org/gallery/12475/blasttv-paris-major-2023-challengers-stage-day-3
+|title=BLAST.tv Paris Major 2023 Challengers Stage - Day 3
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2023-05-11
+|link=https://www.hltv.org/gallery/12476/blasttv-paris-major-2023-challengers-stage-day-4
+|title=BLAST.tv Paris Major 2023 Challengers Stage - Day 4
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2023-05-12
+|link=https://www.hltv.org/gallery/12477/blasttv-paris-major-2023-media-day
+|title=BLAST.tv Paris Major 2023 - Media Day
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2023-05-13
+|link=https://www.hltv.org/gallery/12478/blasttv-paris-major-2023-day-1
+|title=BLAST.tv Paris Major 2023 - Day 1
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2023-05-14
+|link=https://www.hltv.org/gallery/12479/blasttv-paris-major-2023-day-2
+|title=BLAST.tv Paris Major 2023 - Day 2
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2023-05-15
+|link=https://www.hltv.org/gallery/12480/blasttv-paris-major-2023-day-3
+|title=BLAST.tv Paris Major 2023 - Day 3
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2023-05-16
+|link=https://www.hltv.org/gallery/12481/blasttv-paris-major-2023-day-4
+|title=BLAST.tv Paris Major 2023 - Day 4
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2023-05-18
+|link=https://www.hltv.org/gallery/12483/blasttv-paris-major-2023-day-5
+|title=BLAST.tv Paris Major 2023 - Day 5
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2023-05-19
+|link=https://www.hltv.org/gallery/12485/blasttv-paris-major-2023-day-6
+|title=BLAST.tv Paris Major 2023 - Day 6
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2023-05-20
+|link=https://www.hltv.org/gallery/12486/blasttv-paris-major-2023-day-7
+|title=BLAST.tv Paris Major 2023 - Day 7
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2023-05-21
+|link=https://www.hltv.org/gallery/12487/blasttv-paris-major-2023-day-8
+|title=BLAST.tv Paris Major 2023 - Day 8
+|by=
+|of=HLTV
+|type=gallery
+}}
+
+===Country Representation===
+{| class="sortable wikitable" style="text-align:left;"
+!class="unsortable"|#
+! Country/Region
+! #P
+! ΔPrev. Major
+!class="unsortable"| [[Majors/players|Players]]
+|-
+| 1
+| {{Flag|br}} [[:Category:Brazil|Brazil]]
+| 15
+| 0
+| [[yuurih]], [[arT]], [[KSCERATO]], [[drop]], [[saffee]], [[biguzera]], [[hardzao]], [[NEKIZ]], [[Zevy_(Brazilian_player)|zevy]], [[skullz]], [[felps]], [[Lucaozy]], [[v$m]], [[WOOD7]], [[history]]
+|-
+| 1
+| {{Flag|dk}} [[:Category:Denmark|Denmark]]
+| 15
+| -2
+| [[nicoodoz]], [[roeJ]], [[stavn]], [[cadiaN]], [[TeSeS]], [[sjuush]], [[jabbi]], [[dupreeh]], [[Magisk]], [[HooXi]], [[acoR]], [[k0nfig]], [[Niko (Danish player)|niko]], [[Snappi]], [[karrigan]]
+|-
+| 3
+| {{Flag|pl}} [[:Category:Poland|Poland]]
+| 10
+| +7
+| [[Goofy]], [[KEi]], [[Kylar]], [[mynio]], [[hades]], [[rallen]], [[kRaSnaL]], [[siuhy]], [[F1KU]], [[dycha]]
+|-
+| 4
+| {{Flag|ru}} [[:Category:Russia|Russia]]
+| 9
+| -6
+| [[electronic]], [[Perfecto]], [[m0NESY]], [[Jerry]], [[zorte]], [[shalfey]], [[Krad]], [[r3salt]], [[degster]]
+|-
+| 5
+| {{Flag|ua}} [[:Category:Ukraine|Ukraine]]
+| 7
+| +3
+| [[s1mple]], [[b1t]], [[npl]], [[Woro2k]], [[DemQQ]], [[sdy]], [[headtr1ck]]
+|-
+| 6
+| {{Flag|au}} [[:Category:Australia|Australia]]
+| 6
+| +1
+| [[jks]], [[dexter]], [[INS]], [[Liazz]], [[aliStair]], [[Vexite]]
+|-
+| 7
+| {{Flag|mn}} [[:Category:Mongolia|Mongolia]]
+| 5
+| 0
+| [[bLitz]], [[Techno4K]], [[Bart4k]], [[ANNIHILATION]], [[hasteka]]
+|-
+| 7
+| {{Flag|se}} [[:Category:Sweden|Sweden]]
+| 5
+| 0
+| [[KRIMZ]], [[isak]], [[nawwk]], [[REZ]], [[Brollan]]
+|-
+| 7
+| {{Flag|us}} [[:Category:USA|USA]]
+| 5
+| 0
+| [[EliGE]], [[oSee]], [[nitr0]], [[floppy]], [[Grim]]
+|-
+| 10
+| {{Flag|il}} [[:Category:Israel|Israel]]
+| 4
+| +1
+| [[Spinx]], [[flameZ]], [[NertZ]], [[xertioN]]
+|-
+| 10
+| {{Flag|xk}} [[:Category:Kosovo|Kosovo]]
+| 4
+| 0
+| [[SENER1]], [[gxx-]], [[juanflatroo]], [[sinnopsyy]]
+|-
+| 10
+| {{Flag|uk}} [[:Category:United Kingdom|United Kingdom]]
+| 4
+| +3
+| [[mezii]], [[Thomas]], [[CYPHER]], [[volt]]
+|-
+| 13
+| {{Flag|ca}} [[:Category:Canada|Canada]]
+| 3
+| 0
+| [[NAF]], [[FaNg]], [[Twistzz]]
+|-
+| 13
+| {{Flag|no}} [[:Category:Norway|Norway]]
+| 3
+| +2
+| [[jkaem]], [[hallzerk]], [[rain]]
+|-
+| 15
+| {{Flag|ba}} [[:Category:Bosnia and Herzegovina|Bosnia and Herzegovina]]
+| 2
+| +2
+| [[huNter-]], [[NiKo]]
+|-
+| 15
+| {{Flag|fr}} [[:Category:France|France]]
+| 2
+| 0
+| [[apEX]], [[ZywOo]]
+|-
+| 15
+| {{Flag|lv}} [[:Category:Latvia|Latvia]]
+| 2
+| 0
+| [[YEKINDAR]], [[broky]]
+|-
+| 15
+| {{Flag|nl}} [[:Category:Netherlands|Netherlands]]
+| 2
+| +1
+| [[FASHR]], [[CRUC1AL]]
+|-
+| 15
+| {{Flag|sk}} [[:Category:Slovakia|Slovakia]]
+| 2
+| +1
+| [[STYKO]], [[frozen]]
+|-
+| 20
+| {{Flag|be}} [[:Category:Belgium|Belgium]]
+| 1
+| 0
+| [[Keoz]]
+|-
+| 20
+| {{Flag|cz}} [[:Category:Czech Republic|Czech Republic]]
+| 1
+| 0
+| [[NEOFRAG]]
+|-
+| 20
+| {{Flag|ee}} [[:Category:Estonia|Estonia]]
+| 1
+| 0
+| [[ropz]]
+|-
+| 20
+| {{Flag|fi}} [[:Category:Finland|Finland]]
+| 1
+| 0
+| [[Aleksib]]
+|-
+| 20
+| {{Flag|de}} [[:Category:Germany|Germany]]
+| 1
+| -6
+| [[JDC]]
+|-
+| 20
+| {{Flag|hu}} [[:Category:Hungary|Hungary]]
+| 1
+| 0
+| [[torzsi]]
+|-
+| 20
+| {{Flag|jo}} [[:Category:Jordan|Jordan]]
+| 1
+| +1
+| [[BOROS]]
+|-
+| 20
+| {{Flag|lt}} [[:Category:Lithuania|Lithuania]]
+| 1
+| +1
+| [[jL]]
+|-
+| 20
+| {{Flag|me}} [[:Category:Montenegro|Montenegro]]
+| 1
+| 0
+| [[maden]]
+|-
+| 20
+| {{Flag|nz}} [[:Category:New Zealand|New Zealand]]
+| 1
+| 0
+| [[Sico]]
+|-
+| 20
+| {{Flag|mk}} [[:Category:North Macedonia|North Macedonia]]
+| 1
+| +1
+| [[kyxsan]]
+|-
+| 20
+| {{Flag|ro}} [[:Category:Romania|Romania]]
+| 1
+| -1
+| [[iM]]
+|-
+| 20
+| {{Flag|za}} [[:Category:South Africa|South Africa]]
+| 1
+| +1
+| [[JT_(South_African_player)|JT]]
+|-
+| 20
+| {{Flag|es}} [[:Category:Spain|Spain]]
+| 1
+| 0
+| [[SunPayus]]
+|-
+| 20
+| {{Flag|ch}} [[:Category:Switzerland|Switzerland]]
+| 1
+| 0
+| [[rigoN]]
+|-
+|}
+
+==References==
+{{Reflist}}

@@ -1,0 +1,242 @@
+{{Liquipedia links/Eternal Fire}}
+{{Tabs static
+|name1={{Team|eternal fire}}
+|name2={{Team|eternal fire academy}}
+|name3={{Team|eternal fire Young}}
+|name4={{Team|eternal fire junior}}
+|This=1
+}}
+{{Person Tabs|team=1}}
+{{Infobox team
+|name=Eternal Fire
+|image=Eternal Fire 2023 allmode.png
+|location=Hungary
+|location2=Turkey
+|region=eu
+|ceo={{Flag|tr}} Furkan Güven
+|founders={{Flag|tr}} Furkan Güven
+|manager={{Flag|tr}} [[Decoslite]]
+|igl={{Flag|za}} [[MisteM]]
+|coaches={{Flag|tr}} [[Fabre]]<br>{{Flag|tr}} [[Crystalhand]]
+|analysts={{Flag|tr}} [[Crystalhand]]
+|csgo=y
+|cs2=y
+|website=https://eternalfire.gg
+|twitter=eternalfiregg
+|twitter2=eternalfireggEN
+|youtube=c/EternalFireGG
+|instagram=eternalfiregg
+|facebook=eternalfiregg
+|twitch=eternalfiregg
+|faceit=ba3056c6-8a21-4fa1-82a2-142ddf594402
+|pubsteam=
+|privsteam=
+|created={{Org}}: 2021-08-13<br>{{CSGO}}: 2021-08-13
+|disbanded=
+}}
+
+
+'''Eternal Fire''' is a [[:Category:Turkey|Turkish]] esports organization. The organization moved its headquarters to [[:Category:Hungary|Hungary]] on October 16, 2024.
+
+==Timeline==
+{{Tabs dynamic
+|name1=2021
+|name2=2022
+|name3=2023
+|name4=2024
+|name5=2025
+|name6=2026
+|This=6
+
+|content1=
+*August 13th - '''Eternal Fire''' is founded with the signings of [[XANTARES]], [[woxic]], [[Calyx]], [[imoRR]], [[ISSAA]], and [[bishop (Turkish player)|bishop]] as coach. <ref name="EF">{{cite web|url=https://twitter.com/eternalfiregg/status/1426255659683794955|title=Hulk gerçek!|author='''Eternal Fire'''|trans_title=Hulk is real!|language={{Flag|tr}} Turkish|date=2021-08-13}}</ref>
+*October 11th - '''Eternal Fire''' part ways with [[ISSAA]]. <ref name="-ISSAA">{{cite web|url=https://twitter.com/eternalfiregg/status/1447505929906307076|title=Teşekkürler @issaa_csgo|trans_title=Thanks @issaa_csgo|language={{Flag|tr}} Turkish|author='''Eternal Fire'''|date=2021-10-11}}</ref>
+*October 16th - '''Eternal Fire''' sign [[xfl0ud]]. <ref name="+xfl0ud">{{cite web|url=https://twitter.com/eternalfiregg/status/1449428446212460551|title=We are happy to announce Yasin “xfl0ud” KOÇ, the new member of our CS:GO team!|author='''Eternal Fire'''|date=2021-10-16}}</ref>
+
+|content2=
+*January 22nd - '''Eternal Fire''' bench [[Calyx]] due to personal problems and add [[duggyversus]] from [[Eternal Fire Academy]] on trial as a replacement. <ref name="Calyx bench">{{cite web|archiveurl=https://web.archive.org/web/20220122184451/https://twitter.com/eternalfiregg/status/1484960054491361281|archivedate=2022-01-22|url=https://twitter.com/eternalfiregg/status/1484960054491361281|title=Buğra “Calyx” Arkın, who is in our CS:GO team, was taken to the bench due to personal problems|author='''Eternal Fire'''|date=2022-01-22}}</ref>
+*January 26th - [[Calyx]] returns to the starting lineup. [[duggyversus]] returns to [[Eternal Fire Academy]]. <ref name="Calyx back">{{inside source|source=manavcimuz}}</ref>
+*February 5th - [[xfl0ud]] is moved to the bench due to his hand injury. '''Eternal Fire''' add [[colorzz]] from [[Eternal Fire Academy]] as a stand-in. <ref name="xfl0ud injury">{{cite web|url=https://twitter.com/eternalfiregg/status/1489952139753443331|title=Oyuncumuz Yasin “xfl0ud” Koç sağlık sorunlarından dolayı bir süre bizimle birlikte olamayacaktır|trans_title=Our player Yasin “xfl0ud” Koç will not be with us for a while due to his health problems|language={{Flag|tr}} Turkish|author='''Eternal Fire'''|date=2022-02-05}}</ref>
+* February 23rd - '''Eternal Fire''' sign [[mini (Turkish player)|mini]]. <ref name="+mini">{{cite web|url=https://twitter.com/eternalfiregg/status/1496515900350083075|date=2022-02-23|title=We are happy to announce Muhammed “mini” Salman , the new member of our CS:GO team! welcome to our family @csgomini|author='''Eternal Fire'''}}</ref>
+* March 6th - [[xfl0ud]] returns to the starting lineup. <ref name="xfl0ud back">{{cite web|url=https://twitter.com/xfl0udcsgo/status/1500545237118246913|date=2022-03-06|title=other fucker the king is back|author=[[xfl0ud]]}}</ref>
+* April 11th - [[mini (Turkish player)|mini]] retires from competitive ''[[Counter-Strike: Global Offensive]]'' and leaves '''Eternal Fire'''. <ref name="-mini">{{cite web|url=https://twitter.com/csgomini/status/1513588258688614402|date=2022-04-11|title=LFT #VLR|author=[[mini (Turkish player)|mini]]}}</ref>
+* July 4th - '''Eternal Fire''' part ways with [[Calyx]]. <ref name="-Calyx">{{cite web|url=https://twitter.com/eternalfiregg/status/1543936662069252096|date=2022-07-04|title=Every good thing must come to an end|author='''Eternal Fire'''}}</ref>
+* July 8th - '''Eternal Fire''' sign [[MAJ3R]]. <ref name="+MAJ3R">{{cite web|url=https://twitter.com/eternalfiregg/status/1545460373570158597|date=2022-07-08|title=We are happy to announce Engin “MAJ3R” KÜPELİ, the newest member of our CS:GO team!|author='''Eternal Fire'''}}</ref>
+* July 10th - '''Eternal Fire''' part ways with [[bishop (Turkish player)|bishop]]. <ref name="-bishop">{{cite web|url=https://twitter.com/eternalfiregg/status/1546161436858220545|date=2022-07-10|title=We mutually parted ways with Timur “bishop” Şengül|author='''Eternal Fire'''}}</ref>
+* July 12th - '''Eternal Fire''' bench [[xfl0ud]] and sign [[paz]] and [[hardstyle]], the latter as coach. <ref name="xfl0ud bench">{{cite web|url=https://twitter.com/eternalfiregg/status/1546887391180357634|date=2022-07-12|title=@xfl0udcsgo has been benched due to roster update|author='''Eternal Fire'''}}</ref><ref name="+paz">{{cite web|url=https://twitter.com/eternalfiregg/status/1546888426326298625|date=2022-07-12|title=We are happy to announce Ahmet “paz” KARAHOCA, the new member of our CS:GO team!|author='''Eternal Fire'''}}</ref><ref name="+hardstyle">{{cite web|url=https://twitter.com/eternalfiregg/status/1546889337584996352|date=2022-07-12|title=We are happy to introduce our new CS:GO team coach!|author='''Eternal Fire'''}}</ref>
+* October 8th - '''Eternal Fire''' part ways with [[MAJ3R]] and reinstate [[xfl0ud]] to the starting lineup. <ref name="-MAJ3R">{{cite web|url=https://twitter.com/eternalfiregg/status/1578701827675418626|title=Engin “MAJ3R” KÜPELİ ile karşılıklı olarak yollarımızı ayırıyor ve aktif kadroya Yasin “xfl0ud” KOÇ’u dahil ediyoruz|language={{Flag|tr}} Turkish|trans_title=We part ways with Engin “MAJ3R” KÜPELİ and include Yasin “xfl0ud” KOÇ in the active roster|date=2022-10-08|author='''Eternal Fire'''}}</ref>
+* October 31st - '''Eternal Fire''' bench [[paz]] and part ways with [[hardstyle]]. <ref name="paz bench">{{cite web|url=https://twitter.com/eternalfiregg/status/1587067003566804994|title=Oyuncularımızdan Ahmet “paz” Karahoca kişisel nedenler ve performans problemi sebebiyle yönetimimize yedeğe çekilme kararını iletmiştir|language={{Flag|tr}} Turkish|trans_title=Ahmet “paz” Karahoca, one of our players, has informed our management about his decision to withdraw due to personal reasons and performance problems|date=2022-10-31|author='''Eternal Fire'''}}</ref><ref name="-hardstyle">{{cite web|url=https://twitter.com/eternalfiregg/status/1587097223413776384|title=Takımımızın koçu Canpolat "hardstyle" Yıldıran ile karşılıklı olarak yollarımızı ayırmış bulunmaktayız|language={{Flag|tr}} Turkish|trans_title=We have parted ways with our team's coach, Canpolat "hardstyle" Yıldıran|date=2022-10-31|author='''Eternal Fire'''}}</ref>
+* November 3rd - '''Eternal Fire''' transfer-list [[woxic]] by mutual agreement. <ref name="woxic bench">{{cite web|url=https://eternalfire.gg/announcement-woxic/|title=Announcement: woxic|publisher='''Eternal Fire'''|date=2022-11-03}}</ref>
+* November 7th - '''Eternal Fire''' re-sign [[Calyx]]. <ref name="re-sign Calyx">{{cite web|url=https://twitter.com/eternalfiregg/status/1589724499305721856|title=Yeni gelmedi, geri geldi! Yuvana tekrar hoş geldin Buğra "Calyx" Arkın|language={{Flag|tr}} Turkish|trans_title=It's not new, it's back! Welcome home, Buğra "Calyx" Arkın|author='''Eternal Fire'''|date=2022-11-07}}</ref>
+* November 14th - '''Eternal Fire''' sign [[Fabre]] as coach. <ref name="fabre coach">{{cite web|url=https://twitter.com/eternalfiregg/status/1592170613124341760|title=Yeni koçumuza selam verin!|language={{Flag|tr}} Turkish|trans_title=Say hello to our new coach!|author='''Eternal Fire'''|date=2022-11-14}}</ref>
+* November 19th - '''Eternal Fire''' re-sign [[MAJ3R]]. <ref name="maj3r re-sign">{{cite web|url=https://eternalfire.gg/welcome-back-maj3r/|title=Welcome Back MAJ3R|publisher='''Eternal Fire'''|date=2022-11-19}}</ref>
+* December 26th - '''Eternal Fire''' sign [[Sunvita]] as their strategic coach. <ref name="+Sunvita">{{cite web|url=https://twitter.com/eternalfiregg/status/1607390787846787075|title=2023 için güçlenen ekibimizin en yeni parçası huzurlarınızda!|language={{Flag|tr}} Turkish|trans_title=The newest part of our team that is getting stronger for 2023 is in front of you!|date=2022-12-26|author='''Eternal Fire'''}}</ref>
+
+|content3=
+* January 4th - '''Eternal Fire''' part ways with [[woxic]] following the expiration of his contract. <ref name="woxic fa">{{cite web|url=https://twitter.com/w0xic/status/1610668902190649347|title=I've got new objectives for 2023!|date=2023-01-04|author=[[woxic]]}}</ref>
+* April 24th - '''Eternal Fire''' transfer-list [[xfl0ud]] and add [[Wicadia]] from [[Eternal Fire Academy]] as a stand-in. <ref name="xfl0ud transferlist">{{cite web|url=https://twitter.com/eternalfiregg/status/1650558988830793743|title=Our CS:GO main roster member Yasin "xfl0ud" Koç is being removed from the active roster and has been moved to the bench|date=2023-04-24|author='''Eternal Fire'''}}</ref>
+* May 6th - '''Eternal Fire''' move [[imoRR]] to a content creator position. <ref name="imorr creator">{{cite web|url=https://twitter.com/eternalfiregg/status/1654886453506080770|title=Our valuable team member Ömer "imoRR" Karataş will no longer be a part of our active roster as of today|date=2023-05-06|author='''Eternal Fire'''}}</ref>
+* May 7th - '''Eternal Fire''' re-sign [[woxic]]. <ref name="+woxic">{{cite web|url=https://twitter.com/eternalfiregg/status/1655286544113041411|title=WELCOME HOME, WOXIC!|date=2023-05-07|author='''Eternal Fire'''}}</ref>
+* May 26th - '''Eternal Fire''' release [[xfl0ud]] upon the expiration of his contract. <ref name="-xfl0ud">{{cite web|url=https://twitter.com/xfl0udCS/status/1662054958714310658|title=Hello, My road has come to the end with Eternal Fire after a 1.5 year journey|date=2023-05-26|author=[[xfl0ud]]}}</ref>
+
+|content4=
+* August 31st - [[paz]] is acquired by [[Fire Flux Esports]]. <ref name="-paz">{{cite web|url=https://x.com/firefluxesports/status/1829957343343222826|title=Hayallerin gerçek olduğu gün geldi!|trans_title=The day has come when dreams come true!|language={{Flag|tr}} Turkish|date=2024-08-31|author=[[Fire Flux Esports]]}}</ref>
+
+|content5=
+* January 2nd - '''Eternal Fire''' bench [[Calyx]] and promote [[jottAAA]] from the [[Eternal Fire Academy|academy team]] following the conclusion of his loan to [[Sangal Esports]]. <ref name="-Calyx 2025">{{cite web|url=https://x.com/eternalfiregg/status/1874825683408498819|title=Thank you for everything!|date=2025-01-02|author='''Eternal Fire'''}}</ref><ref name="+jottAAA">{{cite web|url=https://x.com/eternalfiregg/status/1874833192311492646|title=A familiar face is back!|date=2025-01-02|author='''Eternal Fire'''}}</ref>
+* January 30th - [[Calyx]] is acquired by [[Sangal Esports]]. <ref name="Calyx sangal">{{cite web|url=https://x.com/eternalfirecs2/status/1884995332758487480|title=Our CS2 player Buğra 'Calyx' Arkın, has been transferred to Sangal in exchange for a transfer fee|date=2025-01-30|author='''Eternal Fire'''}}</ref>
+* April 5th - '''Eternal Fire'''<nowiki>'</nowiki>s roster is acquired by [[Aurora Gaming]]. <ref name="-roster 2025">{{cite web|url=https://x.com/eternalfiregg/status/1908459362646970795|title=Today, we’d like to tell you that our CS2 roster has officially transferred to Aurora|date=2025-04-05|author='''Eternal Fire'''}}</ref>
+* May 11th - '''Eternal Fire''' return with a new roster transitioning [[imoRR]] to a player position, signing [[Calyx]] and [[Crystalhand]], the latter as strategic coach, acquiring [[lugseN]], [[jresy]], and [[EMSTAR]] from [[PCIFIC Espor]], and [[ElPrincipe]] from [[Sangal ALTERS]] as coach. <ref name="ef 2025">{{cite web|url=https://x.com/eternalfiregg/status/1921597603503820981|title=Ejderhanın yolculuğu|trans_title=The dragon's journey|language={{Flag|tr}} Turkish|date=2025-05-11|author='''Eternal Fire'''}}</ref>
+* July 11th - '''Eternal Fire''' bench [[lugseN]], [[jresy]], and [[EMSTAR]] and acquire [[bnox]], [[maaryy]], and [[mASKED]] from [[Sangal Esports]] as their replacements. <ref name="trio bench">{{cite web|url=https://x.com/eternalfiregg/status/1943723112593256480|title=Takımımızın yeni dönem yapılanması doğrultusunda EMS7AR, lugseN ve jresy yedek kadroda yer alacaktır|trans_title=EMS7AR, lugseN and jresy will take place in the inactive squad in line with the new period structuring of our team|language={{Flag|tr}} Turkish|date=2025-07-11|author='''Eternal Fire'''}}</ref><ref name="ef poland">{{cite web|url=https://x.com/eternalfiregg/status/1943724239795732707|title=Kadromuza 3 yeni isim!|trans_title=3 new names in our squad!|language={{Flag|tr}} Turkish|date=2025-07-11|author='''Eternal Fire'''}}</ref>
+* August 18th - '''Eternal Fire''' bench [[maaryy]] and reinstate [[jresy]] to the starting lineup. <ref name="bench maaryy, jresy back">{{cite web|url=https://x.com/eternalfiregg/status/1957477696084074573|title=CS2 kadromuzun ilerleyen sürecinde oyuncumuz Martin “maaryy” Nakonieczny benche alınarak yerine Berat “jresy” Özcan aktif kadroya dahil edilmiştir|trans_title=In the ongoing process of our CS2 roster, our player Martin ‘maaryy’ Nakonieczny has been benched and replaced by Berat ‘jresy’ Özcan in the active roster|language={{Flag|tr}} Turkish|date=2025-08-18|author='''Eternal Fire'''}}</ref>
+* September 3rd - [[EMSTAR]] is acquired by [[Misa Esports]]. <ref name="-EMSTAR">{{cite web|url=https://x.com/eternalfiregg/status/1963233869374628130|title=CS2 takım oyuncularımızdan Emrecan “EMS7AR” Çalışkan MISA Esports ekibine transfer olmuştur|trans_title=Emrecan ‘EMS7AR’ Çalışkan, one of our CS2 team players, has transferred to the MISA Esports|language={{Flag|tr}} Turkish|date=2025-09-03|author='''Eternal Fire'''}}</ref>
+* September 24th - [[lugseN]] is demoted to the [[Eternal Fire Academy|academy team]]. <ref name="lugseN academy">{{cite web|url=https://x.com/eternalfiregg/status/1970812743549956494|title=Akademi kadromuz yeni kimliğiyle sahneye geri dönüyor|trans_title=Our academy squad is returning to the stage with a new identity|language={{Flag|tr}} Turkish|date=2025-09-24|author='''Eternal Fire'''}}</ref>
+* September 26th - '''Eternal Fire''' bench [[jresy]] and promote [[lugseN]] from the [[Eternal Fire Academy|academy team]] as his replacement. <ref name="jresy bench, lugsen promote">{{inside source|source=1NCON}}</ref>
+* October 13th - '''Eternal Fire''' bench [[bnox]] and [[mASKED]] while reinstating [[jresy]] to the starting lineup and promoting [[rim3]] from the [[Eternal Fire Academy|academy team]] as their replacements. <ref name="-bnox -masked">{{cite web|url=https://x.com/eternalfiregg/status/1977709681226231976|title=As part of our roster restructuring, mASKED and bnox have been benched|date=2025-10-13|author='''Eternal Fire'''}}</ref><ref name="+jresy +rim3">{{cite web|url=https://x.com/eternalfiregg/status/1977721032388608205|title=CS2 kadromuzun ilerleyen sürecinde Berat “jresy” Özcan ve Emir “rim3” Dönmez aktif kadroda yer alacaktır|trans_title=Berat “jresy” Özcan and Emir “rim3” Dönmez will be active players of our CS2 roster going forward|language={{Flag|tr}} Turkish|date=2025-10-13|author='''Eternal Fire'''}}</ref>
+* October 31st - '''Eternal Fire''' release [[maaryy]]. <ref name="-maaryy">{{cite web|url=https://x.com/maaryyycs/status/1984266885865898006|title=As of today I’m officially a free agent|date=2025-10-31|author=[[maaryy]]}}</ref>
+* November 7th - '''Eternal Fire''' acquire [[EMSTAR]] from [[Misa Esports]] while [[rim3]] is loaned to [[Misa Esports]]. <ref name="emstar back">{{cite web|url=https://x.com/eternalfiregg/status/1986765651927793774|title=Yandı tüm ışıklar yeniden|trans_title=All the lights came back on|language={{Flag|tr}} Turkish|date=2025-11-07|author='''Eternal Fire'''}}</ref><ref name="misa rim3 loan">{{cite web|url=https://x.com/eternalfiregg/status/1986780701639823705|title=CS2 oyuncularımızdan Emir “rim3” Dönmez, MISA Esports ekibine kiralık olarak transfer olmuştur|trans_title=Our CS2 player Emir ‘rim3’ Dönmez has been transferred to the MISA Esports team on loan|language={{Flag|tr}} Turkish|date=2025-11-07|author='''Eternal Fire'''}}</ref>
+* December 5th - [[bnox]] is acquired by [[9INE]]. <ref name="-bnox">{{cite web|url=https://x.com/eternalfiregg/status/1996927145172783477|title=CS2 oyuncumuz Bartosz “bnox” Niebisz 9INE ekibine transfer olmuştur|trans_title=Our CS2 player Bartosz “bnox” Niebisz has transferred to 9INE|language={{Flag|tr}} Turkish|date=2025-12-05|author='''Eternal Fire'''}}</ref>
+* December 11th - '''Eternal Fire''' part ways with [[mASKED]] following the expiration of his contract. <ref name="-masked">{{cite web|url=https://x.com/maskedcs/status/1992548685281149270|title=Looking for a team as an IGL for 2026!|date=2025-11-23|author=[[mASKED]]}}</ref>
+
+|content6=
+* January 4th - '''Eternal Fire''' bench [[imoRR]], [[jresy]], and [[lugseN]]. <ref name="imorr bench">{{cite web|url=https://x.com/eternalfiregg/status/2007787879536464172|title=Ömer “imoRR” Karataş, önümüzdeki dönemde CS2 takımımızda yedek kadroda yer alacaktır|trans_title=Ömer “imoRR” Karataş will be part of our CS2 team's inactive squad in the coming period|language={{Flag|tr}} Turkish|date=2026-01-04|author='''Eternal Fire'''}}</ref><ref name="bench jresy, lugsen">{{cite web|url=https://x.com/eternalfiregg/status/2007784113512882439|title=Takımımızın yeni dönem yapılanması doğrultusunda lugseN ve jresy yedek kadroda yer alacaktır|trans_title=In line with our team's new season structure, lugseN and jresy will take place in the inactive squad|language={{Flag|tr}} Turkish|date=2026-01-04|author='''Eternal Fire'''}}</ref>
+* January 6th - '''Eternal Fire''' sign [[Woro2k]] and [[rigoN]]. <ref name="+woro2k">{{cite web|url=https://x.com/eternalfiregg/status/2008576636007117123|title=Didn’t sign anything. Until now|date=2026-01-06|author='''Eternal Fire'''}}</ref><ref name="+rigoN">{{cite web|url=https://x.com/eternalfiregg/status/2008584144968970276|title=From facing us to fighting with us|date=2026-01-06|author='''Eternal Fire'''}}</ref>
+* January 20th - '''Eternal Fire''' acquire [[DemQQ]] from [[Passion UA]] to complete their roster. <ref name="+DemQQ">{{cite web|url=https://x.com/eternalfiregg/status/2013703089270759718|title=The missing piece is finally in place|date=2026-01-20|author='''Eternal Fire'''}}</ref>
+* February 2nd - '''Eternal Fire''' acquire [[jottAAA]] on loan from [[Aurora Gaming]]. <ref name="+jottaaa">{{cite web|url=https://x.com/eternalfiregg/status/2018406698612916364|title=Yuvana hoş geldin @jotta_cs|trans_title=Welcome to your home @jotta_cs|language={{Flag|tr}} Turkish|date=2026-02-02|author='''Eternal Fire'''}}</ref>
+* February 5th - '''Eternal Fire''' bench [[Calyx]]. <ref name="calyx bench 2026">{{cite web|url=https://www.hltv.org/news/43792/short-news-week-5#f17|title=Short: Eternal Fire bench Calyx|date=2026-02-05|publisher=[[HLTV]]|author=[[Nohte]]}}</ref>
+* April 13th - '''Eternal Fire''' bench [[Woro2k]] and demote [[EMSTAR]] to the [[Eternal Fire Academy|academy team]]. <ref name="woro bench, emstar demote">{{cite web|url=https://x.com/eternalfiregg/status/2043690771031691430|title=Takımımızın yeni dönem yapılanması doğrultusunda Woro2k yedek kadroda, EMSTAR CS2 Academy kadromuzda yer alacaktır|trans_title=As part of our team’s restructuring for the new season, Woro2k will be in the reserve squad, whilst EMSTAR will be part of our CS2 Academy squad|language={{Flag|tr}} Turkish|date=2026-04-13|author='''Eternal Fire'''}}</ref>
+* April 14th - '''Eternal Fire''' sign [[regali]]. <ref name="+regali">{{cite web|url=https://x.com/eternalfiregg/status/2044068172530065642|title=Rumors are true|date=2026-04-14|author='''Eternal Fire'''}}</ref>
+* April 15th - '''Eternal Fire''' acquire [[MisteM]] from [[Young Ninjas]]. <ref name="+mistem">{{cite web|url=https://x.com/eternalfiregg/status/2044513040100397479|title=Welcome, @MisteMtv|date=2026-04-15|author='''Eternal Fire'''}}</ref>
+* April 19th - [[jresy]] and [[lugseN]] are acquired by [[WRAITH PCIFIC]]. <ref name="-jresy -lugsen">{{cite web|url=https://x.com/eternalfiregg/status/2045857550487187964|title=CS2 takımımızın oyuncuları Berat "jresy" Özcan ve Baha Emir "lugseN" Şengül PCIFIC Esports ekibine transfer olmuştur|trans_title=Our CS2 team players, Berat "jresy" Özcan and Baha Emir "lugseN" Şengül, have transferred to the PCIFIC Esports squad|language={{Flag|tr}} Turkish|date=2026-04-19|author='''Eternal Fire'''}}</ref>
+* April 20th - '''Eternal Fire''' part ways with [[ElPrincipe]]. <ref name="-elprincipe">{{cite web|url=https://x.com/eternalfiregg/status/2046272691502522631|title=CS2 takımımızın koçu Kadir "ElPrincipe" Sivri ile yollarımızı ayırmış bulunuyoruz|trans_title=We have parted ways with Kadir “ElPrincipe” Sivri, the coach of our CS2 team|language={{Flag|tr}} Turkish|date=2026-04-20|author='''Eternal Fire'''}}</ref>
+* May 6th - '''Eternal Fire''' sign [[yT]] as the team's coach. <ref name="+yT">{{cite web|url=https://x.com/eternalfiregg/status/2052070901408059640|title=HERKES GÜN OLUR EVİNE GERİ DÖNER|trans_title=EVERYONE RETURNS HOME ONE DAY|language={{Flag|tr}} Turkish|date=2026-05-06|author='''Eternal Fire'''}}</ref>
+* May 15th - '''Eternal Fire''' release [[Calyx]]. <ref name="Calyx free 2026">{{inside source|source=Calyx}}</ref>
+* June 16th - [[rim3]] is acquired by [[9INE]]. <ref name="9ine rim3">{{cite web|url=https://x.com/9INEGG/status/2066824241245311306|title=6 YIL SONRA, TEKRAR MERHABA TÜRKİYE!|trans_title=6 YEARS LATER, HELLO Türkiye AGAIN!|date=2026-06-16|author=[[9INE]]}}</ref>
+* July 1st - '''Eternal Fire''' part ways with [[rigoN]] and [[DemQQ]] by mutual agreement. <ref name="-rigoN">{{cite web|url=https://x.com/eternalfiregg/status/2072403648605196593|title=CS2 oyuncumuz Rigon "rigoN" Gashi ile karşılıklı anlaşarak yollarımızı ayırmış bulunuyoruz|trans_title=We have mutually agreed to part ways with our CS2 player Rigon “rigoN” Gashi|language={{Flag|tr}} Turkish|date=2026-07-01|author='''Eternal Fire'''}}</ref><ref name="-DemQQ">{{cite web|url=https://x.com/eternalfiregg/status/2072402373259960715|title=CS2 oyuncumuz Sergiy "DemQQ" Demchenko ile karşılıklı anlaşarak yollarımızı ayırmış bulunuyoruz|trans_title=We have mutually agreed to part ways with our CS2 player, Sergiy "DemQQ" Demchenko|language={{Flag|tr}} Turkish|date=2026-07-01|author='''Eternal Fire'''}}</ref>
+* July 3rd - '''Eternal Fire''' sign [[Kvem]]. <ref name="+Kvem">{{cite web|url=https://x.com/eternalfiregg/status/2073089388586905910|title=A new chapter begins|date=2026-07-03|author='''Eternal Fire'''}}</ref>
+* July 5th - '''Eternal Fire''' acquire [[br0]] from [[NRG]] to complete their roster. <ref name="+br0">{{cite web|url=https://x.com/eternalfiregg/status/2073799063313793142|title=The fire grows stronger|date=2026-07-05|author='''Eternal Fire'''}}</ref>
+* August 1st - '''Eternal Fire''' part ways with [[Woro2k]] following the expiration of his contract. <ref name="Woro2k free 2026">{{inside source|source=Woro2k}}</ref>
+* August 23rd - '''Eternal Fire''' bench [[br0]] and acquire [[jottAAA]] and [[soulfly]] from [[Aurora Gaming]]. <ref name="br0 bench">{{cite web|url=https://x.com/eternalfiregg/status/2091455477041250329|title=CS2 takımımızın yapılanması doğrultusunda Alexander “br0” Bro yedek kadroya alınmıştır.|trans_title=In line with the restructuring of our CS2 team, Alexander “br0” Bro has been moved to the reserve roster.|language={{Flag|tr}} Turkish|date=2026-08-23|author='''Eternal Fire'''}}</ref><ref name="jottAAA permanent">{{cite web|url=https://x.com/eternalfiregg/status/2091530594224058691|title=Aurora ile yapılan anlaşmanın ardından, kiralık olarak kadromuzda yer alan jottAAA’nın bonservisi kulübümüz tarafından alınmıştır|trans_title=Following an agreement with Aurora, we have completed the permanent transfer of jottAAA, who had been part of our roster on loan|language={{Flag|tr}} Turkish|date=2026-08-23|author='''Eternal Fire'''}}</ref><ref name="+soulfly">{{cite web|url=https://x.com/eternalfiregg/status/2091525875229487225|title=Ruh, ateşle buluşuyor|trans_title=Soul meets fire|language={{Flag|tr}} Turkish|date=2026-08-23|author='''Eternal Fire'''}}</ref>
+* September 8th - '''Eternal Fire''' part ways with [[yT]]. <ref name="-yT">{{cite web|url=https://x.com/eternalfiregg/status/2097271665180717412|title=CS2 takımımızın koçu Yiğit "yT" Özden ile yollarımızı ayırmış bulunuyoruz|trans_title=We have parted ways with our CS2 team's coach, Yiğit "yT" Özden|language={{Flag|tr}} Turkish|date=2026-09-08|author='''Eternal Fire'''}}</ref>
+* September 11th - '''Eternal Fire''' acquire [[Fabre]] from [[Aurora Gaming]] as the team's coach. <ref name="+Fabre">{{cite web|url=https://x.com/eternalfiregg/status/2098466659354718276|title=Bu ev senin evin, bu aile senin ailen|trans_title=This is your home, this is your family|language={{Flag|tr}} Turkish|date=2026-09-11|author='''Eternal Fire'''}}</ref>
+* October 14th - [[br0]] is acquired by [[Monte]]. <ref name="-br0">{{cite web|url=https://x.com/Monte_Esports/status/2110326840812609748|title=NEW #MONTEGANG SQUAD!|date=2026-10-14|author=[[Monte]]}}</ref>
+}}
+
+==Player Roster==
+{{tabs dynamic
+|name1={{GameNoLink/cs2}}&nbsp;CS2
+|name2={{GameNoLink/csgo}}&nbsp;CS:GO
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=tr|id=jottAAA|name=Samet Köklü|joindate={{Abbr|2026-02-02|Player was on loan from Aurora Gaming from 2026-02-02 to 2026-08-23}} <ref name="+jottaaa"/><ref name="jottAAA permanent"/>}}
+|{{Person|flag=ro|id=regali|name=Iulian Harjău|joindate=2026-04-14 <ref name="+regali"/>}}
+|{{Person|flag=za|id=MisteM|igl=y|name=Gareth Ries|joindate=2026-04-15 <ref name="+mistem"/>}}
+|{{Person|flag=ua|id=Kvem|name=Vladyslav Korol|joindate=2026-07-03 <ref name="+Kvem"/>}}
+|{{Person|flag=tr|id=soulfly|name=Caner Kesici|joindate=2026-08-23 <ref name="+soulfly"/>}}
+|{{Person|flag=tr|id=Fabre|role=Coach|name=Sezgin Kalaycı|joindate=2026-09-11 <ref name="+Fabre"/>}}
+}}
+
+===Inactive===
+{{Squad|status=inactive
+|{{Person|flag=tr|id=imoRR|name=Ömer Karataş|joindate=2025-05-11 <ref name="ef 2025"/>|inactivedate=2026-01-04 <ref name="imorr bench"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=dk|id=br0|name=Alexander Bro|joindate=2026-07-05 <ref name="+br0"/>|inactivedate=2026-08-23 <ref name="br0 bench"/>|leavedate=2026-10-14 <ref name="-br0"/>|newteam=monte}}
+|{{Person|flag=tr|id=yT|role=Coach|name=Yiğit Özden|joindate=2026-05-06 <ref name="+yT"/>|leavedate=2026-09-08 <ref name="-yT"/>|newteam=bw|newrole=Coach}}
+|{{Person|flag=ua|id=Woro2k|name=Volodymyr Veletniuk|joindate=2026-01-06 <ref name="+woro2k"/>|inactivedate=2026-04-13 <ref name="woro bench, emstar demote"/>|leavedate=2026-08-01 <ref name="Woro2k free 2026"/>}}
+|{{Person|flag=ch|id=rigoN|name=Rigon Gashi|joindate=2026-01-06 <ref name="+rigoN"/>|leavedate=2026-07-01 <ref name="-rigoN"/>|newteam=}}
+|{{Person|flag=ua|id=DemQQ|name=Serhii Demchenko|joindate=2026-01-20 <ref name="+DemQQ/>|leavedate=2026-07-01 <ref name="-DemQQ"/>|newteam=WhiteBIT Team|newteamdate=2026-09-01}}
+|{{Person|flag=tr|id=rim3|team=Misa Esports|role=On Loan|name=Emir Dönmez|joindate=2025-10-13 <ref name="+jresy +rim3"/>|inactivedate=2025-11-07 <ref name="misa rim3 loan"/>|leavedate=2026-06-16 <ref name="9ine rim3"/>|newteam=9ine}}
+|{{Person|flag=tr|id=Calyx|name=Buğra Arkın|joindate=2025-05-11 <ref name="ef 2025"/>|inactivedate=2026-02-05 <ref name="calyx bench 2026"/>|leavedate=2026-05-15 <ref name="Calyx free 2026"/>}}
+|{{Person|flag=tr|id=ElPrincipe|role=Coach|name=Kadir Sivri|joindate=2025-05-11 <ref name="ef 2025"/>|leavedate=2026-04-20 <ref name="-elprincipe"/>}}
+|{{Person|flag=tr|id=jresy|name=Berat Özcan|joindate={{abbr|2025-05-11|Was inactive from 2025-07-11 to 2025-08-18 and from 2025-09-26 to 2025-10-13}} <ref name="ef 2025"/><ref name="trio bench"/><ref name="bench maaryy, jresy back"/><ref name="jresy bench, lugsen promote"/><ref name="+jresy +rim3"/>|inactivedate=2026-01-04 <ref name="bench jresy, lugsen"/>|leavedate=2026-04-19 <ref name="-jresy -lugsen"/>|newteam=wraith pcific}}
+|{{Person|flag=tr|id=lugseN|name=Baha Şengül|joindate=2025-09-26 <ref name="jresy bench, lugsen promote"/>|inactivedate=2026-01-04 <ref name="bench jresy, lugsen"/>|leavedate=2026-04-19 <ref name="-jresy -lugsen"/>|newteam=wraith pcific}}
+|{{Person|flag=tr|id=EMSTAR|igl=y|name=Emrecan Çalışkan|joindate=2025-11-07 <ref name="emstar back"/>|leavedate=2026-04-13 <ref name="woro bench, emstar demote"/>|newteam=ef academy}}
+|{{Person|flag=pl|id=mASKED|igl=y|name=Bartek Trybuła|joindate=2025-07-11 <ref name="ef poland"/>|inactivedate=2025-10-13 <ref name="-bnox -masked"/>|leavedate=2025-12-11 <ref name="-masked"/>|newteam=brute}}
+|{{Person|flag=pl|id=bnox|name=Bartosz Niebisz|joindate=2025-07-11 <ref name="ef poland"/>|inactivedate=2025-10-13 <ref name="-bnox -masked"/>|leavedate=2025-12-05 <ref name="-bnox"/>|newteam=9ine}}
+|{{Person|flag=pl|id=maaryy|name=Martin Nakonieczny|joindate=2025-07-11 <ref name="ef poland"/>|inactivedate=2025-08-18 <ref name="bench maaryy, jresy back"/>|leavedate=2025-10-31 <ref name="-maaryy"/>|newteam=los kogutos}}
+|{{Person|flag=tr|id=lugseN|name=Baha Şengül|joindate=2025-05-11 <ref name="ef 2025"/>|inactivedate=2025-07-11 <ref name="trio bench"/>|leavedate=2025-09-24 <ref name="lugseN academy"/>|newteam=ef academy}}
+|{{Person|flag=tr|id=EMSTAR|name=Emrecan Çalışkan|joindate=2025-05-11 <ref name="ef 2025"/>|inactivedate=2025-07-11 <ref name="trio bench"/>|leavedate=2025-09-03 <ref name="-EMSTAR"/>|newteam=misa esports}}
+}}
+
+
+{{Squad|status=former
+|{{Person|flag=tr|id=XANTARES|name=İsmailcan Dörtkardeş|joindate=2021-08-13 <ref name="EF"/>|leavedate=2025-04-05 <ref name="-roster 2025"/>|newteam=aurora}}
+|{{Person|flag=tr|id=MAJ3R|igl=y|name=Engin Küpeli|joindate=2022-11-19 <ref name="maj3r re-sign"/>|leavedate=2025-04-05 <ref name="-roster 2025"/>|newteam=aurora}}
+|{{Person|flag=tr|id=Wicadia|name=Ali Haydar Yalçın|joindate={{abbr|2023-04-24|Player was a stand-in from 2023-04-24 until 2023-09-??}} <ref name="xfl0ud transferlist"/>|leavedate=2025-04-05 <ref name="-roster 2025"/>|newteam=aurora}}
+|{{Person|flag=tr|id=woxic|name=Özgür Eker|joindate=2023-05-07 <ref name="+woxic"/>|leavedate=2025-04-05 <ref name="-roster 2025"/>|newteam=aurora}}
+|{{Person|flag=tr|id=jottAAA|name=Samet Köklü|joindate=2025-01-02 <ref name="+jottAAA"/>|leavedate=2025-04-05 <ref name="-roster 2025"/>|newteam=aurora}}
+|{{Person|flag=tr|id=Fabre|role=Coach|name=Sezgin Kalaycı|joindate=2022-11-14 <ref name="fabre coach"/>|leavedate=2025-04-05 <ref name="-roster 2025"/>|newteam=aurora|newrole=Coach}}
+}}
+{{Squad|status=former|title=Former Players
+|{{Person|flag=tr|id=Calyx|name=Buğra Arkın|joindate=2022-11-07 <ref name="re-sign Calyx"/>|inactivedate=2025-01-02 <ref name="-Calyx 2025"/>|leavedate=2025-01-30 <ref name="Calyx sangal"/>|newteam=sangal}}
+}}
+
+|content2=
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=tr|id=paz|name=Ahmet Karahoca|joindate=2022-07-12 <ref name="+paz"/>|inactivedate=2022-10-31 <ref name="paz bench"/>|leavedate=2024-08-31 <ref name="-paz"/>|newteam=fire flux esports}}
+|{{Person|flag=tr|id=xfl0ud|name=Yasin Koç|joindate={{abbr|2021-10-16|Player was inactive from 2022-02-05 to 2022-03-06 and from 2022-07-12 to 2022-10-08}} <ref name="+xfl0ud"/><ref name="xfl0ud injury"/><ref name="xfl0ud back"/><ref name="xfl0ud bench"/><ref name="-MAJ3R"/>|inactivedate=2023-04-24 <ref name="xfl0ud transferlist"/>|leavedate=2023-05-26 <ref name="-xfl0ud"/>|newteam=project g}}
+|{{Person|flag=tr|id=imoRR|name=Ömer Karataş|joindate=2021-08-13 <ref name="EF"/>|leavedate=2023-05-06 <ref name="imorr creator"/>|newteam=eternal fire|newrole=Content Creator}}
+|{{Person|flag=tr|id=woxic|name=Özgür Eker|joindate=2021-08-13 <ref name="EF"/>|inactivedate=2022-11-03 <ref name="woxic bench"/>|leavedate=2023-01-04 <ref name="woxic fa"/>|newteam=eternal fire}}
+|{{Person|flag=tr|id=hardstyle|role=Coach|name=Canpolat Yildiran|joindate=2022-07-12 <ref name="+hardstyle"/>|leavedate=2022-10-31 <ref name="-hardstyle"/>|newteam= Fire Flux Esports}}
+|{{Person|flag=tr|id=MAJ3R|name=Engin Küpeli|joindate=2022-07-08 <ref name="+MAJ3R"/>|leavedate=2022-10-08 <ref name="-MAJ3R"/>|newteam=retired}}
+|{{Person|flag=tr|id=bishop|link=bishop (Turkish player)|role=Coach|name=Timur Şengül|joindate=2021-08-13 <ref name="EF"/>|leavedate=2022-07-10 <ref name="-bishop"/>|newteam=retired}}
+|{{Person|flag=tr|id=Calyx|name=Buğra Arkın|joindate={{abbr|2021-08-13|Player was inactive from 2022-01-22 to 2022-01-26}} <ref name="EF"/><ref name="Calyx bench"/><ref name="Calyx back"/>|leavedate=2022-07-04 <ref name="-Calyx"/>|newteam=eternal fire}}
+|{{Person|flag=tr|id=mini|link=mini (Turkish player)|name=Muhammed Salman|joindate=2022-02-23 <ref name="+mini"/>|leavedate=2022-04-11 <ref name="-mini"/>|newteam=retired}}
+|{{Person|flag=tr|id=colorzz|role=Stand-in|team=eternal fire academy|name=Enes Yıldıran|joindate=2022-02-05 <ref name="xfl0ud injury"/>|leavedate=2022-02-??|newteam=eternal fire academy}}
+|{{Person|flag=tr|id=duggyversus|role=Trial|name=Emre Oktay|joindate=2022-01-22 <ref name="Calyx bench"/>|leavedate=2022-01-26 <ref name="Calyx back"/>|newteam=Eternal Fire Academy}}
+|{{Person|flag=jo|id=ISSAA|name=Issa Murad|joindate=2021-08-13 <ref name="EF"/>|leavedate=2021-10-11 <ref name="-ISSAA"/>|newteam=retired}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=tr|id=hey|name=Emir Erçelik|forflag=|for=|forname=|tournament=[[CCT/Central Europe/Series 3|CCT Central Europe Series #3]]}}
+{{Stand-in|flag=tr|id=EMSTAR|name=Emrecan Çalışkan|forflag=tr|for=xfl0ud|forname=Yasin Koç|tournament={{LeagueIconSmall/pinnacle winter series}} [[Pinnacle_Winter_Series/2|Pinnacle Winter Series #2]]}}
+{{Stand-in|flag=de|id=mirbit|name=Sabit-Mirza Çoktaşar|team=nordavind|forflag=jo|for=ISSAA|forname=Issa Murad|tournament={{LeagueIconSmall/pinnacle fall series}} [[Pinnacle_Fall_Series/2|Pinnacle Fall Series #2]]}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=tr|id=1NCON|name=Furkan Güven|role=Founder, {{abbr|CEO|Chief Executive Officer}}|joindate=2021-08-13 <ref name="Founders">{{inside source|source=Zypec}}</ref>}}
+|{{Person|flag=tr|id=Decoslite|name=Arda Dulkan|role=General Manager|joindate=2025-09-15 <ref name="+Decosl1te">{{inside source|source=Decosl1te}}</ref>}}
+|{{Person|flag=tr|id=Crystalhand|name=Enes Yuvalar|role=Analyst & Strategic Coach|joindate=2025-05-11 <ref name="ef 2025"/>}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=tr|id=imoRR|name=Ömer Karataş|role=Content Creator|joindate=2023-05-06 <ref name="imorr creator"/>|leavedate=2025-05-11 <ref name="ef 2025"/>|newteam=ef}}
+|{{Person|flag=tr|id=Sunvita|name=Cenk Sevinç|role=General Manager|joindate=2023-04-25 <ref name="Sunvita GM">{{inside source|source=Sunvita}}</ref>|leavedate=2025-04-05 <ref name="-roster 2025"/>|newteam=aurora|newrole=Manager}}
+|{{Person|flag=tr|id=Sunvita|name=Cenk Sevinç|role=Strategic Coach|joindate=2022-12-26 <ref name="+Sunvita"/>|leavedate=2023-04-25 <ref name="Sunvita GM"/>|newteam=Eternal Fire|newrole=General Manager}}
+|{{Person|flag=tr|id=PRESSURE|name=İsmet Şener|role=Analyst|joindate=2021-08-13 <ref>{{inside source|date=2024-01-30|source=PRESSURE}}</ref>|leavedate=2023-02-10 <ref>{{inside source|date=2024-09-03|source=1NCON}}</ref>}}
+|{{Person|flag=de|id=asmo|manager=y|name=Azmican Berberoğlu|role=Team Manager|joindate=2021-08-14 <ref>{{cite web|url=https://twitter.com/eternalfiregg/status/1426624008687169539|title=We are happy to introduce our CS:GO team manager!|author='''Eternal Fire'''|date=2021-08-14}}</ref>|leavedate=2022-07-31 <ref>{{inside source|date=2023-05-23|source=asmo}}</ref>|newteam=|newrole=}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=Eternal Fire}}
+|name2=Recent Matches|content2={{Team recent matches table|team=Eternal Fire}}
+}}
+
+==Gallery==
+===Rosters===
+<gallery mode="packed-hover" heights="200px">
+Eternal Fire at Skyesports Championship 2024.jpg|Eternal Fire at [[Skyesports/Championship/2024|Skyesports Championship 2024]]<br><small>From left to right:</small><br>[[Wicadia]] · [[XANTARES]] · [[MAJ3R]] · [[Fabre]] · [[woxic]] · [[Calyx]]
+Eternal Fire at CCT Central Europe Malta Finals.jpg|Eternal Fire upon winning [[CCT/Central Europe/Finals/Malta|CCT Central Europe Malta Finals]]<br><small>From left to right:</small><br><small>(top)</small> [[imoRR]] · [[XANTARES]] · [[Calyx]] · [[Fabre]]<br><small>(bottom)</small> [[MAJ3R]] · [[xfl0ud]]
+Eternal Fire at Antwerp Major 2022 EU RMR.jpg|Eternal Fire at [[PGL/2022/Antwerp/Europe A|PGL Major Antwerp 2022: European RMR A]]<br><small>From left to right:</small><br>[[Calyx]] · [[XANTARES]] · [[woxic]] · [[xfl0ud]] · [[imoRR]] · [[bishop (Turkish player)|bishop]]
+</gallery>
+
+===Logos===
+<gallery mode="packed" heights="150px">
+Eternal Fire full allmode.png|Original logo<br><small>(prior to Sep 15, 2022)</small>
+Eternal Fire 2022 allmode.png|Second logo<br><small>(prior to Aug 23, 2023)</small>
+</gallery>
+
+==References==
+{{Reflist}}
+<br>
+{{Team roster}}

@@ -1,0 +1,1733 @@
+{{DISPLAYTITLE:ESL One: Cologne 2016}}
+{{Majors Navbox}}
+{{ESL One Navbox}} <br/>
+{{Tabs static
+|name1=Overview |link1=ESL/One/2016/Cologne
+|name2=Offline Qualifier |link2=ESL/One/2016/Cologne/Offline Qualifier
+}}
+{{Infobox league
+|publishertier=Major
+|liquipediatier=S-Tier
+|valve=yes
+|name=ESL One: Cologne 2016
+|series=ESL One
+|abbreviation=ESL One
+|shortname=Cologne 2016
+|valvemajor=true
+|image=ESL One.png
+|icon=ESLOne-icon.png
+|organizer=ESL
+|sponsor=[http://www.asus.com/ ASUS]<br>[http://www.intel.com/ Intel]<br>[http://gaming.logitech.com/ Logitech G]<br>[http://www.paysafecard.com/ paysafecard]<br>[http://www.lanxess-arena.de/ Lanxess-Arena]<br>[http://www.hyperxgaming.com/ HyperX]<br>[http://www.needforseat.com/ NEEDforSEAT]<br>[http://www.valvesoftware.com VALVe]
+|game=csgo
+|type=Offline
+|country=Germany
+|city=Cologne
+|venue=[http://www.lanxess-arena.de/ Lanxess-Arena]
+|format=
+|sdate=2016-07-05
+|edate=2016-07-10
+|web=http://www.esl-one.com/csgo/cologne-2016/
+|prizepoolusd=1,000,000
+|teamfirst=sk
+|teamsecond=team liquid orig
+|teamthird=vp
+|teamthird2=fnatic
+|map1=Cache
+|map2=Cobblestone
+|map3=Dust II
+|map4=Mirage
+|map5=Nuke
+|map6=Overpass
+|map7=Train
+|team_number=16
+|previous=MLG/2016/Columbus{{!}}MLG Columbus 2016
+|next=ELEAGUE/2017/Major{{!}}EL Atlanta 2017
+}}
+
+==About==
+===Broadcast Talent===
+{{Tabs dynamic|name1=English Broadcast|name2=Russian Broadcast|This=1}}
+{{Tabs_dynamic/tab|1}}
+{{box|start|padding=1em}}
+{{BroadcasterCard
+|position=Host|lang=English
+|b1=ReDeYe
+|b2=Uber |b2link=Uber (Australian commentator) |b2flag=au |b2name=Mitch Leslie
+|b3=Machine
+}}
+{{BroadcasterCard
+|position=Analyst|lang=English
+|b1=Thorin
+|b2=YNk
+|b3=moses
+}}
+{{box|break}}
+{{BroadcasterCard
+|position=Commentator|lang=English
+|b1=Anders
+|b2=Semmler
+|b3=HenryG
+|b4=Sadokist
+|b5=ddk
+|b6=James Bardolph
+|b7=Pansy
+|b8=BLU
+}}
+{{box|end}}
+{{Tabs_dynamic/tab|2}}
+{{box|start|padding=2em}}
+{{BroadcasterCard|lang=Russian
+|position=Commentator
+|b1=ceh9
+|b2=CrystalMay |b2name=Dmitriy Korchevinin |b2flag=ru
+|b3=Enkanis |b3name=Alexander Polischuk |b3flag=ua
+|b4=mEG |b4name=Elena Urusova |b4flag=ru
+|b5=yXo |b5name=Alexei Maletskiy |b5flag=ua
+}}
+{{box|end}}
+{{Tabs dynamic/end}}
+
+===Format===
+* '''Group Stage:'''
+** Four double-elimination format (GSL) Groups ''(4 teams each)''
+** Opening, Elimination, & Winners' matches are {{Abbr/Bo1}}
+** Decider matches are {{Abbr/Bo3}}
+** Top two teams from each group advance to the Playoffs
+
+* '''Playoffs:'''
+** Single-Elimination bracket
+** All matches are {{Abbr/Bo3}}
+
+===Prize Pool===
+$1,000,000 {{Abbr/USD}} are spread among the teams as seen below:
+{{prize pool start |cutafter=8 |localcurrency=seed }}
+{{prize pool slot|place=1 |usdprize=500,000 |localprize=[[ELEAGUE/2017/Major|ELEAGUE Major: Atlanta 2017]]|sk |lastvs1=liquid |lastscore1=2 |lastvsscore1=0 }}
+{{prize pool slot|place=2 |usdprize=150,000 |localprize=[[ELEAGUE/2017/Major|ELEAGUE Major: Atlanta 2017]]|liquid |lastvs1=sk |lastscore1=0 |lastvsscore1=2 }}
+{{prize pool slot|place=3-4 |localprize=[[ELEAGUE/2017/Major|ELEAGUE Major: Atlanta 2017]]|usdprize=70,000  |date=2016-07-09
+|vp |lastvs1=sk |lastscore1=1 |lastvsscore1=2
+|fnatic |lastvs2=tl |lastscore2=0 |lastvsscore2=2
+}}
+{{prize pool slot|place=5-8|localprize=[[ELEAGUE/2017/Major|ELEAGUE Major: Atlanta 2017]]|usdprize=35,000 |date=2016-07-08
+|astralis |lastvs1=vp |lastscore1=0 |lastvsscore1=2
+|f3 |lastvs2=sk |lastscore2=0 |lastvsscore2=2
+|navi |lastvs3=liquid |lastscore3=1 |lastvsscore3=2
+|gambit |lastvs4=fnatic |lastscore4=0 |lastvsscore4=2
+}}
+{{prize pool slot|place=9-12|localprize=[[ELEAGUE/2017/Major/Offline_Qualifier|ELEAGUE Major: Atlanta 2017 Qualifier]]|usdprize=8,750  |date=2016-07-07
+|dignitas |lastvs1=astralis |lastscore1=1 |lastvsscore1=2
+|nip |lastvs2=f3 |lastscore2=1 |lastvsscore2=2
+|mouz |lastvs3=tl |lastscore3=0 |lastvsscore3=2
+|faze |lastvs4=fnatic |lastscore4=0 |lastvsscore4=2
+}}
+{{prize pool slot|place=13-16|localprize=[[ELEAGUE/2017/Major/Offline_Qualifier|ELEAGUE Major: Atlanta 2017 Qualifier]]|usdprize=8,750  |date=2016-07-06
+|clg |lastvs1=dignitas |lastscore1=1 |lastvsscore1=16
+|optic |lastvs2=f3 |lastscore2=13 |lastvsscore2=16
+|nv |lastvs3=mouz |lastscore3=12 |lastvsscore3=16
+|g2e |lastvs4=fnatic |lastscore4=13 |lastvsscore4=16
+}}
+{{Prize pool end}}
+
+==Participants==
+{{TeamCardToggleButton|playerinfo=true}}
+===Legends===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=SK Gaming
+|p1=FalleN
+|p2=fer
+|p3=coldzera
+|p4=fnx
+|p5=TACO
+|c=zews
+|qualifier=[[MLG/2016/Columbus|Columbus Major 2016]]
+|inotes={{NoteBig
+|n1=The roster of '''[[Luminosity Gaming]]''' is acquired by '''[[SK Gaming]].'''<ref>{{cite web|url=https://www.hltv.org/news/18126-sk-and-luminosity-reach-agreement|date=2016-06-24|title=SK and Luminosity reach agreement|author=[[BenjaCS]]|publisher=[[HLTV]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=Natus Vincere
+|p1=Zeus|p1link=Zeus (Ukrainian player)
+|p2=seized
+|p3=Edward
+|p4=GuardiaN
+|p5=flamie
+|c=starix
+|qualifier=[[MLG/2016/Columbus|Columbus Major 2016]]
+}}
+{{TeamCard
+|team=Astralis
+|p1=device
+|p2=dupreeh
+|p3=Xyp9x
+|p4=karrigan
+|p5=gla1ve
+|s1=zonic|s1result=true
+|qualifier=[[MLG/2016/Columbus|Columbus Major 2016]]
+|inotes={{NoteBig
+|n1='''[[Astralis]]''' and '''[[Team Dignitas]]''' swap {{player|cajunb|flag=dk}} and {{player|Kjaerbye|flag=dk}}.  The latter is not allowed to compete with '''[[Astralis]]''' at this event due to winning the [[DreamHack/2016/Tours|European Minor]] with '''[[Team Dignitas]]'''. It was later announced on May 26th that {{player|gla1ve|flag=dk}} will be playing for them at the major.
+|n2={{player|zonic|flag=dk}} will stand in for {{player|dupreeh|flag=dk}} from July 7th onwards, due to the latter requiring surgery for an appendix infection. <ref>{{cite web|url=https://twitter.com/astralisgg/status/750784685186375680|date=2016-07-06|title=We will be playing with zonic |publisher=[[Astralis]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=Team Liquid 
+|p1=nitr0
+|p2=EliGE
+|p3=Hiko
+|p4=s1mple
+|p5=jdm64
+|c=peacemaker
+|qualifier=[[MLG/2016/Columbus|Columbus Major 2016]]
+|inotes={{NoteBig
+|n1='''[[Team Liquid]]''' and '''[[Counter Logic Gaming]]''' swap {{player|koosta|flag=us}} and {{player|jdm64|flag=us}}.<ref>{{cite web|url=https://www.hltv.org/n/18040|date=2016-06-13|title=Liquid and CLG swap jdm64, Koosta|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=Ninjas in Pyjamas
+|p1=f0rest
+|p2=GeT_RiGhT
+|p3=Xizt
+|p4=friberg
+|p5=pyth
+|c=THREAT
+|qualifier=[[MLG/2016/Columbus|Columbus Major 2016]]
+}}
+{{TeamCard
+|team=Fnatic
+|p1=JW
+|p2=flusha
+|p3=olofmeister
+|p4=KRIMZ
+|p5=dennis
+|c=vuggo
+|qualifier=[[MLG/2016/Columbus|Columbus Major 2016]]
+}}
+{{TeamCard
+|team=CLG
+|link=Counter Logic Gaming
+|p1=reltuC
+|p2=hazed
+|p3=tarik
+|p4=koosta
+|p5=pita
+|qualifier=[[MLG/2016/Columbus|Columbus Major 2016]]
+|inotes={{NoteBig
+|n1='''[[Team Liquid]]''' and '''[[Counter Logic Gaming]]''' swap {{player|koosta|flag=us}} and {{player|jdm64|flag=us}}.<ref>{{cite web|url=https://www.hltv.org/n/18040|date=2016-06-13|title=Liquid and CLG swap jdm64, Koosta|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>
+|n2='''[[Counter Logic Gaming]]''' announced on their website that they will be playing with their coach, {{player|pita|flag=ba}} at the major.
+}}
+}}
+{{TeamCard
+|team=Virtus.pro
+|p1=TaZ
+|p2=NEO
+|p3=pashaBiceps
+|p4=Snax
+|p5=byali
+|c=kuben
+|qualifier=[[MLG/2016/Columbus|Columbus Major 2016]]
+}}
+{{TeamCard columns end}}
+
+===Challengers===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=mousesports
+|p1=chrisJ
+|p2=NiKo
+|p3=denis
+|p4=nex
+|p5=Spiidi
+|c=kassad
+|qualifier=[[ESL/One/2016/Cologne/Offline Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=FaZe Clan
+|p1=rain
+|p2=fox |p2link=fox (Portuguese player)
+|p3=jkaem
+|p4=aizy
+|p5=kioShiMa
+|c=RobbaN
+|qualifier=[[ESL/One/2016/Cologne/Offline Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=OpTic Gaming
+|p1=daps
+|p2=RUSH
+|p3=NAF
+|p4=stanislaw
+|p5=mixwell
+|qualifier=[[ESL/One/2016/Cologne/Offline Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=Gambit Gaming
+|p1=hooch 
+|p2=Dosia
+|p3=AdreN |p3link=AdreN (Kazakh player)
+|p4=mou
+|p5=spaze
+|c=beAst
+|qualifier=[[ESL/One/2016/Cologne/Offline Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=Team EnVyUs
+|p1=Happy
+|p2=NBK-
+|p3=kennyS
+|p4=apEX
+|p5=DEVIL
+|c=Next
+|qualifier=[[ESL/One/2016/Cologne/Offline Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=Team Dignitas
+|p1=MSL
+|p2=tenzki
+|p3=k0nfig
+|p4=RUBINO
+|p5=cajunb
+|c=ruggah
+|qualifier=[[ESL/One/2016/Cologne/Offline Qualifier|Offline Qualifier]]
+|inotes={{NoteBig
+|n1='''[[Astralis]]''' and '''[[Team Dignitas]]''' swap {{player|cajunb|flag=dk}} and {{player|Kjaerbye|flag=dk}}.
+}}
+}}
+{{TeamCard
+|team=FlipSid3 Tactics
+|p1=B1ad3
+|p2=WorldEdit
+|p3=markeloff
+|p4=Shara
+|p5=wayLander
+|c=kane
+|qualifier=[[ESL/One/2016/Cologne/Offline Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=G2 Esports
+|p1=RpK
+|p2=SmithZz
+|p3=shox
+|p4=ScreaM |p4link=ScreaM (Belgian player)
+|p5=bodyy
+|c=NiaK
+|qualifier=[[ESL/One/2016/Cologne/Offline Qualifier|Offline Qualifier]]
+}}
+{{TeamCard columns end}}
+
+==Results==
+===Group Stage===
+{{Toggle group start|state=show}}
+{{box|start|padding=2em|max-width=1000px}}
+===={{HiddenSort|Group A}}====
+{{GroupTableStart| Group A |date= |show_p=false |width=415px}}
+{{GroupTableSlot|{{Team|gambit}} |place=1|win_m=2|lose_m=0|win_r=32|lose_r=19|bg=u}}
+{{GroupTableSlot|{{Team|astralis}} |place=2|win_m=2|lose_m=1|win_r=70|lose_r=71|bg=u}}
+{{GroupTableSlot|{{Team|dig}} |place=3|win_m=1|lose_m=2|win_r=71|lose_r=65|bg=d}}
+{{GroupTableSlot|{{Team|clg}} |place=4|win_m=0|lose_m=2|win_r=14|lose_r=32|bg=d}}
+{{GroupTableEnd}}
+{{Matchlist|id=JVSL0WWMZZ|width=415px|attached=true|collapsed=true|gsl=winnersfirst|title=Group A Matches
+|{{Match
+	|opponent1={{TeamOpponent|astralis}}|opponent2={{TeamOpponent|dig}}
+	|date=July 5, 2016 - 11:00 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS|vod=https://www.youtube.com/watch?v=Eh_Gf6XvHXA
+	|hltv=2303302
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=t|t1t=8|t1ct=8|t2t=5|t2ct=7
+		|stats=32292}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|clg}}|opponent2={{TeamOpponent|gambit}}
+	|date=July 5, 2016 - 12:15 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS|vod=https://www.youtube.com/watch?v=oWYd3Tq1rUw
+	|hltv=2303303
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=6|t1ct=7|t2t=8|t2ct=8
+		|stats=32293}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|astralis}}|opponent2={{TeamOpponent|gambit}}
+	|date=July 6, 2016 - 11:00 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS|vod=https://www.youtube.com/watch?v=sl6QN1UxpmE
+	|hltv=2303360
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=0|t1ct=6|t2t=9|t2ct=7
+		|stats=32318}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|dignitas}}|opponent2={{TeamOpponent|clg}}
+	|date=July 6, 2016 - 12:15 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS|vod=https://www.youtube.com/watch?v=GYmF0bexA-s
+	|hltv=2303359
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=t|t1t=14|t1ct=2|t2t=0|t2ct=1
+		|stats=32319}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|astralis|score=2}}|opponent2={{TeamOpponent|dignitas|score=1}}
+	|date=July 7, 2016 - 11:00 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS
+	|hltv=2303370
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=5|t1ct=10|t2t=5|t2ct=10
+		|o1t1firstside=t|o1t1t=1|o1t1ct=0|o1t2t=2|o1t2ct=2
+		|stats=32332|vod=https://www.youtube.com/watch?v=-ePfxAaCS9k}}
+	|map2={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=13|t1ct=3|t2t=8|t2ct=2
+		|stats=32334|vod=https://www.youtube.com/watch?v=-UTH382nsmY}}
+	|map3={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=7|t1ct=9|t2t=6|t2ct=8
+		|stats=32335|vod=https://www.youtube.com/watch?v=f1YJPc-Sgc0}}
+}}
+}}
+{{box|break|padding=2em}}
+
+===={{HiddenSort|Group B}}====
+{{GroupTableStart| Group B |date= |show_p=false |width=415px}}
+{{GroupTableSlot|{{Team|navi}} |place=1|win_m=2|lose_m=0|win_r=32|lose_r=19|bg=u}}
+{{GroupTableSlot|{{Team|f3}} |place=2|win_m=2|lose_m=1|win_r=69|lose_r=58|bg=u}}
+{{GroupTableSlot|{{Team|nip}} |place=3|win_m=1|lose_m=2|win_r=57|lose_r=66|bg=d}}
+{{GroupTableSlot|{{Team|optic}} |place=4|win_m=0|lose_m=2|win_r=17|lose_r=32|bg=d}}
+{{GroupTableEnd}}
+{{Matchlist|id=KRC049RQ89|width=415px|attached=true|collapsed=true|gsl=winnersfirst|title=Group B Matches
+|{{Match
+	|opponent1={{TeamOpponent|navi}}|opponent2={{TeamOpponent|f3}}
+	|date=July 5, 2016 - 13:30 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS|vod=https://www.youtube.com/watch?v=1kvPQyws-j0
+	|hltv=2303314
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=ct|t1t=3|t1ct=13|t2t=2|t2ct=5
+		|stats=32294}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|nip}}|opponent2={{TeamOpponent|optic}}
+	|date=July 5, 2016 - 14:45 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS|vod=https://www.youtube.com/watch?v=d8hWQA4b20M
+	|hltv=2303315
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=11|t1ct=5|t2t=0|t2ct=4
+		|stats=32295}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|navi}}|opponent2={{TeamOpponent|nip}}
+	|date=July 6, 2016 - 13:30 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS|vod=https://www.youtube.com/watch?v=6yGC5Vu_wkI
+	|hltv=2303361
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=10|t1ct=6|t2t=9|t2ct=3
+		|stats=32320}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|f3}}|opponent2={{TeamOpponent|optic}}
+	|date=July 6, 2016 - 14:45 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS|vod=https://www.youtube.com/watch?v=5tA7TKbBhyM
+	|hltv=2303362
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=ct|t1t=10|t1ct=6|t2t=9|t2ct=4
+		|stats=32321}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|nip|score=1}}|opponent2={{TeamOpponent|f3|score=2}}
+	|date=July 7, 2016 - 14:20 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS
+	|hltv=2303372
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=t|t1t=10|t1ct=6|t2t=9|t2ct=5
+		|stats=32336|vod=https://www.youtube.com/watch?v=uzZ1hUtUxUk}}
+	|map2={{Map|map=Cache|finished=true
+		|t1firstside=t|t1t=1|t1ct=1|t2t=2|t2ct=14
+		|stats=32337|vod=https://www.youtube.com/watch?v=VC9DippE3TE}}
+	|map3={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=4|t1ct=7|t2t=8|t2ct=8
+		|stats=32338|vod=https://www.youtube.com/watch?v=Q-gqmyfSuqk}}
+}}
+}}
+{{box|break|padding=2em}}
+
+===={{HiddenSort|Group C}}====
+{{GroupTableStart| Group C |show_p=false |width=415px}}
+{{GroupTableSlot|{{Team|vp}} |place=1|win_m=2|lose_m=0|win_r=32|lose_r=22|bg=u}}
+{{GroupTableSlot|{{Team|tl}} |place=2|win_m=2|lose_m=1|win_r=60|lose_r=40|bg=u}}
+{{GroupTableSlot|{{Team|mouz}} |place=3|win_m=1|lose_m=2|win_r=43|lose_r=60|bg=d}}
+{{GroupTableSlot|{{Team|nv}} |place=4|win_m=0|lose_m=2|win_r=19|lose_r=32|bg=d}}
+{{GroupTableEnd}}
+{{Matchlist|id=BE9XZB4PNS|width=415px|attached=true|collapsed=true|gsl=winnersfirst|title=Group C Matches
+|{{Match
+	|opponent1={{TeamOpponent|tl}}|opponent2={{TeamOpponent|nv}}
+	|date=July 5, 2016 - 16:00 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS|vod=https://www.youtube.com/watch?v=C-YkV1m6rxU
+	|hltv=2303316
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=9|t1ct=7|t2t=1|t2ct=6
+		|stats=32296}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|vp}}|opponent2={{TeamOpponent|mouz}}
+	|date=July 5, 2016 - 17:15 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS|vod=https://www.youtube.com/watch?v=bUxxfiPTXYY
+	|hltv=2303317
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=ct|t1t=9|t1ct=7|t2t=8|t2ct=2
+		|stats=32297}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|tl}}|opponent2={{TeamOpponent|vp}}
+	|date=July 6, 2016 - 16:00 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS|vod=https://www.youtube.com/watch?v=5s8GgBAN4LU
+	|hltv=2303363
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=t|t1t=9|t1ct=3|t2t=10|t2ct=6
+		|stats=32322}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|nv}}|opponent2={{TeamOpponent|mouz}}
+	|date=July 6, 2016 - 17:15 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS|vod=https://www.youtube.com/watch?v=xVPIwQ6RDnw
+	|hltv=2303364
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=7|t1ct=5|t2t=8|t2ct=8
+		|stats=32323}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|tl|score=2}}|opponent2={{TeamOpponent|mouz|score=0}}
+	|date=July 7, 2016 - 19:00 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS
+	|hltv=2303376
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=7|t1ct=9|t2t=6|t2ct=5
+		|stats=32342|vod=https://www.youtube.com/watch?v=0aOdpf1MbC0}}
+	|map2={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=5|t1ct=11|t2t=4|t2ct=2
+		|stats=32344|vod=https://www.youtube.com/watch?v=R7_cXnwxKiM}}
+	|map3={{Map|map=Dust II|finished=skip}}
+}}
+}}
+{{box|break|padding=2em}}
+
+===={{HiddenSort|Group D}}====
+{{GroupTableStart| Group D |show_p=false |width=415px}}
+{{GroupTableSlot|{{Team|sk}} |place=1|win_m=2|lose_m=0|win_r=32|lose_r=17|bg=u}}
+{{GroupTableSlot|{{Team|fnc}} |place=2|win_m=2|lose_m=1|win_r=62|lose_r=45|bg=u}}
+{{GroupTableSlot|{{Team|faze}} |place=3|win_m=1|lose_m=2|win_r=38|lose_r=62|bg=d}}
+{{GroupTableSlot|{{Team|g2e}} |place=4|win_m=0|lose_m=2|win_r=24|lose_r=32||bg=d}}
+{{GroupTableEnd}}
+{{Matchlist|id=NU7OV59ZS3|width=415px|attached=true|collapsed=true|gsl=winnersfirst|title=Group D Matches
+|{{Match
+	|opponent1={{TeamOpponent|sk}}|opponent2={{TeamOpponent|g2e}}
+	|date=July 5, 2016 - 18:45 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS|vod=https://www.youtube.com/watch?v=6QeOzMBHJhU
+	|hltv=2303318
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=9|t1ct=7|t2t=8|t2ct=3
+		|stats=32302}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|fnc}}|opponent2={{TeamOpponent|faze}}
+	|date=July 5, 2016 - 20:15 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS|vod=https://www.youtube.com/watch?v=Klm4KOAUFqc
+	|hltv=2303319
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=7|t1ct=7|t2t=8|t2ct=8
+		|stats=32305}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|sk}}|opponent2={{TeamOpponent|faze}}
+	|date=July 6, 2016 - 18:55 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS|vod=https://www.youtube.com/watch?v=1xmRm8TP5OI
+	|hltv=2303367
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=4|t1ct=12|t2t=3|t2ct=3
+		|stats=32326}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|g2e}}|opponent2={{TeamOpponent|fnc}}
+	|date=July 6, 2016 - 20:10 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS|vod=https://www.youtube.com/watch?v=U2VjlmSQKpw
+	|hltv=2303368
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=ct|t1t=6|t1ct=7|t2t=8|t2ct=8
+		|stats=32327}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|faze|score=0}}|opponent2={{TeamOpponent|fnc|score=2}}
+	|date=July 7, 2016 - 21:30 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS
+	|hltv=2303378
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=1|t1ct=8|t2t=7|t2ct=9
+		|stats=32345|vod=https://www.youtube.com/watch?v=8_95Y0aKFaQ}}
+	|map2={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=4|t1ct=3|t2t=5|t2ct=11
+		|stats=32346|vod=https://www.youtube.com/watch?v=UKEd-ACp8K4}}
+	|map3={{Map|map=Dust II|finished=skip}}
+}}
+}}
+{{box|end}}
+{{Toggle group end}}
+<br/>
+
+===Playoffs===
+{{Bracket|Bracket/8|id=I327WGCD46
+
+<!-- Quarterfinals -->
+|R1M1={{Match
+	|opponent1={{TeamOpponent|vp|score=2}}|opponent2={{TeamOpponent|astralis|score=0}}
+	|date=July 8, 2016 - 10:00 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS
+	|hltv=2303384
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=ct|t1t=3|t1ct=12|t2t=3|t2ct=12
+		|o1t1firstside=t|o1t1t=3|o1t1ct=1|o1t2t=2|o1t2ct=0
+		|stats=32347|vod=https://www.youtube.com/watch?v=PFBAVbox09g}}
+	|map2={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=4|t1ct=11|t2t=4|t2ct=11
+		|o1t1firstside=ct|o1t1t=1|o1t1ct=3|o1t2t=0|o1t2ct=0
+		|stats=32349|vod=https://www.youtube.com/watch?v=k5m5ut2PQBA}}
+	|map3={{Map|map=Cache|finished=skip}}
+}}
+|R1M2={{Match
+	|opponent1={{TeamOpponent|sk|score=2}}|opponent2={{TeamOpponent|f3|score=0}}
+	|date=July 8, 2016 - 14:00 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS
+	|hltv=2303385
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=12|t1ct=4|t2t=4|t2ct=3
+		|stats=32351|vod=https://www.youtube.com/watch?v=6DbMuiHOLws}}
+	|map2={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=6|t1ct=9|t2t=6|t2ct=9
+		|o1t1firstside=t|o1t1t=3|o1t1ct=1|o1t2t=2|o1t2ct=0
+		|stats=32352|vod=https://www.youtube.com/watch?v=xwYNrfwj8c4}}
+	|map3={{Map|map=Train|finished=skip}}
+}}
+|R1M3={{Match
+	|opponent1={{TeamOpponent|navi|score=1}}|opponent2={{TeamOpponent|tl|score=2}}
+	|date=July 8, 2016 - 17:15 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS
+	|hltv=2303386
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=5|t1ct=11|t2t=1|t2ct=10
+		|stats=32354|vod=https://www.youtube.com/watch?v=18J__6rUXs4}}
+	|map2={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=4|t1ct=8|t2t=7|t2ct=9
+		|stats=32355|vod=https://www.youtube.com/watch?v=g1oL_bwUG_s}}
+	|map3={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=4|t1ct=2|t2t=13|t2ct=3
+		|stats=32356|vod=https://www.youtube.com/watch?v=JWL53AvYFSE}}
+}}
+|R1M4={{Match
+	|opponent1={{TeamOpponent|gambit|score=0}}|opponent2={{TeamOpponent|fnc|score=2}}
+	|date=July 8, 2016 - 21:15 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS
+	|hltv=2303387
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=ct|t1t=1|t1ct=4|t2t=11|t2ct=5
+		|stats=32357|vod=https://www.youtube.com/watch?v=sPVjjfAcR2Y}}
+	|map2={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=0|t1ct=3|t2t=12|t2ct=4
+		|stats=32358|vod=https://www.youtube.com/watch?v=D2mCtODv-QM}}
+	|map3={{Map|map=Dust II|finished=skip}}
+}}
+
+<!-- Semifinals -->
+|R2M1={{Match
+	|opponent1={{TeamOpponent|vp|score=1}}|opponent2={{TeamOpponent|sk|score=2}}
+	|date=July 9, 2016 - 15:00 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS
+	|hltv=2303389
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=6|t1ct=9|t2t=6|t2ct=9
+		|o1t1firstside=t|o1t1t=2|o1t1ct=2|o1t2t=1|o1t2ct=1
+		|stats=32370|vod=https://www.youtube.com/watch?v=7u7GkGljZqY}}
+	|map2={{Map|map=Nuke|finished=true
+		|t1firstside=t|t1t=3|t1ct=2|t2t=4|t2ct=12
+		|stats=32379|vod=https://www.youtube.com/watch?v=ZUppeS7A_Hs}}
+	|map3={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=3|t1ct=9|t2t=6|t2ct=10
+		|stats=32388|vod=https://www.youtube.com/watch?v=1iMgAjCVMz8}}
+}}
+|R2M2={{Match
+	|opponent1={{TeamOpponent|tl|score=2}}|opponent2={{TeamOpponent|fnatic|score=0}}
+	|date=July 9, 2016 - 19:30 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS
+	|hltv=2303393
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=t|t1t=10|t1ct=6|t2t=8|t2ct=5
+		|stats=32393|vod=https://www.youtube.com/watch?v=ncFNBpmYVf4}}
+	|map2={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=5|t1ct=11|t2t=4|t2ct=9
+		|stats=32394|vod=https://www.youtube.com/watch?v=s6lECZIbvzE}}
+	|map3={{Map|map=Train|finished=skip}}
+}}
+
+<!-- Grand Final -->
+|R3M1={{Match
+	|opponent1={{TeamOpponent|sk|score=2}}|opponent2={{TeamOpponent|tl|score=0}}
+	|date=July 10, 2016 - 17:00 {{abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS
+	|hltv=2303403
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=8|t1ct=8|t2t=0|t2ct=7
+		|stats=32415|vod=https://www.youtube.com/watch?v=AK5RY8W-AcM}}
+	|map2={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=6|t1ct=10|t2t=5|t2ct=1
+		|stats=32417|vod=https://www.youtube.com/watch?v=TC6N1zHvXpU}}
+	|map3={{Map|map=Nuke|finished=skip}}
+}}
+}}
+
+==Showmatch==
+===Participants===
+{{show match|date=2016-07-10|prizepool=0|name=ESL One: Cologne 2016 - Show Match}}
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=BOT Bardolph
+|image=
+|imagesize=
+|p1=missharvey |p1flag=ca |p1team=clgred
+|p2=moses |p2flag=us |p2team=room on fire
+|p3=HenryG |p3flag=uk |p3team=
+|p4=Spiidi |p4flag=de |p4team=mouz
+|p5=KrowNii |p5flag=de |p5team=
+|qualifier=
+}}
+{{TeamCard
+|team=Team juliano
+|image=
+|imagesize=
+|p1=juliano |p1flag=se |p1team=team secret
+|p2=Sadokist |p2flag=ca |p2team=
+|p3=JZFB |p3flag=uk |p3team=faceit
+|p4=kennyS |p4flag=fr |p4team=nv
+|p5=aNtrex |p5flag=de |p5team=
+}}
+{{TeamCard columns end}}
+
+* Two spectators from the audience will be handpicked to play as fifth players for both teams.
+
+===Broadcast Talent===
+{{broadcasterCard|position=Commentator
+|b1=BLU
+|b2=Pansy
+|b3=Uber|b3link=Uber (Australian commentator)
+}}
+{{box|start|padding=4em}}
+<h3>Results</h3>
+{{SingleMatch|id=W9V6E86947
+|{{Match
+	|opponent1={{TeamOpponent|bot bardolph}}|opponent2={{TeamOpponent|team juliano}}
+	|date=July 10, 2016 - 15:00 {{Abbr/CEST}}|finished=true
+	|stream=ESL_CSGO|vod=https://www.youtube.com/watch?v=19rCBaqKTXs
+	|hltv=2303407
+	|nostats=true
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=5|t1ct=11|t2t=4|t2ct=0}}
+}}
+}}
+{{box|break|padding=4em}}
+
+===Prize Pool===
+{{prize pool start|noprize=y|tournament name= ESL One: Cologne 2016 - Show Match|lpdb_prefix=showmatch}}
+{{prize pool slot|place=w|bot bardolph |lastvs1=team juliano |lastscore1=16 |lastvsscore1=4}}
+{{prize pool slot|place=l|team juliano |lastvs1=bot bardolph |lastscore1=4 |lastvsscore1=16}}
+{{prize pool end}}
+{{box|end}}
+
+==Additional Content==
+===Streams===
+* {{Flag|usuk}} [https://www.twitch.tv/esl_csgo ESL TV]
+* {{Flag|ru}} [https://www.twitch.tv/esl_ruhub_csgo RuHub]
+* {{Flag|pl}} [https://www.twitch.tv/esl_csgo_pl ESL Poland]
+* {{Flag|de}} [https://www.twitch.tv/esl_99damage 99Damage]
+* {{Flag|es}} [https://www.twitch.tv/esl_csgo_es ESL Spain]
+* {{Flag|fr}} [https://www.twitch.tv/esl_csgo_fr ESL France]
+* {{Flag|br}} [https://www.twitch.tv/esl_brazil ESL Brasil]
+* {{Flag|fi}} [https://www.twitch.tv/esl_striimit striimIT]
+* {{Flag|ua}} [https://www.twitch.tv/esl_strimok Strimok]
+* {{Flag|it}} [https://www.twitch.tv/esl_csgoitalia CSGOITALIA]
+* {{Flag|hu}} [https://www.twitch.tv/esl_esporthucs Magyar Esport TV]
+
+===Previews===
+* {{ExternalMediaLink
+|date=2016-07-01
+|link=https://www.hltv.org/news/18161-esl-one-cologne-group-a-preview
+|title=ESL One Cologne Group A preview
+|by=stich
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2016-07-02
+|link=https://www.hltv.org/news/18170-esl-one-cologne-group-b-preview
+|title=ESL One Cologne Group B preview
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2016-07-03
+|link=https://www.hltv.org/news/18174-esl-one-cologne-group-c-preview
+|title=ESL One Cologne Group C preview 
+|by=stich
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2016-07-04
+|link=https://www.hltv.org/news/18179-esl-one-cologne-group-d-preview
+|title=ESL One Cologne Group D preview
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2016-07-04
+|link=https://www.hltv.org/news/18190-esl-one-cologne-viewers-guide
+|title=ESL One Cologne viewer's guide
+|by=MIRAA
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2016-07-06
+|link=https://tl.net/forum/cs-go/511316-esl-one-cologne-2016-previews#1
+|title=ESL One Cologne 2016 Previews
+|by=TL.net
+|type=preview
+}}
+<!--
+* {{ExternalMediaLink
+|date=
+|link=
+|title=
+|by=
+|of=HLTV.org
+|type=
+}}
+-->
+
+===Interviews===
+====HLTV.org====
+* {{TeamIcon|optic}} {{ExternalMediaLink
+|date=2016-07-02
+|link=https://www.hltv.org/news/18175-daps-focus-on-getting-out-of-groups
+|title=daps: focus on getting out of groups
+|by=LucasAM
+|of=HLTV
+|player=daps
+|type=interview
+}}
+* {{TeamIcon|dig}} {{ExternalMediaLink
+|date=2016-07-02
+|link=https://www.hltv.org/news/18182-k0nfig-main-goal-is-top-eight
+|title=k0nfig: "Main goal is top eight"
+|by=BenjaCS
+|of=HLTV
+|player=k0nfig
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2016-07-03
+|link=https://www.hltv.org/news/18183-pyth-we-will-definitely-recover
+|title=pyth: "We will definitely recover"
+|by=BenjaCS
+|of=HLTV
+|player=pyth
+|type=interview
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2016-07-03
+|link=https://www.hltv.org/news/18185-fallen-have-to-beat-them-all
+|title=FalleN: "Have to beat them all"
+|by=BenjaCS
+|of=HLTV
+|player=FalleN
+|type=interview
+}}
+* {{TeamIcon|liquid}} {{ExternalMediaLink
+|date=2016-07-04
+|link=https://www.hltv.org/news/18192-s1mple-well-do-everything-we-can
+|title=s1mple: "We'll do everything we can"
+|by=BenjaCS
+|of=HLTV
+|player=s1mple
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2016-07-05
+|link=https://www.hltv.org/news/18194-flamie-we-didnt-have-good-prep
+|title=flamie: "We didn't have good prep"
+|by=Tgwri1s
+|of=HLTV
+|player=flamie
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2016-07-05
+|link=https://www.youtube.com/watch?v=Sz9FUja6LII
+|title=device: "gla1ve is good at adapting"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=dev1ce
+|type=interview
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2016-07-05
+|link=https://www.youtube.com/watch?v=KsP58IEOOo0
+|title=pasha: "Technical pause was good for us"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=pasha
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2016-07-05
+|link=https://www.youtube.com/watch?v=IdJfSNobS2s
+|title=jkaem: "I expected us and G2 in semis"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=jkaem
+|type=interview
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2016-07-06
+|link=https://www.youtube.com/watch?v=EloKF8xmlSQ
+|title=hooch: "We wanted revenge for MLG"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=hooch
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2016-07-06
+|link=https://www.hltv.org/news/18212/guardian-confident-playing-t-side
+|title=GuardiaN: "Confident playing T side"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=GuardiaN
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2016-07-06
+|link=https://www.hltv.org/news/18218-kassad-nv-match-was-a-team-effort
+|title=kassad: "nV match was a team effort"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=kassad
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2016-07-06
+|link=https://www.youtube.com/watch?v=IayisDe5xMo
+|title=JW: "Came in with fresh minds today"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=JW
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2016-07-07
+|link=https://www.hltv.org/news/18228-karrigan-i-feel-like-i-won-an-event
+|title=karrigan: "I feel like I won an event"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=karrigan
+|type=interview
+}}
+* {{TeamIcon|f3}} {{ExternalMediaLink
+|date=2016-07-07
+|link=https://www.youtube.com/watch?v=ijqFQDcE0BY
+|title=markeloff: "Knew exactly how NiP play"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=markeloff
+|type=interview
+}}
+* {{TeamIcon|liquid}} {{ExternalMediaLink
+|date=2016-07-07
+|link=https://www.youtube.com/watch?v=ZZ8m016c6Ko
+|title=Hiko: "s1mple really wants to win"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Hiko
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2016-07-08
+|link=https://www.hltv.org/news/18234-vuggo-we-are-always-slow-starters
+|title=vuggo: "We are always slow starters"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=vuggo
+|type=interview
+}}
+* {{TeamIcon|liquid}} {{ExternalMediaLink
+|date=2016-07-08
+|link=https://www.hltv.org/news/18241-nitr0-super-confident-on-cobble
+|title=nitr0: "Super confident on Cobble"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=nitr0
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2016-07-08
+|link=https://www.hltv.org/news/18242-flusha-i-didnt-even-have-to-call
+|title=flusha: "I didn't even have to call"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=flusha
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2016-07-09
+|link=https://www.youtube.com/watch?v=eJa2vHwmE5k
+|title=peacemaker: "Hard work pays off"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=peacemaker
+|type=interview
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2016-07-10
+|link=https://www.youtube.com/watch?v=wFCKjh_PcSo
+|title=zews: "Liquid are a momentum team"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=zews
+|type=interview
+}}
+
+====Fragbite====
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2016-07-05
+|link=http://fragbite.se/fragtv/video/2869/dupreeh-om-att-mota-cajunb-han-vet-allt-vi-gor
+|title=dupreeh about facing cajunb: He knows everything we do 
+|by=hemberg_
+|of=Fragbite
+|player=dupreeh
+|type=interview
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2016-07-05
+|link=http://fragbite.se/fragtv/video/2870/hooch-our-preparation-was-70-maybe
+|title=hooch: "Our preparation was 70% maybe"
+|by=JoeAWESOME
+|of=Fragbite
+|player=hooch
+|type=interview
+}}
+* {{TeamIcon|liquid}} {{ExternalMediaLink
+|date=2016-07-05
+|link=http://fragbite.se/fragtv/video/2871/jdm-om-majorn-jag-tror-att-vi-kan-vinna-det
+|title=jdm: "I believe we can win this (the major)"
+|by=JoeAWESOME
+|of=Fragbite
+|player=jdm64
+|type=interview
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2016-07-05
+|link=http://fragbite.se/fragtv/video/2872/fallen-om-att-ha-hela-sin-familj-pa-majorn-i-dont-want-to-dissapoint-them
+|title=FalleN about his his family attending the major: "I don't want to dissapoint them"
+|by=JoeAWESOME
+|of=Fragbite
+|player=FalleN
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2016-07-05
+|link=http://fragbite.se/fragtv/video/2873/aizy-efter-skrallvinsten-we-are-not-just-this-random-team-running-around-shooting
+|title=aizy after facing fnatic: "We are not just this random team running around shooting"
+|by=JoeAWESOME
+|of=Fragbite
+|player=aizy
+|type=interview
+}}
+* {{TeamIcon|dignitas}} {{ExternalMediaLink
+|date=2016-07-06
+|link=http://fragbite.se/fragtv/video/2875/cajunb-om-den-enkla-segern-he-rubino-played-insanely
+|title=cajunb after the match against CLG: "He (RUBINO) played insanely"
+|by=hemberg_
+|of=Fragbite
+|player=cajunb
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2016-07-06
+|link=http://fragbite.se/fragtv/video/2881/
+|title=vuggo after beating G2: "It was probably one of the craziest games we ever played"
+|by=hemberg_
+|of=Fragbite
+|player=vuggo
+|type=interview
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2016-07-06
+|link=http://fragbite.se/fragtv/video/2880/
+|title=What does the pros think of BO1s at majors? (ft. FalleN, TaZ, starix and more)
+|by=hemberg_
+|of=Fragbite
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2016-07-06
+|link=http://fragbite.se/fragtv/video/2879/
+|title=Spiidi: "They fucked us in every key round"
+|by=hemberg_
+|of=Fragbite
+|player=Spiidi
+|type=interview
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2016-07-06
+|link=http://fragbite.se/fragtv/video/2878/
+|title=TaZ on Virtus.Pro hype: "I don't like to scream nowdays"
+|by=hemberg_
+|of=Fragbite
+|player=TaZ
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2016-07-06
+|link=http://fragbite.se/fragtv/video/2876/
+|title=starix: "Maybe some team make some special tactic, like a boost"
+|by=hemberg_
+|of=Fragbite
+|player=starix
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2016-07-07
+|link=http://fragbite.se/fragtv/video/2883/
+|title=zonic: "I pretty much drop weapon, don't buy armor & support my team"
+|by=hemberg_
+|of=Fragbite
+|player=zonic
+|type=interview
+}}
+* {{TeamIcon|liquid}} {{ExternalMediaLink
+|date=2016-07-07
+|link=http://fragbite.se/fragtv/video/2885/
+|title=HiKo about having s1mple in the team: "It wasn't all rainbows and teddybears"
+|by=hemberg_
+|of=Fragbite
+|player=Hiko
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2016-07-08
+|link=http://fragbite.se/fragtv/video/2887/olofm-om-sk-they-are-the-best-team-in-the-world-right-now
+|title=olofm about SK: "They are the best team in the world right now"
+|by=JoeAWESOME
+|of=Fragbite
+|player=olofmeister
+|type=interview
+}}
+
+====VaKarM.net====
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2016-07-05
+|link=https://www.youtube.com/watch?v=jal_FA4dIl4
+|title=Interview GeT_RiGhT
+|by=Personne
+|of=VaKarM.net
+|player=GeT_RiGhT
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2016-07-05
+|link=https://www.youtube.com/watch?v=r7lpgSK0ODQ
+|title=Interview kioShiMa
+|by=Personne
+|of=VaKarM.net
+|language=fr
+|player=kioShiMa
+|type=interview
+}}
+* {{TeamIcon|dig}} {{ExternalMediaLink
+|date=2016-07-06
+|link=https://www.youtube.com/watch?v=rkMb0vl-qNI
+|title=Interview MSL
+|by=Personne
+|of=VaKarM.net
+|player=MSL
+|type=interview
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2016-07-06
+|link=https://www.youtube.com/watch?v=Xw53SLyoU90
+|title=Interview TACO
+|by=Personne
+|of=VaKarM.net
+|player=TACO
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2016-07-07
+|link=https://www.youtube.com/watch?v=riV9xVoNqgQ
+|title=Interview dev1ce
+|by=Personne
+|of=VaKarM.net
+|player=dev1ce
+|type=interview
+}}
+* {{TeamIcon|liquid}} {{ExternalMediaLink
+|date=2016-07-07
+|link=https://www.youtube.com/watch?v=Q45NX_yg6FA
+|title=Interview EliGE
+|by=Personne
+|of=VaKarM.net
+|player=EliGE
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2016-07-09
+|link=https://www.youtube.com/watch?v=QgJW5W7ZPQ4
+|title=Interview flusha
+|by=Personne
+|of=VaKarM.net
+|player=flusha
+|type=interview
+}}
+* {{TeamIcon|nv}} {{ExternalMediaLink
+|date=2016-07-10
+|link=https://www.youtube.com/watch?v=FqlDxHwb1P8
+|title=Bilan avec EnVyUs
+|by=Personne
+|of=VaKarM.net
+|language=fr
+|player=Happy
+|player2=Next
+|type=interview
+}}
+
+====TL.net====
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2016-07-09
+|link=https://tl.net/forum/cs-go/511460-elige-all-of-us-can-step-up-at-any-moment#1
+|title=EliGE: "all of us can step up at any moment"
+|by=Ragnarork
+|of=TL.net
+|player=EliGE
+|player2=peacemaker
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2016-07-09
+|link=https://tl.net/forum/cs-go/511476-zonic-i-think-we-have-found-our-way-now#1
+|title=zonic: "I think we have found our way now"
+|by=Ragnarork
+|of=TL.net
+|player=zonic
+|type=interview
+}}
+* {{TeamIcon|nv}} {{ExternalMediaLink
+|date=2016-07-09
+|link=https://tl.net/forum/cs-go/511481-kennys-were-in-a-big-slump#1
+|title=KennyS: "we’re in a big slump"
+|by=Ragnarork
+|of=TL.net
+|player=kennyS
+|type=interview
+}}
+* {{TeamIcon|f3}} {{ExternalMediaLink
+|date=2016-07-10
+|link=https://tl.net/forum/cs-go/511498-waylander-a-first-small-step-with-the-team#1
+|title=wayLander: "a first small step with the team"
+|by=Ragnarork
+|of=TL.net
+|player=wayLander
+|type=interview
+}}
+
+====G2====
+* {{TeamIcon|g2 esports}} {{ExternalMediaLink
+|date=2016-07-04
+|link=http://www.g2esports.com/scream-already-defeated-sk-fnatic-faze-can/
+|title=ScreaM: “We have already defeated SK, fnatic and FaZe. We can do it again”
+|by=G2NewsDesk
+|of=g2esports.com
+|player=ScreaM (Belgian player)
+|type=interview
+}}
+
+===Videos and Photos===
+====Ambiance====
+*{{TeamIcon|sk}} {{ExternalMediaLink
+|date=2016-07-05
+|link=https://www.youtube.com/watch?v=3jzLvOABvQc
+|title=Winning Moment : SK Gaming vs. G2 Esports
+|by=Personne
+|of=VaKarM.net
+|type=highlight
+}}
+*{{TeamIcon|esl}} {{ExternalMediaLink
+|date=2016-07-07
+|link=https://www.youtube.com/watch?v=zS-OSQFn3Yk
+|title=Winning moments : Wednesday
+|by=Personne
+|of=VaKarM.net
+|type=highlight
+}}
+*{{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2016-07-07
+|link=https://www.youtube.com/watch?v=xXSbM_nUXJA
+|title=Winning moment : Astralis vs. Dignitas
+|by=Personne
+|of=VaKarM.net
+|type=highlight
+}}
+*{{TeamIcon|nip}} {{ExternalMediaLink
+|date=2016-07-07
+|link=https://fragbite.se/cs/video/2884/tomma-blickar-nar-nip-elimineras-fran-majorn
+|title=Empty glances when NiP is eliminated from the major
+|by=hemberg_
+|of=Fragbite
+|type=highlight
+}}
+
+====Galleries====
+=====HLTV.org=====
+*{{ExternalMediaLink
+|date=2016-07-05
+|link=https://www.hltv.org/gallery/8288/esl-one-cologne-2016-day-1
+|title=ESL One Cologne 2016 - Day 1
+|by=HLTV
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2016-07-06
+|link=https://www.hltv.org/gallery/8299/esl-one-cologne-2016-day-2
+|title=ESL One Cologne 2016 - Day 2
+|by=HLTV
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2016-07-07
+|link=https://www.hltv.org/gallery/8307/esl-one-cologne-2016-day-3
+|title=ESL One Cologne 2016 - Day 3
+|by=HLTV
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2016-07-08
+|link=https://www.hltv.org/gallery/8315/esl-one-cologne-2016-day-4
+|title=ESL One Cologne 2016 - Day 4
+|by=HLTV
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2016-07-09
+|link=https://www.hltv.org/gallery/8324/esl-one-cologne-2016-day-5
+|title=ESL One Cologne 2016 - Day 5
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2016-07-10
+|link=https://www.hltv.org/gallery/8332/esl-one-cologne-2016-day-6
+|title=ESL One Cologne 2016 - Day 6
+|by=HLTV
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2016-07-12
+|link=https://www.hltv.org/news/18252-esl-one-cologne-2016-in-photographs
+|title=ESL One Cologne 2016 in photographs
+|by=HLTV
+|type=gallery
+}}
+
+=====Fragbite=====
+*{{ExternalMediaLink
+|date=2016-07-05
+|link=http://fragbite.se/cs/gallery/10781/esl-one-cologne-2016-gruppspel
+|title=ESL One Cologne 2016 Group Stage
+|by=Fragbite
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2016-07-08
+|link=https://fragbite.se/cs/gallery/10782/esl-one-cologne-2016-slutspel
+|title=ESL One Cologne 2016 Playoffs
+|by=Fragbite
+|type=gallery
+}}
+
+=====VaKarM.net=====
+*{{ExternalMediaLink
+|date=2016-07-05
+|link=http://www.vakarm.net/coverage/galerie/Mardi-matin/569
+|title=ESL One Cologne 2016 : Tuesday morning
+|by=VaKarM.net
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2016-07-05
+|link=http://www.vakarm.net/coverage/galerie/Mardi-apres-midi/570
+|title=ESL One Cologne 2016 : Tuesday afternoon
+|by=VaKarM.net
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2016-07-05
+|link=http://www.vakarm.net/coverage/galerie/Mardi-soir/571
+|title=ESL One Cologne 2016 : Tuesday evening
+|by=VaKarM.net
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2016-07-06
+|link=http://www.vakarm.net/coverage/galerie/Mercredi-matin/572
+|title=ESL One Cologne 2016 : Wednesday morning
+|by=VaKarM.net
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2016-07-06
+|link=http://www.vakarm.net/coverage/galerie/Mercredi-apres-midi/573
+|title=ESL One Cologne 2016 : Wednesday afternoon
+|by=VaKarM.net
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2016-07-06
+|link=http://www.vakarm.net/coverage/galerie/Mercredi-soir/574
+|title=ESL One Cologne 2016 : Wednesday evening
+|by=VaKarM.net
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2016-07-07
+|link=http://www.vakarm.net/coverage/galerie/Jeudi/575
+|title=ESL One Cologne 2016 : Thursday
+|by=VaKarM.net
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2016-07-08
+|link=http://www.vakarm.net/coverage/galerie/Vendredi/576
+|title=ESL One Cologne 2016 : Friday
+|by=VaKarM.net
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2016-07-09
+|link=http://www.vakarm.net/coverage/galerie/Samedi/577
+|title=ESL One Cologne 2016 : Saturday
+|by=VaKarM.net
+|type=gallery
+}}
+<!--
+* {{ExternalMediaLink
+|date=
+|link=
+|title= - Day X
+|by=HLTV
+|type=
+}}
+-->
+
+====Highlights====
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2016-07-05
+|link=https://www.youtube.com/watch?v=CqSXLOkAzu8
+|title=EliGE vs. EnVyUs
+|by=MAKKU
+|of=HLTV
+|player=EliGE 
+|type=highlight
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2016-07-06
+|link=http://fragbite.se/fragtv/video/2874/highlight-aizy-vs-fnatic
+|title=aizy vs. fnatic
+|by=rich
+|of=fragbite.se
+|player=aizy
+|type=highlight
+}}
+* {{TeamIcon|dig}} {{ExternalMediaLink
+|date=2016-07-06
+|link=https://www.youtube.com/watch?v=1kHQglRC2wg
+|title=RUBINO vs. CLG
+|by=MAKKU
+|of=HLTV
+|player=RUBINO
+|type=highlight
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2016-07-07
+|link=https://www.youtube.com/watch?v=kl2hl_WMlEk
+|title=Astralis' winning moment vs. dignitas
+|by=
+|of=HLTV
+|player=
+|type=highlight
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2016-07-08
+|link=https://www.youtube.com/watch?v=o7L3HdhIUog
+|title=karrigan vs. dignitas
+|by=MAKKU
+|of=HLTV
+|player=karrigan
+|type=highlight
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2016-07-08
+|link=https://www.youtube.com/watch?v=oI0U70forBM
+|title=GeT_RiGhT vs. FlipSid3
+|by=MAKKU
+|of=HLTV
+|player=GeT_RiGhT
+|type=highlight
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2016-07-09
+|link=https://www.youtube.com/watch?v=uzlDRrGhkXE
+|title=coldzera vs. Virtus.pro
+|by=MAKKU
+|of=HLTV
+|player=coldzera
+|type=highlight
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2016-07-10
+|link=https://www.youtube.com/watch?v=yDXrzciigoo
+|title=s1mple vs. fnatic
+|by=Tobin
+|of=HLTV
+|player=s1mple
+|type=highlight
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2016-07-10
+|link=https://www.youtube.com/watch?v=AxxwO9kTSZc
+|title=dennis vs. Liquid
+|by=MAKKU
+|of=HLTV
+|player=dennis
+|type=highlight
+}}
+* {{TeamIcon|dig}} {{ExternalMediaLink
+|date=2016-07-10
+|link=https://www.youtube.com/watch?v=4EDFb5y0MiI
+|title=k0nfig vs. Astralis
+|by=Tobin
+|of=HLTV
+|player=k0nfig
+|type=highlight
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2016-07-17
+|link=https://www.youtube.com/watch?v=dp1ZShRrLGQ
+|title=ESL One Cologne 2016 - Official Aftermovie
+|by=ESL
+|of=
+|player=
+|type=highlight
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2016-08-04
+|link=https://www.youtube.com/watch?v=wIq2Q75g3z4
+|title=ESL One Cologne 2016 highlights
+|by=brcho
+|of=HLTV
+|player=
+|type=highlight
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=20XX-XX-XX
+|link=
+|title=
+|by=
+|of=HLTV.org
+|player=PLAYER NAME
+|type=highlight
+}}
+-->
+
+====Player Spotlights====
+* {{TeamIcon|clg}} {{ExternalMediaLink
+|date=2016-07-06
+|link=https://www.youtube.com/watch?v=2XVQBZiKBD4
+|title=CS:GO Player Profile - tarik - Counter Logic Gaming
+|by=Valve
+|of=
+|player=tarik
+|type=playerspotlight 
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2016-07-06
+|link=https://www.youtube.com/watch?v=Z4bunsFyLjk
+|title=CS:GO Player Profile - Dupreeh - Astralis
+|by=Valve
+|of=
+|player=dupreeh
+|type=playerspotlight 
+}}
+* {{TeamIcon|liquid}} {{ExternalMediaLink
+|date=2016-07-07
+|link=https://www.youtube.com/watch?v=g_HeIwJWKZU
+|title=CS:GO Player Profile - Hiko - Team Liquid
+|by=Valve
+|of=
+|player=Hiko
+|type=playerspotlight 
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2016-07-08
+|link=https://www.youtube.com/watch?v=tRGjTlW1Ics
+|title=CS:GO Player Profile - fer - SK Gaming
+|by=Valve
+|of=
+|player=fer
+|type=playerspotlight 
+}}
+
+===VODs===
+* [https://www.youtube.com/playlist?list=PLDaLNkCsG9WlWkv8drDPVX2Gf63etfCU0 ESL Counter-Strike YouTube: CS:GO Major - ESL One Cologne 2016 ]
+
+===Country Representation===
+{| class="sortable wikitable" style="text-align:left;"
+!class="unsortable"|#
+! Country/Region
+! #P
+! ΔPrev. Major
+!class="unsortable"| [[Majors/players|Players]]
+|-
+| 1
+| {{Flag|dk}} [[:Category:Denmark|Denmark]]
+| 11
+| +5
+| [[device]], [[dupreeh]], [[Xyp9x]], [[karrigan]], [[gla1ve]], [[zonic]], [[aizy]], [[tenzki]], [[MSL]], [[k0nfig]], [[cajunb]]
+|-
+| 1
+| {{Flag|se}} [[:Category:Sweden|Sweden]]
+| 11
+| 0
+| [[f0rest]], [[GeT_RiGhT]], [[Xizt]], [[friberg]], [[pyth]], [[flusha]], [[JW]], [[olofmeister]], [[KRIMZ]], [[dennis]], [[pita]]
+|-
+| 3
+| {{Flag|fr}} [[:Category:France|France]]
+| 10
+| +2
+| [[kioShiMa]], [[Happy]], [[DEVIL]], [[NBK-]], [[kennyS]], [[apEX]], [[shox]], [[RpK]], [[SmithZz]], [[bodyy]]
+|-
+| 4
+| {{Flag|us}} [[:Category:USA|USA]]
+| 9
+| -7
+| [[nitr0]], [[EliGE]], [[Hiko]], [[jdm64]], [[reltuC]], [[tarik]], [[hazed]], [[koosta]], [[RUSH]]
+|-
+| 5
+| {{Flag|ua}} [[:Category:Ukraine|Ukraine]]
+| 6
+| -1
+| [[Edward]], [[s1mple]], [[Zeus (Ukrainian player)|Zeus]], [[B1ad3]], [[markeloff]], [[Shara]]
+|-
+| 5
+| {{Flag|ru}} [[:Category:Russia|Russia]]
+| 6
+| +1
+| [[seized]], [[flamie]], [[Dosia]], [[hooch]], [[spaze]], [[WorldEdit]]
+|-
+| 7
+| {{Flag|br}} [[:Category:Brazil|Brazil]]
+| 5
+| 0
+| [[FalleN]], [[fer]], [[coldzera]], [[fnx]], [[TACO]]
+|-
+| 7
+| {{Flag|pl}} [[:Category:Poland|Poland]]
+| 5
+| 0
+| [[TaZ]], [[NEO]], [[pashaBiceps]], [[Snax]], [[byali]]
+|-
+| 9
+| {{Flag|ca}} [[:Category:Canada|Canada]]
+| 3
+| 0
+| [[NAF]], [[stanislaw]], [[daps]]
+|-
+| 9
+| {{Flag|de}} [[:Category:Germany|Germany]]
+| 3
+| 0
+| [[denis]], [[Spiidi]], [[nex]]
+|-
+| 9
+| {{Flag|no}} [[:Category:Norway|Norway]]
+| 3
+| +1
+| [[rain]], [[RUBINO]], [[jkaem]]
+|-
+| 12
+| {{Flag|kz}} [[:Category:Kazakhstan|Kazakhstan]]
+| 2
+| 0
+| [[AdreN (Kazakh player)|AdreN]], [[mou]]
+|-
+| 13
+| {{Flag|be}} [[:Category:Belgium|Belgium]]
+| 1
+| -1
+| [[ScreaM (Belgian player)|ScreaM]]
+|-
+| 13
+| {{Flag|ba}} [[:Category:Bosnia_and_Herzegovina|Bosnia & Herzegovina]]
+| 1
+| 0
+| [[NiKo]]
+|-
+| 13
+| {{Flag|fi}} [[:Category:Finland|Finland]]
+| 1
+| 0
+| [[wayLander]]
+|-
+| 13
+| {{Flag|nl}} [[:Category:Netherlands|Netherlands]]
+| 1
+| 0
+| [[chrisJ]]
+|-
+| 13
+| {{Flag|pt}} [[:Category:Portugal|Portugal]]
+| 1
+| 0
+| [[fox (Portuguese player)|fox]]
+|-
+| 13
+| {{Flag|sk}} [[:Category:Slovakia|Slovakia]]
+| 1
+| 0
+| [[GuardiaN]]
+|-
+| 13
+| {{Flag|es}} [[:Category:Spain|Spain]]
+| 1
+| +1
+| [[mixwell]]
+|-
+|}
+
+==References==
+{{Reflist}}

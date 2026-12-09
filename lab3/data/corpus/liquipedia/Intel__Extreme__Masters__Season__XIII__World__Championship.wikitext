@@ -1,0 +1,2126 @@
+{{DISPLAYTITLE: Intel Extreme Masters Season XIII - Katowice Major 2019}}{{Liquipedia links|starcraft2=IEM Season XIII - Katowice|dota2=ESL One/Katowice/2019}}
+{{Intel Grand Slam 2 Navbox}}
+{{Majors Navbox}}
+{{IEM navbox}}<br>
+{{IEM Major 2019 Tabs}}
+{{Infobox league
+|name=Intel Extreme Masters XIII - Katowice Major 2019
+|image=Intel Extreme Masters 2019.png
+|shortname=Season XIII - World Championship
+|tickername=IEM XIII - Katowice Major 2019
+|icon=Intel Extreme Masters 2019 icon.png
+|organizer=ESL
+|series=IEM
+|series2=Intel Grand Slam Season 2
+|abbreviation2=Intel Grand Slam
+|type=Offline
+|prizepoolusd=1,000,000
+|liquipediatier=S-Tier
+|publishertier=Major
+|country=Poland
+|city=Katowice
+|venue=ESL Arena
+|venuedesc=The New Challengers Stage
+|venue2=[http://www.mckkatowice.pl/en/ Int. Congress Centre]
+|venue2desc=The New Legends Stage
+|venue3=[http://www.spodekkatowice.pl/en/ Spodek]
+|venue3desc=The New Champions Stage
+|sdate=2019-02-13
+|edate=2019-03-03
+|web=https://www.intelextrememasters.com/season-13/katowice/
+|rulebook=https://liquipedia.net/commons/images/b/bb/IEM_Katowice_2019_Rulebook.pdf
+|sponsor=[https://www.intel.com/ Intel]<br>[https://playfaster.vodafone.com/ Vodafone]<br>[https://www.acer.com/predator/ Acer Predator]<br>[https://www.gamefuel.com/ GAME FUEL]<br>[https://www.hyperxgaming.com/ HyperX]<br>[https://esports.betway.com/ Betway]<br>[https://www.paysafecard.com/ paysafecard]<br>[http://www.needforseat.com/ NEEDforSEAT]
+|twitter=iem
+|facebook=iem
+|youtube=esl_cs
+|twitch=ESLCS
+|vk=ESL
+|game=csgo
+|map1=Cache
+|map2=Dust II
+|map3=Inferno
+|map4=Mirage
+|map5=Nuke
+|map6=Overpass
+|map7=Train
+|team_number=24
+|previous=FACEIT/2018/Major{{!}}FACEIT London 2018
+|next=StarLadder/2019/Major{{!}}StarLadder Berlin 2019
+}}
+
+<p style="max-width:1050px; padding-top:15px">The '''Intel Extreme Masters Season XIII - Katowice Major 2019''' is the 14th Valve-sponsored [[Majors|Counter-Strike: Global Offensive Major Championship]] and the first Major of 2019. The tournament features a $1,000,000 {{Abbr/USD}} prize pool and 24 teams as with previous Majors. It is also notably being held by [[ESL]], whose last Major was in 2016. This event marks the start of the new [[Intel Grand Slam Season 2|Intel Grand Slam Season]].</p>
+
+==About==
+===Broadcast Talent===
+{{Tabs dynamic|name1=English Broadcast|name2=Russian Broadcast|This=1}}
+{{Tabs_dynamic/tab|1}}
+{{box|start|padding=1em}}
+{{BroadcasterCard
+|position=Stage Host|lang=English
+|b1=OJ Borg
+}}
+{{BroadcasterCard
+|position=Desk Host|lang=English
+|b1=Machine
+|b2=stunna
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Interviewer|lang=English
+|b1=Frankie
+}}
+{{BroadcasterCard
+|position=Analyst|lang=English
+|b1=SPUNJ
+|b2=seangares
+|b3=Pimp
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Commentator|lang=English
+|b1=HenryG
+|b2=Sadokist
+|b3=moses
+|b4=Vince
+}}
+{{box|break}}
+{{BroadcasterCard
+|position=Observer|lang=English
+|b1=UnknownFME
+|b2=Prius
+|b3=sapphiRe
+|b4=Rushly
+|b5=Sliggy
+|b6=Jak3y |b6name=Jake Elton |b6flag=gb
+}}
+{{box|end}}
+
+{{Tabs dynamic/tab|2}}
+{{BroadcasterCard|lang=Russian
+|position=Commentator & Analyst
+|title='''Commentators & Analysts:'''
+|b1=Anishared
+|b2=CrystalMay
+|b3=Gromjkeee
+|b4=hooch
+|b5=LENINIW
+|b6=liTTle
+|b7=MintGod
+|b8=PCH3LK1N 
+|b9=SL4M
+|b10=sleepsomewhile |b10name=Evgeniy Slipchik|b10flag=ru
+|b11=Smile |b11flag=ru |b11link=Smile (Russian commentator)
+|b12=starix
+|b13=Tafa
+|b14=TheCraggy |b14flag=ru |b14name=Alexander Dumenko
+}}
+{{BroadcasterCard|lang=Russian
+|position=Reporter
+|b1=ceh9
+}}
+{{box|end}}
+{{Tabs dynamic/end}}
+
+<p style="margin-top:5px; margin-bottom:0"><small>'''Note:''' The broadcast talent occasionally rotated roles during the first two days of the swiss system stages.</small></p>
+
+===Format===
+<span class="mobile-hide">[[File:Swiss System Graphic.png|thumbnail|335px|A graphical explanation of the Swiss System format]]</span>
+* '''The New Challengers Stage:''' ''February 13th - 17th, 2019''
+** 16 Team Swiss System Format
+<ul><ul><ul><li>{{GeneralCollapsibleStart|title=The initial match-ups are seeded using an improved ''<span style="text-decoration: underline dotted;" class="mw-customtoggle-SeedingChallengers">"Player-Selected Seeding"</span>'', first seen at [[Intel Extreme Masters/Season XIII/Chicago|IEM Season XIII - Chicago]] <ref name="format changes">{{cite web|url=https://www.intelextrememasters.com/season-13/katowice/2019/01/changes-iem-katowice-2019-csgo-major-format-explained/|title=Changes to the IEM Katowice 2019 CS:GO Major explained|publisher=[[ESL]]|date=2019-01-21}}</ref>|boldTitle=false|contentClass=generic-border}}
+* [https://liquipedia.net/commons/images/8/81/IEM_Katowice_2019_Challengers_Seeding.pdf All attending teams subjectively rank all the other teams]
+* The total scores are summed up for each team
+* Votes outside of the expected spread range are discarded
+* The final rankings are formed
+# [[Fnatic]]
+# [[NRG Esports]]
+# [[Cloud9]]
+# [[Ninjas in Pyjamas]]
+# [[ENCE eSports]]
+# [[Team Vitality]]
+# [[G2 Esports]]
+# [[AVANGAR]]
+# [[Renegades]]
+# [[Vega Squadron]]
+# [[TYLOO]]
+# [[Team Spirit]]
+# [[FURIA Esports]]
+# [[Grayhound Gaming]]
+# [[Winstrike Team]]
+# [[ViCi Gaming]]
+{{GeneralCollapsibleEnd}}</ul></ul></ul></li>
+</div>
+<ul style="margin-bottom:1em"><ul style="list-style-type:square">
+* Following rounds are seeded using a ''<span style="text-decoration:underline dotted">[https://kayo.moe/6lLHUOlQ.png "Live ELO Rating"]</span>'' system with the initial seeding as the baseline <ref name="format changes"/>
+* Elimination and Advancement matches are {{Abbr/Bo3}}
+* All other matches are {{Abbr/Bo1}}
+</ul>
+* Top 8 Teams proceed to ''The New Legends Stage''
+* Bottom 8 Teams are eliminated
+</ul>
+
+* '''The New Legends Stage:''' ''February 20th - 24th, 2019''
+** 16 Team Swiss System Format
+<ul><ul><ul><li>{{GeneralCollapsibleStart|title=The initial match-ups are seeded using an improved ''<span style="text-decoration: underline dotted;" class="mw-customtoggle-SeedingChallengers">"Player-Selected Seeding"</span>'', first seen at [[Intel Extreme Masters/Season XIII/Chicago|IEM Season XIII - Chicago]] <ref name="format changes">{{cite web|url=https://www.intelextrememasters.com/season-13/katowice/2019/01/changes-iem-katowice-2019-csgo-major-format-explained/|title=Changes to the IEM Katowice 2019 CS:GO Major explained|publisher=[[ESL]]|date=2019-01-21}}</ref>|boldTitle=false|contentClass=generic-border}}
+* [https://liquipedia.net/commons/images/6/6a/IEM_Katowice_2019_Legends_Seeding.pdf All attending teams subjectively rank all the other teams]
+* The total scores are summed up for each team
+* Votes outside of the expected spread range are discarded
+* The final rankings are formed
+# [[Astralis]]
+# [[Team Liquid]]
+# [[Natus Vincere]]
+# [[MIBR]]
+# [[FaZe Clan]]
+# [[NRG Esports]]
+# [[BIG]]
+# [[ENCE eSports]]
+# [[Renegades]]
+# [[Team Vitality]]
+# [[Ninjas in Pyjamas]]
+# [[HellRaisers]]
+# [[Cloud9]]
+# [[G2 Esports]]
+# [[AVANGAR]]
+# [[compLexity Gaming]]
+{{GeneralCollapsibleEnd}}</ul></ul></ul></li>
+</div>
+<ul style="margin-bottom:1em"><ul style="list-style-type:square">
+* Following rounds are seeded using a ''<span style="text-decoration:underline dotted">[https://kayo.moe/iQpUcjpX.png "Live ELO Rating"]</span>'' system with the initial seeding as the baseline <ref name="format changes"/>
+* Elimination and Advancement matches are {{Abbr/Bo3}}
+* All other matches are {{Abbr/Bo1}}
+</ul>
+* Top 8 Teams proceed to ''The New Champions Stage''
+* Bottom 8 Teams are eliminated
+</ul>
+
+* '''The New Champions Stage:''' ''February 28th - March 3rd, 2019''
+** Single-Elimination bracket
+** Seeded using Swiss scores & ''<span style="text-decoration:underline dotted">"Final ELO Ratings"</span>'' of ''The New Legends Stage''
+** All matches ''(incl. the Grand Final)'' are {{Abbr/Bo3}}
+
+===Prize Pool===
+$1,000,000 {{Abbr/USD}} are spread among the teams as seen below:
+{{prize pool start |cutafter=8 |points=seed}}
+{{prize pool slot|place=1|usdprize=500,000|points=[[StarLadder/2019/Major|StarLadder Berlin Major 2019]]<hr/>{{Abbr/Legend}}|astralis |lastvs1=ence |lastscore1=2 |lastvsscore1=0}}
+{{prize pool slot|place=2|usdprize=150,000|points=[[StarLadder/2019/Major|StarLadder Berlin Major 2019]]<hr/>{{Abbr/Legend}}|ence |lastvs1=astralis |lastscore1=0 |lastvsscore1=2}}
+{{prize pool slot|place=3-4|usdprize=70,000|points=[[StarLadder/2019/Major|StarLadder Berlin Major 2019]]<hr/>{{Abbr/Legend}}|date=2019-03-02
+|navi |lastvs1=ence |lastscore1=1 |lastvsscore1=2
+|mibr |lastvs2=astralis |lastscore2=0 |lastvsscore2=2
+}}
+{{prize pool slot|place=5-8|usdprize=35,000|points=[[StarLadder/2019/Major|StarLadder Berlin Major 2019]]<hr/>{{Abbr/Legend}}
+|faze |lastvs1=navi |lastscore1=0 |lastvsscore1=2 |date1=2019-02-28
+|tl |lastvs2=ence |lastscore2=0 |lastvsscore2=2 |date2=2019-02-28
+|rng |lastvs3=mibr |lastscore3=0 |lastvsscore3=2 |date3=2019-03-01
+|nip |lastvs4=astralis |lastscore4=0 |lastvsscore4=2 |date4=2019-03-01
+}}
+{{prize pool slot|place=9-11|usdprize=8,750|points=[[StarLadder/2019/Major|StarLadder Berlin Major 2019]]<hr/>{{Abbr/Challenger}}|date=2019-02-24
+|vitality |lastvs1=nip |lastscore1=1 |lastvsscore1=2
+|c9 |lastvs2=faze |lastscore2=0 |lastvsscore2=2
+|avangar |lastvs3=ence |lastscore3=0 |lastvsscore3=2
+}}
+{{prize pool slot|place=12-14|usdprize=8,750|points=[[StarLadder/2019/Major|StarLadder Berlin Major 2019]]<hr/>{{Abbr/Challenger}}|date=2019-02-23
+|hr |lastvs1=c9 |lastscore1=0 |lastvsscore1=2
+|g2 |lastvs2=ence |lastscore2=0 |lastvsscore2=2
+|col |lastvs3=faze |lastscore3=1 |lastvsscore3=2
+}}
+{{prize pool slot|place=15-16|usdprize=8,750|date=2019-02-21
+|big |lastvs1=ence |lastscore1=1 |lastvsscore1=2
+|nrg|lastvs2=col |lastscore2=0 |lastvsscore2=2
+}}
+{{prize pool slot|place=17-19|usdprize=0|date=2019-02-17
+|tyloo |lastvs1=g2 |lastscore1=1 |lastvsscore1=2
+|vici |lastvs2=nip |lastscore2=1 |lastvsscore2=2
+|winstrike |lastvs3=c9 |lastscore3=0 |lastvsscore3=2
+}}
+{{prize pool slot|place=20-22|usdprize=0|date=2019-02-16
+|fnatic |lastvs1=g2 |lastscore1=1|lastvsscore1=2
+|vega |lastvs2=nip |lastscore2=1|lastvsscore2=2
+|furia |lastvs3=c9 |lastscore3=1 |lastvsscore3=2
+}}
+{{prize pool slot|place=23-24|usdprize=0|date=2019-02-14
+|spirit |lastvs1=furia |lastscore1=0 |lastvsscore1=2
+|ghg |lastvs2=fnc |lastscore2=0 |lastvsscore2=2
+}}
+{{Prize pool end}}
+<small>'''Note:''' 15-16<sup>th</sup> place teams are no longer invited to the next Major Championship. <ref name="rip shit teams">{{cite web|url=http://blog.counter-strike.net/index.php/2018/08/20904/|title=Winning is Everything|date=2018-08-28|publisher=[[Valve]]}}</ref></small>
+
+==Participants==
+{{TeamCardToggleButton|playerinfo=true}}
+===The Current Legends===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Astralis
+|p1=device
+|p2=dupreeh
+|p3=Xyp9x
+|p4=gla1ve
+|p5=Magisk
+|c=zonic
+|qualifier=[[FACEIT/2018/Major|London Major 2018]]
+}}
+{{TeamCard
+|team=Natus Vincere
+|p1=Edward
+|p2=flamie
+|p3=s1mple
+|p4=Zeus |p4link=Zeus (Ukrainian player)
+|p5=electronic
+|c=kane
+|qualifier=[[FACEIT/2018/Major|London Major 2018]]
+}}
+{{TeamCard
+|team=MIBR
+|p1=FalleN
+|p2=fer
+|p3=coldzera
+|p4=TACO
+|p5=felps
+|c=zews
+|qualifier=[[FACEIT/2018/Major|London Major 2018]]
+|inotes={{NoteBig
+|n1=December 21st - '''[[Team Liquid]]''' transfer {{player|TACO|flag=br}} and {{player|zews|flag=br}} to '''[[MIBR]]''' in exchange for {{player|Stewie2K|flag=us}}. <ref name="MIBR and Liquid transfer">{{cite web|url=https://www.teamliquid.com/news/2018/12/21/liquid-update-zews-taco-traded-for-stewie2k|title=Liquid Update: Zews & TACO traded for Stewie2K|publisher=[[Team Liquid]]|date=2018-12-21}}</ref>
+|n2=January 12th - '''[[MIBR]]''' replace {{player|tarik|flag=us}} with {{player|felps|flag=br}}. <ref name="felps to MIBR">{{cite web|url=https://twitter.com/mibr/status/1084090074940170242|title=Today we announce the missing piece to get back to the top!|date=2019-01-12|publisher=[[MIBR]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=Team Liquid
+|p1=nitr0
+|p2=EliGE
+|p3=Twistzz
+|p4=NAF
+|p5=Stewie2K
+|c=adreN |clink=AdreN (American player)
+|qualifier=[[FACEIT/2018/Major|London Major 2018]]
+|inotes={{NoteBig
+|n1=December 21st - '''[[Team Liquid]]''' transfer {{player|TACO|flag=br}} and {{player|zews|flag=br}} to '''[[MIBR]]''' in exchange for {{player|Stewie2K|flag=us}}. <ref name="MIBR and Liquid transfer">{{cite web|url=https://www.teamliquid.com/news/2018/12/21/liquid-update-zews-taco-traded-for-stewie2k|title=Liquid Update: Zews & TACO traded for Stewie2K|publisher=[[Team Liquid]]|date=2018-12-21}}</ref>
+|n2=December 22nd - '''[[Team Liquid]]''' sign {{player|adreN|link=AdreN (American player)|flag=us}} as their new coach. <ref name="adreN joins as coach">{{cite web|url=https://www.teamliquid.com/news/2018/12/22/welcome-back-coach-adren|title=Welcome Back Coach adreN!|publisher=[[Team Liquid]]|date=2018-12-22}}</ref>
+}}
+}}
+{{TeamCard
+|team=compLexity
+|link=compLexity Gaming
+|p1=dephh
+|p2=stanislaw
+|p3=ShahZaM
+|p4=Rickeh
+|p5=n0thing
+|c=Warden
+|qualifier=[[FACEIT/2018/Major|London Major 2018]]
+|inotes={{NoteBig
+|n1=December 20th - '''[[compLexity Gaming]]''' bench {{player|yay|flag=us}} and release {{player|Rambo|flag=us}}. <ref name="yay benched">{{cite web|url=http://www.complexitygaming.com/articles/news/press/4933/changes-to-col.cs|title=Changes to coL.cs|date=2018-12-20|author=Andrew "[[aMies]]" Miesner|publisher=[[compLexity Gaming]]}}</ref>
+|n2=December 22nd - '''[[compLexity Gaming]]''' bench {{player|ANDROID|flag=ca}}. <ref name="android benched">{{cite web|url=http://www.complexitygaming.com/articles/news/press/4934/additional-changes-to-col.cs|title=Additional Changes to coL.cs|date=2018-12-22|author=Andrew "[[aMies]]" Miesner|publisher=[[compLexity Gaming]]}}</ref>
+|n3=December 29th - '''[[compLexity Gaming]]''' sign {{player|Rickeh|flag=au}} and {{player|n0thing|flag=us}} to complete the major lineup. <ref name="Rickeh joins compLexity and n0thing standin">{{cite web|url=http://www.complexitygaming.com/articles/news/press/4935/additions-to-col.cs|title=Additions to coL.cs|date=2018-12-28|author=Andrew "[[aMies]]" Miesner|publisher=[[compLexity Gaming]]}}</ref>
+|n4=January 13th - '''[[ESL]]''' announce the final confirmed rosters for the Major & Minor Championships; {{player|nex|flag=de}} will act as coach for '''[[BIG]]'''; {{player|Warden|flag=us}} will coach '''[[compLexity Gaming]]'''. <ref name="final rosters">{{cite web|url=https://twitter.com/IEM/status/1084501735882805248|title=All CS:GO Minor & Major teams have submitted and confirmed their rosters for the IEM Katowice 2019 competition|publisher=[[ESL]]|date=2019-01-13}}</ref>
+}}
+}}
+{{TeamCard
+|team=BIG
+|p1=gob b
+|p2=tabseN
+|p3=nex
+|p4=tiziaN
+|p5=XANTARES
+|c= <!--possibly, keep for now until confirmed as he is in the roster submitted to ESL--> <!--smooya was submitted to ESL as a player, not a coach -->
+|qualifier=[[FACEIT/2018/Major|London Major 2018]]
+|inotes={{NoteBig
+|n1=December 23rd - '''[[BIG]]''' sign {{player|XANTARES|flag=tr}} and bench {{player|nex|flag=de}}. <ref name="XANTARES joins">{{cite web|url=https://bigclan.gg/bigxantares/|title=CS:GO Update – Welcome İsmailcan “XANTARES” Dörtkardeş|date=2018-12-23|publisher=[[BIG]]}}</ref>
+|n2=January 13th - '''[[ESL]]''' announce the final confirmed rosters for the Major & Minor Championships; {{player|nex|flag=de}} will act as coach for '''[[BIG]]'''; {{player|Warden|flag=us}} will coach '''[[compLexity Gaming]]'''. <ref name="final rosters">{{cite web|url=https://twitter.com/IEM/status/1084501735882805248|title=All CS:GO Minor & Major teams have submitted and confirmed their rosters for the IEM Katowice 2019 competition|publisher=[[ESL]]|date=2019-01-13}}</ref>
+|n3=February 1st - {{player|smooya|flag=uk}} steps down from the active roster; {{player|nex|flag=de}} returns. <ref name="smooya steps down, nex returns">{{cite web|url=https://www.bigclan.gg/goodbyesmooya|date=2019-02-01|title=Goodbye Smooya|publisher=[[BIG]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=HellRaisers
+|p1=ANGE1
+|p2=DeadFox
+|p3=woxic
+|p4=ISSAA
+|p5=Hobbit
+|c=ami
+|qualifier=[[FACEIT/2018/Major|London Major 2018]]
+|inotes={{NoteBig
+|n1=November 8th - '''[[HellRaisers]]''' replace {{player|bondik|flag=ua}} with {{player|Hobbit|flag=kz}}. <ref name="Hobbit to HR">{{cite web|url=http://hellraisers.pro/en/news/5583-hobbit-joins-hellraisers-bondik-is-a-free-agent-now|date=2018-11-08|title=Hobbit Joins HellRaisers. Bondik is a Free Agent now|publisher=[[HellRaisers]]}}</ref>
+|n2=December 22nd - '''[[HellRaisers]]''' promote {{player|ami|flag=ua}} to coach as {{player|Johnta|flag=ua}} leaves. <ref name="johnta leaves">{{cite web|url=http://hellraisers.pro/en/news/5594-hellraisers-cs-go-coaching-staff-changes|title=HellRaisers.CS:GO Coaching Staff Changes|publisher=[[HellRaisers]]|date=2018-12-22}}</ref>
+}}
+}}
+{{TeamCard
+|team=FaZe Clan
+|p1=rain
+|p2=NiKo
+|p3=GuardiaN
+|p4=olofmeister
+|p5=AdreN |p5link=AdreN (Kazakh player)
+|c=YNk
+|qualifier=[[FACEIT/2018/Major|London Major 2018]]
+|inotes={{NoteBig
+|n1=December 16th - '''[[FaZe Clan]]''' bench {{player|karrigan|flag=dk}}. <ref name="karrigan benched">{{cite web|url=https://twitter.com/FaZeUpdate/status/1074247007408148480?s=19|title=CS:GO update: Today Karrigan is benched with immediate effect, more news to follow.|date=2018-12-16|publisher=[[FaZe Clan]]}}</ref>
+|n2=January 5th - '''[[FaZe Clan]]''' lose {{player|RobbaN|flag=se}} who steps down as coach. <ref name="RobbaN steps down">{{cite web|url=https://twitter.com/FaZeClan/status/1081676888500649984|date=2019-01-05|title=Today, RobbaN announces he is stepping down as Head Coach.|publisher=[[FaZe Clan]]}}</ref>
+|n3=January 6th - '''[[FaZe Clan]]''' sign {{player|AdreN|flag=kz|link=AdreN (Kazakh player)}} to complete their Major lineup and add {{player|YNk|flag=rs}} as the team's new coach. <ref name="AdreN stand-in to FaZe">{{cite web|url=https://twitter.com/FaZeClan/status/1082052349726646272|title=OFFICIAL: @AdreNcs will stand-in as FaZe CS:GO's 5th player through the Major, & @YNk has signed on to coach the team|date=2019-01-06|publisher=[[FaZe Clan]]}}</ref>
+}}
+}}
+{{TeamCard columns end}}
+
+===The Returning Challengers===
+{{TeamCard columns start|cols=3}}
+{{TeamCard
+|team=Ninjas in Pyjamas
+|p1=f0rest
+|p2=GeT_RiGhT
+|p3=REZ
+|p4=dennis
+|p5=Lekr0
+|c=pita
+|qualifier=[[FACEIT/2018/Major|London Major 2018]]
+}}
+{{TeamCard
+|team=Fnatic
+|p1=KRIMZ
+|p2=JW
+|p3=Xizt
+|p4=twist
+|p5=Brollan
+|c=Jumpy
+|qualifier=[[FACEIT/2018/Major|London Major 2018]]
+|inotes={{NoteBig
+|n1=September 21st - '''[[Fnatic]]''' bench {{player|flusha|flag=se}}. <ref name="flusha benched">{{cite web|url=https://fnatic.com/articles/csgo-post-faceit-major-roster-update|title=Post-FACEIT Major Roster Update|date=2018-09-21|publisher=[[Fnatic]]}}</ref>
+|n2=October 2nd - '''[[Fnatic]]''' bench {{player|draken|link=draken (William Sundin)|flag=se}} and acquire {{player|twist|flag=se}} from '''[[Red Reserve]]'''. <ref name="twist joins fnatic">{{cite web|url=https://fnatic.com/articles/csgo-twist-returns|date=2018-10-02|title=twist Returns|publisher=[[Fnatic]]}}</ref>
+|n3=October 17th - '''[[Fnatic]]''' acquire {{player|Brollan|flag=se}} from '''[[Red Reserve]]'''. <ref name="Brollan joins fnatic">{{cite web|url=https://www.fnatic.com/articles/csgo-brollan-becomes-our-fifth|date=2018-10-17|title=Brollan becomes our fifth|publisher=[[Fnatic]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=G2 Esports
+|p1=shox
+|p2=bodyy
+|p3=kennyS
+|p4=Lucky |p4link=Lucky (French player)
+|p5=JACKZ
+|c=maLeK
+|qualifier=[[FACEIT/2018/Major|London Major 2018]]
+|inotes={{NoteBig
+|n1=November 26th - '''[[G2 Esports]]''' replace {{player|SmithZz|flag=fr}} and {{player|Ex6TenZ|flag=be}} with {{player|Lucky|link=Lucky (French player)|flag=fr}} and {{player|JACKZ|flag=fr}}, and sign {{player|maLeK|flag=fr}} as coach. <ref name="G2 Lucky, JaCkz and maLeK">{{cite web|url=https://www.g2esports.com/reshuffle-csgo-roster-structure-update/|title=#reshuffle – CS:GO Roster and Structure Update|publisher=[[G2 Esports]]|date=12-11-26}}</ref>
+}}
+}}
+{{TeamCard
+|team=Vega Squadron
+|p1=chopper
+|p2=jR
+|p3=hutji
+|p4=crush
+|p5=tonyblack
+|c=Fierce
+|qualifier=[[FACEIT/2018/Major|London Major 2018]]
+}}
+{{TeamCard
+|team=Cloud9
+|p1=autimatic
+|p2=RUSH
+|p3=flusha
+|p4=kioShiMa
+|p5=Zellsis
+|c=
+|qualifier=[[FACEIT/2018/Major|London Major 2018]]
+|inotes={{NoteBig
+|n1=September 25th - '''[[Cloud9]]''' sign {{player|flusha|flag=se}}. <ref name="C9 flusha">{{cite web|url=http://cloud9.gg/news/csgo-flusha-styko|title=Cloud9 CS:GO Sign flusha, Release STYKO|date=2018-09-25|author=[[John Nomis]]|publisher=[[Cloud9]]}}</ref>
+|n2=October 16th - '''[[Cloud9]]''' bench {{player|Skadoodle|flag=us}}. <ref name="Skadoodle inactive2">{{cite web|url=http://cloud9.gg/news/skadoodle-new-horizons|title=Skadoodle Stepping Back From Competitive CS:GO|date=2018-10-16|author=[[John Nomis]]|publisher=[[Cloud9]]}}</ref>
+|n3=November 17th - '''[[Cloud9]]''' acquire {{player|kioShiMa|flag=fr}}. <ref name="kioShiMa joins Cloud9">{{cite web|url=http://cloud9.gg/news/csgo-welcomes-kioshima|title=Cloud9 CS:GO Welcomes kioShiMa|date=2018-11-17|author=[[John Nomis]]|publisher=[[Cloud9]]}}</ref>
+|n4=January 13th - '''[[ESL]]''' announce the final confirmed rosters for the Major & Minor Championships; {{player|Zellsis|flag=us}} was registered as coach for '''[[Cloud9]]'''. <ref name="final rosters"/>
+|n5=February 3rd - {{player|Zellsis|flag=us}} confirms that he is playing in the Major in place of {{player|Golden|flag=se}}. <ref name=zellsis playing">{{cite web|url=https://twitter.com/Zellsis/status/1092211049439334407|title=One week into our bootcamp in Poland with another week and a half left before competition starts.|date=2019-02-03|author=Jordan "[[Zellsis]]" Montemurro}}</ref>
+}}
+}}
+{{TeamCard
+|team=TYLOO
+|p1=somebody
+|p2=BnTeT
+|p3=xccurate
+|p4=Summer
+|p5=Attacker
+|c=Johnta
+|qualifier=[[FACEIT/2018/Major|London Major 2018]]
+|inotes={{NoteBig
+|n1=January 1st - '''[[TYLOO]]''' release {{Player|captainMo|flag=cn}} and {{player|DD|flag=cn}}. {{player|Summer|flag=cn}} and {{Player|Attacker|flag=cn}} are acquired on a three-month loan from '''[[Flash Gaming]]'''. <ref name="flash loan two">{{cite web|url=https://www.hltv.org/news/25742/attacker-summer-return-to-tyloo|title=AttackeR, Summer return to TYLOO|date=2019-01-01|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+|n2=January 11th - '''[[TYLOO]]''' add {{Player|Johnta|flag=ua}} as coach. <ref name="johnta appointed as coach">{{cite web|url=https://twitter.com/tyloogaming/status/1083667855034351616|title=Today we are proud to announce the addition of the Ukrainian Counter-Strike veteran @JohntaCSGO to our CSGO roster|date=2019-01-11|author=[[TYLOO]]}}</ref>
+}}
+}}
+{{TeamCard columns end}}
+:<small>'''Note:''' The 15-16<sup>th</sup> place teams from the previous Major are no longer automatically invited. <ref name="rip shit teams">{{cite web|url=http://blog.counter-strike.net/index.php/2018/08/20904/|title=Winning is Everything|date=2018-08-28|publisher=[[Valve]]}}</ref></small>
+
+===The Minor Challengers===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=ENCE
+|p1=allu
+|p2=Aleksib
+|p3=sergej
+|p4=Aerial
+|p5=xseveN
+|c=Twista
+|qualifier=[[Minor Championship/2019/Katowice/Europe|Europe Minor #1]]
+}}
+{{TeamCard
+|team=NRG Esports
+|p1=FugLy
+|p2=daps
+|p3=Brehze
+|p4=CeRq
+|p5=Ethan
+|c=ImAPet
+|qualifier=[[Minor Championship/2019/Katowice/Americas|Americas Minor #1]]
+}}
+{{TeamCard
+|team=AVANGAR
+|p1=buster
+|p2=KrizzeN
+|p3=qikert
+|p4=Jame
+|p5=fitch
+|c=dastan
+|qualifier=[[Minor Championship/2019/Katowice/CIS|CIS Minor #1]]
+}}
+{{TeamCard
+|team=Renegades
+|p1=AZR
+|p2=jks
+|p3=jkaem
+|p4=Liazz
+|p5=Gratisfaction
+|c=kassad
+|qualifier=[[Minor Championship/2019/Katowice/Asia|Asia Minor #1]]
+}}
+{{TeamCard
+|team=Team Vitality
+|p1=NBK-
+|p2=apEX
+|p3=RpK
+|p4=ZywOo
+|p5=ALEX |p5link=ALEX (British player)
+|c=XTQZZZ
+|qualifier=[[Minor Championship/2019/Katowice/Europe|Europe Minor #2]]
+}}
+{{TeamCard
+|team=FURIA Esports
+|p1=yuurih
+|p2=arT
+|p3=VINI
+|p4=KSCERATO
+|p5=ableJ
+|c=guerri
+|qualifier=[[Minor Championship/2019/Katowice/Americas|Americas Minor #2]]
+}}
+{{TeamCard
+|team=Team Spirit
+|p1=COLDYY1
+|p2=S0tF1k
+|p3=DavCost
+|p4=Dima
+|p5=somedieyoung
+|c=Certus
+|qualifier=[[Minor Championship/2019/Katowice/CIS|CIS Minor #2]]
+}}
+{{TeamCard
+|team=Grayhound Gaming
+|p1=erkaSt
+|p2=dexter
+|p3=DickStacy
+|p4=malta
+|p5=sterling
+|c=
+|qualifier=[[Minor Championship/2019/Katowice/Asia|Asia Minor #2]]
+}}
+{{TeamCard
+|team=Winstrike Team
+|p1=Boombl4
+|p2=Kvik
+|p3=n0rb3r7
+|p4=WorldEdit
+|p5=wayLander
+|c=iksou
+|qualifier=[[Intel Extreme Masters/Season XIII/World Championship/Minor Qualifier|Minors' 3<sup>rd</sup> Place Play-In]]
+}}
+{{TeamCard
+|team=ViCi Gaming
+|p1=zhokiNg
+|p2=Freeman
+|p3=aumaN
+|p4=advent
+|p5=kaze
+|qualifier=[[Intel Extreme Masters/Season XIII/World Championship/Minor Qualifier|Minors' 3<sup>rd</sup> Place Play-In]]
+}}
+{{TeamCard columns end}}
+:<small>'''Note:''' The slots opened up by the removal of two returning teams from the previous Major will be filled by a qualifier played by the 3<sup>rd</sup> place teams from the Minors. <ref name="rip shit teams">{{cite web|url=http://blog.counter-strike.net/index.php/2018/08/20904/|title=Winning is Everything|date=2018-08-28|publisher=[[Valve]]}}</ref></small>
+
+==Results==
+===New Challengers Stage===
+{{LPDB storage|false}}<!--
+-->{{#section:Intel Extreme Masters/Season XIII/World Championship/Challengers Stage|Results}}
+&nbsp;''[[Intel Extreme Masters/Season XIII/World Championship/Challengers Stage|Click here for detailed results of '''The New Challengers Stage''' matches]]''
+
+===New Legends Stage===
+{{#section:Intel Extreme Masters/Season XIII/World Championship/Legends Stage|Results}}
+&nbsp;''[[Intel Extreme Masters/Season XIII/World Championship/Legends Stage|Click here for detailed results of '''The New Legends Stage''' matches]]''
+
+===New Champions Stage===
+<span class="mobile-hide">[[File:Pasha takes out the cup at IEM Katowice Major 2019.jpg|thumbnail|310px|[[pashaBiceps]] bringing out the trophy]]</span>
+{{ShowBracket|id=NIV7IH9F2H}}
+
+==Showmatch==
+{{box|start|padding=2em}}
+{{ShowBracket|id=1fQkA469Ax}}
+
+{{box|break}}
+{{#section:Intel Extreme Masters/Season XIII/World Championship/Showmatch|About}}
+
+
+''For more details about the Showmatch, [[/Showmatch|click here]]''
+{{box|end}}<!--
+-->{{LPDB storage|true}}
+
+==Additional Content==
+<div>
+===Streams===
+<section begin="streams"/>{{box|start|padding=2em}}
+<section begin="streams-primary"/>{{Streams|title=Primary
+|lang1=usuk |twitch1=ESLCS |youtube1=eslcs |ytmultiple1=true |facebook1=WatchIEM |steamtv1=csgo
+|lang2=ru |twitch2=csruhub
+|lang3=fr |twitch3=esl_csgo_fr
+|lang4=de |twitch4=esl_99damage
+|lang5=es |twitch5=esl_csgo_es
+|lang6=pl |twitch6=esl_csgo_pl |youtube6=channel/UCBHKz5QakSAs3QxN_xVfdKw
+|lang7=pt |twitch7=rtparenacsgo
+|lang8=bg |twitch8=HFTVRed
+|lang9=cz |twitch9=esl_czsk |youtube9=channel/UCinzddht_OlFfYwjFIiqisQ |ytmultiple9=true |facebook9=ESLCZSK
+|lang10=hu |twitch10=esporthucs
+|lang11=tr |twitch11=esl_csgo_tr |youtube11=channel/UChDDMBG6ONv_Wy84O_NciBg
+|lang12=br |twitch12=esl_brazil |youtube12=channel/UC08HopQWuwfbU29goawN0dg |facebook12=ESLCSGOBrasil
+|lang13=mx |twitch13=ESL_LatAm |facebook13=ESLlatam
+|lang14=cn |huomao14=10433 |huya14=esl
+|lang15=id |twitch15=esl_supremeleague |youtube15=channel/UCCDLPe6z3wqto9-BsGVz8jA
+|lang16=vn |youtube16=channel/UCH3TuDb9oyj_SKf8kS9jJXg
+|lang17=world |stream17=https://live.intelextrememasters.com
+}}<section end="streams-primary"/>
+{{box|break}}
+{{Streams|title=Secondary
+|lang1=usuk |twitch1=ESLCSb |youtube1=eslcs |ytmultiple1=true |facebook1=WatchIEM
+|lang2=ru |twitch2=csruhub2
+|lang3=fr |twitch3=esl_csgo_fr2
+|lang4=de |twitch4=esl_99damage1
+|lang5=br |twitch5=esl_csgo_br
+}}
+{{box|end}}<section end="streams"/>
+
+===Previews===
+* {{ExternalMediaLink
+|date=2018-10-23
+|link=https://www.youtube.com/watch?v=YJ3iWEK8aQM&t=17s
+|title=IEM Katowice 2019: What is a Major?
+|by=ESL
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2019-02-11
+|link=https://luckbox.com/esports-news/article/iem-katowice-2019-new-challengers-preview
+|title=IEM Katowice 2019: New Challengers Stage preview
+|by=Luckbox
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2019-02-11
+|link=https://www.hltv.org/news/26042/iem-katowice-major-new-challengers-stage-viewers-guide
+|title=IEM Katowice Major New Challengers Stage viewer's guide
+|by=eZlo
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2019-02-11
+|link=https://www.hltv.org/news/26044/the-genesis-of-winstrike
+|title=The genesis of Winstrike
+|by=Aleksei_L
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2019-02-12
+|link=https://www.hltv.org/news/26041/iem-katowice-preview-returning-challengers
+|title=IEM Katowice preview: Returning Challengers
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2019-02-12
+|link=https://www.hltv.org/news/26046/all-the-rage-furia-out-to-make-their-mark-at-iem-katowice
+|title=All-the-rage FURIA out to make their mark at IEM Katowice
+|by=MIRAA
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2019-02-12
+|link=https://www.hltv.org/news/26047/the-growing-pains-of-grayhound
+|title=The growing pains of Grayhound
+|by=Professeur
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2019-02-12
+|link=https://www.hltv.org/news/26043/iem-katowice-preview-minor-challengers
+|title=IEM Katowice Preview: Minor Challengers
+|by=LucasAM
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2019-02-19
+|link=https://www.hltv.org/news/26109/iem-katowice-major-new-legends-stage-viewers-guide
+|title=IEM Katowice Major New Legends Stage viewer's guide
+|by=martiicsgo
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2019-02-19
+|link=https://www.hltv.org/news/26112/iem-katowice-preview-current-legends
+|title=IEM Katowice preview: Current Legends
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2019-02-25
+|link=https://luckbox.com/esports-news/article/iem-katowice-2019-what-is-par-for-ynk-at-the-major
+|title=What can we expect from FaZe and YNk?
+|by=Tim Masters
+|of=Luckbox.com
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2019-02-26
+|link=https://www.hltv.org/news/26173/iem-katowice-major-new-champions-stage-viewers-guide
+|title=IEM Katowice Major New Champions stage viewer's guide
+|by=Aleksei_L
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2019-02-27
+|link=https://www.hltv.org/news/26182/iem-katowice-quarter-finals-preview
+|title=IEM Katowice quarter-finals preview
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2019-03-03
+|link=https://www.hltv.org/news/26209/iem-katowice-grand-final-preview
+|title=IEM Katowice grand final preview
+|by=BenjaCS
+|of=HLTV
+|type=preview
+}}
+<!--
+* {{ExternalMediaLink
+|date=
+|link=
+|title=
+|by=
+|of=[[HLTV]]
+|type=
+}}
+-->
+
+===Conclusions===
+* {{ExternalMediaLink
+|date=2019-03-03
+|link=https://www.hltv.org/news/26216/astralis-equal-fnatics-major-record-with-katowice-triumph
+|title=Astralis beat ENCE 2-0 to win IEM Katowice and secure third Major crown
+|by=MIRAA
+|of=HLTV
+|type=conclusion
+}}
+* {{ExternalMediaLink
+|date=2019-03-03
+|link=https://www.hltv.org/news/26212/magisk-claims-iem-katowice-mvp-award
+|title=Magisk claims IEM Katowice MVP award
+|by=MIRAA
+|of=HLTV
+|type=conclusion
+}}
+* {{ExternalMediaLink
+|date=2019-03-07
+|link=https://www.vpesports.com/csgo/stuchius-top-six-players-at-iem-katowice-2019/
+|title=Stuchiu’s top six players at IEM Katowice 2019
+|by=Stuchiu
+|of=VPEsports
+|type=conclusion
+}}
+* {{ExternalMediaLink
+|date=2019-03-08
+|link=https://www.hltv.org/news/26242/winners-and-losers-of-iem-katowice-major
+|title=Winners and Losers of IEM Katowice Major
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=conclusion
+}}
+* {{ExternalMediaLink
+|date=2019-03-09
+|link=https://www.hltv.org/news/26254/iem-katowice-major-the-evps
+|title=IEM Katowice Major: the EVPs
+|by=MIRAA
+|of=HLTV
+|type=conclusion
+}}
+
+===Interviews===
+=====New Challengers Stage=====
+* {{TeamIcon|vitality}} {{ExternalMediaLink
+|date=2019-02-13
+|link=https://www.hltv.org/news/26062/apex-it-feels-like-we-have-pressure-on-ourselves-because-its-a-major
+|title=apEX: "It feels like we have pressure on ourselves because it's a Major
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=apEX
+|type=interview
+}}
+* {{TeamIcon|vega}} {{ExternalMediaLink
+|date=2019-02-13
+|link=https://www.hltv.org/news/26064/hutji-we-sometimes-play-like-sht-online-but-we-know-we-come-to-lan-and-do-things-differently
+|title=hutji: "We sometimes play like sh*t online, but we know we come to LAN and do things differently
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=hutji
+|type=interview
+}}
+* {{TeamIcon|winstrike}} {{ExternalMediaLink
+|date=2019-02-14
+|link=https://www.hltv.org/news/26071/kvik-we-didnt-really-practice-train-a-lot-we-didnt-think-our-train-was-that-good-to-play-here
+|title=Kvik: "We didn't really practice Train a lot, we didn't think our Train was that good to play here"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Kvik
+|type=interview
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2019-02-14
+|link=https://www.hltv.org/news/26076/jw-we-got-caught-up-in-a-mindset-where-we-started-to-focus-more-on-the-negative-things-around-us
+|title=JW: "We got caught up in a mindset where we started to focus more on the negative things around us"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=JW
+|type=interview
+}}
+* {{TeamIcon|rng}} {{ExternalMediaLink
+|date=2019-02-14
+|link=https://www.hltv.org/news/26078/kassad-we-worked-really-really-hard-and-this-is-the-result-of-it
+|title=kassad: "We worked really, really hard and this is the result of it"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=kassad
+|type=interview
+}}
+* {{TeamIcon|nrg}} {{ExternalMediaLink
+|date=2019-02-14
+|link=https://www.hltv.org/news/26080/imapet-the-biggest-problem-for-the-teams-upset-by-vici-and-winstrike-is-map-decision
+|title=ImAPet: "The biggest problem for the teams upset by (ViCi and Winstrike) is map decision"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=ImAPet
+|type=interview
+}}
+* {{TeamIcon|avangar}} {{ExternalMediaLink
+|date=2019-02-14
+|link=https://www.youtube.com/watch?v=0uM8YyLZjtE
+|title=fitch: "Winning CIS Minor puts a lot of pressure on us"
+|by=Marcin Gabren
+|of=Cybersport.pl
+|player=fitch
+|type=interview
+}}
+* {{TeamIcon|vitality}} {{ExternalMediaLink
+|date=2019-02-15
+|link=https://www.hltv.org/news/26082/alex-especially-on-nuke-we-had-no-idea-vici-would-be-this-resilient
+|title=ALEX: "Especially on Nuke, we had no idea ViCi would be this resilient"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=ALEX (British player)
+|type=interview
+}}
+* {{TeamIcon|avangar}} {{ExternalMediaLink
+|date=2019-02-15
+|link=https://www.hltv.org/news/26086/qikert-in-the-last-round-krizzen-said-fck-it-im-going-to-kill-them-and-he-did
+|title=qikert: "In the last round, KrizzeN said 'f*ck it, I'm going to kill them' and he did"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=qikert
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2019-02-15
+|link=https://www.youtube.com/watch?v=rk8zFAWs6A8
+|title=KRIMZ: "We've put too much pressure on ourselves before IEM Katowice"
+|by=Marcin Gabren
+|of=Cybersport.pl
+|player=KRIMZ
+|type=interview
+}}
+* {{TeamIcon|ence}} {{ExternalMediaLink
+|date=2019-02-16
+|link=https://www.hltv.org/news/26087/aleksib-aug-is-boosting-the-ct-sides-at-the-moment-people-feel-really-confident-to-take-aim-duels
+|title=Aleksib: "AUG is boosting the CT sides at the moment, people feel really confident to take aim duels
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Aleksib
+|type=interview
+}}
+* {{TeamIcon|ence}} {{ExternalMediaLink
+|date=2019-02-16
+|link=https://www.youtube.com/watch?v=PypuJYZRsCY
+|title=Twista: "CT side is so much easier because of AUGs, it's ridiculous"
+|by=Marcin Gabren
+|of=Cybersport.pl
+|player=Twista
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2019-02-16
+|link=https://www.hltv.org/news/26089/lekr0-we-disagreed-on-the-train-pick-vs-winstrike-it-affected-our-mentality-going-into-the-match
+|title=Lekr0: "We disagreed on the Train pick vs. Winstrike, It affected our mentality going into the match"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Lekr0
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2019-02-16
+|link=https://www.hltv.org/news/26092/shox-we-werent-ready-to-play-under-the-pressure-of-the-major-we-finally-managed-to-switch-that-off
+|title=shox: "We weren't ready to play under the pressure of the Major; we finally managed to switch that off"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=shox
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2019-02-17
+|link=https://www.hltv.org/news/26095/autimatic-if-anything-the-1-16-loss-on-mirage-made-me-really-mad
+|title=autimatic: "If anything, (the 1-16 loss on Mirage) made me really mad"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=autimatic
+|type=interview
+}}
+* {{TeamIcon|g2e}} {{ExternalMediaLink
+|date=2019-02-17
+|link=https://www.hltv.org/news/26100/lucky-i-dont-struggle-with-pressure-that-much-playing-with-veterans-like-kennys-and-shox-helps
+|title=Lucky: "I don't struggle with pressure that much; playing with veterans like KennyS and shox helps"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Lucky (French player)
+|type=interview
+}}
+* {{TeamIcon|g2e}} {{ExternalMediaLink
+|date=2019-02-18
+|link=https://www.youtube.com/watch?v=lgHixWIH8hE
+|title=shox: "If we want to keep being G2 members, we just have to achieve what we have to"
+|by=Marcin Gabren
+|of=Cybersport.pl
+|player=shox
+|type=interview
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2019-02-
+|link=
+|title=
+|by=
+|of=HLTV
+|player=
+|type=
+}}
+-->
+
+=====New Legends Stage=====
+* {{TeamIcon|hr}} {{ExternalMediaLink
+|date=2019-02-19
+|link=https://www.hltv.org/news/26111/ange1-i-have-not-left-my-mark-on-the-history-of-csgo-i-am-still-on-my-way-i-hope-i-have-enough-time
+|title=ANGE1: "I have not left my mark on the history of CS:GO. I am still on my way. I hope I have enough time"
+|by=Professeur
+|of=HLTV
+|player=ANGE1
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2019-02-20
+|link=https://www.hltv.org/news/26119/s1mple-zeus-likes-to-joke-sometimes-everyone-understands-this-is-the-most-important-tournament
+|title=s1mple: "Zeus likes to joke sometimes; everyone understands this is the most important tournament"
+|by=Professeur
+|of=HLTV
+|player=s1mple
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2019-02-20
+|link=https://www.hltv.org/news/26124/adren-right-now-im-just-very-focused-on-the-strategic-side
+|title=adreN: "Right now I'm just very focused on the strategic side"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=adreN (American player)
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2019-02-20
+|link=https://www.youtube.com/watch?v=REja-Jx8qxc
+|title=zews: "We had a few options, but felps was the one, who showed the most emotions"
+|by=Marcin Gabren
+|of=Cybersport.pl
+|player=zews
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2019-02-20
+|link=https://www.hltv.org/news/26127/taco-we-were-all-nervous-at-the-beginning-of-the-match-against-cloud9
+|title=TACO: "We were all nervous at the beginning of the match against Cloud9"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=zews
+|type=interview
+}}
+* {{TeamIcon|avangar}} {{ExternalMediaLink
+|date=2019-02-20
+|link=https://www.hltv.org/news/26126/fitch-it-feels-bad-when-all-of-the-teams-rank-you-next-to-last-at-the-major
+|title=fitch: "It feels bad when all of the teams rank you next-to-last at the Major"
+|by=Professeur
+|of=HLTV
+|player=fitch
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2019-02-21
+|link=https://www.hltv.org/news/26134/guardian-i-know-we-are-well-prepared-but-something-happened-we-arent-playing-calm-cs
+|title=GuardiaN: "I know we are well prepared, but something happened; we aren't playing calm CS"
+|by=Professeur
+|of=HLTV
+|player=GuardiaN
+|type=interview
+}}
+* {{TeamIcon|hr}} {{ExternalMediaLink
+|date=2019-02-21
+|link=https://www.hltv.org/news/26137/hobbit-we-came-here-with-big-confidence-but-we-havent-shown-our-game-at-all
+|title=Hobbit: "We came here with big confidence, (but) we haven't shown our game at all"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Hobbit
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2019-02-21
+|link=https://www.hltv.org/news/26140/gla1ve-if-theres-one-map-where-its-possible-for-us-to-drop-a-14-5-lead-its-definitely-mirage-t-side
+|title=gla1ve: "If there's one map where it's possible for us to drop a 14-5 lead, it's definitely Mirage T side"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=gla1ve
+|type=interview
+}}
+*{{TeamIcon|FaZe}}{{ExternalMediaLink
+|date=2019-02-21
+|link=https://www.tipsport.cz/clanek/11787-guardian-si-v-katowicich-na-top-4-veri
+|title=GuardiaN si v Katowicích na TOP 4 věří
+|trans_title=GuardiaN believes in a TOP 4 placement at Katowice
+|language=cz
+|by=Tipsport
+|player=GuardiaN
+|type=interview
+}}
+* {{TeamIcon|col}} {{ExternalMediaLink
+|date=2019-02-22
+|link=https://www.hltv.org/news/26144/stanislaw-it-is-going-to-be-up-to-n0thing-to-see-where-he-wants-to-take-this
+|title=stanislaw: "It is going to be up to n0thing to see where he wants to take this"
+|by=Professeur
+|of=HLTV
+|player=stanislaw
+|type=interview
+}}
+* {{TeamIcon|nrg}} {{ExternalMediaLink
+|date=2019-02-22
+|link=https://www.hltv.org/news/26147/daps-some-analysts-said-we-lost-because-of-the-maps-we-picked-which-i-heavily-disagree-with
+|title=daps: "Some analysts said we lost because of the maps we picked, which I heavily disagree with"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=daps
+|type=interview
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2019-02-22
+|link=https://www.hltv.org/news/26149/gob-b-today-i-woke-up-went-back-to-dm-and-just-grinded-it-out-i-know-how-to-come-back-ive-done-it-many-times
+|title=gob b: "Today I woke up, went back to DM and just grinded it out; I know how to come back, I've done it many times"
+|by=Professeur
+|of=HLTV
+|player=gob b
+|type=interview
+}}
+* {{TeamIcon|complexity}} {{ExternalMediaLink
+|date=2019-02-22
+|link=https://www.youtube.com/watch?v=HsABaZdcgCE&gl=GB
+|title=n0thing: "It's like riding a bike. You can't just forget how to play"
+|by=Marcin Gabren
+|of=Cybersport.pl
+|player=n0thing
+|type=interview
+}}
+* {{TeamIcon|ence}} {{ExternalMediaLink
+|date=2019-02-22
+|link=https://www.hltv.org/news/26151/allu-so-far-at-this-tournament-weve-shown-almost-nothing-of-what-we-can-do
+|title=allu: "So far at this tournament we've shown almost nothing of what we can do"
+|by=Professeur
+|of=HLTV
+|player=allu
+|type=interview
+}}
+* {{TeamIcon|renegades}} {{ExternalMediaLink
+|date=2019-02-23
+|link=https://www.youtube.com/watch?v=f9mfxQEMEfM
+|title=kassad: "I couldn't be the guy who is gonna sit there and collect paychecks"
+|by=Adam Suski
+|of=Cybersport.pl
+|player=kassad
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2019-02-23
+|link=https://www.hltv.org/news/26157/dennis-in-officials-it-feels-like-im-playing-a-game-i-dont-know-how-to-play
+|title=dennis: "(In officials) it feels like I'm playing a game I don't know how to play"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=dennis
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2019-02-23
+|link=https://www.youtube.com/watch?v=nNQGg1Sp0Tc
+|title=f0rest: "My hunger to reach the trophy in Katowice will never die out"
+|by=Krzysztof Kuczyński
+|of=Cybersport.pl
+|player=f0rest
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2019-02-23
+|link=https://starladder.com/en/news/get_right-when-i-get-to-the-point-that-i-am-not-carrying-anymore-i-would-give-my-spot-to-someone-else
+|title=GeT_RiGhT: "When I get to the point that I am not carrying anymore, I will give my spot to someone else"
+|by=EllanarkJesus
+|of=StarLadder
+|player=GeT_RiGhT
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2019-02-24
+|link=https://www.youtube.com/watch?v=lYNlAw90uZY
+|title=Magisk: "I don't mind people being so far behind us"
+|by=Krzysztof Kuczyński
+|of=Cybersport.pl
+|player=Magisk
+|type=interview
+}}
+* {{TeamIcon|rng}} {{ExternalMediaLink
+|date=2019-02-25
+|link=https://www.youtube.com/watch?v=jWRquhrAIs0
+|title=Gratisfaction: "Still feels like I'm dreaming"
+|by=Professeur
+|of=HLTV
+|player=Gratisfaction
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2019-02-25
+|link=https://www.hltv.org/news/26169/flamie-avangars-problem-was-that-they-were-a-bit-scared-to-win-all-they-need-is-confidence
+|title=flamie: "AVANGAR's problem was that they were a bit scared to win; all they need is confidence"
+|by=Professeur
+|of=HLTV
+|player=flamie
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2019-02-26
+|link=https://www.hltv.org/news/26174/fallen-with-every-match-we-play-we-learn-something-new
+|title=FalleN: "With every match we play we learn something new"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=FalleN
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2019-02-26
+|link=https://www.hltv.org/news/26175/twistzz-to-be-fair-i-dont-consider-myself-a-star-player
+|title=Twistzz: "To be fair, I don't consider myself a star player"
+|by=Professeur
+|of=HLTV
+|player=Twistzz
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2019-02-27
+|link=https://www.hltv.org/news/26178/zonic-any-changes-to-the-game-do-not-benefit-us-at-the-moment
+|title=zonic: "Any changes to the game do not benefit us at the moment"
+|by=Professeur
+|of=HLTV
+|player=zonic
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2019-02-27
+|link=https://starladder.com/en/news/nitr0-if-we-beat-astralis-here-we-might-be-the-best-team-in-the-world-this-year
+|title=nitr0: "If we beat Astralis here, we might be the best team in the world this year"
+|by=EllanarkJesus
+|of=StarLadder
+|player=nitr0
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2019-02-28
+|link=https://starladder.com/en/news/zeus-psychologically-we-are-ready-to-take-the-fight-to-any-team
+|title=Zeus: "Psychologically, we are ready to take the fight to any team"
+|by=EllanarkJesus
+|of=StarLadder
+|player=Zeus (Ukrainian player)
+|type=interview
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2019-02-
+|link=
+|title=
+|by= "[[]]"
+|of=HLTV
+|player=
+|type=
+}}
+-->
+
+=====New Champions Stage=====
+* {{TeamIcon|rng}} {{ExternalMediaLink
+|date=2019-03-01
+|link=https://www.hltv.org/news/26193/jkaem-renegades-without-a-doubt-saved-my-career-i-am-very-glad-for-the-opportunity-they-gave-me
+|title=jkaem: "Renegades without a doubt saved my career; I am very glad for the opportunity they gave me"
+|by=MIRAA
+|of=HLTV
+|player=jkaem
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2019-03-01
+|link=https://www.hltv.org/news/26197/niko-ynk-is-staying-100-and-adren-is-also-staying-for-some-more-time
+|title=NiKo: "YNk is staying 100% and AdreN is also staying for some more time"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=NiKo
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2019-03-01
+|link=https://www.hltv.org/news/26199/coldzera-renegades-pick-of-dust2-was-good-for-us-we-were-going-to-pick-it
+|title=coldzera: "Renegades' pick of Dust2 was good for us; we were going to pick it"
+|by=Professeur
+|of=HLTV
+|player=coldzera
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2019-03-01
+|link=https://www.hltv.org/news/26200/magisk-when-we-play-well-as-a-team-and-individually-we-should-always-win-against-almost-any-team
+|title=Magisk: "When we play well as a team and individually we should always win against almost any team"
+|by=LucasAM
+|of=HLTV
+|player=Magisk
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2019-03-01
+|link=https://esportskingdom.gg/counter-strike/2019-03-rain-interview-katowice19
+|title=rain: "Right now our map pool is kind of weird"
+|by=Jaime Wert
+|of=Esports Kingdom
+|player=rain
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2019-03-02
+|link=https://starladder.com/en/news/guardian-if-we-had-won-inferno-i-m-sure-that-we-would-have-prevailed-on-dust-ii
+|title=GuardiaN: "If we had won Inferno, I’m sure that we would have prevailed on Dust II"
+|by=EllanarkJesus
+|of=StarLadder
+|player=GuardiaN
+|type=interview
+}}
+* {{TeamIcon|renegades}} {{ExternalMediaLink
+|date=2019-03-02
+|link=https://esportskingdom.gg/counter-strike/2019-03-gratisfaction-interview-katowice19
+|title=Gratisfaction: "We thought we’d just throw &#91;Dust2&#93; in as a curve ball"
+|by=Jaime Wert
+|of=Esports Kingdom
+|player=gratisfaction
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2019-03-03
+|link=https://www.hltv.org/news/26206/f0rest-we-showed-some-promise
+|title=f0rest: "We showed some promise"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=f0rest
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2019-03-03
+|link=https://www.youtube.com/watch?v=diZIGPAq5Fc
+|title=Xyp9x: "Even though sometime the crowd is against us, it's amazing  to play in Spodek"
+|by=Adam Suski
+|of=Cybersport.pl
+|player=Xyp9x
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2019-03-03
+|link=https://www.youtube.com/watch?v=kpChYQGCrgM
+|title=Magisk: "I've been focusing a bit more on my individual level"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Magisk
+|type=interview
+}}
+* {{TeamIcon|rng}} {{ExternalMediaLink
+|date=2019-03-05
+|link=https://www.hltv.org/news/26207/jks-we-are-more-open-to-each-other-than-we-were-on-past-rosters
+|title=jks: "We are more open to each other than we were on past rosters"
+|by=Professeur
+|of=HLTV
+|player=jks
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2019-03-05
+|link=https://www.hltv.org/news/26215/edward-on-rumors-nothing-is-going-to-happen
+|title=Edward on rumors: "Nothing is going to happen"
+|by=Professeur
+|of=HLTV
+|player=Edward
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2019-03-06
+|link=https://www.hltv.org/news/26236/fer-now-we-need-to-focus-more-on-quality-than-quantity
+|title=fer: "Now we need to focus more on quality than quantity"
+|by=Professeur
+|of=HLTV
+|player=fer
+|type=interview
+}}
+*{{TeamIcon|MIBR}}{{ExternalMediaLink
+|date=2019-06-07
+|link=https://youtu.be/0NxpKbrnArE
+|title=Zews - Je to životní styl
+|trans_title=Zews - It's a lifestyle
+|by=Chance
+|player=zews
+|type=interview
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2019-02-
+|link=
+|title=
+|by=
+|of=[[HLTV]]
+|player=
+|type=
+}}
+-->
+
+===Videos and Photos===
+====Galleries====
+* {{ExternalMediaLink
+|date=2019-02-13
+|link=https://www.hltv.org/gallery/11652/iem-katowice-2019-main-qualifier-day-1
+|title=IEM Katowice 2019 Main Qualifier - Day 1
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2019-02-14
+|link=https://www.hltv.org/gallery/11654/iem-katowice-2019-main-qualifier-day-2
+|title=IEM Katowice 2019 Main Qualifier - Day 2
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2019-02-15
+|link=https://www.hltv.org/gallery/11657/iem-katowice-2019-main-qualifier-day-3
+|title=IEM Katowice 2019 Main Qualifier - Day 3
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2019-02-16
+|link=https://www.hltv.org/gallery/11658/iem-katowice-2019-main-qualifier-day-4
+|title=IEM Katowice 2019 Main Qualifier - Day 4
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2019-02-17
+|link=https://www.hltv.org/gallery/11659/iem-katowice-2019-main-qualifier-day-5
+|title=IEM Katowice 2019 Main Qualifier - Day 5
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2019-02-18
+|link=https://www.hltv.org/news/26106/best-photos-from-iem-katowice-new-challengers-stage
+|title=Best photos from IEM Katowice New Challengers Stage
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2019-02-20
+|link=https://www.hltv.org/gallery/11662/iem-katowice-2019-day-1
+|title=IEM Katowice 2019 - Day 1
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2019-02-21
+|link=https://www.hltv.org/gallery/11663/iem-katowice-2019-day-2
+|title=IEM Katowice 2019 - Day 2
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2019-02-22
+|link=https://www.hltv.org/gallery/11664/iem-katowice-2019-day-3
+|title=IEM Katowice 2019 - Day 3
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2019-02-23
+|link=https://www.hltv.org/gallery/11665/iem-katowice-2019-day-4
+|title=IEM Katowice 2019 - Day 4
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2019-02-24
+|link=https://www.hltv.org/gallery/11666/iem-katowice-2019-day-5
+|title=IEM Katowice 2019 - Day 5
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2019-02-25
+|link=https://www.hltv.org/news/26168/best-photos-from-iem-katowice-new-legends-stage
+|title=Best photos from IEM Katowice New Legends stage
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2019-02-28
+|link=https://www.hltv.org/gallery/11668/iem-katowice-2019-day-6
+|title=IEM Katowice 2019 - Day 6
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2019-03-01
+|link=https://www.hltv.org/gallery/11669/iem-katowice-2019-day-7
+|title=IEM Katowice 2019 - Day 7
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2019-03-02
+|link=https://www.hltv.org/gallery/11671/iem-katowice-2019-day-8
+|title=IEM Katowice 2019 - Day 8
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2019-03-03
+|link=https://www.hltv.org/gallery/11672/iem-katowice-2019-day-9
+|title=IEM Katowice 2019 - Day 9
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2019-03-04
+|link=https://www.hltv.org/news/26219/best-photos-from-iem-katowice-new-champions-stage
+|title=Best photos from IEM Katowice New Champions stage
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2019-03-17
+|link=https://www.flickr.com/photos/kingofesports/40434593773/in/album-72157704089804512/
+|title=IEM Katowice Major 2019
+|by=Esports Kingdom
+|type=gallery
+}}
+<!--
+* {{ExternalMediaLink
+|date=2019-03-XX
+|link=
+|title=IEM Katowice 2019 - Day X
+|by=HLTV
+|type=
+}}
+-->
+
+====Highlights====
+* {{TeamIcon|tyloo}} {{ExternalMediaLink
+|date=2019-02-13
+|link=https://www.youtube.com/watch?v=7ESQ0koFME4
+|title=Summer vs. Vitality
+|by=filq
+|of=HLTV
+|player=Summer
+|type=highlight
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2019-02-13
+|link=https://www.youtube.com/watch?v=ZrTRMADl3tI
+|title=Zellsis vs. Grayhound
+|by=ERROR
+|of=HLTV
+|player=Zellsis
+|type=highlight
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2019-02-17
+|link=https://www.youtube.com/watch?v=LPqjC853nrs
+|title=f0rest vs. ViCi
+|by=filq
+|of=HLTV
+|player=f0rest
+|type=highlight
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2019-02-28
+|link=https://www.youtube.com/watch?v=cdyA_Cz8QoA
+|title=flamie vs. FaZe
+|by=filq
+|of=HLTV
+|player=flamie
+|type=highlight
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2019-03-01
+|link=https://www.youtube.com/watch?v=zPapPWJjc1Y
+|title=NAF vs. ENCE
+|by=filq
+|of=HLTV
+|player=NAF
+|type=highlight
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2019-03-14
+|link=https://www.youtube.com/watch?v=tH4UBQH-XSA
+|title=Magisk - HLTV MVP by betway of IEM Katowice 2019
+|by=MAKKU
+|of=HLTV
+|player=Magisk
+|type=highlight
+}}
+* {{TeamIcon|hltv}} {{ExternalMediaLink
+|date=2019-04-16
+|link=https://www.youtube.com/watch?v=qeMvE6GUiBI
+|title=IEM Katowice 2019 highlights
+|by=filq
+|of=HLTV
+|type=highlight
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2019-02-XX
+|link=
+|title=
+|by=
+|of=HLTV
+|type=
+}}
+-->
+
+===VODs===
+=====New Challengers Stage=====
+* {{TeamIcon|grayhound}} {{ExternalMediaLink
+|date=2019-02-09
+|link=https://www.youtube.com/watch?v=FbuqlKcKCcU
+|title=From Minor to Major: Grayhound Gaming
+|by=ESL
+|type=
+}}
+* {{TeamIcon|vici}} {{ExternalMediaLink
+|date=2019-02-09
+|link=https://www.youtube.com/watch?v=NHCrl3jMEFw
+|title=From Minor to Major: ViCi Gaming
+|by=ESL
+|type=
+}}
+* {{TeamIcon|nrg}} {{ExternalMediaLink
+|date=2019-02-09
+|link=https://www.youtube.com/watch?v=yHYKcE_h4B8
+|title=From Minor to Major: NRG Esports
+|by=ESL
+|type=
+}}
+* {{TeamIcon|ence}} {{ExternalMediaLink
+|date=2019-02-09
+|link=https://www.youtube.com/watch?v=gehZ2yPMf54
+|title=From Minor to Major: ENCE eSports
+|by=ESL
+|type=
+}}
+* {{TeamIcon|winstrike}} {{ExternalMediaLink
+|date=2019-02-10
+|link=https://www.youtube.com/watch?v=1vWrVFS7D_A
+|title=From Minor to Major: Winstrike Team
+|by=ESL
+|type=
+}}
+* {{TeamIcon|rng}} {{ExternalMediaLink
+|date=2019-02-11
+|link=https://www.youtube.com/watch?v=Y-saKCV_xA8
+|title=From Minor to Major: Renegades
+|by=ESL
+|type=
+}}
+* {{TeamIcon|avangar}} {{ExternalMediaLink
+|date=2019-02-11
+|link=https://www.youtube.com/watch?v=Pn1sgW0cNZg
+|title=From Minor to Major: AVANGAR 
+|by=ESL
+|type=
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2019-02-11
+|link=https://www.youtube.com/watch?v=hAkG5xqirh0
+|title=From Minor to Major: FURIA Esports
+|by=ESL
+|type=
+}}
+* {{TeamIcon|spirit}} {{ExternalMediaLink
+|date=2019-02-12
+|link=https://www.youtube.com/watch?v=Hd3tWuOIR2U
+|title=From Minor to Major: Team Vitality
+|by=ESL
+|type=
+}}
+* {{TeamIcon|vitality}} {{ExternalMediaLink
+|date=2019-02-12
+|link=https://www.youtube.com/watch?v=94ODUCATwMM
+|title=From Minor to Major: Team Spirit
+|by=ESL
+|type=
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2019-02-13
+|link=https://www.youtube.com/watch?v=pREkzbvO4Mw
+|title=The New Challengers Stage
+|by=ESL
+|type=
+}}
+* {{TeamIcon|tyloo}} {{ExternalMediaLink
+|date=2019-02-13
+|link=https://www.youtube.com/watch?v=5kBRdxCbwD4
+|title=Introducing Tyloo
+|by=ESL
+|type=
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2019-02-13
+|link=https://www.youtube.com/watch?v=ePxkkx1dPks
+|title=Introducing Fnatic
+|by=ESL
+|type=
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2019-02-14
+|link=https://www.youtube.com/watch?v=PraS-r7SFMI
+|title=Introducing Cloud9
+|by=ESL
+|type=
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2019-02-14
+|link=https://www.youtube.com/watch?v=Tfu1wZGm_Iw
+|title=Introducing NIP
+|by=ESL
+|type=
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2019-02-14
+|link=https://www.youtube.com/watch?v=Ot3s8bTo30E
+|title=Introducing G2
+|by=ESL
+|type=
+}}
+=====New Legends Stage=====
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2019-02-18
+|link=https://www.youtube.com/watch?v=BWlDVpMVuTY
+|title=Introducing Astralis
+|by=ESL
+|type=
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2019-02-18
+|link=https://www.youtube.com/watch?v=E12Dg-N-9CY
+|title=Introducing BIG
+|by=ESL
+|type=
+}}
+* {{TeamIcon|hr}} {{ExternalMediaLink
+|date=2019-02-18
+|link=https://www.youtube.com/watch?v=veiU0X5gI8A
+|title=Introducing HellRaisers
+|by=ESL
+|type=
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2019-02-18
+|link=https://www.youtube.com/watch?v=l895Su22_ck
+|title=Introducing MIBR
+|by=ESL
+|type=
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2019-02-19
+|link=https://www.youtube.com/watch?v=E9cCtynb_lk
+|title=Introducing FaZe
+|by=ESL
+|type=
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2019-02-19
+|link=https://www.youtube.com/watch?v=Ht4G55dM3-M
+|title=Introducing NaVi
+|by=ESL
+|type=
+}}
+* {{TeamIcon|col}} {{ExternalMediaLink
+|date=2019-02-19
+|link=https://www.youtube.com/watch?v=pwwoGVY8aLY
+|title=Introducing compLexity Gaming
+|by=ESL
+|type=
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2019-02-19
+|link=https://www.youtube.com/watch?v=H_i0tFODqDI
+|title=Introducing Team Liquid
+|by=ESL
+|type=
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2019-02-21
+|link=https://www.youtube.com/watch?v=lyxO8bJ3GDc
+|title=Team Comms Highlights - Legends Day 1
+|by=ESL
+|type=
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2019-02-22
+|link=https://www.youtube.com/watch?v=Zv03uPtOPss
+|title=Team Comms Day 2 - Legends Stage
+|by=ESL
+|type=
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2019-02-22
+|link=https://www.youtube.com/watch?v=GCqimWF7h1M
+|title=Speedsession - If you were not a CS Pro
+|by=ESL
+|type=
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2019-02-22
+|link=https://www.youtube.com/watch?v=Vx3ucrYVz3g
+|title=Speedsession - CS Squad that would make the best Football Team
+|by=ESL
+|type=
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2019-02-22
+|link=https://www.youtube.com/watch?v=47HPX2t5Wa8
+|title=Speedsession - Best Moment of your Career
+|by=ESL
+|type=
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2019-02-22
+|link=https://www.youtube.com/watch?v=KJrtBN0cHPk
+|title=Speedsession - Most inspirational Player
+|by=ESL
+|type=
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2019-02-22
+|link=https://www.youtube.com/watch?v=LRME8g7TQ0Y
+|title=Speedsession - Strongest CS Scene
+|by=ESL
+|type=
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2019-02-23
+|link=https://www.youtube.com/watch?v=68y70tt_we4
+|title=Speedsession - Upcoming Team to fear
+|by=ESL
+|type=
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2019-02-23
+|link=https://www.youtube.com/watch?v=Nr9XsQQTIx4
+|title=Speedsession - Favourite Way of traveling
+|by=ESL
+|type=
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2019-02-23
+|link=https://www.youtube.com/watch?v=uJpOwY0W0zA
+|title=Speedsession - Why is IEM Katowice special
+|by=ESL
+|type=
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2019-02-23
+|link=https://www.youtube.com/watch?v=fAfbj9wdFwE
+|title=Speedsession - What to change about the AUG
+|by=ESL
+|type=
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2019-02-26
+|link=https://www.youtube.com/watch?v=TSyxC0hgqAc
+|title=NAISEEE! Team Comms | Legends Stage Day 5
+|by=ESL
+|type=
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2019-02-27
+|link=https://www.youtube.com/watch?v=Y9AY_UCpVY0
+|title=Guess the Pro Player's voice
+|by=ESL
+|type=
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2019-02-27
+|link=https://www.youtube.com/watch?v=Q4_9idRiopY
+|title=Speed Session: s1mple reacts to reddit posts
+|by=ESL
+|type=
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2019-02-27
+|link=https://www.youtube.com/watch?v=AmzbatpGAAI
+|title=Clutch Analysis with Xyp9x
+|by=ESL
+|type=
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2019-02-27
+|link=https://www.youtube.com/watch?v=Ln_AFqs-CU0
+|title=Clutch Analysis with NiKo
+|by=ESL
+|type=
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2019-02-27
+|link=https://www.youtube.com/watch?v=mzt5BDJ5nwk
+|title=Ask the Pros: What do you think about the AUG?
+|by=ESL
+|type=
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2019-02-27
+|link=https://www.youtube.com/watch?v=23tnTSE2ZWI
+|title=How well do MIBR know each other?
+|by=ESL
+|type=
+}}
+* {{TeamIcon|hr}} {{ExternalMediaLink
+|date=2019-02-21
+|link=https://www.youtube.com/watch?v=NoklANv6QQc
+|title=ESL Spotlight: Hellraisers - AUG-meta, preparations and expectations
+|by=ESL
+|type=
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2019-02-21
+|link=https://www.youtube.com/watch?v=IT3Bkmwix8M
+|title=ESL Spotlight: FaZe - Refreshing the team, communications, YNK
+|by=ESL
+|type=
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2019-02-21
+|link=https://www.youtube.com/watch?v=KywbxshbWlo
+|title=ESL Spotlight: MIBR - Smoke bug and valve’s reaction
+|by=ESL
+|type=
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2019-02-21
+|link=https://www.youtube.com/watch?v=E_jXjeSguVI
+|title=ESL Spotlight: Astralis - Smoke bug and the future of the game
+|by=ESL
+|type=
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2019-02-21
+|link=https://www.youtube.com/watch?v=oQvryGlqK9Y
+|title=ESL Spotlight: MIBR - Reunion, past and future
+|by=ESL
+|type=
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2019-02-21
+|link=https://www.youtube.com/watch?v=qWTbBTiPuAs
+|title=ESL Spotlight: BIG - Language barrier, Nex’ Comeback and xantares
+|by=ESL
+|type=
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2019-02-22
+|link=https://www.youtube.com/watch?v=dV-6FnfVrg8
+|title=ESL Spotlight: Team Liquid - Pressure and the AUG-Meta
+|by=ESL
+|type=
+}}
+* {{TeamIcon|complexity}} {{ExternalMediaLink
+|date=2019-02-22
+|link=https://www.youtube.com/watch?v=dVeJnFHgLAc
+|title=ESL Spotlight: compLexity - Being the underdog, state of NA Counterstrike
+|by=ESL
+|type=
+}}
+
+=====New Champions Stage=====
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2019-02-28
+|link=https://www.youtube.com/watch?v=wkJQ7hks5k4
+|title=Opening Ceremony of the IEM Katowice 2019 Major
+|by=ESL
+|type=
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2019-03-01
+|link=https://www.youtube.com/watch?v=V_3HS5quxKY
+|title=MIBR aka Miners in Brazil
+|by=ESL
+|type=
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2019-03-03
+|link=https://www.youtube.com/watch?v=Fqsl3amjOZc
+|title=Grand Finals Opening Ceremony
+|by=ESL
+|type=
+}}
+</div>
+
+===Country Representation===
+{| class="sortable wikitable" style="text-align:left;"
+!class="unsortable"|#
+! Country/Region
+! #P
+! ΔPrev. Major
+!class="unsortable"| [[Majors/players|Players]]
+|-
+| 1
+| {{Flag|ru}} [[:Category:Russia|Russia]]
+| 13
+| -1
+| [[flamie]], [[electronic]], [[chopper]], [[hutji]], [[tonyblack]], [[Jame]], [[S0tF1k]], [[DavCost]], [[Dima]], [[Boombl4]], [[n0rb3r7]], [[WorldEdit]], [[WayLander]]
+|-
+| 2
+| {{Flag|se}} [[:Category:Sweden|Sweden]]
+| 12
+| 0
+| [[olofmeister]], [[f0rest]], [[GeT_RiGhT]], [[REZ]], [[dennis]], [[Lekr0]], [[KRIMZ]], [[JW]], [[Xizt]], [[twist]], [[Brollan]], [[flusha]]
+|-
+| 3
+| {{Flag|us}} [[:Category:USA|USA]]
+| 11
+| -2
+| [[nitr0]], [[EliGE]], [[Stewie2K]], [[n0thing]], [[ShahZaM]], [[autimatic]], [[RUSH]], [[Zellsis]], [[FugLy]], [[Brehze]], [[Ethan]]
+|-
+| 4
+| {{Flag|br}} [[:Category:Brazil|Brazil]]
+| 10
+| +6
+| [[FalleN]], [[fer]], [[coldzera]], [[TACO]], [[felps]], [[yuurih]], [[arT]], [[VINI]], [[kscerato]], [[ableJ]]
+|-
+| 4
+| {{Flag|fr}} [[:Category:France|France]]
+| 10
+| +6
+| [[shox]], [[bodyy]], [[kennyS]], [[Lucky (French player)|Lucky]], [[JaCkz]], [[kioShiMa]], [[NBK-]], [[apEX]], [[RpK]], [[ZywOo]]
+|-
+| 6
+| {{Flag|ua}} [[:Category:Ukraine|Ukraine]]
+| 8
+| -1
+| [[Edward]], [[s1mple]], [[Zeus (Ukrainian player)|Zeus]], [[jR]], [[crush]], [[ANGE1]], [[COLDYY1]], [[somedieyoung]]
+|-
+| 7
+| {{Flag|au}} [[:Category:Australia|Australia]]
+| 7
+| +3
+| [[Rickeh]], [[AZR]], [[jks]], [[liazz]], [[dexter]], [[DickStacy]], [[malta]]
+|-
+| 8
+| {{Flag|cn}} [[:Category:China|China]]
+| 6
+| +3
+| [[somebody]], [[Summer]], [[Attacker]], [[aumaN]], [[advent]], [[zhokiNg]]
+|-
+| 8
+| {{Flag|kz}} [[:Category:Kazakhstan|Kazakhstan]]
+| 6
+| +3
+| [[Hobbit]], [[AdreN (Kazakh player)|AdreN]], [[buster]], [[qikert]], [[KrizzeN]], [[fitch]]
+|-
+| 10
+| {{Flag|dk}} [[:Category:Denmark|Denmark]]
+| 5
+| -12
+| [[device]], [[dupreeh]], [[Xyp9x]], [[gla1ve]], [[Magisk]]
+|-
+| 10
+| {{Flag|fi}} [[:Category:Finland|Finland]]
+| 5
+| +4
+| [[allu]], [[Aleksib]], [[sergej]], [[Aerial]], [[xseveN]]
+|-
+| 12
+| {{Flag|ca}} [[:Category:Canada|Canada]]
+| 4
+| 0
+| [[Twistzz]], [[NAF]], [[stanislaw]], [[daps]]
+|-
+| 13
+| {{Flag|de}} [[:Category:Germany|Germany]]
+| 4
+| 0
+| [[gob b]], [[tabseN]], [[tiziaN]], [[nex]]
+|-
+| 14
+| {{Flag|id}} [[:Category:Indonesia|Indonesia]]
+| 2
+| 0
+| [[BnTeT]], [[xccurate]]
+|-
+| 14
+| {{Flag|nz}} [[:Category:New_Zealand|New Zealand]]
+| 2
+| +2
+| [[Gratisfaction]], [[sterling]]
+|-
+| 14
+| {{Flag|no}} [[:Category:Norway|Norway]]
+| 2
+| 0
+| [[rain]], [[jkaem]]
+|-
+| 14
+| {{Flag|tr}} [[:Category:Turkey|Turkey]]
+| 2
+| -4
+| [[XANTARES]], [[woxic]]
+|-
+| 14
+| {{Flag|uk}} [[:Category:United Kingdom|United Kingdom]]
+| 2
+| 0
+| [[dephh]], [[ALEX (British player)|ALEX]]
+|-
+| 19
+| {{Flag|ba}} [[:Category:Bosnia and Herzegovina|Bosnia and Herzegovina]]
+| 1
+| 0
+| [[NiKo]]
+|-
+| 19
+| {{Flag|bg}} [[:Category:Bulgaria|Bulgaria]]
+| 1
+| +1
+| [[CeRq]]
+|-
+| 19
+| {{Flag|hk}} [[:Category:Hong Kong|Hong Kong]]
+| 1
+| +1
+| [[Freeman]]
+|-
+| 19
+| {{Flag|hu}} [[:Category:Hungary|Hungary]]
+| 1
+| 0
+| [[DeadFox]]
+|-
+| 19
+| {{Flag|jo}} [[:Category:Jordan|Jordan]]
+| 1
+| 0
+| [[ISSAA]]
+|-
+| 19
+| {{Flag|lt}} [[:Category:Lithuania|Lithuania]]
+| 1
+| 0
+| [[Kvik]]
+|-
+| 19
+| {{Flag|my}} [[:Category:Malaysia|Malaysia]]
+| 1
+| +1
+| [[kaze]]
+|-
+| 19
+| {{Flag|mn}} [[:Category:Mongolia|Mongolia]]
+| 1
+| +1
+| [[erkaSt]]
+|-
+| 19
+| {{Flag|sk}} [[:Category:Slovakia|Slovakia]]
+| 1
+| -1
+| [[GuardiaN]]
+|-
+|}
+
+==References==
+{{Reflist}}

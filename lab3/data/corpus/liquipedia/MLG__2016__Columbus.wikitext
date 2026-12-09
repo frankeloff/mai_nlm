@@ -1,0 +1,1527 @@
+{{DISPLAYTITLE:MLG Major Championship: Columbus 2016}}
+{{Majors Navbox}}<br />
+{{Tabs static
+|name1=Overview |link1=MLG/2016/Columbus
+|name2=Qualifier |link2=MLG/2016/Columbus/Offline Qualifier
+|name3=Americas Last Chance |link3=MLG/2016/Columbus/Last Chance/Americas
+|name4=CIS/Europe Last Chance |link4=MLG/2016/Columbus/Last Chance/Europe
+}}
+{{Infobox league
+|publishertier=Major
+|liquipediatier=S-Tier
+|valvemajor=true
+|series=MLG
+|name=MLG Major Championship: Columbus 2016
+|tickername=MLG Columbus 2016
+|image=MLG_Major_Colombus.png
+|icon=MLG-icon.png
+|organizer=Major League Gaming
+|sponsor=
+|game=csgo
+|type=Offline
+|country=United States
+|city=Columbus
+|state=Ohio
+|venue=[https://www.nationwidearena.com/ Nationwide Arena]
+|venuedesc=Playoffs
+|venue2=MLG Arena
+|venue2desc=Group Stage
+|format=GSL Groups ({{Abbr/Bo1}} + {{Abbr/Bo3}})<br /> Single-Elimination Bracket ({{Abbr/Bo3}})
+|prizepoolusd=1,000,000
+|sdate=2016-03-29
+|edate=2016-04-03
+|web=http://www.majorleaguegaming.com/CSMajor
+|teamfirst=lg
+|teamsecond=navi
+|teamthird=astralis
+|teamthird2=team liquid orig
+|map1=Cache
+|map2=Cobblestone
+|map3=Dust II
+|map4=Inferno
+|map5=Mirage
+|map6=Train
+|map7=Overpass
+|team_number=16
+|previous=DreamHack/2015/Cluj-Napoca{{!}}DH Cluj-Napoca 2015
+|next=ESL/One/2016/Cologne{{!}}ESL Cologne 2016
+}}
+
+==About==
+===Broadcast Talent===
+{{Tabs dynamic|name1=English Broadcast|name2=Russian Broadcast|This=1}}
+{{Tabs_dynamic/tab|1}}
+{{box|start|padding=1em}}
+{{BroadcasterCard|lang=English
+|position=Stage Host
+|b1=Redeye
+}}
+{{BroadcasterCard|lang=English
+|position=Desk Host
+|b1=SirScoots
+}}
+{{BroadcasterCard|lang=English
+|position=Interviewer
+|b1=Chris Puckett
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard|lang=English
+|position=Analyst
+|b1=Thorin
+|b2=Richard Lewis
+|b3=moses
+|b4=Fifflaren
+|b5=YNk
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard|lang=English
+|position=Commentator
+|b1=Anders
+|b2=Semmler
+|b3=Sadokist
+|b4=HenryG
+|b5=ddk
+|b6=JZFB
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard|lang=English
+|position=Guest Commentator
+|b1=THREAT
+}}
+{{BroadcasterCard|lang=English
+|position=Observer
+|b1=sapphiRe
+|b2=kVIN_S
+}}
+{{box|break}}
+{{BroadcasterCard|lang=English
+|position=Gameplay Director
+|b1=Alchemist
+}}
+{{BroadcasterCard|lang=English
+|position=Producer
+|b1=Sireph |b1name=Will Abreu |b1flag=us
+}}
+{{BroadcasterCard|lang=English
+|position=Director
+|b1=Brian Baldomero |b1flag=us
+|b2=dunN |b2name=Corey Dunn |b2flag=us
+}}
+{{box|end}}
+{{Tabs dynamic/tab|2}}
+{{broadcasterCard|lang=Russian
+|position=Desk Host
+|b1=Tonya
+}}
+{{broadcasterCard|lang=Russian
+|position=Analyst
+|b1=DonStepan
+|b2=Johnta
+|b3=petr1k
+|b4=xaoc
+}}
+{{broadcasterCard|lang=Russian
+|position=Commentator
+|b1=HomeR
+|b2=KvaN
+|b3=LENINIW
+|b4=SL4M
+|b5=strike
+|b6=Tafa
+}}
+{{box|end}}
+{{Tabs dynamic/end}}
+
+===Format===
+* '''Group Stage:'''
+** Four double-elimination format (GSL) Groups ''(4 teams each)''
+** Opening, Elimination, & Winners' matches are {{Abbr/Bo1}}
+** Decider matches are {{Abbr/Bo3}}
+** Top two teams from each group advance to the Playoffs
+
+* '''Playoffs:'''
+** Single-Elimination bracket
+** All matches are {{Abbr/Bo3}}
+
+===Prize Pool===
+$1,000,000 {{Abbr/USD}} are spread among the teams as seen below:
+{{prize pool start |cutafter=8 |localcurrency=seed }}
+{{prize pool slot|place=1 |usdprize=500,000 |localprize=[[ESL/One/2016/Cologne|ESL One: Cologne 2016]] |lg |lastvs1=navi |lastscore1=2 |lastvsscore1=0 }}
+{{prize pool slot|place=2 |usdprize=150,000 |localprize=[[ESL/One/2016/Cologne|ESL One: Cologne 2016]] |navi |lastvs1=lg |lastscore1=0 |lastvsscore1=2 }}
+{{prize pool slot|place=3-4 |usdprize=70,000 |localprize=[[ESL/One/2016/Cologne|ESL One: Cologne 2016]]
+|astralis |lastvs1=navi |lastscore1=0 |lastvsscore1=2
+|tl |lastvs2=lg |lastscore2=0 |lastvsscore2=2
+}}
+{{prize pool slot|place=5-8|usdprize=35,000 |localprize=[[ESL/One/2016/Cologne|ESL One: Cologne 2016]]
+|nip |lastvs1=navi |lastscore1=0 |lastvsscore1=2 |date1=2016-04-01
+|fnc |lastvs2=astralis |lastscore2=0 |lastvsscore2=2 |date2=2016-04-01
+|clg |lastvs3=liquid |lastscore3=0 |lastvsscore3=2 |date3=2016-04-01
+|vp |lastvs4=lg |lastscore4=1 |lastvsscore4=2 |date4=2016-04-02
+}}
+{{prize pool slot|place=9-12|usdprize=8,750 |localprize=[[ESL/One/2016/Cologne/Offline Qualifier|ESL One: Cologne 2016 Qualifier]]
+|mouz |lastvs1=nip |lastscore1=1 |lastvsscore1=2 |date1=2016-03-31
+|faze |lastvs2=fnc |lastscore2=0 |lastvsscore2=2 |date2=2016-03-31
+|gambit |lastvs3=clg |lastscore3=1 |lastvsscore3=2 |date3=2016-03-31
+|g2e |lastvs4=vp |lastscore4=1 |lastvsscore4=2 |date4=2016-03-31
+}}
+{{prize pool slot|place=13-16|usdprize=8,750 |localprize=[[ESL/One/2016/Cologne/Offline Qualifier|ESL One: Cologne 2016 Qualifier]]
+|f3 |lastvs1=mouz |lastscore1=28 |lastvsscore1=31 |date1=2016-03-30
+|splyce |lastvs2=faze |lastscore2=3 |lastvsscore2=16 |date2=2016-03-30
+|nv |lastvs3=gambit |lastscore3=8 |lastvsscore3=16 |date3=2016-03-30
+|c9 |lastvs4=g2e |lastscore4=3 |lastvsscore4=16 |date4=2016-03-30
+}}
+{{Prize pool end}}
+
+==Participants==
+{{TeamCardToggleButton|playerinfo=true}}
+===Legends===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Team EnVyUs
+|p1=Happy|p1flag=fr
+|p2=NBK-|p2flag=fr
+|p3=kennyS|p3flag=fr
+|p4=apEX|p4flag=fr
+|p5=DEVIL|p5flag=fr
+|c=Maniac |cflag=ch
+|qualifier=[[DreamHack/2015/Cluj-Napoca|Cluj-Napoca Major 2015]]
+|inotes={{NoteBig
+|n1='''[[Team EnVyUs]]''' replace {{player|kioShiMa|flag=fr}} with {{player|DEVIL|flag=fr}}
+}}
+}}
+{{TeamCard
+|team=Natus Vincere
+|p1=Zeus|p1flag=ua|p1link=Zeus (Ukrainian player)
+|p2=Edward|p2flag=ua
+|p3=seized|p3flag=ru
+|p4=flamie|p4flag=ru
+|p5=GuardiaN|p5flag=sk
+|c=starix |cflag=ua
+|qualifier=[[DreamHack/2015/Cluj-Napoca|Cluj-Napoca Major 2015]]
+}}
+{{TeamCard
+|team=FaZe Clan
+|p1=Maikelele |p1flag=se
+|p2=rain |p2flag=no
+|p3=fox |p3flag=pt |p3link=fox (Portuguese player)
+|p4=jkaem |p4flag=no
+|p5=aizy |p5flag=dk
+|c=RobbaN |cflag=se
+|qualifier=[[DreamHack/2015/Cluj-Napoca|Cluj-Napoca Major 2015]]
+|inotes={{NoteBig
+|n1=The roster of '''[[G2 Esports]]''' is acquired by '''[[FaZe Clan]]'''.<ref>{{cite web|url=http://www.g2esports.com/g2-csgo-team-acquired-by-faze/|date=2016-01-20|title=G2’s Counter-Strike team acquired by FaZe Clan|author=[[mymarioncobretti]]|publisher=[[G2 Esports]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=Ninjas in Pyjamas
+|p1=f0rest|p1flag=se
+|p2=GeT_RiGhT|p2flag=se
+|p3=Xizt|p3flag=se
+|p4=friberg|p4flag=se
+|p5=THREAT|p5flag=se
+|qualifier=[[DreamHack/2015/Cluj-Napoca|Cluj-Napoca Major 2015]]
+|inotes={{NoteBig
+|n1='''[[Ninjas in Pyjamas]]''' release {{player|allu|flag=fi}} & sign {{player|pyth|flag=se}} as his replacement.<ref>{{cite web|url=http://www.nip.gl/articles/general/unknown/593/ninjas-in-pyjamas-presents-ninja-3|date=2015-12-29|title=Ninjas in Pyjamas presents: Ninja #3|publisher='''Ninjas in Pyjamas'''}}</ref>
+|n2={{player|pyth|flag=se}} will miss the event due to visa issues and will be replaced in the line-up by {{player|THREAT|flag=se}}.
+}}
+}}
+{{TeamCard
+|team=Fnatic
+|p1=flusha|p1flag=se
+|p2=JW|p2flag=se
+|p3=olofmeister|p3flag=se
+|p4=KRIMZ|p4flag=se
+|p5=dennis|p5flag=se
+|c=vuggo |cflag=se
+|qualifier=[[DreamHack/2015/Cluj-Napoca|Cluj-Napoca Major 2015]]
+|inotes={{NoteBig
+|n1='''[[Fnatic]]''' acquire {{player|dennis|flag=se}} from '''[[G2 Esports]]''' to replace {{player|pronax|flag=se}}.<ref>{{cite web|url=https://www.hltv.org/news/16361-fnatic-sign-dennis-pronax-out|title=fnatic sign dennis; pronax out|date=2015-11-12|author=Luís "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=Virtus.pro
+|p1=TaZ|p1flag=pl
+|p2=NEO|p2flag=pl
+|p3=pashaBiceps|p3flag=pl
+|p4=Snax|p4flag=pl
+|p5=byali|p5flag=pl
+|c=kuben |cflag=pl
+|qualifier=[[DreamHack/2015/Cluj-Napoca|Cluj-Napoca Major 2015]]
+}}
+{{TeamCard
+|team=Astralis
+|p1=device|p1flag=dk
+|p2=dupreeh|p2flag=dk
+|p3=Xyp9x|p3flag=dk
+|p4=cajunb|p4flag=dk
+|p5=karrigan|p5flag=dk
+|c=zonic |cflag=dk
+|qualifier=[[DreamHack/2015/Cluj-Napoca|Cluj-Napoca Major 2015]]
+|inotes={{NoteBig
+|n1=The roster of '''[[Team SoloMid]]''' leaves the organization and forms their own -  '''[[Astralis]]'''.<ref>{{cite web|url=https://www.hltv.org/n/16535|title=TSM lose CSGO team|date=2015-12-03|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref><ref>{{cite web|url=https://web.archive.org/web/20190926211128/http://astralis.gg/tqm-becomes-astralis|date=2016-01-18|archiveurl=http://archive.is/uc4uB|archivedate=2020-01-27|title=Team Questionmark becomes Astralis|publisher='''Astralis'''}}</ref>
+}}
+}}
+{{TeamCard
+|team=Luminosity Gaming
+|notes=3
+|p1=FalleN|p1flag=br
+|p2=fer|p2flag=br
+|p3=coldzera|p3flag=br
+|p4=fnx |p4flag=br
+|p5=TACO|p5flag=br
+|c=zews |cflag=br
+|qualifier=[[DreamHack/2015/Cluj-Napoca|Cluj-Napoca Major 2015]]
+|inotes={{NoteBig
+|n1='''[[Luminosity Gaming]]''' sign {{player|TACO|flag=br}} and {{player|fnx|flag=br}}, replacing {{player|steel|link=Steel_(Lucas_Lopes)|flag=br}} and {{player|boltz|flag=br}}.<ref>{{cite web|url=http://luminosity.gg/articles/news/general/26/lg-calls-on-fnx-taco-zews|title=LG calls on fnx, TACO, zews|date=2015-11-23|publisher='''Luminosity Gaming'''}}</ref>
+}}
+}}
+{{TeamCard columns end}}
+
+===Challengers===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=G2 Esports
+|p1=Ex6TenZ |p1flag=be
+|p2=RpK |p2flag=fr
+|p3=shox |p3flag=fr
+|p4=SmithZz |p4flag=fr
+|p5=ScreaM |p5link=ScreaM (Belgian player) |p5flag=be
+|c=NiaK |cflag=fr
+|qualifier=[[MLG/2016/Columbus/Offline_Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=mousesports
+|p1=NiKo |p1flag=ba |p1link=NiKo (Bosnian player)
+|p2=chrisJ |p2flag=nl
+|p3=nex |p3flag=de
+|p4=denis |p4flag=de
+|p5=Spiidi |p5flag=de
+|c=Kapio |cflag=de
+|qualifier=[[MLG/2016/Columbus/Offline_Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=Splyce
+|p1=arya |p1flag=us
+|p2=abE |p2flag=us
+|p3=jasonR |p3flag=ca
+|p4=Professor_Chaos |p4flag=us
+|p5=DAVEY |p5flag=ca
+|c=Grt |cflag=ca
+|qualifier=[[MLG/2016/Columbus/Offline_Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=Gambit Gaming
+|image=Old Gambit Symbol.png
+|p1=hooch |p1flag=ru
+|p2=Dosia |p2flag=ru
+|p3=AdreN |p3flag=kz |p3link=AdreN (Kazakh player)
+|p4=mou |p4flag=kz
+|p5=wayLander |p5flag=fi
+|c=beAst |cflag=kz
+|qualifier=[[MLG/2016/Columbus/Offline_Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=FlipSid3 Tactics
+|p1=B1ad3 |p1flag=ua
+|p2=bondik |p2flag=ua
+|p3=markeloff |p3flag=ua
+|p4=Shara |p4flag=ua
+|p5=WorldEdit |p5flag=ru
+|qualifier=[[MLG/2016/Columbus/Offline_Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=Team Liquid 
+|p1=nitr0 |p1flag=us
+|p2=EliGE |p2flag=us
+|p3=Hiko |p3flag=us
+|p4=s1mple |p4flag=ua
+|p5=adreN |p5flag=us |p5link=adreN (American player)
+|c=GBJame^s |cflag=us
+|qualifier=[[MLG/2016/Columbus/Offline_Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=Counter Logic Gaming
+|p1=hazed |p1flag=us
+|p2=jdm64 |p2flag=us
+|p3=FugLy |p3flag=us
+|p4=tarik |p4flag=us
+|p5=reltuC |p5flag=us
+|c=pita |cflag=ba
+|qualifier=[[MLG/2016/Columbus/Offline_Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=Cloud9
+|p1=n0thing |p1flag=us
+|p2=shroud |p2flag=ca
+|p3=Skadoodle |p3flag=us
+|p4=fREAKAZOiD |p4flag=us
+|p5=Stewie2K |p5flag=us
+|qualifier=[[MLG/2016/Columbus/Offline_Qualifier|Offline Qualifier]]
+}}
+{{TeamCard columns end}}
+
+==Results==
+===Group Stage===
+{{Toggle group start|state=show}}
+{{box|start|padding=2em|max-width=1000px}}
+===={{HiddenSort|Group A}}====
+{{GroupTableStart| Group A |date= |show_p=false |width=420px}}
+{{GroupTableSlot|{{Team|lg}} |place=1|win_m=2|lose_m=0|win_r=32|lose_r=18|bg=u}}
+{{GroupTableSlot|{{Team|nip}} |place=2|win_m=2|lose_m=1|win_r=68|lose_r=63|bg=u}}
+{{GroupTableSlot|{{Team|mouz}} |place=3|win_m=1|lose_m=2|win_r=74|lose_r=88|bg=d}}
+{{GroupTableSlot|{{Team|f3}} |place=4|win_m=0|lose_m=2|win_r=45|lose_r=50|bg=d}}
+{{GroupTableEnd}}
+{{Matchlist|id=WPRACQZW6J|width=420px|attached=true|collapsed=true|gsl=losersfirst|title=Group A Matches
+|{{Match
+	|opponent1={{TeamOpponent|nip}}|opponent2={{TeamOpponent|f3}}
+	|date=March 29, 2016 - 10:25 {{Abbr/EDT}}|finished=true
+	|stream=MLG|vod=https://www.youtube.com/watch?v=xFRQURz9ec8
+	|hltv=2301818|cevo=mlg-columbus/match/314472/
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=t|t1t=9|t1ct=6|t2t=9|t2ct=6
+		|o1t1firstside=ct|o1t1t=2|o1t1ct=2|o1t2t=1|o1t2ct=1
+		|stats=29531}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|lg}}|opponent2={{TeamOpponent|mouz}}
+	|date=March 29, 2016 - 12:20 {{Abbr/EDT}}|finished=true
+	|stream=MLG|vod=https://www.youtube.com/watch?v=83Z3Cnuc4Wk
+	|hltv=2301822|cevo=mlg-columbus/match/314471/
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=6|t1ct=10|t2t=5|t2ct=8
+		|stats=29533}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|f3}}|opponent2={{TeamOpponent|mouz}}
+	|date=March 30, 2016 - 10:00 {{Abbr/EDT}}|finished=true
+	|stream=MLG|vod=https://www.youtube.com/watch?v=XUNwKqEwECE
+	|hltv=2301840|cevo=mlg-columbus/match/314480/
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=3|t1ct=12|t2t=3|t2ct=12
+		|o1t1firstside=t|o1t1t=1|o1t1ct=2|o1t2t=1|o1t2ct=2
+		|o2t1firstside=ct|o2t1t=1|o2t1ct=2|o2t2t=1|o2t2ct=2
+		|o3t1firstside=t|o3t1t=2|o3t1ct=1|o3t2t=2|o3t2ct=1
+		|o4t1firstside=ct|o4t1t=1|o4t1ct=2|o4t2t=2|o4t2ct=1
+		|o5t1firstside=t|o5t1t=1|o5t1ct=0|o5t2t=2|o5t2ct=2
+		|stats=29540}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|nip}}|opponent2={{TeamOpponent|lg}}
+	|date=March 30, 2016 - 16:30 {{Abbr/EDT}}|finished=true
+	|stream=MLG|vod=https://www.youtube.com/watch?v=22ZLQg3x-K0
+	|hltv=2301841|cevo=mlg-columbus/match/314479/
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=5|t1ct=0|t2t=6|t2ct=10
+		|stats=29551}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|nip|score=2}}|opponent2={{TeamOpponent|mouz|score=1}}
+	|date=March 31, 2016 - 10:00 {{Abbr/EDT}}|finished=true
+	|stream=MLG
+	|hltv=2301858|cevo=mlg-columbus/match/314763/
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=t|t1t=11|t1ct=5|t2t=1|t2ct=4
+		|stats=29557}}
+	|map2={{Map|map=Cache|finished=true
+		|t1firstside=t|t1t=7|t1ct=5|t2t=8|t2ct=8
+		|stats=29558|vod=https://www.youtube.com/watch?v=ekEa2xdIOds}}
+	|map3={{Map|map=Overpass|finished=true
+		|t1firstside=ct|t1t=7|t1ct=9|t2t=6|t2ct=3
+		|stats=29559|vod=https://www.youtube.com/watch?v=ekEa2xdIOds?t=1h15m26s}}
+}}
+}}
+{{box|break|padding=2em}}
+
+===={{HiddenSort|Group B}}====
+{{GroupTableStart| Group B |date= |show_p=false |width=420px}}
+{{GroupTableSlot|{{Team|tl}} |place=1|win_m=2|lose_m=0|win_r=38|lose_r=30|bg=u}}
+{{GroupTableSlot|{{Team|fnc}} |place=2|win_m=2|lose_m=1|win_r=67|lose_r=43|bg=u}}
+{{GroupTableSlot|{{Team|faze}} |place=3|win_m=1|lose_m=2|win_r=43|lose_r=51|bg=d}}
+{{GroupTableSlot|{{Team|splyce}} |place=4|win_m=0|lose_m=2|win_r=8|lose_r=32|bg=d}}
+{{GroupTableEnd}}
+{{Matchlist|id=RTZAHLG805|width=420px|attached=true|collapsed=true|gsl=losersfirst|title=Group B Matches
+|{{Match
+	|opponent1={{TeamOpponent|faze}}|opponent2={{TeamOpponent|tl}}
+	|date=March 29, 2016 - 13:50 {{Abbr/EDT}}|finished=true
+	|stream=MLG|vod=https://www.youtube.com/watch?v=bOljLmM-Zts
+	|hltv=2301823|cevo=mlg-columbus/match/314465/
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=8|t1ct=3|t2t=12|t2ct=4
+		|stats=29534}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|fnc}}|opponent2={{TeamOpponent|splyce}}
+	|date=March 29, 2016 - 15:15 {{Abbr/EDT}}|finished=true
+	|stream=MLG|vod=https://www.youtube.com/watch?v=BxuSlUAc-hk
+	|hltv=2301824|cevo=mlg-columbus/match/314464/
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=13|t1ct=3|t2t=3|t2ct=2
+		|stats=29535}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|faze}}|opponent2={{TeamOpponent|splyce}}
+	|date=March 30, 2016 - 13:15 {{Abbr/EDT}}|finished=true
+	|stream=MLG|vod=https://www.youtube.com/watch?v=_DCthv1Qclk
+	|hltv=2301844|cevo=mlg-columbus/match/314523/
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=12|t1ct=4|t2t=0|t2ct=3
+		|stats=29548}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|tl}}|opponent2={{TeamOpponent|fnc}}
+	|date=March 30, 2016 - 17:30 {{Abbr/EDT}}|finished=true
+	|stream=MLG|vod=https://www.youtube.com/watch?v=AZHdlc-op-M
+	|hltv=2301845|cevo=mlg-columbus/match/314522/
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=10|t1ct=5|t2t=10|t2ct=5
+		|o1t1firstside=ct|o1t1t=1|o1t1ct=2|o1t2t=1|o1t2ct=2
+		|o2t1firstside=t|o2t1t=2|o2t1ct=2|o2t2t=0|o2t2ct=1
+		|stats=29552}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|fnc|score=2}}|opponent2={{TeamOpponent|faze|score=0}}
+	|date=March 31, 2016 - 13:40 {{Abbr/EDT}}|finished=true
+	|stream=MLG
+	|hltv=2301859|cevo=mlg-columbus/match/314787/
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=6|t1ct=10|t2t=5|t2ct=5
+		|stats=29560|vod=https://www.youtube.com/watch?v=BLHAvlCdbrA}}
+	|map2={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=6|t1ct=10|t2t=5|t2ct=1
+		|stats=29563|vod=https://www.youtube.com/watch?v=BLHAvlCdbrA?t=1h6m56s}}
+	|map3={{Map|map=Cache|finished=skip}}
+}}
+}}
+{{box|break|padding=2em}}
+
+===={{HiddenSort|Group C}}====
+{{GroupTableStart| Group C |date= |show_p=false |width=420px}}
+{{GroupTableSlot|{{Team|astralis}} |place=1|win_m=2|lose_m=0|win_r=32|lose_r=19|bg=u}}
+{{GroupTableSlot|{{Team|clg}} |place=2|win_m=2|lose_m=1|win_r=70|lose_r=61|bg=u}}
+{{GroupTableSlot|{{Team|gambit}} |place=3|win_m=1|lose_m=2|win_r=63|lose_r=74|bg=d}}
+{{GroupTableSlot|{{Team|nv}} |place=4|win_m=0|lose_m=2|win_r=21|lose_r=32|bg=d}}
+{{GroupTableEnd}}
+{{Matchlist|id=Y6TPEXUVXN|width=420px|attached=true|collapsed=true|gsl=losersfirst|title=Group C Matches
+|{{Match
+	|opponent1={{TeamOpponent|nv}}|opponent2={{TeamOpponent|clg}}
+	|date=March 29, 2016 - 16:30 {{Abbr/EDT}}|finished=true
+	|stream=MLG|vod=https://www.youtube.com/watch?v=COlnCbi7Lzg
+	|hltv=2301825|cevo=mlg-columbus/match/314467/
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=t|t1t=8|t1ct=0|t2t=9|t2ct=7
+		|stats=29536}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|astralis}}|opponent2={{TeamOpponent|gambit}}
+	|date=March 29, 2016 - 17:45 {{Abbr/EDT}}|finished=true
+	|stream=MLG|vod=https://www.youtube.com/watch?v=ser0eXBVKDk
+	|hltv=2301826|cevo=mlg-columbus/match/314466/
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=9|t1ct=7|t2t=4|t2ct=6
+		|stats=29537}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|nv}}|opponent2={{TeamOpponent|gambit}}
+	|date=March 30, 2016 - 14:20 {{Abbr/EDT}}|finished=true
+	|stream=MLG|vod=https://www.youtube.com/watch?v=0DvYydgVJC8
+	|hltv=2301850|cevo=mlg-columbus/match/314546/
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=t|t1t=9|t1ct=4|t2t=10|t2ct=6
+		|stats=29549}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|clg}}|opponent2={{TeamOpponent|astralis}}
+	|date=March 30, 2016 - 19:25 {{Abbr/EDT}}|finished=true
+	|stream=MLG|vod=https://www.youtube.com/watch?v=3VevmWKqO9k
+	|hltv=2301851|cevo=mlg-columbus/match/314545/
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=ct|t1t=1|t1ct=8|t2t=7|t2ct=9
+		|stats=29555}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|clg|score=2}}|opponent2={{TeamOpponent|gambit|score=1}}
+	|date=March 31, 2016 - 16:00 {{Abbr/EDT}}|finished=true
+	|stream=MLG
+	|hltv=2301860|cevo=mlg-columbus/match/314812/
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=8|t1ct=5|t2t=10|t2ct=6
+		|stats=29564|vod=https://www.youtube.com/watch?v=9ySfF6k7DlU}}
+	|map2={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=5|t1ct=11|t2t=4|t2ct=7
+		|stats=29565|vod=https://www.youtube.com/watch?v=9ySfF6k7DlU?t=1h23m18s}}
+	|map3={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=9|t1ct=7|t2t=4|t2ct=6
+		|stats=29566|vod=https://www.youtube.com/watch?v=9ySfF6k7DlU?t=2h39m50s}}
+}}
+}}
+{{box|break|padding=2em}}
+
+===={{HiddenSort|Group D}}====
+{{GroupTableStart| Group D |date= |show_p=false |width=420px}}
+{{GroupTableSlot|{{Team|navi}} |place=1|win_m=2|lose_m=0|win_r=32|lose_r=13|bg=u}}
+{{GroupTableSlot|{{Team|vp}} |place=2|win_m=2|lose_m=1|win_r=61|lose_r=49|bg=u}}
+{{GroupTableSlot|{{Team|g2e}} |place=3|win_m=1|lose_m=2|win_r=49|lose_r=60|bg=d}}
+{{GroupTableSlot|{{Team|c9}} |place=4|win_m=0|lose_m=2|win_r=12|lose_r=32|bg=d}}
+{{GroupTableEnd}}
+{{Matchlist|id=FE9ZH3H4DQ|width=420px|attached=true|collapsed=true|gsl=losersfirst|title=Group D Matches
+|{{Match
+	|opponent1={{TeamOpponent|navi}}|opponent2={{TeamOpponent|c9}}
+	|date=March 29, 2016 - 19:15 {{Abbr/EDT}}|finished=true
+	|stream=MLG|vod=https://www.youtube.com/watch?v=RSqq9CTf1tI
+	|hltv=2301827|cevo=mlg-columbus/match/314469/
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=8|t1ct=8|t2t=2|t2ct=7
+		|stats=29538}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|vp}}|opponent2={{TeamOpponent|g2e}}
+	|date=March 29, 2016 - 20:30 {{Abbr/EDT}}|finished=true
+	|stream=MLG|vod=https://www.youtube.com/watch?v=XkncWLnDJmQ
+	|hltv=2301828|cevo=mlg-columbus/match/314468/
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=14|t1ct=2|t2t=0|t2ct=1
+		|stats=29539}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|c9}}|opponent2={{TeamOpponent|g2e}}
+	|date=March 30, 2016 - 15:40 {{Abbr/EDT}}|finished=true
+	|stream=MLG|vod=https://www.youtube.com/watch?v=97Oi-WUlAYs
+	|hltv=2301852|cevo=mlg-columbus/match/314604/
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=3|t1ct=0|t2t=4|t2ct=12
+		|stats=29550}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|navi}}|opponent2={{TeamOpponent|vp}}
+	|date=March 30, 2016 - 20:45 {{Abbr/EDT}}|finished=true
+	|stream=MLG|vod=https://www.youtube.com/watch?v=ZcwwAANsdZc
+	|hltv=2301853|cevo=mlg-columbus/match/314603/
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=t|t1t=12|t1ct=4|t2t=1|t2ct=3
+		|stats=29556}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|vp|score=2}}|opponent2={{TeamOpponent|g2e|score=1}}
+	|date=March 31, 2016 - 20:00 {{Abbr/EDT}}|finished=true
+	|stream=MLG
+	|hltv=2301861|cevo=mlg-columbus/match/314934/
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=10|t1ct=6|t2t=4|t2ct=5
+		|stats=29567|vod=https://www.youtube.com/watch?v=nqr7nej2dyU}}
+	|map2={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=1|t1ct=8|t2t=7|t2ct=9
+		|stats=29568|vod=https://www.youtube.com/watch?v=nqr7nej2dyU?t=1h12m20s}}
+	|map3={{Map|map=Cobblestone|finished=true
+		|t1firstside=t|t1t=10|t1ct=6|t2t=2|t2ct=5
+		|stats=29569|vod=https://www.youtube.com/watch?v=nqr7nej2dyU?t=2h21m40s}}
+}}
+}}
+{{box|end}}
+{{Toggle group end}}
+<br/>
+
+===Playoffs===
+{{Bracket|Bracket/8|id=YO4AEXUT36
+
+<!-- Quarterfinals -->
+|R1M1={{Match
+	|opponent1={{TeamOpponent|navi|score=2}}|opponent2={{TeamOpponent|nip|score=0}}
+	|date=April 1, 2016 - 10:00 {{Abbr/EDT}}|finished=true
+	|stream=MLG
+	|hltv=2301868
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=3|t1ct=13|t2t=2|t2ct=7
+		|stats=29570|vod=https://www.youtube.com/watch?v=rpMvemrWQ0I}}
+	|map2={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=10|t1ct=6|t2t=5|t2ct=5
+		|stats=29571|vod=https://www.youtube.com/watch?v=rpMvemrWQ0I?t=1h8m51s}}
+	|map3={{Map|map=Overpass|finished=skip}}
+}}
+|R1M2={{Match
+	|opponent1={{TeamOpponent|astralis|score=2}}|opponent2={{TeamOpponent|fnc|score=0}}
+	|date=April 1, 2016 - 13:30 {{Abbr/EDT}}|finished=true
+	|stream=MLG
+	|hltv=2301869
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=ct|t1t=6|t1ct=10|t2t=5|t2ct=5
+		|stats=29572|vod=https://www.youtube.com/watch?v=aiTey5kG21U}}
+	|map2={{Map|map=Cache|finished=true
+		|t1firstside=t|t1t=13|t1ct=3|t2t=3|t2ct=2
+		|stats=29573|vod=https://www.youtube.com/watch?v=aiTey5kG21U?t=1h14m14s}}
+	|map3={{Map|map=Mirage|finished=skip}}
+}}
+|R1M3={{Match
+	|opponent1={{TeamOpponent|tl|score=2}}|opponent2={{TeamOpponent|clg|score=0}}
+	|date=April 1, 2016 - 16:20 {{Abbr/EDT}}|finished=true
+	|stream=MLG
+	|hltv=2301870
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=13|t1ct=3|t2t=12|t2ct=1
+		|stats=29574|vod=https://www.youtube.com/watch?v=HxXZluE8bH4}}
+	|map2={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=7|t1ct=9|t2t=6|t2ct=0
+		|stats=29575|vod=https://www.youtube.com/watch?v=HxXZluE8bH4?t=1h25m35s}}
+	|map3={{Map|map=Train|finished=skip}}
+}}
+|R1M4={{Match
+	|opponent1={{TeamOpponent|lg|score=2}}|opponent2={{TeamOpponent|vp|score=1}}
+	|date=April 2, 2016 - 10:30 {{Abbr/EDT}}|finished=true
+	|stream=MLG
+	|hltv=2301871
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=10|t1ct=5|t2t=10|t2ct=5
+		|o1t1firstside=t|o1t1t=1|o1t1ct=1|o1t2t=2|o1t2ct=2
+		|stats=29587|vod=https://www.youtube.com/watch?v=Togw7LiNeSQ}}
+	|map2={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=5|t1ct=11|t2t=4|t2ct=6
+		|stats=29589|vod=https://www.youtube.com/watch?v=Togw7LiNeSQ?t=1h36m35s}}
+	|map3={{Map|map=Overpass|finished=true
+		|t1firstside=t|t1t=12|t1ct=4|t2t=8|t2ct=3
+		|stats=29592|vod=https://www.youtube.com/watch?v=Togw7LiNeSQ?t=2h50m54s}}
+}}
+
+<!-- Semifinals -->
+|R2M1={{Match
+	|opponent1={{TeamOpponent|navi|score=2}}|opponent2={{TeamOpponent|astralis|score=0}}
+	|date=April 2, 2016 - 15:15 {{Abbr/EDT}}|finished=true
+	|stream=MLG
+	|hltv=2301878
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=9|t1ct=7|t2t=8|t2ct=6
+		|stats=29599|vod=https://www.youtube.com/watch?v=j2zxesIZWaA}}
+	|map2={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=12|t1ct=4|t2t=2|t2ct=3
+		|stats=29600|vod=https://www.youtube.com/watch?v=j2zxesIZWaA?t=1h28m40s}}
+	|map3={{Map|map=Mirage|finished=skip}}
+}}
+|R2M2={{Match
+	|opponent1={{TeamOpponent|tl|score=0}}|opponent2={{TeamOpponent|lg|score=2}}
+	|date=April 2, 2016 - 18:15 {{Abbr/EDT}}|finished=true
+	|stream=MLG
+	|hltv=2301879
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=8|t1ct=7|t2t=8|t2ct=7
+		|o1t1firstside=t|o1t1t=0|o1t1ct=0|o1t2t=1|o1t2ct=3
+		|stats=29601|vod=https://www.youtube.com/watch?v=x2xmOmP3JEg}}
+	|map2={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=6|t1ct=9|t2t=6|t2ct=9
+		|o1t1firstside=t|o1t1t=1|o1t1ct=0|o1t2t=2|o1t2ct=2
+		|stats=29603|vod=https://www.youtube.com/watch?v=x2xmOmP3JEg?t=1h28m56s}}
+	|map3={{Map|map=Cobblestone|finished=skip}}
+}}
+
+<!-- Grand Final -->
+|R3M1={{Match
+	|opponent1={{TeamOpponent|navi|score=0}}|opponent2={{TeamOpponent|lg|score=2}}
+	|date=April 3, 2016 - 14:15 {{Abbr/EDT}}|finished=true
+	|stream=MLG
+	|hltv=2301885
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=4|t1ct=11|t2t=4|t2ct=11
+		|o1t1firstside=t|o1t1t=2|o1t1ct=0|o1t2t=3|o1t2ct=1
+		|stats=29608|vod=https://www.youtube.com/watch?v=7nWxZin959o?t=39m45s}}
+	|map2={{Map|map=Overpass|finished=true
+		|t1firstside=t|t1t=2|t1ct=0|t2t=3|t2ct=13
+		|stats=29610|vod=https://www.youtube.com/watch?v=7nWxZin959o?t=2h23m45s}}
+	|map3={{Map|map=Train|finished=skip}}
+}}
+}}
+
+==All-Stars Showmatch==
+{{show match|date=2016-04-03|prizepoolusd=0|name=MLG Major Columbus 2016: All-Stars Showmatch}}
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=All-Stars North America
+|image=All-Stars North America.png 
+|imagesize=
+|p1=Hiko |p1flag=us |p1team=liquid
+|p2=s1mple |p2flag=ua |p2team=liquid
+|p3=tarik |p3flag=us |p3team=clg
+|p4=Skadoodle |p4flag=us |p4team=c9
+|p5=shroud |p5flag=ca |p5team=c9
+|qualifier=
+}}
+{{TeamCard
+|team=All-Stars Europe
+|image=All-Stars Europe.png 
+|imagesize=
+|p1=GeT_RiGhT |p1flag=se |p1team=nip
+|p2=kennyS |p2flag=fr |p2team=nv
+|p3=rain |p3flag=no |p3team=faze
+|p4=Maikelele |p4flag=se |p4team=faze
+|p5=NiKo |p5flag=ba |p5team=mouz |p5link=NiKo (Bosnian player)
+}}
+{{TeamCard columns end}}
+
+{{box|start|padding=2em}}
+===Results===
+{{SingleMatch|id=867C6G9AJR
+|{{Match
+	|opponent1={{TeamOpponent|all-stars north america}}|opponent2={{TeamOpponent|all-stars europe}}
+	|date=April 3, 2016 - 12:00 {{Abbr/EDT}}|finished=true
+	|stream=MLG|vod=https://www.youtube.com/watch?v=Q4Y3kILNjdA
+	|hltv=2301886
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=4|t1ct=11|t2t=4|t2ct=11
+		|o1t1firstside=t|o1t1t=1|o1t1ct=2|o1t2t=1|o1t2ct=2
+		|o2t1firstside=ct|o2t1t=1|o2t1ct=3|o2t2t=0|o2t2ct=1
+		|stats=29605}}
+}}
+}}
+{{box|break}}
+
+===Prize Pool===
+{{prize pool start|noprize=true|tournament name=MLG Major Columbus 2016: All-Stars Showmatch|lpdb_prefix=showmatch}}
+{{prize pool slot|place=w|all-stars north america |lastvs1=all-stars europe|lastscore1=22|lastvsscore1=19}}
+{{prize pool slot|place=l|all-stars europe |lastvs1=all-stars north america|lastscore1=19|lastvsscore1=22}}
+{{prize pool end}}
+{{box|end}}
+
+==Additional Content==
+===Streams===
+* {{Flag|usuk}} [http://tv.majorleaguegaming.com/channel/csgo MLG]
+* {{Flag|usuk}} [https://www.twitch.tv/mlg MLG on Twitch]
+* {{Flag|it}} [https://www.twitch.tv/gec_fps GEC TV]
+* {{Flag|th}} [https://www.twitch.tv/tgpl TGPL]
+* {{Flag|de}} [https://www.twitch.tv/99Damage 99Damage]
+* {{Flag|pl}} [https://www.twitch.tv/izakooo IzakOOO]
+* {{Flag|hu}} [https://www.twitch.tv/esporthucs Hungarian Esport TV]
+* {{Flag|in}} [https://www.twitch.tv/btialienh Alien-h Casting]
+* {{Flag|fi}} [https://www.twitch.tv/striimit striimIT]
+* {{Flag|fr}} [https://www.twitch.tv/OGamingCS OGamingTV]
+* {{Flag|tr}} [https://www.twitch.tv/cnon3 CNONE]
+* {{Flag|cz}} [https://www.twitch.tv/hitpointcz Hitpoint]
+* {{Flag|bg}} [https://www.twitch.tv/gplaytv1 GPlayTV]
+* {{Flag|ru}} [https://www.twitch.tv/starladder5 StarLadder]
+* {{Flag|br}} [https://www.twitch.tv/brmatv BRMA TV]
+
+===Previews===
+* {{ExternalMediaLink
+|date=2016-03-22
+|link=https://www.hltv.org/news/17341/mlg-columbus-group-a-preview
+|title=MLG Columbus Group A preview
+|by=stich
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2016-03-24
+|link=https://www.hltv.org/news/17382/mlg-columbus-group-b-preview
+|title=MLG Columbus Group B preview
+|by=stich
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2016-03-25
+|link=https://www.hltv.org/news/17392/mlg-columbus-group-c-preview
+|title=MLG Columbus Group C preview
+|by=stich
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2016-03-27
+|link=https://www.hltv.org/news/17397/mlg-columbus-group-d-preview
+|title=MLG Columbus Group D preview
+|by=stich
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2016-03-27
+|link=https://www.hltv.org/news/17408/mlg-columbus-viewers-guide
+|title=MLG Columbus viewer's guide
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2016-04-03
+|link=https://www.hltv.org/news/17476/luminosity-vs-navi-preview
+|title=Luminosity vs Na`Vi preview
+|by=stich
+|of=HLTV
+|type=preview
+}}
+<!--
+* {{ExternalMediaLink
+|date=
+|link=
+|title=
+|by=
+|of=HLTV
+|type=preview
+}}
+-->
+
+===Interviews===
+====HLTV====
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2016-03-22
+|link=https://www.hltv.org/news/17377-jkaem-getting-to-semis-is-our-goal
+|title=jkaem: "Getting to semis is our goal"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=jkaem
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2016-03-23
+|link=https://www.hltv.org/news/17385-elige-want-to-break-the-na-streak
+|title=EliGE: "Want to break the NA streak"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=EliGE
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2016-03-24
+|link=https://www.hltv.org/news/17394-c9-not-content-with-summer-2015
+|title=C9: "Not content with summer 2015"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=stunna
+|player2=n0thing
+|player3=Stewie2K
+|player4=freakazoid
+|player5=Skadoodle
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2016-03-25
+|link=https://www.hltv.org/news/17395-flusha-lg-nip-our-biggest-threats
+|title=flusha: "LG & NiP our biggest threats"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=flusha
+|type=interview
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2016-03-25
+|link=https://www.hltv.org/news/17388-taz-slowly-grinding-back-to-form
+|title=TaZ: "Slowly grinding back to form"
+|by=MIRAA
+|of=HLTV
+|player=TaZ
+|type=interview
+}}
+* {{TeamIcon|flipsid3}} {{ExternalMediaLink
+|date=2016-03-27
+|link=https://www.hltv.org/news/17406-b1ad3-gambit-is-the-underdog
+|title=B1ad3: "Gambit is the underdog"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=B1ad3
+|type=interview
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2016-03-28
+|link=https://www.hltv.org/news/17412-hooch-we-bootcamped-for-10-days
+|title=hooch: "We bootcamped for 10 days"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=hooch
+|type=interview
+}}
+* {{TeamIcon|g2e}} {{ExternalMediaLink
+|date=2016-03-29
+|link=https://www.hltv.org/news/17421-g2-the-titan-curse-is-behind-us
+|title=G2: "The Titan curse is behind us"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=NiaK
+|player2=Ex6TenZ
+|player3=ScreaM_(Belgian_player)
+|player4=SmithZz
+|player5=shox
+|player6=RpK
+|type=interview
+}}
+* {{TeamIcon|lg}} {{ExternalMediaLink
+|date=2016-03-29
+|link=https://www.youtube.com/watch?v=i6t6uJJtaLw
+|title=fnx: "We took correct steps vs. mouz"
+|by=stich
+|of=HLTV
+|player=fnx
+|player2=zews
+|type=interview
+}}
+* {{TeamIcon|clg}} {{ExternalMediaLink
+|date=2016-03-29
+|link=https://www.youtube.com/watch?v=4hhrRpna7ns
+|title=reltuC: "Big thing was drop control"
+|by=stich
+|of=HLTV
+|player=reltuC
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2016-03-30
+|link=https://www.youtube.com/watch?v=GJHFNCi7kkY
+|title=Kapio: "Tried too many anti-strats"
+|by=stich
+|of=HLTV
+|player=Kapio
+|type=interview
+}}
+* {{TeamIcon|liquid}} {{ExternalMediaLink
+|date=2016-03-30
+|link=https://www.youtube.com/watch?v=OAxsAL2_dfw
+|title=Liquid: "We adjusted to mid-to-B"
+|by=stich
+|of=HLTV
+|player=EliGE
+|player2=adreN_(American_player)
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2016-03-31
+|link=https://www.youtube.com/watch?v=DJ-D3s07jB4
+|title=f0rest: "We surprised mouz on Cbble"
+|by=stich
+|of=HLTV
+|player=f0rest
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2016-03-31
+|link=https://www.youtube.com/watch?v=iFR9C02W_4k
+|title=flusha: "I wasn't pleased with Mirage"
+|by=stich
+|of=HLTV
+|player=flusha
+|type=interview
+}}
+* {{TeamIcon|clg}} {{ExternalMediaLink
+|date=2016-03-31
+|link=https://www.youtube.com/watch?v=eihHJhoiCgQ
+|title=jdm64: "Good comms were key"
+|by=stich
+|of=HLTV
+|player=jdm64
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2016-04-01
+|link=https://www.hltv.org/news/17463-flamie-nip-liquid-can-be-elite-teams
+|title=flamie: "NiP, Liquid can be elite teams"
+|by=stich
+|of=HLTV
+|player=flamie
+|type=interview
+}}
+* &emsp;{{LeagueIconSmall/mlg}}&emsp;&nbsp; {{ExternalMediaLink
+|date=2016-04-02
+|link=https://www.youtube.com/watch?v=sn2NQOblAPo
+|title=Adam Apicella: "Absolutely more MLG CS events"
+|by=stich
+|of=HLTV
+|type=interview
+}}
+* {{TeamIcon|lg}} {{ExternalMediaLink
+|date=2016-04-03
+|link=https://www.hltv.org/news/17475-coldzera-held-our-default-on-cache
+|title=coldzera: "Held our default on Cache"
+|by=stich
+|of=HLTV
+|player=coldzera
+|type=interview
+}}
+* {{TeamIcon|lg}} {{ExternalMediaLink
+|date=2016-04-03
+|link=https://www.youtube.com/watch?v=wDFveqU8PWk
+|title=FalleN: "coldzera was calling in OT"
+|by=stich
+|of=HLTV
+|player=FalleN
+|type=interview
+}}
+====Fragbite====
+* {{TeamIcon|nip|2016-03-29}} {{ExternalMediaLink
+|date=2016-03-29
+|link=https://fragbite.se/cs/video/2681/threat-im-extremely-rusty-to-say-the-least
+|title=threat: "I'm extremely rusty to say the least"
+|by=Ding1
+|of=Fragbite
+|player=threat
+|type=interview
+}}
+* {{TeamIcon|lg|2016-03-29}} {{ExternalMediaLink
+|date=2016-03-29
+|link=https://fragbite.se/cs/video/2682/lgzews-mousesports-was-our-biggest-threat
+|title=LG.zews: "mousesports was our biggest threat"
+|by=Ding1
+|of=Fragbite
+|player=zews
+|type=interview
+}}
+* {{TeamIcon|liquid|2016-03-29}} {{ExternalMediaLink
+|date=2016-03-29
+|link=https://fragbite.se/cs/video/2685/tladren-we-wanna-make-top-eight
+|title=TL.adreN: "We wanna make top eight"
+|by=Ding1
+|of=Fragbite
+|player=adreN
+|type=interview
+}}
+* {{TeamIcon|fnatic|2016-03-29}} {{ExternalMediaLink
+|date=2016-03-29
+|link=https://fragbite.se/cs/video/2686/krimz-we-dont-feel-pressure-at-any-tournament
+|title=krimz: "We don't feel pressure at any tournament"
+|by=Ding1
+|of=Fragbite
+|player=KRIMZ
+|type=interview
+}}
+* {{TeamIcon|clg|2016-03-29}} {{ExternalMediaLink
+|date=2016-03-29
+|link=https://fragbite.se/cs/video/2688/clgtarik-envyus-didnt-play-to-their-potential
+|title=CLG.tarik: "<nowiki>[EnVyUs]</nowiki> didn't play to their potential"
+|by=Ding1
+|of=Fragbite
+|player=tarik
+|type=interview
+}}
+* {{TeamIcon|g2|2016-03-30}} {{ExternalMediaLink
+|date=2016-03-30
+|link=https://fragbite.se/cs/video/2692/scream-i-wanna-take-revenge-on-virtuspro
+|title=ScreaM: "I wanna take revenge on Virtus.pro"
+|by=Ding1
+|of=Fragbite
+|player=ScreaM
+|type=interview
+}}
+* {{TeamIcon|tl|2016-03-31}} {{ExternalMediaLink
+|date=2016-03-31
+|link=https://fragbite.se/cs/video/2703/nitr0-efter-vinsten-mot-fnatic-we-werent-even-prepared-for-dust2
+|title=nitr0 efter vinsten mot Fnatic: "We weren't even prepared for Dust2"
+|trans_title=nitr0 about the victory against Fnatic: "We weren't even prepared for Dust2"  
+|by=Ding1
+|of=Fragbite
+|player=nitr0
+|type=interview
+}}
+* {{TeamIcon|fnatic|2016-03-31}} {{ExternalMediaLink
+|date=2016-03-31
+|link=https://fragbite.se/cs/video/2707/dennis-i-guess-we-picked-the-wrong-map-against-liquid
+|title=dennis: "I guess we picked the wrong map against Liquid"
+|by=Ding1
+|of=Fragbite
+|player=dennis
+|type=interview
+}}
+* {{TeamIcon|vp|2016-03-31}} {{ExternalMediaLink
+|date=2016-03-31
+|link=https://fragbite.se/cs/video/2708/pasha-om-onlineresultaten-the-polish-internet-is-the-most-shit-ever
+|title=pasha om onlineresultaten: "The Polish internet is the most shit ever"
+|trans_title=pasha about the online result: "The Polish internet is the most shit ever"
+|by=Ding1
+|of=Fragbite
+|player=pasha
+|type=interview
+}}
+
+===Videos and Photos===
+====Galleries====
+=====HLTV.org=====
+* {{ExternalMediaLink
+|date=2016-03-29
+|link=https://www.hltv.org/gallery/7782/mlg-columbus-2016-day-1
+|title=MLG Columbus 2016 - Day 1
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2016-03-30
+|link=https://www.hltv.org/gallery/7789/mlg-columbus-2016-day-2
+|title=MLG Columbus 2016 - Day 2
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2016-03-31
+|link=https://www.hltv.org/gallery/7795/mlg-columbus-2016-day-3
+|title=MLG Columbus 2016 - Day 3
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2016-04-01
+|link=https://www.hltv.org/gallery/7801/mlg-columbus-2016-day-4
+|title=MLG Columbus 2016 - Day 4
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2016-04-02
+|link=https://www.hltv.org/gallery/7808/mlg-columbus-2016-day-5
+|title=MLG Columbus 2016 - Day 5
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2016-04-03
+|link=https://www.hltv.org/gallery/7815/mlg-columbus-2016-day-6
+|title=MLG Columbus 2016 - Day 6
+|by=HLTV
+|type=gallery
+}}
+
+=====MLG=====
+* {{ExternalMediaLink
+|date=2016-03-29
+|link=http://www.majorleaguegaming.com/events/84/photos/461
+|title=MLG CS:GO Major Championship Day 1
+|by=MLG
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2016-03-30
+|link=http://www.majorleaguegaming.com/events/84/photos/462
+|title=MLG CS:GO Major Championship Day 2
+|by=MLG
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2016-03-31
+|link=http://www.majorleaguegaming.com/events/84/photos/463
+|title=MLG CS:GO Major Championship Day 3
+|by=MLG
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2016-04-01
+|link=http://www.majorleaguegaming.com/events/84/photos/464
+|title=MLG CS:GO Major Championship Day 4
+|by=MLG
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2016-04-02
+|link=http://www.majorleaguegaming.com/events/84/photos/465
+|title=MLG CS:GO Major Championship Day 5
+|by=MLG
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2016-04-03
+|link=http://www.majorleaguegaming.com/events/84/photos/466
+|title=MLG CS:GO Major Championship Day 6
+|by=MLG
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2016-04-04
+|link=http://www.majorleaguegaming.com/events/84/photos/467
+|title=MLG CS:GO Major Championship Day 7 - Friendly paintball day
+|by=MLG
+|type=gallery
+}}
+
+====Highlights====
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2016-03-29
+|link=https://www.youtube.com/watch?v=C2yhElYqqfA
+|title=GeT_RiGhT vs. FlipSid3
+|by=brcho
+|of=HLTV
+|player=GeT_RiGhT
+|type=highlight
+}}
+* {{TeamIcon|f3}} {{ExternalMediaLink
+|date=2016-03-30
+|link=https://www.youtube.com/watch?v=LazsYFqI3ik
+|title=markeloff vs. mousesports
+|by=hurricane
+|of=HLTV
+|player=markeloff 
+|type=highlight
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2016-03-30
+|link=https://www.youtube.com/watch?v=iZnMYBj-3Y0
+|title=Ex6TenZ vs. Cloud9
+|by=proutounz
+|of=HLTV
+|player=Ex6TenZ
+|type=highlight
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2016-03-30
+|link=https://www.youtube.com/watch?v=zPe4XIoSYcU
+|title=EliGE vs. fnatic
+|by=brcho
+|of=HLTV
+|player=EliGE
+|type=highlight
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2016-03-30
+|link=https://www.youtube.com/watch?v=kjcMHHG6zRc
+|title=chrisJ vs. FlipSid3 Tactics
+|by=Tobin
+|of=HLTV
+|player=chrisJ
+|type=highlight
+}}
+* {{TeamIcon|clg}} {{ExternalMediaLink
+|date=2016-04-01
+|link=https://www.youtube.com/watch?v=3XYYfRLirIc
+|title=tarik vs. Gambit
+|by=hurricane
+|of=HLTV
+|player=tarik
+|type=highlight
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2016-04-01
+|link=https://www.youtube.com/watch?v=431RRAVCY8Q
+|title=s1mple vs. CLG
+|by=brcho
+|of=HLTV
+|player=s1mple
+|type=highlight
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2016-04-01
+|link=https://www.youtube.com/watch?v=9SnkekqpCw4
+|title=GeT_RiGhT vs. Natus Vincere
+|by=FragNightTv
+|player=GeT_RiGhT 
+|type=highlight
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2016-04-02
+|link=https://www.youtube.com/watch?v=b15SDzMvw1E
+|title=karrigan vs. fnatic
+|by=hurricane
+|of=HLTV
+|player=karrigan
+|type=highlight
+}}
+* {{TeamIcon|luminosity}} {{ExternalMediaLink
+|date=2016-04-02
+|link=https://www.youtube.com/watch?v=B8R6eZ_IwMo
+|title=fer vs. Virtus.pro
+|by=FragNightTv
+|player=fer
+|type=highlight
+}}
+* {{TeamIcon|lg}} {{ExternalMediaLink
+|date=2016-04-02
+|link=https://www.youtube.com/watch?v=XJyqQW1sdk0
+|title=coldzera vs. Liquid
+|by=brcho
+|of=HLTV
+|player=coldzera
+|type=highlight
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2016-04-03
+|link=https://www.youtube.com/watch?v=0v898Zjtuu4
+|title=Hiko vs. Luminosity
+|by=brcho
+|of=HLTV
+|player=Hiko
+|type=highlight
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2016-04-
+|link=
+|title=
+|by=
+|of=HLTV
+|player=PLAYER NAME
+|type=
+}}
+-->
+
+====Player Spotlights====
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2016-03-29
+|link=https://www.youtube.com/watch?v=SJ2HYLe_D6s
+|title=CS:GO Player Profile - friberg - Ninjas in Pyjamas
+|by=Valve
+|player=friberg
+|type=playerspotlight 
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2016-03-29
+|link=https://www.youtube.com/watch?v=Ffa7yHUmosw
+|title=CS:GO Player Profile - karrigan - Astralis
+|by=Valve
+|player=karrigan
+|type=playerspotlight 
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2016-03-29
+|link=https://www.youtube.com/watch?v=CGaGCB4LcUg
+|title=CS:GO Player Profile - GuardiaN - Natus Vincere
+|by=Valve
+|player=GuardiaN 
+|type=playerspotlight 
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2016-03-29
+|link=https://www.youtube.com/watch?v=-8Y4qxND0u0
+|title=CS:GO Player Profile - pashaBiceps - Virtus.pro
+|by=Valve
+|player=pashaBiceps 
+|type=playerspotlight 
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2016-03-30
+|link=https://www.youtube.com/watch?v=6g12chXkhwo
+|title=CS:GO Player Profile - Maikelele - FaZe Clan
+|by=Valve
+|player=Maikelele
+|type=playerspotlight 
+}}
+* {{TeamIcon|nv}} {{ExternalMediaLink
+|date=2016-03-30
+|link=https://www.youtube.com/watch?v=3tJgGIHMYK0
+|title=CS:GO Player Profile - Happy - Team EnVyUs
+|by=Valve
+|player=Happy
+|type=playerspotlight 
+}}
+* {{TeamIcon|lg}} {{ExternalMediaLink
+|date=2016-04-02
+|link=https://www.youtube.com/watch?v=LF8h5jlprWM
+|title=CS:GO Player Profile - fnx - Luminosity Gaming
+|by=Valve
+|player=fnx
+|type=playerspotlight 
+}}
+
+===Country Representation===
+{| class="sortable wikitable" style="text-align:left;"
+!class="unsortable"|#
+! Country/Region
+! #P
+! ΔPrev. Major
+!class="unsortable"| [[Majors/players|Players]]
+|-
+| 1
+| {{Flag|us}} [[:Category:USA|USA]]
+| 16
+| +3
+| [[arya]], [[abE]], [[Professor_Chaos]], [[nitr0]], [[EliGE]], [[Hiko]], [[adreN (American player)|adreN]], [[hazed]], [[jdm64]], [[FugLy]], [[tarik]], [[reltuC]], [[n0thing]], [[Skadoodle]], [[fREAKAZOiD]], [[Stewie2K]]
+|-
+| 2
+| {{Flag|se}} [[:Category:Sweden|Sweden]]
+| 11
+| 0
+| [[Maikelele]], [[f0rest]], [[GeT_RiGhT]], [[Xizt]], [[friberg]], [[THREAT]], [[flusha]], [[JW]], [[olofmeister]], [[KRIMZ]], [[dennis]]
+|-
+| 3
+| {{Flag|fr}} [[:Category:France|France]]
+| 8
+| 0
+| [[Happy]], [[NBK-]], [[kennyS]], [[apEX]], [[DEVIL]], [[RpK]], [[shox]], [[SmithZz]]
+|-
+| 4
+| {{Flag|ua}} [[:Category:Ukraine|Ukraine]]
+| 7
+| +2
+| [[Zeus (Ukrainian player)|Zeus]], [[Edward]], [[B1ad3]], [[bondik]], [[markeloff]], [[Shara]], [[s1mple]]
+|-
+| 5
+| {{Flag|dk}} [[:Category:Denmark|Denmark]]
+| 6
+| -4
+| [[aizy]], [[device]], [[dupreeh]], [[Xyp9x]], [[cajunb]], [[karrigan]]
+|-
+| 6
+| {{Flag|br}} [[:Category:Brazil|Brazil]]
+| 5
+| 0
+| [[FalleN]], [[fer]], [[coldzera]], [[fnx]], [[TACO]]
+|-
+| 6
+| {{Flag|pl}} [[:Category:Poland|Poland]]
+| 5
+| -5
+| [[TaZ]], [[NEO]], [[pashaBiceps]], [[Snax]], [[byali]]
+|-
+| 6
+| {{Flag|ru}} [[:Category:Russia|Russia]]
+| 5
+| +1
+| [[seized]], [[flamie]], [[hooch]], [[Dosia]], [[WorldEdit]]
+|-
+| 9
+| {{Flag|ca}} [[:Category:Canada|Canada]]
+| 3
+| +1
+| [[jasonR]], [[DAVEY]], [[shroud]]
+|-
+| 9
+| {{Flag|de}} [[:Category:Germany|Germany]]
+| 3
+| 0
+| [[nex]], [[denis]], [[Spiidi]]
+|-
+| 11
+| {{Flag|be}} [[:Category:Belgium|Belgium]]
+| 2
+| 0
+| [[Ex6TenZ]], [[ScreaM (Belgian player)|ScreaM]]
+|-
+| 11
+| {{Flag|kz}} [[:Category:Kazakhstan|Kazakhstan]]
+| 2
+| +2
+| [[AdreN (Kazakh player)|AdreN]], [[mou]]
+|-
+| 11
+| {{Flag|no}} [[:Category:Norway|Norway]]
+| 2
+| 0
+| [[rain]], [[jkaem]]
+|-
+| 14
+| {{Flag|ba}} [[:Category:Bosnia_and_Herzegovina|Bosnia and Herzegovina]]
+| 1
+| 0
+| [[NiKo]]
+|-
+| 14
+| {{Flag|fi}} [[:Category:Finland|Finland]]
+| 1
+| 0
+| [[wayLander]]
+|-
+| 14
+| {{Flag|nl}} [[:Category:Netherlands|Netherlands]]
+| 1
+| 0
+| [[chrisJ]]
+|-
+| 14
+| {{Flag|pt}} [[:Category:Portugal|Portugal]]
+| 1
+| 0
+| [[fox (Portuguese player)|fox]]
+|-
+| 14
+| {{Flag|sk}} [[:Category:Slovakia|Slovakia]]
+| 1
+| 0
+| [[GuardiaN]]
+|-
+|}
+
+==References==
+{{Reflist}}

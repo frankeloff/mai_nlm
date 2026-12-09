@@ -1,0 +1,353 @@
+{{Liquipedia links/Natus Vincere}}
+{{Tabs static
+|name1={{Team|natus vincere}}
+|name2={{Team|natus vincere junior}}
+|name3={{Team|natus vincere youth}}
+|name4={{Team|navi javelins}}
+|This=1
+}}
+{{Tabs static
+|name1=Overview|link1=Natus Vincere
+|name2=Results|link2=Natus Vincere/Results
+|name3=Matches|link3=Natus Vincere/Matches
+}}
+{{Infobox team
+|name=Natus Vincere
+|image=Natus Vincere 2021 lightmode.png
+|imagedark=Natus Vincere 2021 allmode.png
+|location=Ukraine
+|location2=Europe
+|region=eu
+|founders={{Flag|kz}} [[Arbalet (Kazakh person)|Arbalet]] <br>{{Flag|ua}} [[ZeroGravity]]
+|ceo={{Flag|ua}} Yevhen Zolotarov
+|manager={{Flag|lt}} Artem Bondarenko
+|igl={{Flag|fi}} [[Aleksib]]
+|coaches={{Flag|ua}} [[B1ad3]]
+|analysts={{Flag|hr}} [[ELECTRO]]
+|cs1=y
+|csgo=y
+|cs2=y
+|website=https://navi.gg
+|discord=navination
+|pubsteam=Natus-Vincere
+|twitter=natusvincere
+|facebook=NatusVincere
+|instagram=natus_vincere_official
+|tiktok=navi_gg
+|youtube=navicsgo
+|vk=
+|tencent=naviteam
+|twitch=team/navi
+|telegram=natus_vincere_official
+|faceit=2969f602-b378-49c8-9aff-553978e1f06e
+|created={{Org}}: 2009-12-17<br>{{CS}}: 2009-12-17<br>{{CSGO}}: 2012-11-04
+}}
+
+
+'''Natus Vincere''' (Latin for "born to win", often abbreviated to '''NAVI''' and previously '''Na`Vi''') is a [[:category:Ukraine|Ukrainian]] professional esports organization.<br>They were the first team to win all [[Counter-Strike_Majors|''Counter-Strike'' Majors]] in one calendar year, with [[Intel_Extreme_Masters/Season_IV/World_Championship|Intel Extreme Masters IV]], [[Electronic_Sports_World_Cup/2010|ESWC 2010]], and [[World_Cyber_Games/2010|WCG 2010]], and the first team to win a [[Majors|''Global Offensive'' Major]] without dropping a map, doing so at [[PGL Major Stockholm 2021]].
+
+NAVI also made history as the first team to win a ''[[Counter-Strike 2]]'' Major, claiming victory at [[PGL/2024/Copenhagen|PGL Major Copenhagen 2024]].
+
+==History==
+{{See also|Natus Vincere/History|l1=History of Natus Vincere}}
+
+===Timeline===
+{{Tabs dynamic
+|name1=2009
+|name2=2010
+|name3=2011
+|name4=2012
+|name5=2013
+|name6=2015
+|name7=2016
+|name8=2017
+|name9=2018
+|name10=2019
+|name11=2020
+|name12=2021
+|name13=2022
+|name14=2023
+|name15=2024
+|name16=2025
+|name17=2026
+|This=17
+
+|content1=
+*December 17th - '''Natus Vincere''' is formed with [[Zeus (Ukrainian player)|Zeus]], [[markeloff]], [[ceh9]], [[Edward]], and [[starix]]. <ref name="NAVI 2009">{{cite web|url=https://navi.gg/en/static/history/|title=Natus Vincere - History|publisher='''Natus Vincere'''}}</ref>
+
+|content2=
+*March 8th - '''Natus Vincere''' win [[Intel_Extreme_Masters/Season_IV/World_Championship|Intel Extreme Masters IV]] after beating [[Fnatic]] 2-0 in the finals. <ref>{{cite web|url=https://www.hltv.org/news/3841-navi-are-iem4-world-champions|date=2010-03-06|title=Na´Vi are IEM4 World Champions|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*July 4th - '''Natus Vincere''' win [[Electronic Sports World Cup/2010|ESWC 2010]] after beating [[SK Gaming]] 2-1 in the finals. <ref>{{cite web|url=https://www.hltv.org/news/4677/navi-beat-sk-twice-to-win-eswc|date=2010-07-04|title=Na´Vi beat SK twice to win ESWC|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*October 3rd - '''Natus Vincere''' win [[WCG/2010|WCG 2010]] after beating [[mTw]] 2-1 in the finals. <ref>{{cite web|url=https://www.hltv.org/news/5418/navi-beat-mtw-to-win-wcg-2010|date=2010-10-04|title=Na´Vi beat mTw to win WCG 2010|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+
+|content3=
+*March 5th - '''Natus Vincere''' win [[Intel_Extreme_Masters/Season_V/World_Championship|Intel Extreme Masters V]] after beating [[Frag eXecutors]] 2-0 in the finals. <ref>{{cite web|url=https://www.hltv.org/news/6345-navi-victorious-at-iem5-wc|date=2011-03-05|title=Na'Vi victorious at IEM5 WC|author=[[GoMeZ]]|publisher=[[HLTV]]}}</ref>
+
+|content4=
+*November 4th - '''Natus Vincere''' switch to ''[[Counter-Strike: Global Offensive]]''. <ref name="NAVI 2012">{{cite web|url=https://www.hltv.org/news/9467-navi-to-try-out-csgo|date=2012-11-04|title=Na´Vi to try out CS:GO|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+
+|content5=
+*July 18th - [[markeloff]] leaves '''Natus Vincere''' to join [[Astana Dragons]]. <ref name="-markeloff">{{cite web|url=https://www.hltv.org/news/10996-markeloff-leaves-navi|date=2013-07-18|title=markeloff leaves Na´Vi|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*July 19th - [[Edward]] leaves '''Natus Vincere''' to join [[Astana Dragons]]. <ref name="-Edward 2013">{{cite web|url=https://www.hltv.org/news/11006-edward-completes-new-cis-superteam|date=2013-07-19|title=Edward completes new CIS superteam|author=[[lurppis]]|publisher=[[HLTV]]}}</ref>
+*August 20th - '''Natus Vincere''' sign [[seized]] and [[kibaken]] to complete their roster. <ref name="+seized +kibaken">{{cite web|url=https://www.hltv.org/news/11176-navi-add-seized-and-kibaken|date=2013-08-20|title=Na`Vi add seized and kibaken|author=[[lurppis]]|publisher=[[HLTV]]}}</ref> 
+*December 9th - '''Natus Vincere''' replace [[kibaken]] and [[ceh9]] with [[GuardiaN]] and [[Edward]]. <ref name="-kibaken -ceh9 +GuardiaN +Edward">{{cite web|url=https://www.hltv.org/news/11837-navi-add-guardian-edward|date=2013-12-09|title=Na´Vi add GuardiaN, Edward|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>
+
+|content6=
+*March 17th - [[starix]] steps down from the active lineup to become '''Natus Vincere'''<nowiki>'</nowiki>s coach and team manager; [[flamie]] joins as a stand-in. <ref name="starix (C/M); +flamie (SI)">{{cite web|url=https://www.hltv.org/news/14510-starix-steps-down-in-navi|date=2015-03-17|title=starix steps down in Na`Vi|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*April 10th - '''Natus Vincere''' sign [[flamie]] on a permanent basis. <ref name="+flamie">{{cite web|url=https://www.hltv.org/news/14710-navi-confirm-flamie-deal|date=2015-04-10|title=Na`Vi confirm flamie deal|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+
+|content7=
+*August 4th - '''Natus Vincere''' acquire [[s1mple]] from [[Team Liquid]] and bench [[Zeus (Ukrainian player)|Zeus]]. <ref name="Zeus benched; +s1mple">{{cite web|url=http://read.navi-gaming.com/en/team_news/s1mple_to_natus_vincere|date=2016-08-04|title=s1mple joins Natus Vincere!|author=[[Andersen]]|publisher='''Natus Vincere'''}}</ref>
+*October 12th - [[Zeus (Ukrainian player)|Zeus]] is acquired by [[Gambit Gaming]]. <ref name="-Zeus">{{cite web|url=http://gambit.gg/news/official-statements/zeus---new-captain-of-gambit-csgo|title=Zeus - new captain of Gambit CS:GO|author=[[alexkryvytskyy]]|publisher=[[Gambit Gaming]]|date=2016-10-12}}</ref>
+
+|content8=
+*March 10th - After being with '''Natus Vincere''' for seven years, [[starix]] leaves the team after many internal discussions. The team's analyst, [[Andi]], takes over as coach. <ref name="-starix (C/M); Andi (C)">{{cite web|url=https://vk.com/wall-120386973_101814|date=2017-03-10|title=Ребята всем привет, пришло время осветить ситуацию и рассказать вам, что все-таки происходит|trans_title=Hello guys, it's time to cover the situation and explain what's going on|language={{Flag|ru}} Russian|author=[[starix]]}}</ref>
+*July 28th - [[seized]] and [[GuardiaN]] are placed on transfer list. <ref name="seized and GuardiaN benched">{{cite web|url=http://read.navi-gaming.com/en/team_news/seized_guardian_to_step_down|date=2017-07-28|title=Na`Vi.CS:GO roster changes|author=[[HarisPilton]]|publisher='''Natus Vincere'''}}</ref> 
+*August 3rd - [[GuardiaN]] is transferred to [[FaZe Clan]]. <ref name="-GuardiaN 2017">{{cite web|url=http://read.navi-gaming.com/en/team_news/guardian_transfers_to_faze_clan|date=2017-08-03|title=GuardiaN transfers to FaZe Clan|publisher='''Natus Vincere'''}}</ref>
+*August 9th - '''Natus Vincere''' acquire [[Zeus (Ukrainian player)|Zeus]] and [[kane]] from [[Gambit Esports]], the latter as the team's coach. Additionally, [[seized]] returns to the active lineup. <ref name="+Zeus +seized; -Andi (C) +kane (C)">{{cite web|url=http://read.navi-gaming.com/en/team_news/zeus_is_back_to_natus_vincere|date=2017-08-09|title=Zeus is back to Natus Vincere G2A!|publisher='''Natus Vincere'''}}</ref>
+*October 17th - [[seized]] steps down from the active lineup. <ref name="seized benched">{{cite web|url=https://www.hltv.org/news/21773/seized-steps-down-from-navi-active-roster|date=2017-10-17|title=seized steps from from Na`Vi active roster|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*November 6th - '''Natus Vincere''' acquire [[electronic]] from, and loan [[seized]] to, [[FlipSid3 Tactics]]. <ref name="+electronic; seized loan F3">{{cite web|url=http://read.navi-gaming.com/en/team_news/navi_reveal_new_csgo_roster|date=2017-11-06|title=NaVi.G2A reveal new CS:GO roster|publisher='''Natus Vincere'''}}</ref>
+*December 10th - [[s1mple]] signs a two-year contract extension with '''Natus Vincere''', keeping him tied to the organization until the end of 2019. <ref name="s1mple contract 2017">{{cite web|url=https://egamersworld.com/counterstrike/news/s1mple-extended-the-contract-with-natus-vincere-EyZtBpw-N|date=2017-12-10|title=S1mple extended the contract with Natus Vincere|author=[[L1mon4ikkk]]|publisher=[[EGW]]}}</ref>
+*December 15th - [[Edward]] and [[flamie]] sign a two-year contract extension with '''Natus Vincere''', keeping them tied to the organization until the end of 2019. <ref name="s1mple contract 2017"/>
+
+|content9=
+*January 14th - [[seized]]'s loan with [[FlipSid3 Tactics]] ends and he becomes a free agent. <ref name="-seized">{{cite web|url=https://www.instagram.com/p/Bd9G_7Xh5V1/|date=2018-01-14|title=Despite that awful result, i would like to say thanks to @flipsid3tactics for that small but funny journey|author=[[seized]]}}</ref>
+
+|content10=
+*March 30th -  '''Natus Vincere''' sign [[B1ad3]] as the team's esports director. <ref name="B1ad3 joins NaVi">{{cite web|url=https://navi.gg/en/read/text/3558-b1ad3-esports-director-of-natus-vincere|title=B1ad3 – esports director of Natus Vincere|date=2019-03-30|publisher='''Natus Vincere'''}}</ref>
+*May 29th - '''Natus Vincere''' acquire [[Boombl4]] from, and loan [[Edward]] until the end of 2019 to, [[Winstrike Team]]. <ref name="+Boombl4; Edward loan Winstrike">{{cite web|url=https://navi.gg/en/read/text/3932-changes-in-navicsgo-roster|title=Changes in NAVI.CSGO roster|date=2019-05-29|author=[[RusseD]]|publisher='''Natus Vincere'''}}</ref>
+*September 7th - [[Edward]]<nowiki>'s</nowiki> loan with [[Winstrike Team]] ends and he returns to '''Natus Vincere'''<nowiki>'s</nowiki> bench. <ref name="Edward returns to bench">{{cite web|url=https://navi.gg/en/read/text/4532-edwards-loan-is-over|title=Edward’s loan is over|date=2019-09-07|publisher='''Natus Vincere'''}}</ref>
+*September 14th - [[Zeus (Ukrainian player)|Zeus]] retires and [[kane]] steps down as coach. <ref name="-Zeus -kane (C)">{{cite web|url=https://navi.gg/en/read/text/4541-zeus-retires|title=Zeus retires|date=2019-09-09|author=[[RusseD]]|publisher='''Natus Vincere'''}}</ref><ref>{{cite web|url=https://navi.gg/en/read/text/4557-kane-to-leave-navi-after-blast-pro-series|title=Kane to leave NAVI after BLAST Pro Series|date=2019-09-11|author=[[RusseD]]|publisher='''Natus Vincere'''}}</ref>
+*September 20th - '''Natus Vincere''' sign [[GuardiaN]] and appoint [[B1ad3]] as the team<nowiki>'s</nowiki> head coach. <ref name="+GuardiaN; B1ad3 (C)">{{cite web|url=https://navi.gg/en/read/text/4613-new-natus-vincere-csgo-roster|title=New Natus Vincere CS:GO roster|date=2019-09-20|publisher='''Natus Vincere'''}}</ref>
+*December 31st - [[Edward]] leaves '''Natus Vincere''' as his contract expires. <ref name="-Edward">{{inside source|source=Edward}}</ref>
+
+|content11=
+*January 24th - '''Natus Vincere''' acquire [[Perfecto]] from [[Syman Gaming]] and bench [[GuardiaN]]. <ref name="GuardiaN benched; +Perfecto">{{cite web|url=https://navi.gg/en/read/text/5408-new-player-in-the-navicsgo-roster|title=New player in the NAVI.CS:GO roster|date=2020-01-24|author=[[RusseD]]|publisher='''Natus Vincere'''}}</ref>
+*February 21st - [[xaoc]] joins '''Natus Vincere''' as the Chief Operating Officer. <ref name="xaoc navi">{{cite web|url=https://navi.gg/en/read/text/5572-aleksey-xaoc-kucherov-joins-natus-vincere|title=Aleksey "xaoc" Kucherov joins Natus Vincere|date=2020-02-21|author=[[RusseD]]|publisher='''Natus Vincere'''}}</ref>
+*November 5th - '''Natus Vincere''' sign [[Pradiggg]] as analyst. <ref name="Pradig">{{cite web|url=https://twitter.com/Pradiggg/status/1324282596579303425|title=Я искренне рад возможности стать частью @natusvincere в качестве аналитика CS:GO состава|language={{Flag|ru}} Russian|trans_title=I am sincerely glad to have the opportunity to become a part of @natusvincere as the CS:GO team analyst|date=2020-11-05|author=[[Pradiggg]]}}</ref>
+*December 20th - '''Natus Vincere''' promote [[B1T]] from [[Natus Vincere Junior]] and establish a six-man roster. <ref name="+b1t">{{inside source|source=B1T}}</ref>
+*December 26th - [[s1mple]] and [[electronic]] sign a two-year contract extension with '''Natus Vincere''', keeping them tied to the organization until the end of 2022. <ref>{{cite web|url=https://www.hltv.org/n/30883|date=2020-12-26|title=NAVI: s1mple, electronic agreed to new deals until 2022|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+
+|content12=
+*February 12th - [[GuardiaN]]'s contract with '''Natus Vincere''' expires. <ref name="-GuardiaN 2021">{{cite web|url=https://twitter.com/guardiancsgo/status/1360177180525920265|title=From now on I am a free agent|date=2020-02-12|author=[[GuardiaN]]}}</ref>
+*April 11th - '''Natus Vincere''' bench [[flamie]] and return to a traditional five-man roster. <ref name="flamie bench">{{cite web|url=https://www.hltv.org/n/31531|title=flamie to sit out DreamHack Masters, first RMR tournament|date=2021-04-11|author=[[Professeur]]|publisher=[[HLTV]]}}</ref>
+*September 16th - [[flamie]] becomes a free agent after his contract with '''Natus Vincere''' is terminated. <ref name="-flamie">{{cite web|url=https://navi.gg/en/read/text/8933-cs-flamie-free-agent|title=Flamie is now a free agent|date=2021-09-16|author=[[RusseD]]|publisher='''Natus Vincere'''}}</ref>
+*November 7th - '''Natus Vincere''' win the [[PGL/2021/Stockholm|PGL Major]] in Stockholm, defeating [[G2 Esports]] 2-0 in the grand final.
+
+|content13=
+*May 28th - '''Natus Vincere''' bench [[Boombl4]]. <ref name="Boom bench">{{cite web|url=https://navi.gg/en/publications/navi-csgo-changes-may|title=Changes in NAVI CS:GO roster|date=2022-05-28|publisher='''Natus Vincere'''}}</ref>
+*June 3rd - '''Natus Vincere''' add [[sdy]] as a stand-in on loan from [[MAD Lions]]. <ref name="+sdy loan">{{cite web|url=https://navi.gg/en/publications/cs-navi-roster-blast-spring|date=2022-06-03|title=NAVI CS:GO roster for BLAST Premier: Spring Finals|publisher='''Natus Vincere'''}}</ref>
+*October 18th - [[s1mple]] signs a three-year contract extension with '''Natus Vincere''', keeping him tied to the organization until the end of 2025. <ref>{{cite web|url=https://navi.gg/en/publications/s1mple-extends-contract-with-navi|date=2022-10-18|title=s1mple extends contract with NAVI for three years|publisher='''Natus Vincere'''}}</ref>
+*December 30th - '''Natus Vincere''' part ways with [[sdy]] and promote [[npl]] from [[Natus Vincere Junior]]. <ref name="sdy npl">{{cite web|url=https://navi.gg/en/publications/cs-iem-2023-roster|date=2022-12-30|title=NAVI CS:GO Roster for IEM Katowice 2023|publisher='''Natus Vincere'''}}</ref>
+
+|content14=
+*January 1st - '''Natus Vincere''' part ways with [[Boombl4]] following the expiration of his contract. <ref name="-Boombl4">{{cite web|url=https://twitter.com/Boombl4CS/status/1609604788848676864|date=2023-01-01|title=Free Agent|author=[[Boombl4]]}}</ref>
+*June 2nd - '''Natus Vincere''' fire [[Pradiggg]]. <ref name="-Pradig">{{cite web|url=https://cover.gg/news/money-over-conscience-navi-fired-csgo-roster-analyst|date=2023-06-02|title=Money Over Conscience - NAVI Fired CS:GO Roster Analyst|publisher=[[cover.gg]]}}</ref>
+*June 30th - '''Natus Vincere''' bench [[electroNic]], [[Perfecto]], and [[npl]] and acquire [[Aleksib]], [[jL]] and [[iM]] from [[Ninjas in Pyjamas]], [[Apeks]], and [[GamerLegion]], respectively. <ref name="EU23">{{cite web|url=https://navi.gg/en/publications/european-csgo-roster|title=NAVI introduced European CS:GO roster|date=2023-06-30|publisher='''Natus Vincere'''}}</ref>
+*July 9th - '''Natus Vincere''' loan [[npl]] to [[B8]]. <ref name="npl loan">{{cite web|url=https://navi.gg/en/publications/npl-transfers-to-b8-esports|title=Npl transfers to B8 Esports|date=2023-07-09|publisher='''Natus Vincere'''}}</ref>
+*July 14th - [[electroNic]] and [[Perfecto]] are acquired by [[Cloud9]]. <ref name="-electronic -Perfecto">{{cite web|url=https://navi.gg/en/publications/perfecto-and-electronic-get-transferred-to-cloud9|title=Perfecto and electroNic get transferred to Cloud9|date=2023-07-14|publisher='''Natus Vincere'''}}</ref>
+*August 15th - '''Natus Vincere''' sign [[flashie]] as an analyst. <ref name="+flashie">{{cite web|url=https://twitter.com/natusvincere/status/1691404443625848832|title=You probably noticed that we've spent a lot of time searching for the best CS:GO analyst to strengthen our roster|date=2023-08-15|author='''Natus Vincere'''}}</ref>
+*October 26th - [[s1mple]] steps down from the active lineup due to personal reasons. <ref name="s1mple break">{{cite web|url=https://twitter.com/s1mpleO/status/1717577528888398323|title=So what’s next, time to take break as I wanted but that’s only half of story|date=2023-10-26|author=[[s1mple]]}}</ref>
+*October 31st - '''Natus Vincere''' acquire [[w0nderful]] from [[Sprout]]. <ref name="+w0nderful">{{cite web|url=https://navi.gg/en/publications/cs-navi-roster-changes-october-23|title=New NAVI Counter-Strike 2 roster|date=2023-10-31|publisher='''Natus Vincere'''}}</ref>
+
+|content15=
+*March 31st - '''Natus Vincere''' win the [[PGL/2024/Copenhagen|PGL Major]] in Copenhagen, defeating [[FaZe Clan]] 2-1 in the grand final.
+*September 27th - '''Natus Vincere''' loan [[s1mple]] to [[Team Falcons]] for a three-month period. <ref name="s1mple loan">{{cite_web|url=https://navi.gg/en/publications/s1mple-joins-falcons-on-loan|title=S1mple joins Falcons on loan|date=2024-09-27|publisher='''Natus Vincere'''}}</ref>
+*November 21st - [[Team Falcons]] terminate [[s1mple]]'s loan and he returns to the bench. <ref name="s1mple back">{{cite web|url=https://x.com/falconsesport/status/1859551372573638725|title=Official Statement Regarding Our CS2 Roster|date=2024-11-21|author=[[Team Falcons]]}}</ref>
+
+|content16=
+*May 5th - '''Natus Vincere''' loan [[s1mple]] to [[FaZe Clan]] until the end of the [[BLAST/Major/2025/Austin|Austin Major]]. <ref name="s1mple loan faze">{{cite_web|url=https://navi.gg/en/publications/faze-clan-s1mple|title=s1mple to play for FaZe Clan|date=2025-05-05|publisher='''Natus Vincere'''}}</ref>
+*July 8th - [[jL]] steps down from the active lineup due to personal reasons while [[makazze]] is promoted from the [[Natus Vincere Junior|academy team]] as his replacement. <ref name="jL bench +makazze">{{cite_web|url=https://navi.gg/en/publications/jl-takes-a-career-break|title=jL takes a career break|date=2025-07-08|publisher='''Natus Vincere'''}}</ref>
+*July 9th - '''Natus Vincere''' part ways with [[flashie]]. Additionally, [[s1mple]] returns to the bench following the expiration of his loan to [[FaZe Clan]]. <ref name="-flashie">{{cite_web|url=https://x.com/natusvincere/status/1942886927100702868|title=Today, we part ways with our CS2 analyst @flashieCS2, who decided to take a new step in his journey|date=2025-07-09|author='''Natus Vincere'''}}</ref><ref name="s1mple back 2025">{{cite web|url=https://x.com/FaZeEsports/status/1942955935686627423|title=Recharged, refreshed, and readier than ever|date=2025-07-09|author=[[FaZe Clan]]}}</ref>
+*July 28th - [[s1mple]] is acquired by [[BC.Game Esports]]. <ref name="-s1mple">{{cite web|url=https://navi.gg/en/publications/s1mple-leaves-natus-vincere|title=s1mple leaves Natus Vincere|date=2025-07-28|publisher='''Natus Vincere'''}}</ref>
+*August 4th - [[npl]] is acquired by [[B8]] on a permanent basis. <ref name="-npl">{{cite web|url=https://x.com/natusvincere/status/1952380040257196361|title=After two years on loan, @npllcs joins @B8esports on a permanent transfer|date=2025-08-04|author='''Natus Vincere'''}}</ref>
+*September 3rd - '''Natus Vincere''' sign [[ELECTRO]] as an analyst. <ref name="+ELECTRO">{{cite web|url=https://navi.gg/en/publications/new-navi-cs2-team-analyst|title=New NAVI CS2 team analyst|date=2025-09-03|publisher='''Natus Vincere'''}}</ref>
+
+|content17=
+*April 18th - '''Natus Vincere''' loan [[jL]] to [[MOUZ]]. <ref name="jL loan">{{cite web|url=https://x.com/natusvincere/status/2045561564061651343|title=@jLcsgo_ is heading to @mousesports for May!|date=2026-04-18|author='''Natus Vincere'''}}</ref>
+*May 24th - [[jL]] returns to '''Natus Vincere'''<nowiki>'s</nowiki> bench following the expiration of his loan to [[MOUZ]]. <ref name="-jL mouz">{{cite web|url=https://x.com/mousesports/status/2058426760090325093|title=This marks the end of the jL loan|date=2026-05-24|author=[[MOUZ]]}}</ref>
+*July 1st - '''Natus Vincere''' release [[jL]]. <ref name="-jL">{{cite web|url=https://navi.gg/en/publications/jl-leaves-navi|title=jL leaves NAVI|date=2026-07-01|publisher='''Natus Vincere'''}}</ref>
+}}
+
+==Player Roster==
+{{tabs dynamic
+|name1={{GameNoLink/cs2}}&nbsp;CS2
+|name2={{GameNoLink/csgo}}&nbsp;CS:GO
+|name3={{GameNoLink/cs16}}&nbsp;CS
+
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=ua|id=b1t|name=Valerii Vakhovskyi|joindate=2020-12-20 <ref name="+b1t"/>}}
+|{{Person|flag=fi|id=Aleksib|igl=y|name=Aleksi Virolainen|joindate=2023-06-30 <ref name="EU23"/>}}
+|{{Person|flag=ro|id=iM|name=Mihai Ivan|joindate=2023-06-30 <ref name="EU23"/>}}
+|{{Person|flag=ua|id=w0nderful|name=Ihor Zhdanov|joindate=2023-10-31 <ref name="+w0nderful"/>}}
+|{{Person|flag=xk|id=makazze|name=Drin Shaqiri|joindate=2025-07-08 <ref name="jL bench +makazze"/>}}
+|{{Person|flag=ua|id=B1ad3|name=Andrii Horodenskyi|role=Coach|joindate=2019-09-20 <ref name="+GuardiaN; B1ad3 (C)"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=lt|id=jL|name=Justinas Lekavičius|joindate=2023-06-30 <ref name="EU23"/>|inactivedate={{abbr|2025-07-08|Was on loan to MOUZ from 2026-04-18 to 2026-05-24}} <ref name="jL bench +makazze"/><ref name="jL loan"/><ref name="-jL mouz"/>|leavedate=2026-07-01 <ref name="-jL"/>|newteam=}}
+|{{Person|flag=ua|id=npl|name=Andrii Kukharskyi|role=On Loan|team=B8|joindate=2022-12-30 <ref name="sdy npl"/>|inactivedate=2023-06-30 <ref name="EU23"/><ref name="npl loan"/>|leavedate=2025-08-04 <ref name="-npl"/>|newteam=b8}}
+|{{Person|flag=ua|id=s1mple|name=Oleksandr Kostyliev|joindate=2016-08-04 <ref name="Zeus benched; +s1mple"/>|inactivedate={{abbr|2023-10-26|Was on loan to Team Falcons from 2024-09-27 to 2024-11-21 and loaned to FaZe Clan from 2025-05-05 to 2025-07-09}} <ref name="s1mple break"/><ref name="s1mple loan"/><ref name="s1mple back"/><ref name="s1mple loan faze"/><ref name="s1mple back 2025"/>|leavedate=2025-07-28 <ref name="-s1mple"/>|newteam=bc.game}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=ua|id=B1ad3|team=navi|name=Andrii Horodenskyi|forflag=ua|for=s1mple|forname=Oleksandr Kostyliev|tournament={{LeagueIconSmall/iem}} [[Intel Extreme Masters/2023/Sydney|IEM Sydney 2023]] <ref>{{cite web|url=https://navi.gg/en/publications/navi-cs-roster-for-iem-sydney-2023|title=NAVI CS roster for IEM Sydney 2023|date=2023-10-15|publisher='''Natus Vincere'''}}</ref>}}
+}}
+
+|content2=
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=xx|id=electroNic|igl=y|name=Denis Sharipov|joindate=2017-11-06 <ref name="+electronic; seized loan F3"/>|inactivedate=2023-06-30 <ref name="EU23"/>|leavedate=2023-07-14 <ref name="-electronic -Perfecto"/>|newteam=cloud9}}
+|{{Person|flag=xx|id=Perfecto|name=Ilya Zalutskiy|joindate=2020-01-24 <ref name="GuardiaN benched; +Perfecto"/>|inactivedate=2023-06-30 <ref name="EU23"/>|leavedate=2023-07-14 <ref name="-electronic -Perfecto"/>|newteam=cloud9}}
+|{{Person|flag=ru|id=Boombl4|igl=y|name=Kirill Mikhaylov|joindate=2019-05-29 <ref name="+Boombl4; Edward loan Winstrike"/>|inactivedate=2022-05-28 <ref name="Boom bench"/>|leavedate=2023-01-01 <ref name="-Boombl4"/>|newteam=1win}}
+|{{Person|flag=ua|id=sdy|name=Viktor Orudzhev|role=Stand-in|joindate=2022-06-03 <ref name="+sdy loan"/>|leavedate=2022-12-30 <ref name="sdy npl"/>|newteam=monte}}
+|{{Person|flag=ru|id=flamie|name=Egor Vasilyev|joindate=2015-04-10 <ref name="+flamie"/>|inactivedate=2021-04-11 <ref name="flamie bench"/>|leavedate=2021-09-16 <ref name="-flamie"/>|newteam=1win}}
+|{{Person|flag=sk|id=GuardiaN|name=Ladislav Kovács|joindate=2019-09-20 <ref name="+GuardiaN; B1ad3 (C)"/>|inactivedate=2020-01-24 <ref name="GuardiaN benched; +Perfecto"/>|leavedate=2021-02-12 <ref name="-GuardiaN 2021"/>|newteam=trident clan|newrole=Stand-in}}
+|{{Person|flag=ua|id=Edward|name=Ioann Sukhariev|joindate=2013-12-09 <ref name="-kibaken -ceh9 +GuardiaN +Edward"/>|inactivedate={{abbr|2019-05-29|Player was on loan to Winstrike Team from 2019-05-29 to 2019-09-07}} <ref name="+Boombl4; Edward loan Winstrike"/><ref name="Edward returns to bench"/>|leavedate=2019-12-31 <ref name="-Edward"/>|newteam=selectah!}}
+|{{Person|flag=ua|id=Zeus|link=Zeus (Ukrainian player)|igl=y|name=Danylo Teslenko|joindate=2017-08-09 <ref name="+Zeus +seized; -Andi (C) +kane (C)"/>|leavedate=2019-09-14 <ref name="-Zeus -kane (C)"/>|newteam=retired}}
+|{{Person|flag=ua|id=kane|role=Coach|name=Mykhailo Blahin|joindate=2017-08-09 <ref name="+Zeus +seized; -Andi (C) +kane (C)"/>|leavedate=2019-09-14 <ref name="-Zeus -kane (C)"/>|newteam=The Incas|newrole=Coach}}
+|{{Person|flag=ru|id=seized|igl=y|name=Denis Kostin|joindate={{abbr|2013-08-20|Player was previously benched from 2017-07-28 to 2017-08-09}} <ref name="+seized +kibaken"/><ref name="seized and GuardiaN benched"/><ref name="+Zeus +seized; -Andi (C) +kane (C)"/>|inactivedate={{abbr|2017-10-17|On loan to FlipSid3 Tactics from 2017-11-06 to 2018-01-14}} <ref name="seized benched"/><ref name="+electronic; seized loan F3"/>|leavedate=2018-01-14 <ref name="-seized"/>|newteam=gambit}}
+|{{Person|flag=ua|id=Andi|role=Coach|name=Andrii Prokhorov|joindate=2017-03-10 <ref name="-starix (C/M); Andi (C)"/>|leavedate=2017-08-09 <ref name="+Zeus +seized; -Andi (C) +kane (C)"/>|newteam=gambit|newrole=Coach}}
+|{{Person|flag=sk|id=GuardiaN|name=Ladislav Kovács|joindate=2013-12-09 <ref name="-kibaken -ceh9 +GuardiaN +Edward"/>|inactivedate=2017-07-28 <ref name="seized and GuardiaN benched"/>|leavedate=2017-08-03 <ref name="-GuardiaN 2017"/>|newteam=faze}}
+|{{Person|flag=ua|id=starix|role=Coach|name=Serhii Ishchuk|joindate=2015-03-17 <ref name="starix (C/M); +flamie (SI)"/>|leavedate=2017-03-10 <ref name="-starix (C/M); Andi (C)"/>|newteam=team spirit}}
+|{{Person|flag=ua|id=Zeus|igl=y|link=Zeus (Ukrainian player)|name=Danylo Teslenko|joindate=2012-11-04 <ref name="NAVI 2012"/>|inactivedate=2016-08-04 <ref name="Zeus benched; +s1mple"/>|leavedate=2016-10-12 <ref name="-Zeus"/>|newteam=gambit}}
+|{{Person|flag=ru|id=flamie|role=Stand-in|name=Egor Vasilyev|joindate=2015-03-17 <ref name="starix (C/M); +flamie (SI)"/>|leavedate=2015-04-10 <ref name="+flamie"/>|newteam=navi}}
+|{{Person|flag=ua|id=starix|name=Serhii Ishchuk|joindate=2012-11-04 <ref name="NAVI 2012"/>|leavedate=2015-03-17 <ref name="starix (C/M); +flamie (SI)"/>|newteam=navi|newrole=Coach}}
+|{{Person|flag=ru|id=kibaken|name=Anton Kolesnikov|joindate=2013-08-20 <ref name="+seized +kibaken"/>|leavedate=2013-12-09 <ref name="-kibaken -ceh9 +GuardiaN +Edward"/>|newteam=ussr}}
+|{{Person|flag=ua|id=ceh9|name=Arsenii Trynozhenko|joindate=2012-11-04 <ref name="NAVI 2012"/>|leavedate=2013-12-09 <ref name="-kibaken -ceh9 +GuardiaN +Edward"/>|newteam=navi|newrole=Streamer}}
+|{{Person|flag=ua|id=Edward|name=Ioann Sukhariev|joindate=2012-11-04 <ref name="NAVI 2012"/>|leavedate=2013-07-19 <ref name="-Edward 2013"/>|newteam=astana dragons}}
+|{{Person|flag=ua|id=markeloff|name=Jeghor Markelov|joindate=2012-11-04 <ref name="NAVI 2012"/>|leavedate=2013-07-18 <ref name="-markeloff"/>|newteam=astana dragons}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=ua|id=headtr1ck|team=natus vincere junior 2021|name=Danyyl Valitov|forflag=ua|for=s1mple|forname=Oleksandr Kostyliev|tournament={{LeagueIconSmall/blast premier}} [[BLAST/Premier/2022/Fall/Groups|BLAST Premier: Fall Groups 2022]] <small>''(Group Stage)''</small> <ref>{{cite web|url=https://navi.gg/en/publications/cs-s1mple-blast-fall-group-stage|title=s1mple misses BLAST Premier: Fall Groups group stage|date=2022-08-19|publisher='''Natus Vincere'''}}</ref>}}
+{{Stand-in|flag=ua|id=headtr1ck|team=natus vincere junior 2021|name=Danyyl Valitov|forflag=ru|for=Boombl4|forname=Kirill Mikhaylov|tournament={{LeagueIconSmall/esl pro league 2019 new}} [[ESL/Pro_League/Season_15|ESL Pro League Season 15]] <small>''(Group Stage)''</small> <ref>{{cite web|url=https://navi.gg/en/read/text/9668-cs-epl-s15-replacement|date=2022-03-29|title=NAVI will start playing at EPL Season 15 with a replacement due to COVID-19|publisher='''Natus Vincere'''}}</ref>}}
+{{Stand-in|flag=ua|id=kane|team=natus vincere orig|name=Mykhailo Blahin|forflag=ru|for=electronic|forname=Denis Sharipov|tournament={{LeagueIconSmall/esl pro league 2016}} [[ESL/Pro_League/Season_8/Europe|ESL Pro League Season 8 - Europe]] <small>''(vs. [[BIG]])''</small> <ref>{{cite web|url=https://navi.gg/en/read/text/2687-esl-pro-league-s8-against-big|title=Due to a family emergency, Denis "electroNic" Sharipov will miss the fight, with Mykhailo "Kane" Blagin, the team's coach, stepping in for the games|date=2018-11-13|author='''Natus Vincere'''}}</ref>}}
+{{Stand-in|flag=lt|id=kalinka|team=1337huania|name=Nikolaj Rysakov|tournament={{LeagueIconSmall/wca}} [[World_Cyber_Arena/2017/Europe|World Cyber Arena 2017 - Europe]] <small>''(vs. [[Space Soldiers]])''</small>}}
+{{Stand-in|flag=ru|id=1uke|team=team spirit academy 2|name=Aleksey Zimin|tournament={{LeagueIconSmall/esl pro league 2016}} [[ESL/Pro_League/Season_6/Europe|ESL Pro League Season 6 - Europe]] <small>''(vs. [[GODSENT]])''</small>}}
+{{Stand-in|flag=ua|id=kane|team=natus vincere orig|name=Mykhailo Blahin|tournament={{LeagueIconSmall/esl pro league 2016}} [[ESL/Pro_League/Season_6/Europe|ESL Pro League Season 6 - Europe]] <small>''(vs. [[North]])''</small>}}
+{{Stand-in|flag=ua|id=starix|team=natus vincere orig|name=Serhii Ishchuk|for=GuardiaN|forflag=sk|forname=Ladislav Kovács|tournament={{LeagueIconSmall/dreamhack masters}} [[DreamHack/2016/Malmö|DreamHack Masters Malmö 2016]] <small>''({{abbr|GS|Group Stage}})''</small>}}
+{{Stand-in|flag=ua|id=ANGE1|team=hellraisers 2014|name=Kyryll Karasyov|for=GuardiaN|forflag=sk|forname=Ladislav Kovács|tournament={{LeagueIconSmall/counter pit}} [[Counter_Pit_League|Counter Pit League]] <small>''(vs. [[Team Kinguin|Kinguin]])''</small>}}
+{{Stand-in|flag=ua|id=ceh9|team=natus vincere orig|name=Arsenii Trynozhenko|for=Edward|forflag=ua|forname=Ioann Sukhariev|tournament={{LeagueIconSmall/esea}} [[ESEA/Season_16/Invite|ESEA Season 16 - Global Invite Division]]}}
+{{Stand-in|flag=ru|id=Dosia|team=hellraisers 2014|name=Mikhail Stolyarov|for=Zeus|forflag=ua|forname=Danylo Teslenko|forlink=Zeus (Ukrainian player)|tournament={{LeagueIconSmall/esl orig}} [[ESL/League/Pro/I|ESL Pro League: Winter 2014/15]]}}
+{{Stand-in|flag=ru|id=mouseTT|team=dat|name=Artem Karyagin|tournament={{LeagueIconSmall/starseries}} [[StarLadder/StarSeries/IV|StarLadder StarSeries IV]] <small>''(vs. [[dAT Team|dAT]])''</small>}}
+}}
+
+|content3=
+===Former===
+{{Squad|status=former
+|{{Person|flag=ua|id=Zeus|link=Zeus (Ukrainian player)|name=Danylo Teslenko|joindate=2009-12-17 <ref name="NAVI 2009"/>|leavedate=2012-11-04 <ref name="NAVI 2012"/>|newteam=navi|igl=y}}
+|{{Person|flag=ua|id=markeloff|name=Jeghor Markelov|joindate=2009-12-17 <ref name="NAVI 2009"/>|leavedate=2012-11-04 <ref name="NAVI 2012"/>|newteam=navi}}
+|{{Person|flag=ua|id=ceh9|name=Arsenii Trynozhenko|joindate=2009-12-17 <ref name="NAVI 2009"/>|leavedate=2012-11-04 <ref name="NAVI 2012"/>|newteam=navi}}
+|{{Person|flag=ua|id=Edward|name=Ioann Sukhariev|joindate=2009-12-17 <ref name="NAVI 2009"/>|leavedate=2012-11-04 <ref name="NAVI 2012"/>|newteam=navi}}
+|{{Person|flag=ua|id=starix|name=Serhii Ishchuk|joindate=2009-12-17 <ref name="NAVI 2009"/>|leavedate=2012-11-04 <ref name="NAVI 2012"/>|newteam=navi}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=ua|id=ZeroGravity|name=Oleksandr Kokhanovskyi|role=Co-Founder|joindate=2009-12-17 <ref name="NAVI 2009"/>}}
+|{{Person|flag=ua|id=HarisPilton|name=Yevhen Zolotarev|role={{abbr|CEO|Chief Executive Officer}}|joindate=2017-01-25}}
+|{{Person|flag=ua|id=xaoc|name=Oleksii Kucherov|role={{abbr|COO|Chief Operating Officer}}|namager=y|joindate=2020-02-21 <ref name="xaoc navi"/>}}
+|{{Person|flag=ua|id=ami|name=Amiran Rekhviashvili|role=Head of Esports|joindate=2022-06-16 <ref name="ami head of esports">{{cite web|url=https://navi.gg/en/publications/ami-and-n1ghtend-appointed-to-new-positions|title=Ami and N1ghtEnd appointed to new positions|date=2022-06-16|publisher='''Natus Vincere'''}}</ref>}}
+|{{Person|flag=xx|id=N1ghtEnd|link=rainbowsix:N1ghtEnd|name=Yaroslav Klochko|role=Head of Teams Management|joindate=2022-06-16 <ref name="ami head of esports"/>}}
+|{{Person|flag=ua|id=Maryna|name=Maryna Mospan|role=Sports Psychologist|joindate=2021-02-01}}
+|{{Person|flag=lt|id=bond1e|name=Artem Bondarenko|role=Team Manager|manager=y|joindate=2025-05-22 <ref name="+bond1e">{{inside source|source=russed}}</ref>}}
+|{{Person|flag=ua|id=Lana|name=Lana Simonovich|role=Content Creator|joindate=2025-08-01 <ref>{{cite web|url=https://x.com/natusvincere/status/1951237976198950930|title=You already know @Lana_Siiiii, but now it’s time to reintroduce her as our new CS2 host!|date=2025-08-01|author='''Natus Vincere'''}}</ref>}}
+|{{Person|flag=hr|id=ELECTRO|name=Marin Jarkić|role=Analyst|joindate=2025-09-03 <ref name="+ELECTRO"/>}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=pl|id=Xirreth|name=Urszula Klimczak|role=Performance Coach|joindate=2023-10-18 <ref>{{cite web|url=https://navi.gg/en/publications/navi-new-performance-coach|title=Introducing new NAVI performance coach|date=2023-10-18|publisher='''Natus Vincere'''}}</ref>|leavedate=2026-07-16 <ref>{{cite web|url=https://navi.gg/en/publications/xirreth-leaves-navi|title=Xirreth leaves NAVI|date=2026-07-16|publisher='''Natus Vincere'''}}</ref>|newteam=astralis|newrole=Performance Coach}}
+|{{Person|flag=ua|id=Tonya|name=Antonina Predko|role=Content Creator|joindate=2020-09-12 <ref>{{cite web|url=https://navi.gg/en/read/text/6800-navi-new-host|title=New Natus Vincere host Tonya|date=2020-09-12|publisher='''Natus Vincere'''|author=[[RusseD]]}}</ref>|leavedate=2025-07-31 <ref>{{cite web|url=https://x.com/natusvincere/status/1950906265002987598|title=Iconic intros, no-panic plays, and way too many good vibes|author='''Natus Vincere'''|date=2025-07-31}}</ref>|newteam=ic esports|newteamdate=2025-10-15|newrole=Content Creator}}
+|{{Person|flag=ua|id=Kimba|name=Mykola Grytsenko|role=Team Manager|manager=y|joindate=2024-10-16 <ref name="+Kimba">{{inside source|source=russed}}</ref>|leavedate=2025-05-22 <ref name="+bond1e"/>}}
+|{{Person|flag=hu|id=flashie|name=Viktor Bea|role=Analyst|joindate=2023-08-15 <ref name="+flashie"/>|leavedate=2025-07-09 <ref name="-flashie"/>|newteam=tl|newrole=Coach}}
+|{{Person|flag=ua|id=Ollie|name=Olha Novak|role=Team Manager|manager=y|joindate=2024-04-01 <ref name="+Ollie">{{inside source|source=russed}}</ref>|leavedate=2024-10-16 <ref name="+Kimba"/>}}
+|{{Person|flag=ua|id=Sp1keY|name=Dmytro Chernetskyi|role=Team Manager|manager=y|joindate=2024-02-02 <ref name="+Sp1keY">{{inside source|source=russed}}</ref>|leavedate=2024-03-31 <ref name="-Sp1keY">{{inside source|source=russed}}</ref>}}
+|{{Person|flag=xx|id=Lk-|name=Alexander Lemeshev|role=Team Manager|manager=y|joindate=2022-07-06 <ref name="Lk manager">{{cite web|url=https://twitter.com/followLk_/status/1544702595641606145|title=Iconic view, huh?|date=2022-07-06|author=[[Lk-]]}}</ref>|leavedate=2024-01-31 <ref name="-Lk">{{inside source|source=Lk-}}</ref>|newteam=9pandas|newrole=General Manager}}
+|{{Person|flag=xx|id=Pradiggg|name=Vsevolod Plotnikov|role=Analyst|joindate=2020-11-05 <ref name="Pradig"/>|leavedate=2023-06-02 <ref name="-Pradig"/>|newteam=1win|newrole=Analyst}}
+|{{Person|flag=ru|id=psiholog.gleb|name=Gleb Surabekiants|role=Assistant Sports Psychologist|joindate=2019-05-??|leavedate=2022-??-??}}
+|{{Person|flag=xx|id=N1ghtEnd|link=rainbowsix:N1ghtEnd|name=Yaroslav Klochko|role=Team Manager|manager=y|joindate=2020-10-08 <ref name="N1ghtEnd">{{cite web|url=https://twitter.com/N1ghtEnd/status/1314176493182955522|title=Leaving Siege team -> joining CS:GO roster|date=2020-10-08|author=[[N1ghtEnd]]}}</ref>|leavedate=2022-06-16 <ref name="ami head of esports"/>|newteam=navi|newrole=Head of Teams Management}}
+|{{Person|flag=by|id=Ugin|name=Jevgenij Jerofejev|role=Project Manager|joindate=2020-10-08 <ref name="N1ghtEnd"/>|leavedate=2021-01-01 <ref>{{inside source}}</ref>|newteam=b8|newrole=Head of Esports}}
+|{{Person|flag=by|id=Ugin|name=Jevgenij Jerofejev|role=Team Manager|joindate=2012-11-04|leavedate=2020-10-08 <ref name="N1ghtEnd"/>|newteam=navi|newrole=Project Manager}}
+|{{Person|flag=ua|id=B1ad3|name=Andrii Horodenskyi|role=Esports Director|joindate=2019-03-30 <ref name="B1ad3 joins NaVi">{{cite web|url=https://navi.gg/en/read/text/3558-b1ad3-esports-director-of-natus-vincere|title=B1ad3 – esports director of Natus Vincere|date=2019-03-30|publisher='''Natus Vincere'''}}</ref>|leavedate=2019-09-20 <ref name="+GuardiaN; B1ad3 (C)"/>|newteam=navi|newrole=Coach}}
+|{{Person|flag=ua|id=starix|name=Serhii Ishchuk|role=Team Manager|joindate=2015-03-17 <ref name="starix (C/M); +flamie (SI)"/>|leavedate=2017-03-10 <ref name="-starix (C/M); Andi (C)"/>|newteam=team spirit}}
+|{{Person|flag=ua|id=ZeroGravity|name=Oleksandr Kokhanovskyi|role=Co-Founder, {{abbr|CEO|Chief Executive Officer}}|joindate=2009-12-17 <ref name="NAVI 2009"/>|leavedate=2017-01-25 <ref>{{cite web|url=https://goodgame.ru/news/24479/|title=ZeroGravity покидает пост руководителя Na'Vi|trans_title=ZeroGravity leaves the CEO position of NaVi|language={{Flag|ru}} Russian|date=2017-01-25|author=[[SimMaister]]|publisher=[[GoodGame.ru]]}}</ref>|newteam=NAVI|newrole=Co-Founder}}
+|{{Person|flag=ua|id=ZeroGravity|name=Oleksandr Kokhanovskyi|role=Team Manager|manager=y|joindate=2009-12-17 <ref name="NAVI 2009"/>|leavedate=2012-11-04|newteam=NAVI|newrole=CEO}}
+|{{Person|flag=ua|id=Andi|name=Andrii Prokhorov|role=Analyst|joindate=2013-??-??|leavedate=2017-03-10 <ref name="-starix (C/M); Andi (C)"/>|newteam=NAVI|newrole=Coach}}
+|{{Person|flag=ua|id=ceh9|name=Arsenii Trynozhenko|role=Streamer|joindate=2013-??-??|leavedate=2017-04-03|newteam=pro100 2017|newrole=Assistant Coach}}
+|{{Person|flag=kz|id=Arbalet|link=Arbalet (Kazakh person)|name=Murat Zhumashevich Tulemaganbetov|role=Co-Founder|joindate=2009-12-17 <ref name="NAVI 2009"/>|leavedate=2011-10-01 <ref>{{cite web|url=https://www.hltv.org/n/7550|title=Arbalet's Na´Vi sponsorship expired|date=2011-10-01|author=[[Nix0n]]|publisher=[[HLTV]]}}</ref>|newteam=Arbalet|newrole=Owner}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=Natus Vincere}}
+|name2=Recent Matches|content2={{Team recent matches table|team=Natus Vincere}}
+}}
+
+==Trivia==
+===Awards===
+*Won Team of the Year at the [[HLTV/Awards_Show|HLTV Awards Show 2021]]. <ref>{{cite web|url=https://www.hltv.org/awards#history}}</ref>
+*Won Team of the Year at the [[HLTV/Awards_Show|HLTV Awards Show 2024]]. <ref>{{cite web|url=https://www.hltv.org/news/40740/navi-named-team-of-the-year|title=NAVI named Team of the Year |date=2025-01-11}}</ref>
+
+===Records===
+*Hold the record for most [[Counter-Strike_Majors|Counter-Strike majors]] won in a row with 4 titles.
+*They are the only organization to have participated in all 24 [[Majors|CS:GO and CS2 Majors]], making the playoffs a record 18 times, ahead of [[Fnatic]] with 13 playoff appearances.
+*They also have the record for most [[Majors|Major]] final appearances at 6.
+*Most [[Majors|Major]] finals lost at 4.
+**Tied with [[Ninjas in Pyjamas]] and [[FaZe]].
+*First team to win a [[Majors|CS:GO Major]] without dropping a map, doing so at [[PGL/2021/Stockholm|PGL Major Stockholm 2021]].
+*Third team to win an [[Intel/Grand_Slam/3|Intel Grand Slam]] after [[Astralis]] and [[Team Liquid]].
+*Has the fourth-longest [[List_of_Longest_LAN_winning_streaks|LAN match win streak with 20 consecutive victories]], doing so from February 2020 to December 2021, when it was broken by [[Team Liquid]]. <ref>{{ExternalMediaLink
+	|link=https://www.hltv.org/news/44359/vitality-survive-g2-scare-to-secure-playoffs-in-rio
+	|title=Vitality survive G2 scare to secure playoffs in Rio
+	|date=2026-04-14|by=Sumljiv|of=HLTV}}</ref>
+
+==Gallery==
+===Rosters===
+====''Counter-Strike 2''====
+<gallery mode="packed-hover" heights="200px">
+NAVI at StarLadder StarSeries Fall 2025.jpg|Natus Vincere upon winning [[StarLadder/StarSeries/2025/Fall|StarLadder StarSeries Fall 2025]]<br><small>From left to right:</small><br>[[Aleksib]] ∙ [[w0nderful]] ∙ [[b1t]] ∙ [[B1ad3]] ∙ [[makazze]] ∙ [[iM]]
+NAVI at PGL Major Copenhagen 2024.jpg|Natus Vincere upon winning [[PGL/2024/Copenhagen|PGL Major Copenhagen 2024]]<br><small>From left to right:</small><br>[[iM]] ∙ [[b1t]] ∙ [[Aleksib]] ∙ [[B1ad3]] ∙ [[w0nderful]] ∙ [[jL]]
+</gallery>
+
+====''Global Offensive''====
+<gallery mode="packed-hover" heights="200px">
+NAVI @ PGL Antwerp 2022 EU A RMR.jpg|Natus Vincere at [[PGL/2022/Antwerp/Europe_A|PGL Major Antwerp 2022: European RMR A]]<br><small>From left to right:</small><br>[[B1ad3]] ∙ [[b1t]] ∙ [[electroNic]] ∙ [[s1mple]] ∙ [[Perfecto]] ∙ [[Boombl4]]
+NAVI win IEM Cologne 2021.jpg|Natus Vincere upon winning [[IEM Cologne 2021]]<br><small>From left to right:</small><br>[[s1mple]] · [[electronic]] · [[Perfecto]] · [[B1ad3]] · [[b1t]] · [[Boombl4]]
+NAVI @ IEM Katowice 2020.jpg|Natus Vincere upon winning [[IEM Katowice 2020]]<br><small>From left to right:</small><br>[[B1ad3]] · [[Perfecto]] · [[electronic]] · [[s1mple]] · [[flamie]] · [[Boombl4]]
+NAVI EPL S10 Finals.jpg|Natus Vincere at [[ESL/Pro_League/Season_10/Finals|ESL Pro League Season 10: Finals]]<br><small>From left to right:</small><br>[[flamie]] · [[Boombl4]] · [[GuardiaN]] · [[s1mple]] · [[electronic]]
+Natus Vincere at ESL One Cologne 2019.jpg|Natus Vincere at [[ESL/One/2019/Cologne|ESL One: Cologne 2019]]<br><small>From left to right:</small><br>[[Boombl4]] · [[flamie]] · [[Zeus (Ukrainian player)|Zeus]] · [[electronic]] · [[s1mple]]
+Natus Vincere at StarSeries i-League 7.jpg|Natus Vincere lifting the trophy at [[StarSeries_i-League/Season_7|StarSeries & i-League CS:GO Season 7]]<br><small>From left to right:</small><br>[[Edward]] · [[Zeus (Ukrainian player)|Zeus]] · [[electronic]] · [[flamie]] · [[kane]] · [[s1mple]]
+Natus Vincere at IEM Katowice Major 2019.jpg|Natus Vincere at [[Intel_Extreme_Masters/Season_XIII/World_Championship|IEM Katowice Major 2019]]<br><small>From left to right:</small><br>[[Edward]] · [[flamie]] · [[Zeus (Ukrainian player)|Zeus]] · [[electronic]] · [[s1mple]]
+Na`Vi EPICENTER 2018.jpg|Natus Vincere at [[EPICENTER/2018|EPICENTER 2018]]<br><small>From left to right:</small><br>[[s1mple]] · [[flamie]] · [[Zeus (Ukrainian player)|Zeus]] · [[Edward]] · [[electronic]]
+Na'Vi Dallas 2018.jpg|Natus Vincere at [[ESL/Pro_League/Season_7/Finals|ESL Pro League Season 7 - Finals]]<br><small>From left to right:</small><br>[[Zeus (Ukrainian player)|Zeus]] · [[Edward]] · [[s1mple]] · [[electronic]] · [[Flamie]]
+Na'Vi DHW17.jpg|Natus Vincere upon winning [[DreamHack/2017/Winter|DreamHack Open Winter 2017]]<br><small>From left to right:</small><br>[[electronic]] · [[kane]] · [[Edward]] · [[flamie]] · [[s1mple]] · [[Zeus (Ukrainian player)|Zeus]]
+NaVi ELEAGUE PREMIER 2017.jpeg|Natus Vincere at [[ELEAGUE/2017/Premier|ELEAGUE CS:GO Premier 2017]]<br><small>From left to right:</small><br>[[s1mple]] · [[Zeus (Ukrainian player)|Zeus]] · [[seized]] · [[flamie]] · [[Edward]]
+Na'Vi ELEAGUE Season 2.jpeg|Natus Vincere at [[ELEAGUE/Season_2|ELEAGUE Season 2]]<br><small>From left to right:</small><br>[[flamie]] · [[s1mple]] · [[seized]] · [[GuardiaN]] · [[Edward]]
+NAVI at DH Masters Malmo 2016.jpg|Natus Vincere at [[DreamHack/2016/Malmö|DreamHack Masters Malmö 2016]]<br><small>From left to right:</small><br>[[seized]] · [[flamie]] · [[Edward]] · [[starix]] · [[Zeus (Ukrainian_player)|Zeus]]
+Natus Vincere at DH Cluj 2015.jpg|Natus Vincere at [[DreamHack/2015/Cluj-Napoca|DreamHack Open Cluj-Napoca 2015]]<br><small>From left to right:</small><br>[[seized]] · [[Edward]] · [[GuardiaN]] · [[flamie]] · [[Zeus (Ukrainian player)|Zeus]]
+NaVi At Dreamhack Valencia 2015.jpg|Natus Vincere at [[DreamHack/2015/Valencia|DreamHack Open Valencia 2015]]<br><small>From left to right:</small><br>[[seized]] · [[Edward]] · [[GuardiaN]] · [[flamie]] · [[Zeus (Ukrainian player)|Zeus]]
+Na`Vi @ EMS One Fall 2013 Finals.jpg|Natus Vincere at [[ESL_Major_Series_One/Fall/Main_Event|EMS One Fall 2013 Finals]]<br><small>From left to right:</small><br>[[starix]] · [[ceh9]] · [[Zeus (Ukrainian player)|Zeus]] · [[kibaken]] · [[seized]]
+</gallery>
+
+====''Counter-Strike''====
+<gallery mode="packed-hover" heights="200px">
+NAVI @ DHS12.jpg|Natus Vincere at [[DreamHack/2012/Summer|DreamHack Summer 2012]]<br><small>From left to right:</small><br>[[markeloff]] · [[Edward]] · [[Zeus (Ukrainian player)|Zeus]] · [[ceh9]] · [[starix]]
+</gallery>
+
+===Logos===
+<gallery mode="packed" heights="200px">
+Natus Vincere.png|Original logo<br><small>(prior to January 2020)</small>
+Natus Vincere 2020.png|Second logo<br><small>(prior to 27<sup>th</sup> June 2021)</small>
+</gallery>
+
+==References==
+{{Reflist|2}}
+<br>
+{{Team roster}}

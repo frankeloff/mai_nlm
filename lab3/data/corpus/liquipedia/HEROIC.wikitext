@@ -1,0 +1,410 @@
+{{Liquipedia links/Heroic}}
+{{Tabs static
+|name1={{Team|heroic}}
+|name2={{Team|heroic academy}}
+|This=1
+}}
+{{Person Tabs|team=1}}
+{{Infobox team
+|name=HEROIC
+|image=HEROIC 2024 full lightmode.png
+|imagedark=HEROIC 2024 full darkmode.png
+|location=Norway
+|location2=Sweden
+|region=Europe
+|ceo={{Flag|no}} Joachim Harg
+|manager={{Flag|no}} Sondre Børrestad
+|igl={{Flag|dk}} [[Chr1zN]]
+|coaches={{Flag|dk}} [[Snappi]]<br>{{Flag|fr}} [[killazoo]]
+|analysts={{Flag|dk}} [[Udknud]]
+|csgo=y
+|cs2=y
+|website=https://heroic.gg
+|twitter=heroicgg
+|twitch=heroic
+|facebook=heroicgg
+|instagram=heroic_gg
+|tiktok=heroicgg
+|youtube=Heroicgg
+|esea=
+|faceit=
+|created={{Org}}: 2016-08-26<br>{{CSGO}}: 2016-08-26
+}}
+
+
+'''HEROIC''' (formerly stylized as '''Heroic''') is a [[:Category:Norway|Norwegian]] esports organization located in Oslo. They are best-known for their achievements in ''[[counterstrike:Heroic|Counter-Strike]]'', in which they have competed in since 2016.  They formerly competed in ''[[Dota2:Heroic|Dota 2]]'', ''[[fortnite:Heroic|Fortnite]]'', ''[[pubgmobile:Heroic|PUBG Mobile]]'', ''[[simracing:Heroic|Sim Racing]]'', ''[[rainbowsix:Heroic|Rainbow Six]]'', ''[[pubg:Heroic|PUBG]]'' and ''[[rocketleague:Heroic|Rocket League]]''.
+
+==Timeline==
+{{Tabs dynamic
+|name1=2016
+|name2=2017
+|name3=2018
+|name4=2019
+|name5=2020
+|name6=2021
+|name7=2022
+|name8=2023
+|name9=2024
+|name10=2025
+|name11=2026
+|This=11
+
+|content1=
+*August 26th - The members of [[Team X (Danish team)|Team X]] create '''Heroic'''. <ref name="Heroic 2016">{{cite web|url=http://heroic.gg/time-to-be-heroic/|date=2016-08-11|title=Time to be Heroic|publisher='''Heroic'''}}</ref>
+*September 27th - '''Heroic''' part ways with [[LOMME]]. <ref name="-LOMME">{{cite web|url=https://twitter.com/LOMMECS/status/780812027375878144|date=2016-09-27|title=I'm not gonna be coaching for @heroicgg anymore|author=[[LOMME]]}}</ref>
+*October 24th - '''Heroic''' sign [[niko (Danish player)|niko]] as [[gla1ve]] is acquired by [[Astralis]]. <ref name="-gla1ve +niko">{{cite web|url=http://heroic.gg/change-of-heroes/|date=2016-10-24|title=Change of Heroes|publisher='''Heroic'''}}</ref>
+
+|content2=
+*January 24th - '''Heroic''' remove [[Friis]] from the active roster; [[cadiaN]] from [[Rogue]] is added as a stand-in. <ref name="Friis bench">{{cite web|url=https://www.hltv.org/news/19709-heroic-bench-friis-cadian-to-stand-in|date=2017-01-25|title=Heroic bench Friis, cadiaN to stand in|author=[[Professeur]]|publisher=[[HLTV]]}}</ref>
+*February 21st - The acquisition of [[JUGi]] from [[Tricked Esport]] is completed, after prolonged negotiations. <ref name="JUGI joins">{{cite web|url=https://www.hltv.org/news/19899-heroic-complete-the-buyout-of-jugi|date=2017-02-21|title=Heroic complete the buyout of JUGi|author=[[Sander]]|publisher=[[HLTV]]}}</ref>
+*February 25th - [[Friis]] leaves '''Heroic''' to join [[Tricked Esport]]. <ref name="Friis leaves Heroic">{{cite web|url=https://www.hltv.org/news/19900-tricked-add-acilion-and-friis|date=2017-02-25|title=Tricked add AcilioN and Friis|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*May 2nd - [[FeTiSh]] joins '''Heroic''' as coach. <ref name="FeTiSh joins as coach">{{cite web|url=https://www.hltv.org/news/20352-fetish-to-coach-heroic-at-dh-tours|date=2017-05-02|title=FeTiSh to coach Heroic at DH Tours|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*May 21st - '''Heroic''' bench [[valde]]. <ref name="valde inactive">{{cite web|url=https://www.hltv.org/news/20524-heroic-bench-valde|date=2017-05-21|title=Heroic bench valde|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>
+*June 6th - '''Heroic''' sign [[es3tag]] from [[Tricked Esport]]. <ref name="es3tag joins">{{cite web|url=http://heroic.gg/es3tag-joins-heroic/|date=2017-06-06|title=es3tag joins Heroic|publisher='''Heroic'''}}</ref>
+*July 18th - [[valde]] parts ways with '''Heroic'''. <ref name="valde leaves">{{cite web|url=https://twitter.com/Officialvalde/status/887370076608921600|date=2017-07-18|title=I am officially no longer contracted with Heroic/RFRSH|author=[[valde]]}}</ref>
+*October 24th - [[FeTiSh]] steps down from '''Heroic'''. <ref name="FeTiSh steps down">{{cite web|url=https://www.hltv.org/news/21852/fetish-steps-down-from-heroic|date=2017-10-24|title=FeTiSh steps down from Heroic|author=[[Professeur]]|publisher=[[HLTV]]}}</ref>
+*November 9th - [[peacemaker]] joins on a trial basis until January. <ref name="peacemaker joins">{{cite web|url=https://www.hltv.org/news/21980/peacemaker-joins-heroic|date=2017-11-09|title=peacemaker Joins Heroic|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>
+*December 15th - [[peacemaker]]'s trial period ends and his contract is extended by 12 months. <ref name="peacemaker joins2">{{cite web|url=http://heroic.gg/heroic-extends-contract-with-peacemaker/|date=2017-12-15|title=Heroic Extends Contract with peacemaker|publisher='''Heroic'''}}</ref>
+
+|content3=
+*February 7th - '''Heroic''' signs [[RUBINO]] as a substitute who will join the lineup after [[cs_summit/2|cs_summit 2]]. <ref name="Heroic signs RUBINO">{{cite web|url=https://twitter.com/heroicgg/status/961255015582257152|date=2018-02-07|title=Great news! We’ve added @rubinoeu to the roster as a substitute player. He will join the team after #cs_summit|publisher='''Heroic'''}}</ref>
+*February 14th - [[RUBINO]] officially replaces [[es3tag]] on the active roster. <ref name="rubino replaces es3tag">{{cite web|url=https://www.hltv.org/news/22790/official-rubino-replaces-es3tag-in-heroic-squad|date=2018-02-14|title=Official: RUBINO replaces es3tag in Heroic squad|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*March 12th - '''Heroic''' announces that [[JUGi]] will be going inactive due to personal reasons for an undisclosed period of time. [[es3tag]] returns to the active roster to take his place. <ref name="jugi benched 2018">{{cite web|url=https://esportsmagasinet.dk/heroic-maa-undvaere-jugi-paa-ubestemt-tid/|date=2018-03-12|title=Heroic må undvære JUGi på ubestemt tid|trans_title=JUGI absent from Heroic roster for an indefinite amount of time|language={{Flag|dk}} Danish|author=[[Emil Terkelsen]]|publisher=[[Esportsmagasinet]]}}</ref>
+*April 24th - [[JUGi]] and [[Snappi]] join [[OpTic Gaming]], [[friberg]] will stand-in for an interim period. <ref name="JUGi and Snappi leave">{{cite web|url=http://heroic.gg/heroic-in-major-transfer/|date=2018-04-24|title=Heroic in major transfer|publisher='''Heroic'''}}</ref>
+*May 1st - [[peacemaker]] departs from '''Heroic''' due to health issues. <ref name="peacemaker leaves; MODDII becomes player-coach">{{cite web|url=https://www.hltv.org/news/23458/peacemaker-steps-down-from-heroic-moddii-becomes-player-coach|date=2018-05-01|title=peacemaker steps down from Heroic; MODDII becomes player-coach|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*May 4th - [[RUBINO]] sidelined by eye infection; [[cromen]] to stand-in. <ref name="RUBINO eye infection">{{cite web|url=https://www.hltv.org/news/23495/rubino-sidelined-by-illness|date=2018-05-04|title=RUBINO sidelined by illness|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>
+*May 11th - [[friberg]] is signed on a permanent basis after standing-in. <ref name="friberg joins Heroic">{{cite web|url=http://heroic.gg/friberg-joins-heroic/|date=2018-05-11|title=friberg joins Heroic|publisher='''Heroic'''}}</ref>
+*May 30th - [[RUBINO]] announces his return, therefore [[cromen]]'s time as a stand-in ends. <ref name="RUBINO back">{{cite web|url=https://twitter.com/rubinoeu/status/1001818574120456195|date=2018-05-30|title=Dreamhack austin will be the last tournament @heroicgg attends without me...|author=[[RUBINO]]}}</ref>
+*June 26th - [[RUBINO]] sidelined again, [[AcilioN]] will stand-in for him. <ref name="Acilion to standin">{{cite web|url=https://www.facebook.com/notes/heroic/rubinos-eye-condition-relapses-acilion-called-up-as-stand-in/1851050118343050/|title=RUBINO’s eye condition relapses - AcilioN called up as stand-in|date=2018-06-26|publisher='''Heroic'''}}</ref>
+*July 10th - [[AcilioN]] is signed on a permanent basis, [[RUBINO]] is released from his contract. <ref name="full acilion">{{cite web|url=https://www.hltv.org/news/24222/heroic-sign-acilion-rubino-released|title=Heroic sign AcilioN; RUBINO released|date=2018-07-10|publisher=[[HLTV]]|author=[[Striker (Czech journalist)|Striker]]}}</ref>
+*August 8th - [[mertz]] replaces [[niko (Danish player)|niko]] in the lineup on loan. <ref name="mertz joins">{{cite web|url=http://heroic.gg/danish-shuffle-north-and-heroic-switch-players/|title=Danish Shuffle - North and Heroic switch players|date=2018-08-08|publisher='''Heroic'''}}</ref>
+*August 15th - '''Heroic''' appoint [[naSu]] as interim coach. <ref name="naSu joins">{{cite web|url=https://www.hltv.org/news/24497/heroic-appoint-nasu-as-interim-coach|title=Heroic have appointed Niko "naSu" Kovanen as the team's interim coach for the next month and a half, the organization has announced|date=2018-05-18|author=[[Striker (Czech journalist|Striker]]|publisher=[[HLTV]]}}</ref>
+*September 27th - [[niko (Danish player)|niko]] returns to '''Heroic''', yet remains inactive. <ref name="niko back to Heroic">{{cite web|url=https://www.north.gg/news/north-welcomes-cadian-gade-returns-from-loan|date=2018-09-27|title=North welcomes cadiaN - gade returns from loan|publisher=[[North]]}}</ref>
+*September 28th - '''Heroic''' announce [[mertz]] signing. [[niko (Danish player)|niko]] joins [[OpTic Gaming]]. <ref name="heroic mertz">{{cite web|url=https://www.hltv.org/news/24922/heroic-announce-mertz-signing|title=Heroic announce mertz signing|date=2018-09-28|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref><ref name="niko optic">{{cite web|url=https://twitter.com/heroicgg/status/1045606182755405824|title=We've agreed to transfer @OfficialnikoCS to @OpTicGaming|date=2018-09-28|author='''Heroic'''}}</ref>
+*November 20th - '''Heroic''' bench [[naSu]] and announce that [[peacemaker]] will be coaching the team during [[TOYOTA_Master/2018/Bangkok|TOYOTA Master CS:GO Bangkok 2018]]. <ref name="nasu benched">{{cite web|url=https://twitter.com/heroicgg/status/1064665836571508737|title=Bangkok coming up!|date=2018-11-19|publisher='''Heroic'''}}</ref>
+*December 4th - Following the success in [[TOYOTA_Master/2018/Bangkok|Toyota Masters Bangkok]] and [[DreamHack/2018/Winter|Dreamhack Winter Open]],  '''Heroic''' decide to sign [[peacemaker]] as the team's head coach. As a result, [[naSu]] is released from the team. <ref name="peacemaker joins 2018">{{cite web|url=https://heroic.gg/peacemaker-stays-with-heroic/|title=Peacemaker stays with Heroic!|publisher='''Heroic'''|date=2018-12-04}}</ref>
+
+|content4=
+*January 16th - '''Heroic''' bench [[MODDII]]. <ref name="MODDII benched">{{cite web|url=https://twitter.com/heroicgg/status/1085488056797483012|title=Andreas ”MODDII” Fridh has been benched by Heroic’s coach Luis ”peacemaker” Tadeu|date=2019-01-16|publisher='''Heroic'''}}</ref>
+*January 17th - '''Heroic''' acquire [[blameF]] from [[Epsilon eSports]]. <ref name="blameF to Heroic">{{cite web|url=https://twitter.com/heroicgg/status/1085825379170992128|title=Welcome blameF!|date=2019-01-17|publisher='''Heroic'''}}</ref>
+*March 4th - '''Heroic''' bench [[AcilioN]]. <ref name="acilion benched">{{cite web|url=https://heroic.gg/asger-acilion-larsen-benched/|title=Asger ”AcilioN” Larsen benched|date=2019-03-04|publisher='''Heroic'''}}</ref> 
+*March 11th - '''Heroic''' sign [[stavn]]. <ref name="stavn joins">{{cite web|url=https://heroic.gg/heroic-welcomes-martin-stavn-lund-on-trial/|title=Heroic welcomes Martin “Stavn” Lund on trial!|date=2019-03-11|publisher='''Heroic'''}}</ref>
+*May 9th - '''Heroic''' bench [[mertz]] and sign with [[NaToSaphiX]]. <ref name="mertz benched">{{cite web|url=https://heroic.gg/daniel-mertz-mertz-moved-to-inactive-roster/|title=Daniel “mertz” Mertz moved to inactive roster|date=2019-05-09|publisher='''Heroic'''}}</ref><ref name="add NaToSaphiX">{{cite web|url=https://heroic.gg/heroic-welcomes-natosaphix/|title=Heroic welcomes NaToSaphiX!|date=2019-05-09|publisher='''Heroic'''}}</ref>
+*May 16th - [[AcilioN]]'s contract expires and he leaves '''Heroic'''. <ref name="AcilioN leaves">{{cite web|url=https://twitter.com/AcilioNcs/status/1128971641864753152|title=I’m officially out of my contract with Heroic - thanks to everyone|date=2019-05-16|author=[[AcilioN]]}}</ref>
+*July 1st - '''Heroic''' part ways with their coach, [[peacemaker]]. <ref name="peacemaker leave 2019">{{cite web|url=https://twitter.com/heroicgg/status/1145682652118310913|title=Coach Luis “peacemaker” Tadeu decided to resign from the Head Coaching spot in Heroic|date=2019-07-01|publisher='''Heroic'''}}</ref>
+*July 19th - [[MODDII]]'s contract expires. <ref name="MODDII leaves">{{cite web|url=https://twitter.com/MODDII1/status/1152216543582982144|title=Im out of my contract with heroic and therefore a free agent|date=2019-07-19|author=[[MODDII]]}}</ref>
+*August 13th - '''Heroic''' sign [[LOMME]] as the team<nowiki>'s</nowiki> head coach. <ref name="LOMME joins 2019">{{cite web|url=https://heroic.gg/welcome-frederik-lomme-nielsen/|title=Welcome Frederik “LOMME” Nielsen!|date=2019-08-13|publisher='''Heroic'''}}</ref>
+*August 20th - '''Heroic''' part ways with [[NaToSaphiX]]. [[b0RUP]] joins. <ref name="NaToSaphiX leaves">{{cite web|url=https://heroic.gg/heroic-bids-farewell-to-natosaphix/|title=Heroic bids farewell to NaToSaphiX|date=2019-08-20|publisher='''Heroic'''}}</ref><ref name="b0RUP joins">{{cite web|url=https://heroic.gg/heroic-b0rup/|title=Heroic B0rup|date=2019-08-20|publisher='''Heroic'''}}</ref>
+*August 27th - '''Heroic''' part ways with [[friberg]]. <ref name="friberg leaves">{{cite web|url=https://heroic.gg/thank-you-mr-friberg/|title=Thank you, Mr.Friberg|date=2019-08-27|publisher='''Heroic'''}}</ref>
+*August 29th - '''Heroic''' bring back [[Snappi]]. <ref name="Heroic sign Snappi">{{cite web|url=https://www.hltv.org/news/27695/heroic-bring-back-snappi/|author=[[MIRAA]]|title=Heroic bring back Snappi|date=2019-08-29|publisher=[[HLTV]]}}</ref>
+*September 26th - [[blameF]] is acquired by [[Complexity Gaming]]. <ref name="BlameF signs with CompLexity">{{cite web|url=https://twitter.com/compLexity/status/1177274168263491584|date=2019-09-26|title=Welcome, @blameFFFFF!|author=[[Complexity Gaming]]}}</ref>
+*October 11th - '''Heroic''' acquire [[cadiaN]] from [[North]]. <ref name="cadian joins">{{cite web|url=https://twitter.com/heroicgg/status/1182675203484246023|title=Welcome cadiaN!|date=2019-10-11|author='''Heroic'''}}</ref>
+*November 6th - [[mertz]]'s contract expires and he leaves the team. <ref name="mertz leaves">{{cite web|url=https://twitter.com/mertzCS/status/1192131816049782792|title=If anyone was wondering i’m a free agent|date=2019-11-06|author=[[mertz]]}}</ref>
+
+|content5=
+*March 12th - '''Heroic'''<nowiki>'</nowiki>s lineup is acquired by [[FunPlus Phoenix]]. <ref name="FPX 2020">{{cite web|url=https://twitter.com/fpx_esports/status/1239121883787694080|title=We are thrilled to announce that FPX CS:GO team was officially founded today|archiveurl=https://web.archive.org/web/20200315093515/https://twitter.com/fpx_esports/status/1239121883787694080|archivedate=2020-03-15|author=[[FunPlus Phoenix]]|date=2020-03-15}}</ref>
+*April 5th - '''Heroic''' confirm that the deal with [[FunPlus Phoenix]] to acquire their roster has fallen through and as a result the roster returns to '''Heroic'''. Additionally, they bench [[es3tag]] and [[Snappi]]. <ref name="Heroic return 2020">{{cite web|url=https://www.hltv.org/news/29398/heroic-bench-es3tag-snappi|title=Heroic bench es3tag and Snappi|author=[[MIRAA]]|publisher=[[HLTV]]|date=2020-04-05}}</ref>
+*April 8th - '''Heroic''' acquire [[TeSeS]] from [[Copenhagen Flames]]. <ref name="+TeSeS">{{cite web|url=https://twitter.com/heroicgg/status/1247918348849106945|title=We proudly announce the signing of René "TeSeS" Madsen!|author='''Heroic'''|date=2020-04-08}}</ref>
+*April 13th - '''Heroic''' part ways with [[LOMME]]. <ref name="LOMME leaves">{{cite web|url=https://twitter.com/heroicgg/status/1249751730281054208|title=Today we announce the departure of Frederik "LOMME" Nielsen|author='''Heroic'''|date=2020-04-13}}</ref>
+*April 20th - '''Heroic''' acquire [[niko (Danish player)|niko]] from [[OpTic Gaming]]. <ref name="niko joins">{{cite web|url=https://heroic.gg/niko-joins-heroic/|title=Nikolaj “niko” Kristensen joins Heroic!|publisher='''Heroic'''|date=2020-04-20}}</ref>
+*April 29th - '''Heroic''' acquire [[HUNDEN]] from [[MAD Lions]] as coach. <ref name="+HUNDEN (C)">{{cite web|url=https://heroic.gg/heroic-signs-hunden-as-coach/|title=Heroic signs HUNDEN as CS:GO coach!|publisher='''Heroic'''|date=2020-04-29}}</ref>
+*May 25th - [[TIGER]] acquire [[Snappi]] from '''Heroic'''. <ref name="snappi sold">{{cite web|url=https://twitter.com/askered/status/1265966567789035520 |title=Super happy about @SnappiCSGO continuing his career so rapidly, wherever it is|author=[[Erik Askered]]|date=2020-05-28}}</ref>
+*June 30th - [[es3tag]]'s contract with '''Heroic''' expires and he leaves the team. <ref name="es3tag leaves">{{cite web|url=https://www.astralisgroup.net/news/astralis-establishes-permanent-six-man-roster-adds-patrick-es3tag-hansen|title=Astralis establishes permanent six-man roster|publisher=[[Astralis]]|date=2020-03-22}}</ref>
+*September 1st - '''Heroic''' suspend [[HUNDEN]] following his ban from [[ESL]] and [[DreamHack]]. <ref name="HUNDEN suspension">{{cite web|url=https://heroic.gg/heroic-suspend-hunden/|title=Heroic suspend Nicolai “Hunden” Petersen following the ESL ban|publisher='''Heroic'''|date=2020-09-01}}</ref>
+
+|content6=
+*February 26th - '''Heroic''' bench [[niko (Danish player)|niko]] and [[b0RUP]] and acquire [[refrezh]] and [[sjuush]] from [[MAD Lions]] as replacements. <ref name="b0RUP and niko benched">{{cite web|url=https://twitter.com/heroicgg/status/1365270620406169603|title=CS:GO Roster Changes|date=2021-02-26|author='''Heroic'''}}</ref><ref name="+refrezh +sjuush">{{cite web|url=https://heroic.gg/welcome-refrezh-sjuush|title=Welcome Refrezh and Sjuush!|date=2021-02-26|publisher='''Heroic'''}}</ref>
+*March 17th - [[niko (Danish player)|niko]] is acquired by [[OG]]. <ref name="-niko">{{cite web|url=https://ogs.gg/og-niko/|title=Igniting the Danish Dynamite|date=2021-03-17|publisher=[[OG]]}}</ref>
+*April 30th - [[HUNDEN]] resumes coaching '''Heroic''' following the expiration of his [[ESIC]] ban. <ref name="HUNDEN returns">{{cite web|url=https://twitter.com/heroicgg/status/1387741967669411845|title=Nicolai ‘HUNDEN’ Petersen will be back on the server this coming weekend when Heroic participates in DreamHack Masters Spring!|date=2021-04-29|author='''Heroic'''}}</ref>
+*July 29th - '''Heroic''' terminate [[HUNDEN]]'s contract due to an alleged breach of his contract. <ref name="-HUNDEN">{{cite web|url=https://heroic.gg/statement-regarding-hunden/|title=Statement from Heroic regarding Nicolai “Hunden” Petersen|date=2021-07-29|publisher='''Heroic'''}}</ref>
+*August 20th - [[b0RUP]] is acquired by [[MAD Lions]]. <ref name="-b0RUP">{{cite web|url=https://twitter.com/heroicgg/status/1428703412565204993|title=Today we announce the transfer of Johannes "b0RUP" Borup to @ProjectMADLions|date=2021-08-20|author='''Heroic'''}}</ref>
+*October 20th - '''Heroic''' sign [[Xizt]] as an analyst and appoint him as the interim coach. <ref name="+Xizt">{{cite web|url=https://twitter.com/heroicgg/status/1450903558568742918|title=Welcome to the Heroic family @Xizt!|date=2021-10-20|author='''Heroic'''}}</ref>
+
+|content7=
+*March 29th - [[Xizt]] assumes the coaching role on a permanent basis following his contract extension with '''Heroic'''. Additionally, they add [[haste]] as their new analyst. <ref name="+xizt perm +haste">{{cite web|url=https://twitter.com/heroicgg/status/1508850665875030018|title=HEROIC CS:GO: We are happy to give an update on our amazing performance team|date=2022-03-29|author='''Heroic'''}}</ref>
+*June 18th - '''Heroic''' bench [[refrezh]]. <ref name="refrezh bench">{{cite web|url=https://heroic.gg/news/thank-you-refrezh|title=Thank you, Refrezh|date=2022-06-18|publisher='''Heroic'''}}</ref>
+*June 21st - '''Heroic''' acquire [[jabbi]] from [[Copenhagen Flames]]. <ref name="+jabbi">{{cite web|url=https://heroic.gg/news/heroic-welcomes-jabbi|title=Welcome, JABBI!|date=2022-06-21|publisher='''Heroic'''}}</ref>
+*August 15th - [[refrezh]] is acquired  by [[Sprout]]. <ref name="-refrezh">{{cite web|url=https://twitter.com/heroicgg/status/1559178095374073859|title=Today we officially say farewell to @refrezhCS as he transfers to @sproutGG|date=2022-08-15|author='''Heroic'''}}</ref>
+*August 22nd - '''Heroic''' part ways with [[haste]]. <ref name="-haste">{{cite web|url=https://twitter.com/heroicgg/status/1561734443559165953|title=Today we say goodbye to our analyst @hastecsgo|date=2022-08-22|author='''Heroic'''}}</ref>
+*September 8th - '''Heroic''' acquire [[sheddaN]] from [[Fnatic Rising]] as an assistant coach. <ref name="+sheddaN">{{cite web|url=https://twitter.com/heroicgg/status/1567860341190672385|title=Welcome, @sheddancs!|date=2022-09-08|author='''Heroic'''}}</ref>
+* October 2nd - [[stavn]] and [[cadiaN]] sign two-year contract extensions with '''Heroic''', keeping them tied to the organization until late 2024. <ref name="duo">{{cite web|url=https://twitter.com/heroicgg/status/1576606964616163329|title=Thank you for everything, @stavnCS and @caspercadiaN|date=2022-10-02|author='''Heroic'''}}</ref>
+*November 27th - [[TeSeS]] signs a two-year contract extension with '''Heroic''', keeping him tied to the organization until late 2024. <ref name="teses extends">{{cite web|url=https://twitter.com/heroicgg/status/1596911205956059142|title=We're excited to announce that @Tesescsgo is extending his contract with Heroic for 2 more years!|date=2022-11-27|author='''Heroic'''}}</ref>
+*December 16th - [[sjuush]] signs a two-year contract extension with '''Heroic''', keeping him tied to the organization until late 2024. <ref name="sjuush extends">{{cite web|url=https://twitter.com/heroicgg/status/1603766916467675136|title=He is here to stay – we’re excited to announce that @sjuushCSGO has signed with us for two more years!|date=2022-12-16|author='''Heroic'''}}</ref>
+
+|content8=
+* January 25th - [[Xizt]] signs a two-year contract extension with '''Heroic''', keeping him tied to the organization until 2025. <ref name="xizt extends">{{cite web|url=https://twitter.com/heroicgg/status/1618232350915137536|title=We're excited to announce that @Xizt has signed a 2-year contract extension with us!|date=2023-01-25|author='''Heroic'''}}</ref>
+* October 4th - '''Heroic''' bench [[cadiaN]] by mutual agreement. <ref name="cadiaN bench">{{cite web|url=https://twitter.com/heroicgg/status/1709587073810731043|title=Thank you, @caspercadiaN|date=2023-10-04|author='''Heroic'''}}</ref>
+* October 13th - '''Heroic''' acquire [[ScrunK]] from [[Sangal Esports]] as an analyst. <ref name="+scrunk">{{cite web|url=https://twitter.com/heroicgg/status/1712815545144209701|title=we're cooking.... please welcome our new cs analyst @ScrunKcs|date=2023-10-13|author='''Heroic'''}}</ref>
+* October 23rd - '''Heroic''' acquire [[dupreeh]] from [[Team Vitality]] on a short-term contract until the end of 2023. <ref name="+dupreeh">{{cite web|url=https://twitter.com/heroicgg/status/1716484695196577945|title=We are excited to unmask five time Major Champion Dupreeh|date=2023-10-23|author='''Heroic'''}}</ref>
+* October 25th - '''Heroic''' remove [[stavn]] and [[jabbi]] from the active lineup due to an alleged breach of trust. <ref name="stavn jabbi drama">{{cite web|url=https://twitter.com/heroicgg/status/1717150704664449417|title=roster update|date=2023-10-25|author='''Heroic'''}}</ref>
+* November 24th - [[stavn]] and [[jabbi]] are acquired by [[Astralis]]. <ref name="-stavn jabbi">{{cite web|url=https://twitter.com/heroicgg/status/1728020169442660679|title=Thank you for your contributions stavn & jabbi|date=2023-11-24|author='''Heroic'''}}</ref>
+* December 6th - [[cadiaN]] is acquired by [[Team Liquid]]. <ref name="-cadiaN"> {{cite web|url=https://twitter.com/heroicgg/status/1732444795740819715|title=Thank you, @caspercadiaN|date=2023-12-06|author='''Heroic'''}}</ref>
+* December 14th - '''Heroic''' part ways with [[Xizt]]. <ref name="-xizt">{{cite web|url=https://twitter.com/heroicgg/status/1734632335520178354|title=Thank you, @Xizt|date=2023-12-12|author='''Heroic'''}}</ref>
+* December 16th - '''Heroic''' sign [[sAw]] as their new coach. <ref name="+saw">{{cite web|url=https://twitter.com/heroicgg/status/1736038608945971401|title=We really need a CS team|date=2023-12-16|author='''Heroic'''}}</ref>
+* December 17th - '''Heroic''' acquire [[NertZ]] from [[ENCE]]. <ref name="+NertZ">{{cite web|url=https://twitter.com/heroicgg/status/1736446331944620512|title=Welcome @NertzCS|date=2023-12-17|author='''Heroic'''}}</ref>
+* December 18th - '''Heroic''' acquire [[nicoodoz]] from [[Preasy Esport]]. <ref name="+nico">{{cite web|url=https://twitter.com/heroicgg/status/1736808792006799381|title=We got an AWPer|date=2023-12-18|author='''Heroic'''}}</ref>
+* December 21st - '''Heroic''' acquire [[kyxsan]] from [[Apeks]]. <ref name="+kyxsan">{{cite web|url=https://twitter.com/heroicgg/status/1737850416707326084|title=Best gift ever|date=2023-12-21|author='''Heroic'''}}</ref>
+*December 28th - [[dupreeh]] is acquired by [[Preasy Esport]] upon the expiration of his contract. <ref name="-dupreeh">{{cite web|url=https://twitter.com/PreasyEsport/status/1740372677171224880|title=The Counter-Strike legend and the one and only 5-time Major winner is here!|date=2023-12-28|author=[[Preasy Esport]]}}</ref>
+
+|content9=
+* February 29th - '''HEROIC''' part ways with [[ScrunK]]. <ref name="-scrunk">{{inside source|source=sheet}}</ref>
+* May 11th - '''HEROIC''' bench [[nicoodoz]]. <ref name="nico bench">{{cite web|url=https://heroic.gg/news/nicoodoz-exits-active-roster|title=nicoodoz exits active roster|date=2024-05-11|publisher='''HEROIC'''}}</ref>
+* May 12th - '''HEROIC''' acquire [[degster]] from [[OG]]. <ref name="+degster">{{cite_web|url=https://heroic.gg/news/degster-joins-heroic|title=degster joins HEROIC|date=2024-05-12|publisher='''HEROIC'''}}</ref>
+* May 27th - '''HEROIC''' sign [[Feed]] as a strategic coach. <ref name="+feed">{{cite web|url=https://x.com/heroicgg/status/1795146220622446678|title=time to anti-strat to a major win...|date=2024-05-27|author='''HEROIC'''}}</ref>
+* June 27th - [[TeSeS]] signs a two-year contract extension with '''HEROIC''', keeping him tied to the organization until 2026. <ref>{{cite web|url=https://x.com/heroicgg/status/1806403274540454143|title=we have an announcement to make|date=2024-06-27|author='''HEROIC'''}}</ref>
+* July 19th - [[sjuush]] signs a two-year contract extension with '''HEROIC''', keeping him tied to the organization until 2026. <ref>{{cite web|url=https://heroic.gg/news/sjuush-2026-extension|title=sjuush extends till 2026|date=2024-07-19|publisher='''HEROIC'''}}</ref>
+* July 23rd - [[nicoodoz]] is acquired by [[Gaimin Gladiators]]. <ref name="-nicoodoz">{{cite web|url=https://x.com/GaiminGladiator/status/1815681947890246002|title=GUNS READY!|date=2024-07-23|author=[[Gaimin Gladiators]]}}</ref>
+
+|content10=
+* January 4th - [[TeSeS]], [[kyxsan]], and [[degster]] are acquired by [[Team Falcons]]. <ref name="-trio 2025">{{cite web|url=https://x.com/heroicgg/status/1875637053406519526|title=Today we say farewell to @TesesCS, @kyxsancs & @degsterof|date=2025-01-04|author='''HEROIC'''}}</ref>
+* January 6th - [[NertZ]] is acquired by [[Team Liquid]]. <ref name="-nertz">{{cite web|url=https://x.com/heroicgg/status/1876297815217099207|title=We’re saying goodbye to @NertzCS|date=2025-01-06|author='''HEROIC'''}}</ref>
+* January 8th - [[sjuush]] is acquired by an undisclosed organization, later revealed to be [[Ninjas in Pyjamas]]. <ref name="-sjuush">{{cite web|url=https://x.com/heroicgg/status/1877067827301003483|title=With a heavy heart, we say goodbye to @sjuushCS after 4 unforgettable years|date=2025-01-08|author='''HEROIC'''}}</ref>
+* January 10th - '''HEROIC''' acquire [[SunPayus]] from [[Team Falcons]], [[LNZ]], [[yxngstxr]], and [[xfl0ud]] from [[Sangal Esports]], [[tN1R]] from [[GUN5 Esports]], and [[nilo]] from [[Metizport]], the latter as a substitute. <ref name="heroic 2025">{{cite web|url=https://x.com/heroicgg/status/1877718795222909060|title=we are so back|date=2025-01-10|author='''HEROIC'''}}</ref>
+* June 16th - '''HEROIC''' bench [[xfl0ud]]. <ref name="xfl0ud bench">{{cite web|url=https://x.com/heroicgg/status/1934657237391179933|title=As we look to finalize our roster for the upcoming season, we’ve decided to bench @xfl0udCS from the starting lineup|date=2025-06-16|author='''HEROIC'''}}</ref>
+* June 17th - '''HEROIC''' part ways with [[Feed]]. <ref name="-feed">{{cite web|url=https://x.com/feedcs2/status/1935013330571149440|title=I want to announce that today I will be leaving Heroic in order to focus on another Counter-Strike project|date=2025-06-17|author=[[Feed]]}}</ref>
+* June 18th - [[SunPayus]] and [[sAw]] are acquired by [[G2 Esports]]. <ref name="-sunpayus -saw">{{cite web|url=https://x.com/heroicgg/status/1935351809885049034|title=Thank you, SunPayus & sAw|date=2025-06-18|author='''HEROIC'''}}</ref>
+* June 22nd - '''HEROIC''' part ways with [[sheddaN]]. <ref name="-sheddaN">{{cite web|url=https://x.com/heroicgg/status/1936816532858036292|title=The mastermind behind it all is leaving us today...|date=2025-06-22|author='''HEROIC'''}}</ref>
+* June 28th - '''HEROIC''' acquire [[TOBIZ]] from [[MOUZ NXT]] as coach. <ref name="+tobiz">{{cite web|url=https://x.com/heroicgg/status/1938976268306854040|title=welcome our new masterchef @TOBIZcsgo, let’s cook|date=2025-06-28|author='''HEROIC'''}}</ref>
+* June 29th - '''HEROIC''' acquire [[gr1ks]] from [[Astrum]]. <ref name="+gr1ks">{{cite web|url=https://x.com/heroicgg/status/1939338127421632834|title=you're in @gr1ks24|date=2025-06-29|author='''HEROIC'''}}</ref>
+* June 30th - '''HEROIC''' transition [[nilo]] into a starting position. <ref name="+nilo">{{cite web|url=https://x.com/heroicgg/status/1939700614809678187|title=you're probably wondering where nilo's been...|date=2025-06-30|author='''HEROIC'''}}</ref>
+* July 15th - '''HEROIC''' sign [[R0nic]] as an analyst. <ref name="+R0nic">{{cite web|url=https://x.com/r0niccsgo/status/1945085619278876829|title=Not been active for a long time, but im excited to announce I've joined @heroicgg as an analyst for the CS team!|date=2025-07-15|author=[[R0nic]]}}</ref>
+* August 7th - '''HEROIC''' bench [[gr1ks]] and acquire [[Alkaren]] on loan from [[Team Spirit Academy]] as his replacement. <ref name="bench gr1ks +loan alkarenn">{{cite web|url=https://x.com/heroicgg/status/1953440859208261674|title=Update on Counter-Strike division|date=2025-08-07|author='''HEROIC'''}}</ref>
+* August 23rd - [[tN1R]] is acquired by an undisclosed organization, later revealed to be [[Team Spirit]], while '''HEROIC''' reinstate [[xfl0ud]] to the starting lineup. <ref name="-tn1r">{{cite_web|url=https://x.com/heroicgg/status/1955237845846650943|title=here we go again.... again..|date=2025-08-12|author='''HEROIC'''}}</ref><ref name="xfl0ud back">{{cite_web|url=https://x.com/heroicgg/status/1955252849920606403|title=TURKISH AIM IS BACK @xfl0udCS|date=2025-08-12|author='''HEROIC'''}}</ref><ref name="spirit tn1r">{{cite_web|url=https://x.com/Team__Spirit/status/1965053344004919417|title=Welcome, @tN1Rcs|date=2025-09-08|author=[[Team Spirit]]}}</ref>
+* September 10th - [[gr1ks]] is loaned to [[GUN5 Esports]]. <ref name="-gr1ks loan">{{cite web|url=https://x.com/heroicgg/status/1965722938705117274|title=all the best on your loan at GUN5 @gr1ks24|date=2025-09-10|author='''HEROIC'''}}</ref>
+* October 1st - [[gr1ks]] returns to the bench upon the conclusion of his loan to [[GUN5 Esports]]. <ref name="-gr1ks gun5">{{cite web|url=https://t.me/gun5esports/4319|title=gr1ks покидает GUN5|trans_title=gr1ks leaves GUN5|date=2025-10-02|language={{Flag|ru}} Russian|author=[[GUN5 Esports]]}}</ref>
+* October 10th - [[gr1ks]] is acquired by [[BIG]]. <ref name="-gr1ks">{{cite_web|url=https://x.com/heroicgg/status/1976634521689968841|title=Today we say farewell to @gr1ks24 as he has downgraded to @BIGCLANgg|date=2025-10-10|author='''HEROIC'''}}</ref>
+* November 24th - '''HEROIC''' bench [[LNZ]]. <ref name="LNZ bench">{{cite web|url=https://x.com/heroicgg/status/1993016867678830898|title=Today, we're announcing that @LNZcsgo will be moved to the bench|date=2025-11-24|author='''HEROIC'''}}</ref>
+* November 28th - '''HEROIC''' acquire [[Chr1zN]] from [[OG]]. <ref name="+chr1zn">{{cite web|url=https://x.com/heroicgg/status/1994390855927632274|title=time to cook up some new strats|date=2025-11-28|author='''HEROIC'''}}</ref>
+
+|content11=
+* January 1st - '''HEROIC''' acquire [[Alkaren]] from [[Team Spirit Academy]] on a permanent basis. <ref name="+alkaren">{{inside source|source=sheet}}</ref>
+* January 6th - '''HEROIC''' bench [[yxngstxr]]. <ref name="yxngstxr bench">{{cite web|url=https://x.com/heroicgg/status/2008610285612069057|title=To finalize next season's roster we've decided to bench @yxngstxr10|date=2026-01-06|author='''HEROIC'''}}</ref>
+* January 7th - '''HEROIC''' acquire [[susp]] from [[Wildcard]]. <ref name="+susp">{{cite web|url=https://x.com/heroicgg/status/2008961744363016233|title=we got the best twin|date=2026-01-07|author='''HEROIC'''}}</ref>
+* January 12th - [[LNZ]] is acquired by [[MIBR]]. <ref name="-LNZ">{{cite web|url=https://x.com/MIBR/status/2010850282880573560|title=O MIBR JOGA|trans_title=MIBR PLAYS|language={{Flag|br}} Portuguese|date=2026-01-12|author=[[MIBR]]}}</ref>
+* January 13th - '''HEROIC''' reinstate [[yxngstxr]] to the starting lineup as [[Alkaren]] steps down due to visa issues. <ref name="yxngstxr back">{{cite web|url=https://x.com/heroicgg/status/2011060691189297371|title=Update to our Counter-Strike team|date=2026-01-13|author='''HEROIC'''}}</ref>
+* July 6th - '''HEROIC''' part ways with [[TOBIZ]] and [[R0nic]] and sign [[doto]] as the team's new coach. <ref name="-tobiz -r0nic">{{cite web|url=https://x.com/heroicgg/status/2074176668558856312|title=Today we are making changes to the HEROIC coaching staff by saying goodbye to @TOBIZcsgo and @R0nicCS2|date=2026-07-06|author='''HEROIC'''}}</ref><ref name="+doto">{{cite web|url=https://x.com/heroicgg/status/2074191722662199555|title=A new chapter begins|date=2026-07-06|author='''HEROIC'''}}</ref>
+* July 7th - '''HEROIC''' bench [[yxngstxr]], acquire [[Martinez]] and [[Brollan]] from [[Gentle Mates]] and [[MOUZ]], respectively, while [[xfl0ud]] is acquired by [[FUT Esports]]. <ref name="yxngstxr bench 2">{{cite web|url=https://x.com/heroicgg/status/2074452128760783202|title=As we continue to make changes to our CS2 team ahead of the upcoming season, @yxngstxr10 has decided to step down from the active roster|date=2026-07-07|author='''HEROIC'''}}</ref><ref name="+Martinez">{{cite web|url=https://x.com/heroicgg/status/2074478541584879712|title=HEROIC is getting an Iberian update|date=2026-07-07|author='''HEROIC'''}}</ref><ref name="+brollan">{{cite web|url=https://x.com/heroicgg/status/2074508747716567118|title=The flag stays Swedish|date=2026-07-07|author='''HEROIC'''}}</ref><ref name="-xfl0ud">{{cite web|url=https://x.com/heroicgg/status/2074433398114771114|title=Today we will be moving @xfl0udCS to the bench|date=2026-07-07|author='''HEROIC'''}}</ref>
+* July 9th - [[Alkaren]] is loaned to [[CYBERSHOKE Esports]]. <ref name="alkaren loan">{{cite web|url=https://x.com/heroicgg/status/2075190809796694467|title=After finalising our roster for the upcoming season, we are allowing @alkarennn to explore his options|date=2026-07-09|author='''HEROIC'''}}</ref>
+* July 15th - '''HEROIC''' acquire [[killazoo]] from [[OG]] as an assistant coach. <ref name="+killazoo">{{cite web|url=https://x.com/heroicgg/status/2077438098443510073|title=The final piece of the puzzle|date=2026-07-15|author='''HEROIC'''}}</ref>
+* August 24th - [[yxngstxr]] is acquired by an undisclosed organization, later revealed to be [[Luminosity Gaming]]. <ref name="-yxngstxr">{{cite web|url=https://x.com/heroicgg/status/2091971171503759848|title=Today we say goodbye and wish the best of luck to our favourite hobby AWPer @yxngstxr10 as he sets off on a new journey|date=2026-08-24|author='''HEROIC'''}}</ref>
+* October 1st - '''HEROIC''' bench [[doto]] and acquire [[Snappi]] from [[Ninjas in Pyjamas]] as his replacement. <ref name="doto bench">{{cite web|url=https://heroic.gg/atc/thank-you-doto|title=Thank you doto|date=2026-10-01|publisher='''HEROIC'''}}</ref><ref name="+snappi coach">{{cite web|url=https://heroic.gg/atc/snappi-returns-home-as-head-coach|title=Snappi returns home as Head Coach|date=2026-10-01|publisher='''HEROIC'''}}</ref>
+* October 13th - [[Alkaren]] returns to the bench following the end of his loan to [[CYBERSHOKE Esports]]. <ref name="-alkaren cyb loan">{{cite web|url=https://t.me/team_cybershoke/6382|title=Мы приняли решение завершить выступления текущего состава и полностью перестроить команду|trans_title=We have decided to end the current roster's run and completely rebuild the team|language={{Flag|ru}} Russian|date=2026-10-13|author=[[CYBERSHOKE Esports]]}}</ref>
+* October 15th - '''HEROIC''' sign [[Udknud]] as a data analyst. <ref name="+Udknud">{{cite web|url=https://x.com/heroicgg/status/2110770174546845827|title=We'll never miss the Major again|date=2026-10-15|author='''HEROIC'''}}</ref>
+}}
+
+==Player Roster==
+{{tabs dynamic
+|name1={{GameNoLink/cs2}}&nbsp;CS2
+|name2={{GameNoLink/csgo}}&nbsp;CS:GO
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=se|id=nilo|name=Linus Bergman|joindate={{Abbr|2025-01-10|Player was a Substitute until 2025-06-30}} <ref name="heroic 2025"/><ref name="+nilo"/>}}
+|{{Person|flag=dk|id=Chr1zN|igl=y|name=Christoffer Storgaard|joindate=2025-11-28 <ref name="+chr1zn"/>}}
+|{{Person|flag=se|id=susp|name=Tim Ångström|joindate=2026-01-07 <ref name="+susp"/>}}
+|{{Person|flag=es|id=Martinez|name=Antonio Martínez|joindate=2026-07-07 <ref name="+Martinez"/>}}
+|{{Person|flag=se|id=Brollan|name=Ludvig Brolin|joindate=2026-07-07 <ref name="+brollan"/>}}
+|{{Person|flag=dk|id=Snappi|role=Coach|name=Marco Pfeiffer|joindate=2026-10-01 <ref name="+snappi coach"/>}}
+}}
+
+===Inactive===
+{{Squad|status=inactive
+|{{Person|flag=fi|id=doto|role=Coach|name=Joonas Forss|joindate=2026-07-06 <ref name="+doto"/>|inactivedate=2026-10-01 <ref name="doto bench"/>}}
+|{{Person|flag=kz|id=Alkaren|name=Älımjan Bıtımbai|joindate={{Abbr|2025-08-07|Player was on loan from Team Spirit Academy from 2025-08-07 to 2026-01-01}} <ref name="bench gr1ks +loan alkarenn"/><ref name="+alkaren"/>|inactivedate={{Abbr|2026-01-13|Was loaned to CYBERSHOKE Esports from 2026-07-09 to 2026-10-13}} <ref name="yxngstxr back"/><ref name="alkaren loan"/><ref name="-alkaren cyb loan"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=se|id=yxngstxr|name=Simon Boije|joindate={{Abbr|2025-01-10|Player was inactive from 2026-01-06 to 2026-01-13}} <ref name="heroic 2025"/><ref name="yxngstxr bench"/><ref name="yxngstxr back"/>|inactivedate=2026-07-07 <ref name="yxngstxr bench 2"/>|leavedate=2026-08-24 <ref name="-yxngstxr"/>|newteam=lg}}
+|{{Person|flag=tr|id=xfl0ud|name=Yasin Koç|joindate={{Abbr|2025-01-10|Player was inactive from 2025-06-16 to 2025-08-23}} <ref name="heroic 2025"/><ref name="xfl0ud bench"/><ref name="xfl0ud back"/>|leavedate=2026-07-07 <ref name="-xfl0ud"/>|newteam=fut esports}}
+|{{Person|flag=dk|id=TOBIZ|role=Coach|name=Tobias Theo|joindate=2025-06-28 <ref name="+tobiz"/>|leavedate=2026-07-06 <ref name="-tobiz -r0nic"/>|newteam=mnxt|newrole=Head of Talent Development}}
+|{{Person|flag=se|id=LNZ|igl=y|name=Linus Holtäng|joindate=2025-01-10 <ref name="heroic 2025"/>|inactivedate=2025-11-24 <ref name="LNZ bench"/>|leavedate=2026-01-12 <ref name="-LNZ"/>|newteam=mibr}}
+|{{Person|flag=by|id=gr1ks|name=Gleb Gazin|joindate=2025-06-29 <ref name="+gr1ks"/>|inactivedate={{Abbr|2025-08-07|Player was on loan to GUN5 Esports from 2025-09-10 to 2025-10-01}} <ref name="bench gr1ks +loan alkarenn"/><ref name="-gr1ks loan"/><ref name="-gr1ks gun5"/>|leavedate=2025-10-10 <ref name="-gr1ks"/>|newteam=big}}
+|{{Person|flag=by|id=tN1R|name=Andrey Tatarinovich|joindate=2025-01-10 <ref name="heroic 2025"/>|leavedate=2025-08-23 <ref name="-tn1r"/><ref name="spirit tn1r"/>|newteam=team spirit}}
+|{{Person|flag=es|id=SunPayus|name=Álvaro García|joindate=2025-01-10 <ref name="heroic 2025"/>|leavedate=2025-06-18 <ref name="-sunpayus -saw"/>|newteam=g2}}
+|{{Person|flag=fi|id=sAw|role=Coach|name=Eetu Saha|joindate=2023-12-16 <ref name="+saw"/>|leavedate=2025-06-18 <ref name="-sunpayus -saw"/>|newteam=g2|newrole=Coach}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=pl|id=hades|name=Aleksander Miśkiewicz|team=Inner Circle|forflag=kz|for=Alkaren|forname=Älımjan Bıtımbai|tournament={{LeagueIconSmall/custom|CS Asia Championships 2025 allmode.png|link=CS_Asia_Championships/2025}} [[CS_Asia_Championships/2025|CS Asia Championships 2025]] <ref>{{cite web|url=https://x.com/heroicgg/status/1976301408623509934|title=We’d like to welcome @hadesCS2 as a substitute for the CS Asia Championships!|date=2025-10-09|author='''HEROIC'''}}</ref>}}
+{{Stand-in|flag=se|id=Jens Hofer|name=Jens Hofer|team=heroic|role=Coach|for=TOBIZ|forname=Tobias Theo|forflag=dk|tournament={{LeagueIconSmall/esports world cup 2024}} [[Esports World Cup/2025|Esports World Cup 2025]] <ref>{{cite web|url=https://x.com/heroicgg/status/1957789795859431933|title=Bossman @TOBIZcsgo will miss EWC to get married this week|date=2025-08-19|author='''HEROIC'''}}</ref>}} 
+{{Stand-in|flag=dk|id=Scr0b|name=Rasmus Poulsen|team=HEROIC Academy|forflag=kz|for=Alkaren|forname=Älımjan Bıtımbai|tournament={{LeagueIconSmall/custom|BLAST Bounty icon allmode.png|link=BLAST/Bounty/2025/Fall/Qualifier}} [[BLAST/Bounty/2025/Fall/Qualifier|BLAST Bounty Fall 2025: Closed Qualifier]] <ref name="bench gr1ks +loan alkarenn"/>}}
+{{Stand-in|flag=me|id=maden|name=Pavle Bošković|team=Falcons|forflag=by|for=tN1R|forname=Andrey Tatarinovich|tournament={{LeagueIconSmall/custom|BLAST Bounty icon allmode.png|link=BLAST/Bounty/2025/Spring}} [[BLAST/Bounty/2025/Spring|BLAST Bounty Spring 2025]] <ref>{{cite web|url=https://x.com/heroicgg/status/1881360986353061937|title=As we knew @tN1Rcs would be unable to attend the BLAST Bounty LAN Finals due to VISA issues, we got @madennCS to step in for us|date=2025-01-20|author='''HEROIC'''}}</ref>}}
+}}
+
+
+{{Squad|status=former
+|{{Person|flag=dk|id=sjuush|name=Rasmus Beck|joindate=2021-02-26 <ref name="+refrezh +sjuush"/>|leavedate=2025-01-08 <ref name="-sjuush"/>|newteam=nip}}
+|{{Person|flag=il|id=NertZ|name=Guy Iluz|joindate=2023-12-17 <ref name="+NertZ"/>|leavedate=2025-01-06 <ref name="-nertz"/>|newteam=team liquid}}
+|{{Person|flag=dk|id=TeSeS|name=René Madsen|joindate=2020-04-08 <ref name="+TeSeS"/>|leavedate=2025-01-04 <ref name="-trio 2025"/>|newteam=falcons}}
+|{{Person|flag=mk|id=kyxsan|igl=y|name=Damjan Stoilkovski|joindate=2023-12-21 <ref name="+kyxsan"/>|leavedate=2025-01-04 <ref name="-trio 2025"/>|newteam=falcons}}
+|{{Person|flag=ru|id=degster|name=Abdulkhalik Gasanov|joindate=2024-05-12 <ref name="+degster"/>|leavedate=2025-01-04 <ref name="-trio 2025"/>|newteam=falcons}}
+}}
+
+{{Squad|status=former|title=Former Players|inactive-dates=y
+|{{Person|flag=dk|id=nicoodoz|name=Nico Tamjidi|joindate=2023-12-18 <ref name="+nico"/>|inactivedate=2024-05-11 <ref name="nico bench"/>|leavedate=2024-07-23 <ref name="-nicoodoz"/>|newteam=gaimin gladiators}}
+|{{Person|flag=dk|id=dupreeh|name=Peter Rasmussen|joindate=2023-10-23 <ref name="+dupreeh"/> |leavedate=2023-12-28 <ref name="-dupreeh"/>|newteam=preasy esport}}
+|{{Person|flag=se|id=Xizt|role=Coach|name=Richard Landström|joindate=2022-03-29 <ref name="+xizt perm +haste"/>|leavedate=2023-12-14 <ref name="-xizt"/>|newteam=nip|newrole=Coach}}
+|{{Person|flag=dk|id=cadiaN|igl=y|name=Casper Møller|joindate=2020-04-05 <ref name="Heroic return 2020"/>|inactivedate=2023-10-04 <ref name="cadiaN bench"/>|leavedate=2023-12-06 <ref name="-cadiaN"/>|newteam=tl}}
+|{{Person|flag=dk|id=stavn|name=Martin Lund|joindate=2020-04-05 <ref name="Heroic return 2020"/>|inactivedate=2023-10-25 <ref name="stavn jabbi drama"/>|leavedate=2023-11-24 <ref name="-stavn jabbi"/>|newteam=astralis}}
+|{{Person|flag=dk|id=jabbi|name=Jakob Nygaard|joindate=2022-06-21 <ref name="+jabbi"/>|inactivedate=2023-10-25 <ref name="stavn jabbi drama"/>|leavedate=2023-11-24 <ref name="-stavn jabbi"/>|newteam=astralis}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=ua|id=Woro2k|name=Volodymyr Veletnjuk|team=monte|for=degster|forflag=ru|forname=Abdulkhalik Gasanov|tournament={{LeagueIconSmall/iem}} [[Intel_Extreme_Masters/2024/Cologne|IEM Cologne 2024]] <small>''(Day 1)''</small> <ref>{{cite web|url=https://x.com/heroicgg/status/1820452493785981075|title=update regarding @degsterof's VISA issues|date=2024-08-05|author='''HEROIC'''}}</ref><ref>{{cite web|url=https://x.com/heroicgg/status/1820490034380001319|title=winning Cologne with the stand-in buff|date=2024-08-05|author='''HEROIC'''}}</ref>}}
+{{Stand-in|flag=fi|id=sAw|name=Eetu Saha|team=heroic|for=degster|forflag=ru|forname=Abdulkhalik Gasanov|tournament={{LeagueIconSmall/blast premier}} [[BLAST/Premier/2024/Fall/Groups|BLAST Premier: Fall Groups 2024]] <ref>{{cite web|url=https://x.com/heroicgg/status/1817858821382914093|title=he was tired of standing behind them|date=2024-07-29|author='''HEROIC'''}}</ref>}}
+{{Stand-in|flag=dk|id=nicoodoz|name=Nico Tamjidi|team=heroic|for=degster|forflag=ru|forname=Abdulkhalik Gasanov|tournament={{LeagueIconSmall/iem}} [[Intel_Extreme_Masters/2024/Dallas|IEM Dallas 2024]] <ref>{{cite web|url=https://www.hltv.org/news/39047/sources-nicoodoz-to-sub-in-for-degster-at-iem-dallas|title=Sources: nicoodoz to sub in for degster at IEM Dallas|date=2024-05-25|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>}}
+{{Stand-in|flag=dk|id=salazar|name=Jason Salazar|team=Ecstatic|tournament={{LeagueIconSmall/blast premier gold}} [[BLAST/Premier/2023/World_Final|BLAST Premier: World Final 2023]] <ref>{{cite web|url=https://twitter.com/heroicgg/status/1729534488231706965|title=@salazarCSGO will step in for us at the BLAST World Final|date=2023-11-28|author='''Heroic'''}}</ref>}}
+{{Stand-in|flag=dk|id=Zyphon|name=Rasmus Nordfoss|team=sprout|tournament={{LeagueIconSmall/blast premier gold}} [[BLAST/Premier/2023/World_Final|BLAST Premier: World Final 2023]] <ref>{{cite web|url=https://twitter.com/heroicgg/status/1729536722042544533|title=BLAST World Final roster|date=2023-11-28|author='''Heroic'''}}</ref><br>{{LeagueIconSmall/blast premier}} [[BLAST/Premier/2023/Fall|BLAST Premier: Fall Final 2023]] <ref>{{cite web|url=https://twitter.com/heroicgg/status/1719742666353545450|title=one of these guys will be standing in for us at the BLAST Fall Final|date=2023-11-01|author='''Heroic'''}}</ref>}}
+{{Stand-in|flag=dk|id=cadiaN|name=Casper Møller|team=heroic|tournament={{LeagueIconSmall/blast premier}} [[BLAST/Premier/2023/Fall|BLAST Premier: Fall Final 2023]] <ref>{{cite web|url=https://twitter.com/heroicgg/status/1719035953329668135|title=one last dance for the BLAST Premier Fall Final|date=2023-10-30|author='''Heroic'''}}</ref>}}
+{{Stand-in|flag=dk|id=Chr1zN|name=Christoffer Storgaard|team=mnxt|tournament={{LeagueIconSmall/roobet}} [[Roobet Cup/2023|Roobet Cup 2023]] <ref name="mnxt roobet">{{cite web|url=https://twitter.com/heroicgg/status/1717156413942755679|title=playing vs @TheAurora_GG at 15.00 CEST!|date=2023-10-25|author='''Heroic'''}}</ref><br>{{LeagueIconSmall/thunderpick}} [[Thunderpick/World Championship/2023|Thunderpick World Championship 2023]]}}
+{{Stand-in|flag=dk|id=sirah|name=William Kjærsgaard|team=mnxt|tournament={{LeagueIconSmall/roobet}} [[Roobet Cup/2023|Roobet Cup 2023]] <ref name="mnxt roobet">{{cite web|url=https://twitter.com/heroicgg/status/1717156413942755679|title=playing vs @TheAurora_GG at 15.00 CEST!|date=2023-10-25|author='''Heroic'''}}</ref><br>{{LeagueIconSmall/thunderpick}} [[Thunderpick/World Championship/2023|Thunderpick World Championship 2023]]}}
+}}
+
+|content2=
+===Former===
+{{Squad|status=former|title=Former Players|inactive-dates=y
+|{{Person|flag=dk|id=refrezh|name=Ismail Ali|joindate=2021-02-26 <ref name="+refrezh +sjuush"/>|inactivedate=2022-06-18 <ref name="refrezh bench"/>|leavedate=2022-08-15 <ref name="-refrezh"/>|newteam=sprout}}
+|{{Person|flag=se|id=Xizt|role=Interim Coach|name=Richard Landström|joindate=2021-10-20 <ref name="+Xizt"/>|leavedate=2022-03-29 <ref name="+xizt perm +haste"/>|newteam=heroic|newrole=Coach}}
+|{{Person|flag=dk|id=b0RUP|name=Johannes Borup|joindate=2020-04-05 <ref name="Heroic return 2020"/>|inactivedate=2021-02-26 <ref name="b0RUP and niko benched"/>|leavedate=2021-08-20 <ref name="-b0RUP"/>|newteam=MAD Lions}}
+|{{Person|flag=dk|id=HUNDEN|role=Coach|name=Nicolai Petersen|joindate={{abbr|2020-04-29|Coach was suspended from 2020-09-01 to 2021-04-30}} <ref name="+HUNDEN (C)"/><ref name="HUNDEN suspension"/><ref name="HUNDEN returns"/>|leavedate=2021-07-29 <ref name="-HUNDEN"/>|newteam=astralis|newrole=Head Analyst}}
+|{{Person|flag=dk|id=niko|link=niko (Danish player)|name=Nikolaj Kristensen|joindate=2020-04-20 <ref name="niko joins"/>|inactivedate=2021-02-26 <ref name="b0RUP and niko benched"/>|leavedate=2021-03-17 <ref name="-niko"/>|newteam=OG}}
+|{{Person|flag=dk|id=es3tag|name=Patrick Hansen|joindate=2020-04-05 <ref name="Heroic return 2020"/> |inactivedate=2020-04-05 <ref name="Heroic return 2020"/>|leavedate=2020-07-01 <ref name="es3tag leaves"/>|newteam=Astralis}}
+|{{Person|flag=dk|id=Snappi|name=Marco Pfeiffer|joindate=2020-04-05 <ref name="Heroic return 2020"/>|inactivedate=2020-04-05 <ref name="Heroic return 2020"/>|leavedate=2020-05-25 <ref name="snappi sold"/>|newteam=TIGER}}
+|{{Person|flag=dk|id=LOMME|role=Coach|name=Frederik Nielsen|joindate=2020-04-05 <ref name="Heroic return 2020"/>|leavedate=2020-04-13 <ref name="LOMME leaves"/>|newteam=ENCE|newrole=Analyst}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=dk|id=k0nfig|name=Kristian Wienecke|forflag=dk|for=stavn|forname=Martin Lund|tournament={{LeagueIconSmall/blast premier gold}} [[BLAST/Premier/2022/World Final|BLAST Premier: World Final 2022]] <ref>{{cite web|url=https://twitter.com/heroicgg/status/1599376308974194688|title=Kristian “k0nfig” Wienecke will be replacing Martin “stavn” Lund for the BLAST World Final 2022|date=2022-12-04|author='''Heroic'''}}</ref>}}
+{{Stand-in|flag=dk|id=b0RUP|team=MAD Lions|name=Johannes Borup|forflag=dk|for=stavn|forname=Martin Lund|tournament={{LeagueIconSmall/blast premier gold}} [[BLAST/Premier/2021/World_Final|BLAST Premier: World Final 2021]] <ref>{{cite web|url=https://twitter.com/heroicgg/status/1470129849897570309|title=Roster update for Blast World Final|date=2021-12-12|author='''Heroic'''}}</ref>}}
+}}
+
+
+{{Squad|status=former
+|{{Person|flag=dk|id=es3tag|name=Patrick Hansen|joindate={{abbr|2017-06-06|Player was previously inactive from 2018-02-14 to 2018-03-12}} <ref name="es3tag joins"/><ref name="rubino replaces es3tag"/><ref name="jugi benched 2018"/>|leavedate=2020-03-12 <ref name="FPX 2020"/>|newteam=FPX}}
+|{{Person|flag=dk|id=stavn|name=Martin Lund|joindate=2019-03-11 <ref name="stavn joins"/>|leavedate=2020-03-12 <ref name="FPX 2020"/>|newteam=FPX}}
+|{{Person|flag=dk|id=b0RUP|name=Johannes Borup|joindate=2019-08-20 <ref name="b0RUP joins"/>|leavedate=2020-03-12 <ref name="FPX 2020"/>|newteam=FPX}}
+|{{Person|flag=dk|id=Snappi|igl=y|name=Marco Pfeiffer|joindate=2019-08-29 <ref name="Heroic sign Snappi"/>|leavedate=2020-03-12 <ref name="FPX 2020"/>|newteam=FPX}}
+|{{Person|flag=dk|id=cadiaN|name=Casper Møller|joindate=2019-10-11 <ref name="cadian joins"/>|leavedate=2020-03-12 <ref name="FPX 2020"/>|newteam=FPX}}
+|{{Person|flag=dk|id=LOMME|role=Coach|name=Frederik Nielsen|joindate=2019-08-13 <ref name="LOMME joins 2019"/>|leavedate=2020-03-12 <ref name="FPX 2020"/>|newteam=FPX}}
+}}
+
+{{Squad|status=former|title=Former Players|inactive-dates=y
+|{{Person|flag=dk|id=mertz|name=Daniel Mertz|joindate=2018-09-28 <ref name="heroic mertz"/>|inactivedate=2019-05-09 <ref name="mertz benched"/>|leavedate=2019-11-06 <ref name="mertz leaves"/>|newteam=Team Singularity.dk}}
+|{{Person|flag=dk|id=blameF|igl=y|name=Benjamin Bremer|joindate=2019-01-17 <ref name="blameF to Heroic"/>|leavedate=2019-09-26 <ref name="BlameF signs with CompLexity"/>|newteam=Complexity Gaming}}
+|{{Person|flag=se|id=friberg|name=Adam Friberg|joindate=2018-04-07 <ref name="JUGi and Snappi leave"/><ref name="friberg joins Heroic"/>|leavedate=2019-08-27 <ref name="friberg leaves"/>|newteam=dignitas}}
+|{{Person|flag=dk|id=NaToSaphiX|name=Niels Christian Sillassen|joindate=2019-05-09 <ref name="add NaToSaphiX"/>|leavedate=2019-08-20 <ref name="NaToSaphiX leaves"/>|newteam=nordavind}}
+|{{Person|flag=se|id=MODDII|igl=y|name=Andreas Fridh|joindate=2016-08-26 <ref name="Heroic 2016"/>|inactivedate=2019-01-16 <ref name="MODDII benched"/>|leavedate=2019-07-19 <ref name="MODDII leaves"/>|newteam=Team Ancient|newrole=Trial}} 
+|{{Person|flag=br|id=peacemaker|role=Coach|name=Luis Tadeu|joindate=2018-12-04 <ref name="nasu benched"/>|leavedate=2019-07-01 <ref name="peacemaker leave 2019"/>|newteam=mad lions 2019|newrole=Coach}}
+|{{Person|flag=dk|id=AcilioN|name=Asger Grunnet Larsen|joindate=2018-07-10 <ref name="full acilion"/>|inactivedate=2019-03-04 <ref name="acilion benched"/>|leavedate=2019-05-16 <ref name="AcilioN leaves"/>|newteam=Copenhagen Flames}}
+|{{Person|flag=fi|id=naSu|role=Interim Coach|name=Niko Kovanen|joindate=2018-08-15 <ref name="naSu joins"/>|inactivedate=2018-11-19 <ref name="nasu benched"/>|leavedate=2018-12-04 <ref name="nasu benched"/>|newteam=retired}}
+|{{Person|flag=dk|id=mertz|role=Loan|team=north orig|name=Daniel Mertz|joindate=2018-08-08 <ref name="mertz joins"/>|leavedate=2018-09-28 <ref name="heroic mertz"/>|newteam=Heroic}}
+|{{Person|flag=dk|id=niko|link=niko (Danish player)|name=Nikolaj Kristensen|joindate=2016-10-24 <ref name="-gla1ve +niko"/>|leavedate=2018-09-28 <ref name="niko optic"/>|newteam=optic}}
+|{{Person|flag=no|id=RUBINO|name=Ruben Villaroel|joindate=2018-02-07 <ref name="Heroic signs RUBINO"/><ref name="rubino replaces es3tag"/><ref name="RUBINO back"/>|leavedate=2018-07-10 <ref name="Acilion to standin"/><ref name="full acilion"/>|newteam=2019}}
+|{{Person|flag=dk|id=AcilioN|role=Stand-in|name=Asger Larsen|joindate=2018-06-25 <ref name="Acilion to standin"/>|leavedate=2018-07-10 <ref name="full acilion"/>|newteam=Heroic}}
+|{{Person|flag=no|id=cromen|role=Stand-in|name=Jørgen Robertsen|joindate=2018-05-04 <ref name="RUBINO eye infection"/>|leavedate=2018-06-03 <ref name="RUBINO back"/>|newteam=FaZe Clan|newrole=Stand-in}}
+|{{Person|flag=br|id=peacemaker|role=Coach|name=Luis Tadeu|joindate=2017-11-09 <ref name="peacemaker joins"/><ref name="peacemaker joins2"/>|leavedate=2018-05-01 <ref name="peacemaker leaves; MODDII becomes player-coach"/>|newteam=Heroic|newrole=Coach}}
+|{{Person|flag=dk|id=Snappi|igl=y|name=Marco Pfeiffer|joindate=2016-08-26 <ref name="Heroic 2016"/>|leavedate=2018-04-24 <ref name="JUGi and Snappi leave"/>|newteam=optic}}
+|{{Person|flag=dk|id=JUGi|name=Jakob Hansen|joindate=2017-02-21 <ref name="JUGI joins"/>|leavedate=2018-04-24 <ref name="jugi benched 2018"/><ref name="JUGi and Snappi leave"/>|newteam=optic}}
+|{{Person|flag=dk|id=FeTiSh|role=Coach|name=Henrik Christensen|joindate=2017-05-02 <ref name="FeTiSh joins as coach"/>|leavedate=2017-10-24 <ref name="FeTiSh steps down"/>|newteam=Lyngby Vikings|newrole=Coach}}
+|{{Person|flag=dk|id=valde|name=Valdemar Bjørn Vangså|joindate=2016-08-26 <ref name="Heroic 2016"/>|inactivedate=2017-05-21 <ref name="valde inactive"/>|leavedate=2017-07-18 <ref name="valde leaves"/>|newteam=north}} 
+|{{Person|flag=dk|id=Friis|name=Michael Jørgensen|joindate=2016-08-26 <ref name="Heroic 2016"/>|inactivedate=2017-01-24 <ref name="Friis bench"/>|leavedate=2017-02-25 <ref name="Friis leaves Heroic"/>|newteam=tricked esport 2017}} 
+|{{Person|flag=dk|id=gla1ve|name=Lukas Rossander|joindate=2016-08-26 <ref name="Heroic 2016"/>|leavedate=2016-10-24 <ref name="-gla1ve +niko"/>|newteam=astralis}}
+|{{Person|flag=dk|id=LOMME|role=Coach|name=Frederik Nielsen|joindate=2016-08-26 <ref name="Heroic 2016"/>|leavedate=2016-09-27 <ref name="-LOMME"/>|newteam=FUAH}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=se|id=friberg|name=Adam Friberg|tournament=[[ESL/Pro_League/Season_7/Europe|ESL Pro League Season 7 - Europe]] <small>''(vs. [[AGO Esports|AGO]])''</small> <ref name="JUGi and Snappi leave"/>}}
+{{Stand-in|flag=dk|id=JUGi|name=Jakob Hansen|team=Heroic 2018|forflag=dk|for=Snappi|forname=Marco Pfeiffer|tournament=[[ESL/Pro_League/Season_7/Europe|ESL Pro League Season 7 - Europe]] <small>''(vs. [[Team EnVyUs|nV]])''</small>}}
+{{Stand-in|flag=dk|id=es3tag|name=Patrick Hansen|team=Heroic 2018|forflag=dk|for=JUGi|forname=Jakob Hansen|tournament=[[ESL/Pro_League/Season_7/Europe|ESL Pro League Season 7 - Europe]] <small>''(vs. [[HellRaisers|HR]])''</small>}}
+{{Stand-in|flag=dk|id=LOMME|name=Frederik Nielsen|forflag=dk|for=Friis|forname=Michael Jørgensen|tournament=[[ESL/Pro_League/Season_5/Europe|ESL Pro League Season 5 - Europe]]}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=no|id=Hargcore|name=Joachim Harg|role={{abbr|CEO|Chief Executive Officer}}|joindate=2021-09-13}}
+|{{Person|flag=no|id=1nternet Alex|name=Alexander Johansson|role={{abbr|CMO|Chief Marketing Officer}}|joindate=2022-09-15}}
+|{{Person|flag=no|id=sheet|name=Sondre Børrestad|role=Team Manager|joindate=2024-11-21 <ref>{{inside source|source=SneakyBeaky}}</ref>}}
+|{{Person|flag=fr|id=killazoo|name=Adrien Legarda|role=Assistant Coach|joindate=2026-07-15 <ref name="+killazoo"/>}}
+|{{Person|flag=dk|id=Udknud|name=Jesper Larsen|role=Data Analyst|joindate=2026-10-15 <ref name="+Udknud"/>}}
+|{{Person|flag=br|id=|name=Vini Carossi|role=Performance Coach|joindate=2026-03-03 <ref>{{cite web|url=https://x.com/vinicarossi/status/2028621170065514809|title=I am excited to announce that I have signed as performance coach in @heroicgg for the CS2 team|date=2026-03-03|author=[[Vini Carossi]]}}</ref>}}
+|{{Person|flag=cz|id=Tynka|name=Justina Ducká|role=Streamer|joindate=2026-09-26 <ref>{{cite web|url=https://x.com/heroicgg/status/2103816871422152868|title=Our Major chances just got better!|date=2026-09-26|author='''HEROIC'''}}</ref>}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=dk|id=R0nic|name=Mathias Pinholt|role=Analyst|joindate=2025-07-15 <ref name="+R0nic"/>|leavedate=2026-07-06 <ref name="-tobiz -r0nic"/>|newteam=|newrole=}}
+|{{Person|flag=uk|id=SneakyBeaky|name=Tom Taylor|role=Community Manager|joindate=2023-11-21|leavedate=2026-06-30|newteam=|newrole=}}
+|{{Person|flag=dk|id=Bumblebee|name=Robin Nymann|role=Chief Gaming Officer|joindate=2024-01-12 <ref>{{cite web|url=https://heroic.gg/news/welcome-robinN|date=2024-01-12|title=Welcome Robin Nymann - new Director of Esports|publisher='''Heroic'''}}</ref>|leavedate=2026-06-20 <ref>{{cite web|url=https://x.com/robinnymann/status/2068311505196450151|title=I am looking for new opportunities|date=2026-06-20|author=[[Robin Nymann]]}}</ref>}}
+|{{Person|flag=pl|id=|name=Krystian Jaroszynski|role={{abbr|CCO|Chief Commercial Officer}}|joindate=2024-03-11 <ref>{{cite web|url=https://www.linkedin.com/posts/krystian-jaroszynski-80949437_esports-entertainment-gaming-activity-7172911686079778816-W6T_|title=In my last post I hinted at an early retirement in the Sun, but my wife was laughing at me: “2 weeks before you get bored and start entertaining new job offers!” she said|date=2024-03-11|author=[[Krystian Jaroszynski]]}}</ref>|leavedate=2026-??-??|newteam=retired}}
+|{{Person|flag=no|id=mileY|name=Kim Tvedt|role=Director of Strategy|joindate=2022-09-01|leavedate=2026-??-??|newteam=}}
+|{{Person|flag=dk|id=|name=Oliver Valsgaard|role={{abbr|CEO|Chief Executive Officer}}|joindate=2023-10-01 <ref name="OV CEO">{{inside source|source=sheet}}</ref>|leavedate=2026-??-??|newteam=}}
+|{{Person|flag=se|id=|name=Jens Hofer|role=Performance Coach|joindate=2025-02-08 <ref>{{cite web|url=https://x.com/jensmhofer/status/1888250539516792943|title=Excited to share that I’ve taken on the role of full-time Performance Coach for @heroicgg's CS2 team!|date=2025-02-08|author=[[Jens Hofer]]}}</ref>|leavedate=2025-??-??|newteam=retired}}
+|{{Person|flag=se|id=sheddaN|name=Mikael Mellström|role=Assistant Coach|joindate=2022-09-08 <ref name="+sheddaN"/>|leavedate=2025-06-22 <ref name="-sheddaN"/>|newteam=g2|newrole=Assistant Coach}}
+|{{Person|flag=rs|id=Feed|name=Mihajlo Petrović|role=Strategic Coach|joindate=2024-05-27 <ref name="+feed"/>|leavedate=2025-06-17 <ref name="-feed"/>|newteam=}}
+|{{Person|flag=dk|id=|name=Lasse Svan|role=Performance Coach|joindate=2022-08-17 <ref>{{cite web|url=https://twitter.com/heroicgg/status/1559950729066037257|title=Lasse Svan + Heroic!|date=2022-08-17|author='''Heroic'''}}</ref>|leavedate=2024-12-15 <ref>{{cite web|url=https://heroic.gg/news/the-final-run-with-lasse-svan|title=The final run with Lasse Svan|date=2024-11-11|publisher='''HEROIC'''}}</ref>}}
+|{{Person|flag=no|id=Mrofficer88|link=:rainbowsix:Mrofficer88|name=Murat Motevalli|role=Team Manager|joindate=2024-01-22 <ref>{{cite web|url=https://twitter.com/heroicgg/status/1749462836747935787|title=we felt bad for not having a birthday present for him|date=2024-01-22|author='''Heroic'''}}</ref>|leavedate=2024-11-20 <ref>{{inside source|source=SneakyBeaky}}</ref>}}
+|{{Person|flag=de|id=ScrunK|name=Robin Röpke|role=Analyst|joindate=2023-10-13 <ref name="+scrunk"/>|leavedate=2024-02-29 <ref name="-scrunk"/>|newteam= Fire Flux Esports}}
+|{{Person|flag=dk|id=|name=Oliver Valsgaard|role=Director of Esports Operations|joindate=2021-10-??|leavedate=2023-10-01 <ref name="OV CEO"/>}}
+|{{Person|flag=no|id=|name=Stian Friisvold|role={{abbr|COO|Chief Operating Officer}}|joindate=2021-03-01|leavedate=2023-02-23 <ref>{{cite web|url=https://www.linkedin.com/feed/update/urn:li:activity:7168238188648501248?updateEntityUrn=urn%3Ali%3Afs_feedUpdate%3A%28V2%2Curn%3Ali%3Aactivity%3A7168238188648501248%29}}</ref>}}
+|{{Person|flag=tr|id=|name=Işıkcan Aysev|role={{abbr|CCO|Chief Commercial Officer}}|joindate=2021-11-??|leavedate=2023-12-29 <ref>{{cite web|url=https://twitter.com/heroic_isik/status/1740848230752252002|title=TLDR: Goodbye Heroic, it has been a great ride|date=2023-12-29|author=[[Işıkcan Aysev]]}}</ref>}}
+|{{Person|flag=no|id=NoobworK|name=Joachim Haraldsen|role={{abbr|CEO|Chief Executive Officer}}|joindate=2021-02-16 <ref name="Omaken">{{cite web|archiveurl=https://web.archive.org/web/20210419002704/https://heroic.gg/omaken-x-heroic/|archivedate=2021-04-19|url=https://heroic.gg/omaken-x-heroic/|title=OMAKEN ACQUIRES HEROIC|date=2021-02-16|publisher='''Heroic'''}}</ref>|leavedate=2023-08-01 <ref>{{cite web|url=https://twitter.com/heroicgg/status/1686398883180818432|title=Today we part ways with our CEO, Joachim Haraldsen, after several eventful years filled with joy, tears, laughter and Championships|date=2023-08-01|author='''Heroic'''}}</ref>}}
+|{{Person|flag=dk|id=p1vi|name=Kasper Straube|role=Head of Performance|joindate=2022-11-03 <ref name="Head of Performance">{{cite web|url=https://heroic.gg/news/our-new-head-of-performance|title=Our new CS:GO Head of Performance|date=2022-11-03|publisher='''Heroic'''}}</ref>|leavedate=2023-07-07 <ref>{{cite web|url=https://heroic.gg/news/thank-you-straube|title=Thank you - Kasper Straube Hansen|date=2023-07-07|publisher='''Heroic'''}}</ref>|newteam=astralis|newrole=Sports Director}}
+|{{Person|flag=dk|id=p1vi|name=Kasper Straube|role=Team Manager, Physiotherapist|joindate=2022-03-29 <ref name="+xizt perm +haste"/>|leavedate=2022-11-03 <ref name="Head of Performance"/>|newteam=heroic|newrole=Head of Performance}}
+|{{Person|flag=dk|id=haste|name=Thomas Dyrensborg|role=Analyst|joindate=2022-03-29 <ref name="+xizt perm +haste"/>|leavedate=2022-08-22 <ref name="-haste"/>|newteam=sashi esport|newrole=Coach}}
+|{{Person|flag=dk|id=Robl|name=Troels Robl|role=Mental & Performance Coach|joindate=2021-01-12 <ref>{{cite web|url=https://heroic.gg/heroic-troels/|title=Troels Robl joins Heroic!|date=2020-01-12|publisher='''Heroic'''}}</ref>|leavedate=2022-08-09 <ref>{{cite web|url=https://twitter.com/heroicgg/status/1557049499276742661|title=Today we say goodbye to our mental and performance coach @TroelsRobl|date=2022-08-09|author='''Heroic'''}}</ref>|newteam=nip|newrole=Director of Performance}}
+|{{Person|flag=se|id=Xizt|name=Richard Landström|role=Analyst|joindate=2021-10-20 <ref name="+Xizt"/>|leavedate=2022-03-29 <ref name="+xizt perm +haste"/>|newteam=Heroic|newrole=Coach}}
+|{{Person|flag=se|id=Holm|name=Erik Holm|role={{abbr|CMO|Chief Marketing Officer}}|joindate=2021-08-13 <ref>{{cite web|url=https://www.mfn.se/8228unk/a/omaken-sports/omaken-sports-erik-holm-joins-heroic-as-chief-marketing-officer-4ec2f24c.iframe|title=OMAKEN SPORTS: Erik Holm joins Heroic as Chief Marketing Officer|date=2021-09-13|author=[[Omaken Sports]]|publisher=[[MFN.se]]}}</ref>|leavedate=2022-02-??}}
+|{{Person|flag=se|id=askered|name=Erik Askered|role={{abbr|CGO|Chief Gaming Officer}}|joindate=2021-02-16 <ref name="Omaken"/>|leavedate=2021-10-01 <ref>{{inside source}}</ref>}}
+|{{Person|flag=dk|id=hani|manager=y|name=Nicolai Hansen|role=Team Manager|joindate=2020-04-20|leavedate=2021-08-??|newteam=Heroic|newrole=Game Entry Manager}}
+|{{Person|flag=se|id=askered|name=Erik Askered|role={{abbr|CEO|Chief Executive Officer}}|joindate=2018-11-??|leavedate=2021-02-16 <ref name="Omaken"/>|newteam=Heroic|newrole=CGO}}
+|{{Person|flag=se|id=Galiander|manager=y|name=Toni Galić|role=Team Manager|joindate=2019-06-??|leavedate=2020-??-??}}
+|{{Person|flag=ua|id=xaoc|name=Oleksii Kucherov|role={{abbr|COO|Chief Operating Officer}}|joindate=2019-03-08 <ref name="xaoc heroic">{{cite web|url=https://vk.com/wall-112618214_17575|title=А я в Heroic :)|trans-title=And I'm in Heroic :)|date=2019-03-09|author=[[xaoc]]|language={{Flag|ru}} Russian}}</ref>|leavedate=2020-02-21 <ref name="xaoc navi">{{cite web|url=https://navi.gg/en/read/text/5572-aleksey-xaoc-kucherov-joins-natus-vincere|title=Aleksey "xaoc" Kucherov joins Natus Vincere|date=2020-02-21|author=[[RusseD]]|publisher='''Natus Vincere'''}}</ref>|newteam=NAVI|newrole=COO}}
+|{{Person|flag=dk|id=Robl|name=Lars Robl|role=Sports Psychologist, Performance Coach|joindate=2017-09-??|leavedate=2018-02-??|newteam=Astralis|newrole=Sports Psychologist}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=HEROIC}}
+|name2=Recent Matches|content2={{Team recent matches table|team=HEROIC}}
+}}
+
+==Gallery==
+===Rosters===
+====''Counter-Strike 2''====
+<gallery mode="packed-hover" heights="200px">
+HEROIC at Stake Ranked Episode 3.jpg|HEROIC upon winning [[Stake Ranked/Episode 3|Stake Ranked Episode 3]]<br><small>From left to right:</small><br>[[Chr1zN]] · [[Martinez]] · [[susp]] · [[Brollan]] · [[nilo]]
+HEROIC at Stake Ranked Episode 1.jpg|HEROIC at [[Stake Ranked/Episode 1|Stake Ranked Episode 1]]<br><small>From left to right:</small><br>[[Chr1zN]] · [[nilo]] · [[susp]] · [[xfl0ud]] · [[yxngstxr]] · [[TOBIZ]]
+HEROIC at Esports World Cup 2025.jpg|HEROIC at [[Esports World Cup/2025|Esports World Cup 2025]]<br><small>From left to right:</small><br>[[LNZ]] · [[tN1R]] · [[nilo]] · [[Alkaren]] · [[yxngstxr]]
+HEROIC at Elisa Masters Espoo 2024.jpg|HEROIC at [[Elisa/Masters/2024|Elisa Masters Espoo 2024]]<br><small>From left to right:</small><br>[[kyxsan]] · [[sjuush]] · [[degster]] · [[NertZ]] · [[TeSeS]]
+</gallery>
+
+====''Global Offensive''====
+<gallery mode="packed-hover" heights="200px">
+Heroic at BLAST Paris Major 2023.jpeg|Heroic at [[BLAST/Major/2023/Paris|BLAST.tv Paris Major 2023]]<br><small>From left to right:</small><br>[[jabbi]] · [[sjuush]] · [[cadiaN]] · [[stavn]] · [[TeSeS]]
+Heroic @ PGL Major Stockholm 2021.jpg|Heroic at [[PGL Major Stockholm 2021]]<br><small>From left to right:</small><br>[[cadiaN]] · [[refrezh]] · [[TeSeS]] · [[stavn]] · [[sjuush]] · [[Xizt]]
+Heroic DreamHack Open Atlanta 2019.jpg|Heroic at [[DreamHack/2019/Atlanta|DreamHack Open Atlanta 2019]]<br><small>From left to right:</small><br>[[Snappi]] · [[LOMME]] · [[es3tag]] · [[cadiaN]] · [[stavn]] · [[b0RUP]]
+Heroic IEM Chicago 2019.jpg|Heroic at [[IEM Chicago 2019]]<br><small>From left to right:</small><br>[[stavn]] · [[es3tag]] · [[blameF]] · [[NaToSaphiX]] · [[friberg]]
+Heroic IEM Sydney.jpg|Heroic at [[IEM Sydney 2019]]<br><small>From left to right:</small><br>[[stavn]] · [[es3tag]] · [[blameF]] · [[mertz]] · [[friberg]]
+Heroic Dallas 2018.jpg|Heroic at [[ESL/Pro_League/Season_7/Finals|ESL Pro League Season 7 - Finals]]<br><small>From left to right:</small><br>[[niko (Danish player)|niko]] · [[es3tag]] · [[friberg]] · [[cromen]] · [[MODDII]]
+Heroic @ IEM Katowice 2018.jpg|Heroic at [[IEM Katowice 2018]]<br><small>From left to right:</small><br>[[MODDII]] · [[JUGi]] · [[Snappi]] · [[RUBINO]] · [[niko (Danish player)|niko]]
+Heroic ELEAGUE Premier 2017.jpeg|Heroic at [[ELEAGUE/2017/Premier|ELEAGUE CS:GO Premier 2017]]<br><small>From left to right:</small><br>[[JUGi]] · [[niko (Danish player)|niko]] · [[Snappi]] · [[MODDII]] · [[es3tag]]
+Heroic at Dreamhack Austin 2017.jpg|Heroic at [[DreamHack/2017/Austin|DreamHack Open Austin 2017]]<br><small>From left to right:</small><br>[[niko (Danish player)|niko]] · [[JUGi]] · [[Snappi]] · [[valde]] · [[MODDII]]
+Heroic at DreamHack Leipzig 2017.jpg|Heroic at [[DreamHack/2017/Leipzig|DreamHack Open Leipzig 2017]]<br><small>From left to right:</small><br>[[Friis]] · [[MODDII]] · [[Snappi]] · [[niko (Danish player)|niko]] · [[valde]]
+Heroic at DH Bucharest 2016.jpg|Heroic at [[DreamHack/2016/Bucharest|DreamHack Open Bucharest 2016]]<br><small>From left to right:</small><br>[[gla1ve]] · [[MODDII]] · [[Snappi]] · [[valde]] · [[Friis]]
+</gallery>
+
+===Logos===
+{{Gallery|width=200
+|{{Json|lightmode=Heroic allmode.png|caption=Original logo<br><small>(until April 26<sup>th</sup>, 2017)</small>}}
+|{{Json|lightmode=Heroic 2018 allmode.png|caption=Second logo<br><small>(April 2017 – February 2019)</small>}}
+|{{Json|lightmode=Heroic 2019 lightmode.png|darkmode=Heroic 2019 darkmode.png|caption=Third logo<br><small>(February 2019 - January 2023)</small>}}
+|{{Json|lightmode=Heroic 2023 allmode.png|caption=Fourth logo<br><small>(January 2023 - September 2024)</small>}}
+}}
+
+==References==
+{{Reflist}}
+<br>
+{{Team roster}}

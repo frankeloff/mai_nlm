@@ -1,0 +1,1383 @@
+{{DISPLAYTITLE:ESL One: Cologne 2015}}
+{{Majors Navbox}}
+{{ESL One Navbox}}<br/>
+{{Tabs static
+|name1=Overview |link1=ESL/One/2015/Cologne
+|name2=European Qualifier |link2=ESL/One/2015/Cologne/Qualifier/Europe
+|name3=North American Qualifier |link3=ESL/One/2015/Cologne/Qualifier/North America
+|name4=Asian Qualifier |link4=ESL/One/2015/Cologne/Qualifier/Asia
+}}
+{{Infobox league
+|publishertier=Major
+|liquipediatier=S-Tier
+|valvemajor=true
+|name=ESL One: Cologne 2015
+|series=ESL One
+|abbreviation=ESL One
+|shortname=Cologne 2015
+|image=Esl one logo.png
+|organizer=ESL
+|sponsor=[http://www.intel.com/ Intel]<br/>[http://www.asus.com/ ASUS]<br/>[http://www.paysafecard.com/ paysafecard]<br/>[http://www.nvidia.com/content/global/global.php NVIDIA]<br/>[http://www.hyperxgaming.com/ HyperX]<br/>[http://mobile.thescore.com/#esports theScore eSports]<br/>[https://www.twitch.tv/ Twitch]<br/>[http://gameserver.gamed.de/ gamed!de]<br/>[http://www.needforseat.com/ NEEDforSEAT]
+|rulebook=https://gfx.esl.eu/media/eu/csgo/eslone/cologne2015/ESLOne_CSGO_Rulebook.pdf
+|game=csgo
+|type=Offline
+|country=Germany
+|city=Cologne
+|venue=MMC Studios Cologne<br/><small><small>(Group Stages)</small></small><br/>[http://www.lanxess-arena.de/ Lanxess-Arena]<br/><small><small>(Playoffs)</small></small>
+|sdate=2015-08-20
+|edate=2015-08-23
+|web=https://web.archive.org/web/20160304041656/http://www.esl-one.com/csgo/cologne-2015/
+|prizepoolusd=250,000
+|map1=Train
+|map2=Dust II
+|map3=Cache
+|map4=Inferno
+|map5=Mirage
+|map6=Overpass
+|map7=Cobblestone
+|team_number=16
+|previous=ESL/One/2015/Katowice{{!}}ESL Katowice 2015
+|next=DreamHack/2015/Cluj-Napoca{{!}}DH Cluj-Napoca 2015
+}}
+
+==About==
+===Broadcast Talent===
+{{Tabs dynamic|name1=English Broadcast|name2=Russian Broadcast|This=1}}
+{{Tabs_dynamic/tab|1}}
+{{box|start|padding=1em}}
+{{BroadcasterCard
+|position=Stage/Desk Host|lang=English
+|b1=Chobra |b1flag=us |b1name=William Cho
+|b2=OJ Borg
+}}
+{{BroadcasterCard
+|position=Esports in Cinemas|lang=English
+|b1=Soembie |b1flag=ch |b1name=Soe Gschwind-Penski
+}}
+{{BroadcasterCard
+|position=Reporting|lang=English
+|b1=Sean Charles |b1flag=uk
+}}
+{{BroadcasterCard
+|position=Analyst|lang=English
+|b1=cadiaN
+|b2=moses
+|b3=HenryG
+|b4=Fifflaren
+}}
+{{box|break|padding=2em}}
+{{BroadcasterCard
+|position=Commentator|lang=English
+|b1=Pansy
+|b2=Deman
+|b3=Joe Miller |b3flag=uk
+|b4=Semmler
+|b5=Machine
+|b6=Anders
+|b7=JKaplan |b7flag=us |b7name=Jason Kaplan
+}}
+{{BroadcasterCard
+|position=Observer
+|b1=pAn |b1flag=de |b1name=Simon Schumacher
+|b2=YNk
+}}
+{{box|end|padding=2em}}
+
+{{Tabs dynamic/tab|2}}
+{{BroadcasterCard|lang=Russian
+|position=Commentator
+|b1=ceh9
+|b2=CrystalMay
+|b3=Yxo
+}}
+{{box|end}}
+{{Tabs dynamic/end}}
+
+===Format===
+* '''Group Stage:'''
+** Two double-elimination format (GSL) Groups
+*** Each group has 4 teams
+*** All matches are {{Abbr/Bo1}}
+*** ''Groups are re-seeded after the upper-bracket matches''
+** Top two teams from each group advance to the Playoffs
+
+* '''Playoffs:'''
+** Single-Elimination bracket
+** All matches are {{Abbr/Bo3}}
+
+===Prize Pool===
+$250,000 {{Abbr/USD}} are spread among the teams as seen below:
+{{prize pool start |cutafter=8 |points=seed}}
+{{prize pool slot|place=1 |usdprize=100,000 |points=[[DreamHack/2015/Cluj-Napoca|DreamHack Open Cluj-Napoca 2015]] |fnatic orig |lastvs1=envy |lastscore1=2 |lastvsscore1=0 }}
+{{prize pool slot|place=2 |usdprize=50,000 |points=[[DreamHack/2015/Cluj-Napoca|DreamHack Open Cluj-Napoca 2015]] |envy |lastvs1=fnatic orig |lastscore1=0 |lastvsscore1=2 }}
+{{prize pool slot|place=3-4 |usdprize=22,000 |points=[[DreamHack/2015/Cluj-Napoca|DreamHack Open Cluj-Napoca 2015]]
+|tsm |lastvs1=envy |lastscore1=1 |lastvsscore1=2
+|vp |lastvs2=fnatic orig |lastscore2=1 |lastvsscore2=2
+}}
+{{prize pool slot|place=5-8|usdprize=10,000 |points=[[DreamHack/2015/Cluj-Napoca|DreamHack Open Cluj-Napoca 2015]]
+|navi |lastvs1=envy |lastscore1=0 |lastvsscore1=2 |date1=2015-08-22
+|kinguin |lastvs2=tsm |lastscore2=0 |lastvsscore2=2 |date2=2015-08-22
+|nip |lastvs3=vp |lastscore3=0 |lastvsscore3=2 |date3=2015-08-22
+|lg |lastvs4=fnatic orig |lastscore4=0 |lastvsscore4=2 |date4=2015-08-22
+}}
+{{prize pool slot|place=9-12|usdprize=2,000 |points=[[DreamHack/2015/Stockholm|DreamHack Open Stockholm 2015]]
+|clg |lastvs1=navi |lastscore1=14 |lastvsscore1=16 |date1=2015-08-21
+|c9 |lastvs2=kinguin |lastscore2=13 |lastvsscore2=16 |date2=2015-08-21
+|rng |lastvs3=nip |lastscore3=5 |lastvsscore3=16 |date3=2015-08-21
+|f3 |lastvs4=lg |lastscore4=18 |lastvsscore4=22 |date4=2015-08-21
+}}
+{{prize pool slot|place=13-16|usdprize=2,000 |points=[[DreamHack/2015/Stockholm|DreamHack Open Stockholm 2015]]
+|ebettle |lastvs1=clg |lastscore1=14 |lastvsscore1=16 |date1=2015-08-21
+|immunity |lastvs2=kinguin |lastscore2=13 |lastvsscore2=16 |date2=2015-08-21
+|titan |lastvs3=rng |lastscore3=9 |lastvsscore3=16 |date3=2015-08-21
+|mouz |lastvs4=f3 |lastscore4=14 |lastvsscore4=16 |date4=2015-08-21
+}}
+{{Prize pool end}}
+
+==Participants==
+{{TeamCardToggleButton|playerinfo=true}}
+===Legends===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Fnatic
+|p1=JW
+|p2=flusha
+|p3=pronax
+|p4=olofmeister
+|p5=KRIMZ
+|c=vuggo
+|qualifier=[[ESL/One/2015/Katowice|Katowice Major 2015]]
+}}
+{{TeamCard
+|team=Ninjas in Pyjamas
+|p1=f0rest
+|p2=GeT_RiGhT
+|p3=Xizt
+|p4=friberg
+|p5=allu
+|c=natu
+|qualifier=[[ESL/One/2015/Katowice|Katowice Major 2015]]
+}}
+{{TeamCard
+|team=Virtus.pro
+|p1=TaZ
+|p2=NEO
+|p3=pashaBiceps
+|p4=Snax
+|p5=byali
+|c=kuben
+|qualifier=[[ESL/One/2015/Katowice|Katowice Major 2015]]
+}}
+{{TeamCard
+|team=Team EnVyUs
+|p1=Happy
+|p2=NBK-
+|p3=kioShiMa
+|p4=kennyS
+|p5=apEX
+|c=Next
+|qualifier=[[ESL/One/2015/Katowice|Katowice Major 2015]]
+}}
+{{TeamCard
+|team=mousesports
+|notes=1
+|p1=chrisJ
+|p2=gob b
+|p3=denis
+|p4=Spiidi
+|p5=nex
+|qualifier=[[ESL/One/2015/Katowice|Katowice Major 2015]]
+}}
+{{TeamCard
+|team=Luminosity Gaming
+|notes=2
+|p1=FalleN
+|p2=fer
+|p3=steel |p3link=Steel (Lucas Lopes)
+|p4=boltz
+|p5=coldzera
+|c=nak
+|qualifier=[[ESL/One/2015/Katowice|Katowice Major 2015]]
+}}
+{{TeamCard
+|team=Natus Vincere
+|p1=Zeus |p1link=Zeus (Ukrainian player)
+|p2=seized
+|p3=Edward
+|p4=GuardiaN
+|p5=flamie
+|c=starix
+|qualifier=[[ESL/One/2015/Katowice|Katowice Major 2015]]
+}}
+{{TeamCard
+|team=Team SoloMid
+|p1=device
+|p2=dupreeh
+|p3=Xyp9x
+|p4=cajunb
+|p5=karrigan
+|c=realition|cflag=dk
+|qualifier=[[ESL/One/2015/Katowice|Katowice Major 2015]]
+}}
+{{TeamCard columns end}}
+
+===Challengers===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Team Kinguin
+|p1=ScreaM |p1link=ScreaM (Belgian Player)
+|p2=Maikelele
+|p3=rain
+|p4=fox |p4link=fox (Portuguese player)
+|p5=dennis
+|c=LEGIJA
+|qualifier=[[ESL/One/2015/Cologne/Qualifier/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=Team eBettle
+|p1=Furlan
+|p2=Hyper|p2link=Hyper (Polish player)
+|p3=GruBy
+|p4=peet
+|p5=rallen
+|qualifier=[[ESL/One/2015/Cologne/Qualifier/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=FlipSid3 Tactics
+|p1=B1ad3
+|p2=WorldEdit
+|p3=bondik
+|p4=markeloff
+|p5=DavCost
+|c=Johnta
+|qualifier=[[ESL/One/2015/Cologne/Qualifier/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=Titan
+|p1=Ex6TenZ
+|p2=Maniac
+|p3=RpK
+|p4=SmithZz
+|p5=shox
+|c=NiaK
+|qualifier=[[ESL/One/2015/Cologne/Qualifier/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=Counter Logic Gaming
+|p1=reltuC
+|p2=FNS
+|p3=hazed
+|p4=tarik
+|p5=jdm64
+|qualifier=[[ESL/One/2015/Cologne/Qualifier/North America|North American Qualifier]]
+}}
+{{TeamCard
+|team=Cloud9
+|p1=sgares
+|p2=n0thing
+|p3=shroud
+|p4=fREAKAZOiD
+|p5=Skadoodle
+|c=stunna
+|qualifier=[[ESL/One/2015/Cologne/Qualifier/North America|North American Qualifier]]
+}}
+{{TeamCard
+|team=Team Immunity
+|p1=SnypeR
+|p2=Rickeh
+|p3=James
+|p4=emagine
+|p5=USTILO
+|qualifier=[[ESL/One/2015/Cologne/Qualifier/Asia|Asian Qualifier]]
+}}
+{{TeamCard
+|team=Renegades
+|p1=SPUNJ
+|p2=AZR
+|p3=Havoc
+|p4=jks
+|p5=yam
+|qualifier=[[ESL/One/2015/Cologne/Qualifier/Asia|Asian Qualifier]]
+}}
+{{TeamCard columns end}}
+{{Note|1|'''[[mousesports]]''' acquire the core roster of '''[[PENTA Sports]]''' from [[ESL/One/2015/Katowice|ESL One: Katowice 2015]] by signing [[Spiidi]], [[denis]], and [[nex]].}}
+{{Note|2|'''[[Luminosity Gaming]]''' sign the former roster of '''[[Keyd Stars]]'''.}}
+
+==Results==
+===Group Stage 1===
+{{box|start|padding=2em|max-width=1600px}}
+=====Group A Upper-Bracket=====
+{{Bracket|Bracket/4-1Q|id=GR6IRR5HSW
+|R1M1header=Opening Matches
+|R2M1header=Winners' Match
+
+<!-- Semifinals -->
+|R1M1={{Match
+	|opponent1={{TeamOpponent|nip}}|opponent2={{TeamOpponent|clg}}
+	|date=August 20, 2015 - 14:15 {{Abbr/CEST}}|finished=true
+	|twitch=ESL CS:GO|vod=https://www.youtube.com/watch?v=NBz8c4jMCPQ
+	|hltv=2297432
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=9|t1ct=7|t2t=8|t2ct=5
+		|stats=22238}}
+}}
+|R1M2={{Match
+	|opponent1={{TeamOpponent|rng}}|opponent2={{TeamOpponent|tsm}}
+	|date=August 20, 2015 - 15:45 {{Abbr/CEST}}|finished=true
+	|twitch=ESL CS:GO|vod=https://www.youtube.com/watch?v=VPOa3xISw34
+	|hltv=2297434
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=5|t1ct=6|t2t=6|t2ct=10
+		|stats=22240}}
+}}
+
+<!-- Grand Final -->
+|R2M1={{Match
+	|opponent1={{TeamOpponent|nip}}|opponent2={{TeamOpponent|tsm}}
+	|date=August 20, 2015 - 17:10 {{Abbr/CEST}}|finished=true
+	|twitch=ESL CS:GO|vod=https://www.youtube.com/watch?v=vp3u5ov7psE
+	|hltv=2297491
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=0|t1ct=3|t2t=12|t2ct=4
+		|stats=22242}}
+}}
+}}
+{{box|break|padding=2em}}
+
+=====Group B Upper-Bracket=====
+{{Bracket|Bracket/4-1Q|id=P3PHXH5XDQ
+|R1M1header=Opening Matches
+|R2M1header=Winners' Match
+
+<!-- Semifinals -->
+|R1M1={{Match
+	|opponent1={{TeamOpponent|nv}}|opponent2={{TeamOpponent|f3}}
+	|date=August 20, 2015 - 14:15 {{Abbr/CEST}}|finished=true
+	|twitch=ESL CS:GO B|vod=https://www.youtube.com/watch?v=297MbvBILXY
+	|hltv=2297433
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=4|t1ct=12|t2t=3|t2ct=0
+		|stats=22236}}
+}}
+|R1M2={{Match
+	|opponent1={{TeamOpponent|luminosity}}|opponent2={{TeamOpponent|kinguin}}
+	|date=August 20, 2015 - 15:25 {{Abbr/CEST}}|finished=true
+	|twitch=ESL CS:GO B|vod=https://www.youtube.com/watch?v=K3vsiWJCTFo
+	|hltv=2297435
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=ct|t1t=6|t1ct=10|t2t=5|t2ct=1
+		|stats=22239}}
+}}
+
+<!-- Grand Final -->
+|R2M1={{Match
+	|opponent1={{TeamOpponent|nv}}|opponent2={{TeamOpponent|lg}}
+	|date=August 20, 2015 - 16:35 {{Abbr/CEST}}|finished=true
+	|twitch=ESL CS:GO B|vod=https://www.youtube.com/watch?v=ZxeVARzXa_4
+	|hltv=2297492
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=7|t1ct=8|t2t=7|t2ct=8
+		|o1t1firstside=t|o1t1t=3|o1t1ct=1|o1t2t=1|o1t2ct=0
+		|stats=22241}}
+}}
+}}
+{{box|break|padding=2em}}
+
+=====Group C Upper-Bracket=====
+{{Bracket|Bracket/4-1Q|id=VZ4YBIR3QB
+|R1M1header=Opening Matches
+|R2M1header=Winners' Match
+
+<!-- Semifinals -->
+|R1M1={{Match
+	|opponent1={{TeamOpponent|fnatic}}|opponent2={{TeamOpponent|ebettle}}
+	|date=August 20, 2015 - 18:35 {{Abbr/CEST}}|finished=true
+	|twitch=ESL CS:GO|vod=https://www.youtube.com/watch?v=6Ukba1sbRyg
+	|hltv=2297436
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=2|t1ct=14|t2t=1|t2ct=1
+		|stats=22246}}
+}}
+|R1M2={{Match
+	|opponent1={{TeamOpponent|titan}}|opponent2={{TeamOpponent|na`vi}}
+	|date=August 20, 2015 - 19:50 {{Abbr/CEST}}|finished=true
+	|twitch=ESL CS:GO|vod=https://www.youtube.com/watch?v=6gqvyOdhkyk
+	|hltv=2297438
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=t|t1t=4|t1ct=11|t2t=4|t2ct=11
+		|o1t1firstside=ct|o1t1t=0|o1t1ct=2|o1t2t=1|o1t2ct=3
+		|stats=22249}}
+}}
+
+<!-- Grand Final -->
+|R2M1={{Match
+	|opponent1={{TeamOpponent|fnc}}|opponent2={{TeamOpponent|navi}}
+	|date=August 20, 2015 - 22:25 {{Abbr/CEST}}|finished=true
+	|twitch=ESL CS:GO|vod=https://www.youtube.com/watch?v=pXCexBmB8lg
+	|hltv=2297493
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=3|t1ct=13|t2t=2|t2ct=0
+		|stats=22252}}
+}}
+}}
+{{box|break|padding=2em}}
+
+=====Group D Upper-Bracket=====
+{{Bracket|Bracket/4-1Q|id=O8T54A5IP2
+|R1M1header=Opening Matches
+|R2M1header=Winners' Match
+
+<!-- Semifinals -->
+|R1M1={{Match
+	|opponent1={{TeamOpponent|virtus.pro}}|opponent2={{TeamOpponent|immunity}}
+	|date=August 20, 2015 - 18:20 {{Abbr/CEST}}|finished=true
+	|twitch=ESL CS:GO B|vod=https://www.youtube.com/watch?v=yNmx3M5WkJo
+	|hltv=2297437
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=7|t1ct=9|t2t=6|t2ct=2
+		|stats=22245}}
+}}
+|R1M2={{Match
+	|opponent1={{TeamOpponent|mouz}}|opponent2={{TeamOpponent|c9}}
+	|date=August 20, 2015 - 19:45 {{Abbr/CEST}}|finished=true
+	|twitch=ESL CS:GO B|vod=https://www.youtube.com/watch?v=ZP6mVvqJtpo
+	|hltv=2297439
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=ct|t1t=2|t1ct=8|t2t=7|t2ct=9
+		|stats=22248}}
+}}
+
+<!-- Grand Final -->
+|R2M1={{Match
+	|opponent1={{TeamOpponent|vp}}|opponent2={{TeamOpponent|c9}}
+	|date=August 20, 2015 - 21:20 {{Abbr/CEST}}|finished=true
+	|twitch=ESL CS:GO|vod=https://www.youtube.com/watch?v=BGBi3y5aS00
+	|hltv=2297494
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=8|t1ct=8|t2t=7|t2ct=1
+		|stats=22251}}
+}}
+}}
+{{box|end}}
+
+===Group Stage 2===
+{{box|start|padding=2em|max-width=1600px}}
+=====Group A Lower-Bracket=====
+{{Bracket|Bracket/2L1D-1Q|id=LN52YIDHKA
+|R1M1header=Loser's Match
+|R2M1header=Decider Match
+
+<!-- Semifinals -->
+|R1M1={{Match
+	|opponent1={{TeamOpponent|rng}}|opponent2={{TeamOpponent|titan}}
+	|date=August 21, 2015 - 18:30 {{Abbr/CEST}}|finished=true
+	|twitch=ESL CS:GO|vod=https://www.youtube.com/watch?v=HZ51XVPrWHM
+	|hltv=2297498
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=7|t1ct=9|t2t=6|t2ct=3
+		|stats=22258}}
+}}
+
+<!-- Grand Final -->
+|R2M1={{Match
+	|opponent1={{TeamOpponent|nip}}|opponent2={{TeamOpponent|rng}}
+	|date=August 21, 2015 - 19:35 {{Abbr/CEST}}|finished=true
+	|twitch=ESL CS:GO|vod=https://www.youtube.com/watch?v=8wi73bhIf0E
+	|hltv=2297500
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=4|t1ct=12|t2t=3|t2ct=2
+		|stats=22259}}
+}}
+}}
+{{box|break|padding=2em}}
+
+=====Group B Lower-Bracket=====
+{{Bracket|Bracket/2L1D-1Q|id=PF6CO80VXH
+|R1M1header=Loser's Match
+|R2M1header=Decider Match
+
+<!-- Semifinals -->
+|R1M1={{Match
+	|opponent1={{TeamOpponent|f3}}|opponent2={{TeamOpponent|mouz}}
+	|date=August 21, 2015 - 20:40 {{Abbr/CEST}}|finished=true
+	|twitch=ESL CS:GO|vod=https://www.youtube.com/watch?v=WcUcfKATlnA
+	|hltv=2297501
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=t|t1t=8|t1ct=8|t2t=7|t2ct=7
+		|stats=22260}}
+}}
+
+<!-- Grand Final -->
+|R2M1={{Match
+	|opponent1={{TeamOpponent|lg}}|opponent2={{TeamOpponent|f3}}
+	|date=August 21, 2015 - 22:10 {{Abbr/CEST}}|finished=true
+	|twitch=ESL CS:GO|vod=https://www.youtube.com/watch?v=2fWisV_5HjU
+	|hltv=2297499
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=6|t1ct=9|t2t=6|t2ct=9
+		|o1t1firstside=t|o1t1t=1|o1t1ct=2|o1t2t=1|o1t2ct=2
+		|o2t1firstside=ct|o2t1t=1|o2t1ct=3|o2t2t=0|o2t2ct=0
+		|stats=22261}}
+}}
+}}
+{{box|break|padding=2em}}
+
+=====Group C Lower-Bracket=====
+{{Bracket|Bracket/2L1D-1Q|id=C3SLQBUHQU
+|R1M1header=Loser's Match
+|R2M1header=Decider Match
+
+<!-- Semifinals -->
+|R1M1={{Match
+	|opponent1={{TeamOpponent|ebettle}}|opponent2={{TeamOpponent|clg}}
+	|date=August 21, 2015 - 15:25 {{Abbr/CEST}}|finished=true
+	|twitch=ESL CS:GO|vod=https://www.youtube.com/watch?v=7q7U3Rww0Bw
+	|hltv=2297504
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=5|t1ct=9|t2t=6|t2ct=10
+		|stats=22256}}
+}}
+
+<!-- Grand Final -->
+|R2M1={{Match
+	|opponent1={{TeamOpponent|navi}}|opponent2={{TeamOpponent|clg}}
+	|date=August 21, 2015 - 17:00 {{Abbr/CEST}}|finished=true
+	|twitch=ESL CS:GO|vod=https://www.youtube.com/watch?v=ARsbBT-uSoM
+	|hltv=2297505
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=10|t1ct=6|t2t=9|t2ct=5
+		|stats=22257}}
+}}
+}}
+{{box|break|padding=2em}}
+
+=====Group D Lower-Bracket=====
+{{Bracket|Bracket/2L1D-1Q|id=8K99TSI1OP
+|R1M1header=Loser's Match
+|R2M1header=Decider Match
+
+<!-- Semifinals -->
+|R1M1={{Match
+	|opponent1={{TeamOpponent|immunity}}|opponent2={{TeamOpponent|kinguin}}
+	|date=August 21, 2015 - 12:30 {{Abbr/CEST}}|finished=true
+	|twitch=ESL CS:GO|vod=https://www.youtube.com/watch?v=62-uje--48Y
+	|hltv=2297502
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=4|t1ct=9|t2t=6|t2ct=10
+		|stats=22253}}
+}}
+
+<!-- Grand Final -->
+|R2M1={{Match
+	|opponent1={{TeamOpponent|cloud9}}|opponent2={{TeamOpponent|kinguin}}
+	|date=August 21, 2015 - 14:00 {{Abbr/CEST}}|finished=true
+	|twitch=ESL CS:GO|vod=https://www.youtube.com/watch?v=eaEt45d59yY
+	|hltv=2297503
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=9|t1ct=4|t2t=10|t2ct=6
+		|stats=22255}}
+}}
+}}
+{{box|end}}
+<br/>
+
+===Playoffs===
+{{Bracket|Bracket/8|id=A5VJ7JG2EM
+
+<!-- Quarterfinals -->
+|R1M1={{Match
+	|opponent1={{TeamOpponent|envyus|score=2}}|opponent2={{TeamOpponent|navi|score=0}}
+	|date=August 22, 2015 - 12:00 {{Abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS
+	|hltv=2297508
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=7|t1ct=9|t2t=5|t2ct=8
+		|stats=22264|vod=https://www.youtube.com/watch?v=5VGhCbzxOKA}}
+	|map2={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=9|t1ct=7|t2t=8|t2ct=2
+		|stats=22265|vod=https://www.youtube.com/watch?v=G3OdIID7vow}}
+	|map3={{Map|map=Dust II|finished=skip}}
+}}
+|R1M2={{Match
+	|opponent1={{TeamOpponent|tsm|score=2}}|opponent2={{TeamOpponent|kinguin|score=0}}
+	|date=August 22, 2015 - 15:55 {{Abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS
+	|hltv=2297509
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=7|t1ct=9|t2t=6|t2ct=0
+		|stats=22266|vod=https://www.youtube.com/watch?v=On7Fll4oN1c}}
+	|map2={{Map|map=Overpass|finished=true
+		|t1firstside=t|t1t=8|t1ct=8|t2t=1|t2ct=7
+		|stats=22267|vod=https://www.youtube.com/watch?v=cMlBEqMBg38}}
+	|map3={{Map|map=Inferno|finished=skip}}
+}}
+|R1M3={{Match
+	|opponent1={{TeamOpponent|vp|score=2}}|opponent2={{TeamOpponent|nip|score=0}}
+	|date=August 22, 2015 - 18:30 {{Abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS
+	|hltv=2297510
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=6|t1ct=10|t2t=5|t2ct=9
+		|stats=22268|vod=https://www.youtube.com/watch?v=aGw_sVHU9rk}}
+	|map2={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=5|t1ct=11|t2t=4|t2ct=1
+		|stats=22269|vod=https://www.youtube.com/watch?v=VxMbvDiirLk}}
+	|map3={{Map|map=Cache|finished=skip}}
+}}
+|R1M4={{Match
+	|opponent1={{TeamOpponent|fnc|score=2}}|opponent2={{TeamOpponent|lg|score=0}}
+	|date=August 22, 2015 - 21:20 {{Abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS
+	|hltv=2297511
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=ct|t1t=4|t1ct=12|t2t=3|t2ct=2
+		|stats=22270|vod=https://www.youtube.com/watch?v=wB6N5WVEfNU}}
+	|map2={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=8|t1ct=8|t2t=7|t2ct=7
+		|stats=22271|vod=https://www.youtube.com/watch?v=WviU58vc77s}}
+	|map3={{Map|map=Cache|finished=skip}}
+}}
+
+<!-- Semifinals -->
+|R2M1={{Match
+	|opponent1={{TeamOpponent|envy|score=2}}|opponent2={{TeamOpponent|tsm|score=1}}
+	|date=August 23, 2015 - 12:25 {{Abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS
+	|hltv=2297512
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=t|t1t=10|t1ct=6|t2t=7|t2ct=5
+		|stats=22273|vod=https://www.youtube.com/watch?v=cCkAPiQLm88}}
+	|map2={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=2|t1ct=6|t2t=9|t2ct=7
+		|stats=22274|vod=https://www.youtube.com/watch?v=-5DVWvLw-gA}}
+	|map3={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=12|t1ct=4|t2t=6|t2ct=3
+		|stats=22275|vod=https://www.youtube.com/watch?v=DsAzVG-gNhQ}}
+}}
+|R2M2={{Match
+	|opponent1={{TeamOpponent|vp|score=1}}|opponent2={{TeamOpponent|fnc|score=2}}
+	|date=August 23, 2015 - 15:50 {{Abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS
+	|hltv=2297513
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=9|t1ct=7|t2t=0|t2ct=6
+		|stats=22276|vod=https://www.youtube.com/watch?v=rkEknE6tW9Q}}
+	|map2={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=7|t1ct=7|t2t=8|t2ct=8
+		|stats=22278|vod=https://www.youtube.com/watch?v=JIhXRkQopFM}}
+	|map3={{Map|map=Cobblestone|finished=true
+		|t1firstside=t|t1t=7|t1ct=0|t2t=8|t2ct=8
+		|stats=22279|vod=https://www.youtube.com/watch?v=1hr55H4V5bk}}
+}}
+
+<!-- Grand Final -->
+|R3M1={{Match
+	|opponent1={{TeamOpponent|envy|score=0}}|opponent2={{TeamOpponent|fnatic|score=2}}
+	|date=August 23, 2015 - 19:25 {{Abbr/CEST}}|finished=true
+	|stream=ESLTV%20CS
+	|hltv=2297514
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=10|t1ct=5|t2t=10|t2ct=5
+		|o1t1firstside=ct|o1t1t=0|o1t1ct=0|o1t2t=3|o1t2ct=1
+		|stats=22280|vod=https://www.youtube.com/watch?v=02I5vVxlJhU}}
+	|map2={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=1|t1ct=6|t2t=9|t2ct=7
+		|stats=22282|vod=https://www.youtube.com/watch?v=_Ef6cXH1oC8}}
+	|map3={{Map|map=Inferno|finished=skip}}
+}}
+}}
+
+==Additional Content==
+===Streams===
+{{ColumnStart|width=350px|padding=1em}}
+* {{Flag|usuk}} [https://www.twitch.tv/esl_csgo ESL TV CS (Main Stream)]
+** [https://www.twitch.tv/esl_csgob ESL TV CS B Stream]
+* {{Flag|pl}} [https://www.twitch.tv/esl_csgo_pl ESL Poland]
+* {{Flag|de}} [https://www.twitch.tv/esl_99damage 99Damage.de]
+* {{Flag|es}} [https://www.twitch.tv/esl_csgo_es ESL Spain]
+* {{Flag|fr}} [https://www.twitch.tv/nvidiafrance NVIDIA France]
+* {{Flag|pt}} [https://www.twitch.tv/esl_fraglider Fraglider]
+* {{Flag|br}} [https://www.twitch.tv/esl_bida BiDa]
+* {{Flag|ru}} [https://www.twitch.tv/stormstudio_csgo_ru Storm Studio]
+** [https://www.twitch.tv/stormstudio_csgob_ru Storm Studio B]
+* {{Flag|it}} [https://www.twitch.tv/esl_csgoitalia ESL Italy]
+* {{Flag|cn}} [http://www.huomaotv.com/index.php?c=huodong&a=esl ESL China]
+* {{Flag|cz}} [https://www.twitch.tv/esl_csgo_czsk ESL CZSK]
+* {{Flag|se}} [https://www.twitch.tv/esl_keitatv_csgo KeitaTV]
+* {{Flag|tr}} [https://www.twitch.tv/esl_csgo_tr ESL Turkey]
+* {{Flag|tw}} [https://www.twitch.tv/esl_mito Mito]
+* {{Flag|hu}} [https://www.twitch.tv/esl_esporthucs Hungarian Esport TV]
+* {{Flag|fi}} [https://www.twitch.tv/esl_striimit striimIT]
+** [https://www.twitch.tv/esl_striimit2 striimIT 2]
+* {{Flag|ro}} [https://www.twitch.tv/esl_bebe Bebe]
+* {{Flag|il}} [https://www.twitch.tv/esl_castpoint Castpoint]
+* {{Flag|bg}} [https://www.twitch.tv/esl_gplaytv GPlayTV]
+* {{Flag|ua}} [https://www.twitch.tv/esl_strimok Strimok]
+* {{Flag|kr}} [https://www.twitch.tv/esl_ON ON]
+* {{Flag|rs}} [https://www.twitch.tv/esl_weareinvictus WeAreInVICtus]
+* {{Flag|lt}} [https://www.twitch.tv/esl_vsnt VsnT]
+{{ColumnEnd}}
+
+===Previews===
+* {{ExternalMediaLink
+|date=2015-08-16
+|link=https://www.hltv.org/news/15684/esl-one-cologne-group-a-preview
+|title=ESL One Cologne Group A preview
+|by=stich
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2015-08-18
+|link=https://www.hltv.org/news/15694/esl-one-cologne-group-b-preview
+|title=ESL One Cologne Group B preview
+|by=stich
+|of=HLTV
+|type=Preview
+}}
+* {{ExternalMediaLink
+|date=2015-08-18
+|link=https://www.hltv.org/news/15711/esl-one-cologne-viewers-guide
+|title=ESL One Cologne viewer's guide
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=Preview
+}}
+* {{ExternalMediaLink
+|date=2015-08-19
+|link=https://www.hltv.org/news/15709/esl-one-cologne-group-c-preview
+|title=ESL One Cologne Group C preview
+|by=stich
+|of=HLTV
+|type=Preview
+}}
+* {{ExternalMediaLink
+|date=2015-08-20
+|link=https://www.hltv.org/news/15714/esl-one-cologne-group-d-preview
+|title=ESL One Cologne Group D preview
+|by=stich
+|of=HLTV
+|type=Preview
+}}
+<!--
+* {{ExternalMediaLink
+|date=
+|link=
+|title=
+|by=
+|of=HLTV.org
+|type=Preview
+}}
+-->
+
+===Interviews===
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2015-08-13
+|link=https://www.hltv.org/news/15664-guardian-facing-titan-will-be-hard
+|title=GuardiaN: "Facing Titan will be hard"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=GuardiaN
+|type=Interview
+}}
+* {{TeamIcon|clg}} {{ExternalMediaLink
+|date=2015-08-14
+|link=https://www.hltv.org/news/15678-fns-having-the-same-core-helps-us
+|title=FNS: "Having the same core helps us"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=FNS
+|type=Interview
+}}
+* {{TeamIcon|ebettle}} {{ExternalMediaLink
+|date=2015-08-14
+|link=https://www.hltv.org/news/15683-peet-we-dont-feel-any-pressure
+|title=peet: "We don't feel any pressure"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=peet
+|type=Interview
+}}
+* {{TeamIcon|immunity}} {{ExternalMediaLink
+|date=2015-08-15
+|link=https://www.hltv.org/news/15688-james-underdog-status-favors-us
+|title=James: "Underdog status favors us"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=James
+|type=Interview
+}}
+* {{TeamIcon|lg}} {{ExternalMediaLink
+|date=2015-08-16
+|link=https://www.hltv.org/news/15695-fallen-cold-brought-many-changes
+|title=FalleN: "cold brought many changes"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=FalleN
+|type=Interview
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2015-08-17
+|link=https://www.hltv.org/news/15700-krimz-goal-is-always-to-win
+|title=KRIMZ: "Goal is always to win"
+|by=MIRAA
+|of=HLTV
+|player=KRiMZ
+|type=Interview
+}}
+* {{TeamIcon|kinguin}} {{ExternalMediaLink
+|date=2015-08-17
+|link=https://www.hltv.org/news/15704-maikelele-legija-is-a-great-fit
+|title=Maikelele: "LEGIJA is a great fit"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Maikelele
+|type=Interview
+}}
+* {{TeamIcon|nv}} {{ExternalMediaLink
+|date=2015-08-18
+|link=https://www.hltv.org/news/15713-happy-we-have-a-chance-to-win
+|title=Happy: "We have a chance to win"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Happy
+|type=Interview
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2015-08-18
+|link=https://www.hltv.org/news/15715-taz-i-want-to-win-this-really-bad
+|title=TaZ: "I want to win this really bad"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=TaZ
+|type=Interview
+}}
+* {{TeamIcon|f3}} {{ExternalMediaLink
+|date=2015-08-19
+|link=https://www.hltv.org/news/15720-worldedit-we-can-reach-playoffs
+|title=WorldEdit: "We can reach playoffs"
+|by=MIRAA
+|of=HLTV
+|player=WorldEdit
+|type=Interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2015-08-19
+|link=https://www.hltv.org/news/15723-cloud9-wont-be-happy-unless-we-win
+|title=Cloud9: "Won't be happy unless we win"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=sgares
+|player2=Skadoodle
+|player3=shroud
+|player4=stunna
+|type=Interview
+}}
+* {{TeamIcon|titan}} {{ExternalMediaLink
+|date=2015-08-20
+|link=https://www.hltv.org/news/15722-smithzz-wed-be-happy-with-top4
+|title=SmithZz: "We'd be happy with top4"
+|by=MIRAA
+|of=HLTV
+|player=SmithZz
+|type=Interview
+}}
+* {{TeamIcon|tsm}} {{ExternalMediaLink
+|date=2015-08-20
+|link=https://www.youtube.com/watch?v=I6I-ZD4UyP4
+|title=device: "sometimes I have problems"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=dev1ce
+|type=Interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2015-08-20
+|link=http://csgo.99damage.de/de/interviews/31011-gob-b-haben-uns-mehr-auf-unser-spiel-konzentriert
+|title=gob b: "Haben uns mehr auf unser Spiel konzentriert"
+|by=spawnYzn
+|of=99Damage
+|language=de
+|player=gob_b
+|type=Interview
+}}
+* {{TeamIcon|rng}} {{ExternalMediaLink
+|date=2015-08-20
+|link=https://www.youtube.com/watch?v=LHnZKK_qNn0
+|title=SPUNJ: "We could've won (vs TSM)"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=SPUNJ
+|type=Interview
+}}
+* {{TeamIcon|kinguin}} {{ExternalMediaLink
+|date=2015-08-21
+|link=https://www.youtube.com/watch?v=inE4qYoDA5Q
+|title=rain: "Most of our game is on-the-fly"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=rain
+|type=Interview
+}}
+* {{TeamIcon|immunity}} {{ExternalMediaLink
+|date=2015-08-21
+|link=https://www.hltv.org/news/15748-james-have-to-take-this-positively
+|title=James: "Have to take this positively"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=James
+|type=Interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2015-08-21
+|link=https://www.youtube.com/watch?v=Z64qXtnRmiE
+|title=f0rest: "It's gonna be a brawl vs. VP"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=f0rest
+|type=Interview
+}}
+* {{TeamIcon|lg}} {{ExternalMediaLink
+|date=2015-08-21
+|link=https://www.youtube.com/watch?v=JGW4DHJxTGs
+|title=FalleN: "No more Cobblestone!"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=FalleN
+|type=Interview
+}}
+* {{TeamIcon|nv}} {{ExternalMediaLink
+|date=2015-08-22
+|link=https://www.youtube.com/watch?v=LpaVihjipoU
+|title=NBK-: "Our T side surprised Na`Vi"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=NBK
+|type=Interview
+}}
+* {{TeamIcon|tsm}} {{ExternalMediaLink
+|date=2015-08-22
+|link=https://www.hltv.org/news/15770-dupreeh-fnatic-will-go-all-the-way
+|title=dupreeh: "fnatic will go all the way"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=dupreeh
+|type=Interview
+}}
+* {{TeamIcon|kinguin}} {{ExternalMediaLink
+|date=2015-08-22
+|link=https://www.youtube.com/watch?v=WrfWD2QQ1vc
+|title=ScreaM: "We have bad comms"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=ScreaM (Belgian player)
+|type=Interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2015-08-23
+|link=https://www.hltv.org/news/15780/zeus-fnatic-have-a-better-shot-vs-nv
+|title=Zeus: "fnatic have a better shot vs nV"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Zeus (Ukrainian player)
+|type=Interview
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2015-08-24
+|link=https://www.youtube.com/watch?v=t7yrxdUEHMc
+|title=fnatic: "Nothing is impossible for us"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=vuggo
+|player2=flusha
+|type=Interview
+}}
+
+===Videos and Photos===
+====Galleries====
+* {{ExternalMediaLink
+|date=2015-08-20
+|link=https://www.hltv.org/gallery/7038/esl-one-cologne-2015-day-1
+|title=ESL One Cologne 2015 - Day 1
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2015-08-21
+|link=https://www.hltv.org/gallery/7039/esl-one-cologne-2015-day-2
+|title=ESL One Cologne 2015 - Day 2
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2015-08-22
+|link=https://www.hltv.org/gallery/7041/esl-one-cologne-2015-day-3
+|title=ESL One Cologne 2015 - Day 3
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2015-08-23
+|link=https://www.hltv.org/gallery/7042/esl-one-cologne-2015-day-4
+|title=ESL One Cologne 2015 - Day 4
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2015-08-23
+|link=http://www.flickr.com/photos/fraglider/albums/72157655119172963
+|title=ESL One Cologne 2015 - Photo gallery
+|by=Fraglíder
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2015-08-23
+|link=http://www.flickr.com/photos/eslphotos/albums/72157657625608401
+|title=ESL One Cologne 2015 - Photo gallery
+|by=ESL
+|type=Gallery
+}}
+<!--
+* {{ExternalMediaLink
+|date=
+|link=
+|title= - Day X
+|by=HLTV
+|type=Gallery
+}}
+-->
+
+====Highlights====
+* {{TeamIcon|nv}} {{ExternalMediaLink
+|date=2015-08-20
+|link=https://www.youtube.com/watch?v=JiAYw5RVRNY
+|title=NBK- vs. FlipSid3
+|by=proutounz
+|of=HLTV
+|player=NBK-
+|type=Highlight
+}}
+* {{TeamIcon|lg}} {{ExternalMediaLink
+|date=2015-08-20
+|link=https://www.youtube.com/watch?v=scXqMOuyxjY
+|title=FalleN vs. EnVyUs
+|by=brcho
+|of=HLTV
+|player=FalleN
+|type=Highlight
+}}
+* {{TeamIcon|immunity}} {{ExternalMediaLink
+|date=2015-08-20
+|link=https://www.youtube.com/watch?v=f-aNQRtpaaI
+|title=USTILO vs. Virtus.Pro
+|by=proutounz
+|of=HLTV
+|player=USTILO
+|type=Highlight
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2015-08-20
+|link=https://www.youtube.com/watch?v=GVxH4KnljJY
+|title=GuardiaN vs. Titan
+|by=brcho
+|of=HLTV
+|player=GuardiaN
+|type=Highlight
+}}
+* {{TeamIcon|immunity}} {{ExternalMediaLink
+|date=2015-08-21
+|link=https://www.youtube.com/watch?v=xlIdl0FPyZ4
+|title=Rickeh vs. Kinguin
+|by=proutounz
+|of=HLTV
+|player=Rickeh 
+|type=Highlight
+}}
+* {{TeamIcon|kinguin}} {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2015-08-21
+|link=https://www.youtube.com/watch?v=Zv2tOtX9e-8
+|title=Kinguin versus Cloud9 last moments
+|by=
+|of=HLTV
+|player=
+|type=Highlight
+}}
+* {{TeamIcon|rng}} {{ExternalMediaLink
+|date=2015-08-21
+|link=https://www.youtube.com/watch?v=x3OGpiPPK6I
+|title=jks vs. NiP
+|by=proutounz
+|of=HLTV
+|player=jks
+|type=Highlight
+}}
+* {{TeamIcon|csgo|casters}} {{ExternalMediaLink
+|date=2015-08-22
+|link=https://www.youtube.com/watch?v=sugr-GF2znE
+|title=Casters during Virtus.pro vs. Ninjas in Pyjamas (map 1)
+|by=
+|of=HLTV
+|player=Semmler
+|player2=moses
+|player3=Anders
+|type=Highlight
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2015-08-22
+|link=https://www.youtube.com/watch?v=agUoTN4ZnyQ
+|title=allu vs. Virtus.Pro
+|by=brcho
+|of=HLTV
+|player=allu
+|type=Highlight
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2015-08-22
+|link=https://www.youtube.com/watch?v=PAaLcJl7kdE
+|title=seized vs. EnVyUs
+|by=brcho
+|of=HLTV
+|player=seized
+|type=Highlight
+}}
+* {{TeamIcon|kinguin}} {{ExternalMediaLink
+|date=2015-08-22
+|link=https://www.youtube.com/watch?v=kkEZih0Jhe0
+|title=fox vs. TSM
+|by=proutounz
+|of=HLTV
+|player=fox (Portuguese player)
+|type=Highlight
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2015-08-22
+|link=https://www.youtube.com/watch?v=7b-G3YW2bVw
+|title=allu vs. Virtus.pro #2
+|by=brcho
+|of=HLTV
+|player=allu
+|type=Highlight
+}}
+* {{TeamIcon|lg}} {{ExternalMediaLink
+|date=2015-08-23
+|link=https://www.youtube.com/watch?v=6bvA_eQ87k4
+|title=fer vs. fnatic
+|by=proutounz
+|of=HLTV
+|player=fer
+|type=Highlight
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2015-08-23
+|link=https://www.youtube.com/watch?v=oPBr6hUv4sk
+|title=pashaBiceps vs. fnatic
+|by=brcho
+|of=HLTV
+|player=pashaBiceps
+|type=Highlight
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2015-08-23
+|link=https://www.youtube.com/watch?v=CoL6HR2IYgE
+|title=KRIMZ vs. EnVyUs
+|by=brcho
+|of=HLTV
+|player=KRIMZ
+|type=Highlight
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2015-08-24
+|link=https://www.youtube.com/watch?v=uuEywXFgmcw
+|title=fnatic's winning ceremony
+|by=
+|of=HLTV
+|player=
+|type=Highlight
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2015-09-02
+|link=https://www.youtube.com/watch?v=4QmpYuVEwIU
+|title=ESL One Cologne 2015 highlights
+|by=brcho
+|of=HLTV
+|player=
+|type=Highlight
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2015-10-27
+|link=https://www.youtube.com/watch?v=ETV5KE-ARoE
+|title=ESL One Cologne 2015 CS:GO Tournament Recap
+|by=Valve
+|of=
+|player=
+|type=Highlight
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2015-08-
+|link=
+|title=
+|by=
+|of=HLTV.org
+|player=PLAYER NAME
+|type=Highlight
+}}
+-->
+
+===VODs===
+* [https://www.youtube.com/playlist?list=PLhCH_nPE4JTp4PxQ_TisrFtgjycEvV0c0 ESL One: Cologne 2015 VOD Playlist]
+:''To quickly access the VOD of a match see: [[ESL/One/2015/Cologne#Results|Results]] and click on the {{vodlink|link=false}} icon.''
+
+===Other Coverage===
+* {{Flag|usuk}} [https://www.hltv.org/?pageid=214&eventid=1666 HLTV.org]
+* {{Flag|usuk}} [http://www.gosugamers.net/counterstrike/events/357-esl-one-cologne-2015 GosuGamers.net]
+* {{Flag|fr}} [http://www.vakarm.net/coverage/ESL-One-Cologne-2015/282 VaKarM.net]
+* {{Flag|de}} [http://csgo.99damage.de/de/coverages/8927-esl-one-cologne-2015 99Damage.de]
+* {{Flag|de}} [http://www.readmore.de/coverages/1688-esl-one-cologne-2015 readmore.de]
+* {{Flag|de}} [http://www.playnation.de/spiel/esl-one/id2419.html PlayNation.de]
+* {{Flag|se}} [http://fragbite.se/cs/tournament/11255/esl-one-cologne-2015 fragbite.se]
+* {{Flag|pt}} [http://fraglider.pt/9527-esl-one-cologne Fraglider.pt]
+* {{Flag|ua}} [http://gameinside.ua/?p=92887 gameinside.ua]
+* {{Flag|pl}} [http://http://cybersport.pl/artykul,32275,esl-one-cologne-2015---relacja.html Cybersport.pl]
+
+===Country Representation===
+{| class="sortable wikitable" style="text-align:left;"
+!class="unsortable"|#
+! Country/Region
+! #P
+! ΔPrev. Major
+!class="unsortable"| [[Majors/players|Players]]
+|-
+| 1
+| {{Flag|se}} [[:Category:Sweden|Sweden]]
+| 11
+| +2
+| [[flusha]], [[JW]], [[pronax]], [[olofmeister]], [[KRIMZ]], [[f0rest]], [[GeT_RiGhT]], [[Xizt]], [[friberg]], [[Maikelele]], [[dennis]]
+|-
+| 2
+| {{Flag|au}} [[:Category:Australia|Australia]]
+| 10
+| +5
+| [[SnypeR]], [[USTILO]], [[Rickeh]], [[James]], [[emagine]], [[SPUNJ]], [[Havoc]], [[jks]], [[AZR]], [[yam]]
+|-
+| 2
+| {{Flag|pl}} [[:Category:Poland|Poland]]
+| 10
+| +5
+| [[TaZ]], [[NEO]], [[pashaBiceps]], [[Snax]], [[byali]], [[peet]], [[GruBy]], [[Hyper (Polish player)|Hyper]], [[rallen]], [[Furlan]]
+|-
+| 4
+| {{Flag|fr}} [[:Category:France|France]]
+| 8
+| 0
+| [[Happy]], [[NBK-]], [[kioShiMa]], [[kennyS]], [[apEX]], [[shox]], [[RpK]], [[SmithZz]]
+|-
+| 4
+| {{Flag|us}} [[:Category:USA|USA]]
+| 8
+| +1
+| [[hazed]], [[reltuC]], [[tarik]], [[jdm64]], [[Skadoodle]], [[sgares]], [[fREAKAZOiD]], [[n0thing]]
+|-
+| 6
+| {{Flag|br}} [[:Category:Brazil|Brazil]]
+| 5
+| 0
+| [[FalleN]], [[fer]], [[boltz]], [[steel_(Lucas_Lopes)|steel]], [[coldzera]]
+|-
+| 6
+| {{Flag|dk}} [[:Category:Denmark|Denmark]]
+| 5
+| 0
+| [[device]], [[dupreeh]], [[Xyp9x]], [[cajunb]], [[karrigan]]
+|-
+| 6
+| {{Flag|ua}} [[:Category:Ukraine|Ukraine]]
+| 5
+| -2
+| [[Zeus (Ukrainian player)|Zeus]], [[Edward]], [[B1ad3]], [[bondik]], [[markeloff]]
+|-
+| 9
+| {{Flag|de}} [[:Category:Germany|Germany]]
+| 4
+| -1
+| [[gob b]], [[nex]], [[denis]], [[Spiidi]]
+|-
+| 9
+| {{Flag|ru}} [[:Category:Russia|Russia]]
+| 4
+| -2
+| [[seized]], [[flamie]], [[WorldEdit]], [[DavCost]]
+|-
+| 11
+| {{Flag|be}} [[:Category:Belgium|Belgium]]
+| 2
+| +1
+| [[ScreaM (Belgian player)|ScreaM]], [[Ex6TenZ]]
+|-
+| 11
+| {{Flag|ca}} [[:Category:Canada|Canada]]
+| 2
+| -1
+| [[FNS]], [[shroud]]
+|-
+| 13
+| {{Flag|fi}} [[:Category:Finland|Finland]]
+| 1
+| -5
+| [[allu]]
+|-
+| 13
+| {{Flag|nl}} [[:Category:Netherlands|Netherlands]]
+| 1
+| +1
+| [[chrisJ]]
+|-
+| 13
+| {{Flag|no}} [[:Category:Norway|Norway]]
+| 1
+| -4
+| [[rain]]
+|-
+| 13
+| {{Flag|pt}} [[:Category:Portugal|Portugal]]
+| 1
+| +1
+| [[fox (Portuguese player)|fox]]
+|-
+| 13
+| {{Flag|sk}} [[:Category:Slovakia|Slovakia]]
+| 1
+| 0
+| [[GuardiaN]]
+|-
+| 13
+| {{Flag|ch}} [[:Category:Switzerland|Switzerland]]
+| 1
+| 0
+| [[Maniac]]
+|-
+|}
+
+==References==
+{{Reflist}}

@@ -1,0 +1,585 @@
+{{Liquipedia links/Fnatic}}{{Tabs static
+|name1={{Team|fnatic}}
+|name2={{Team|fnatic academy}}
+|name3={{Team|fnatic ladies}}
+|This=1
+}}
+{{Person Tabs|team=1}}
+{{Infobox team
+|name=Fnatic
+|image=Fnatic 2020 full lightmode.png
+|imagedark=Fnatic 2020 full darkmode.png
+|location=United Kingdom
+|location2=Ukraine
+|region=eu
+|founders={{Flag|uk}} Samuel Mathews<br>{{Flag|uk}} Anne Mathews
+|ceo={{Flag|uk}} Samuel Mathews
+|manager={{Flag|se}} [[Samuelsson]]<br>{{Flag|ie}} [[RossR]]
+|igl={{Flag|ua}} [[fear]]
+|coaches={{Flag|lv}} [[Independent]]
+|sponsor=[https://www.asos.com/ ASOS]<br>[https://crypto.com Crypto.com]<br>[https://www.monsterenergy.com Monster Energy]<br>[https://www.jacklinks.com Jack Link's]<br>[https://global.hisense.com Hisense]<br>[https://www.andaseat.com AndaSeat]<br>[https://www.chillblast.com CHILLBLAST]<br>[https://fnatic.com/gear Fnatic Gear]
+|cs1=y
+|css=y
+|cso=y
+|csgo=y
+|cs2=y
+|website=https://fnatic.com
+|twitter=FNATICCS2
+|facebook=fnatic
+|instagram=fnatic
+|tiktok=fnatic
+|youtube=channel/UCwYC8FOdzzCYjBc0rigIUoA
+|weibo=officialfnatic
+|vk=teamfnatic
+|twitch=fnatic
+|esea=69741
+|faceit=dd771e7e-b2d7-4dcd-81e5-79a6699bf30c
+|pubsteam=fnatic
+|created={{Org}}: 2004-07-23<br>{{CS}}: 2005-06-25<br>{{CSS}}: 2007-02-18<br>{{CSGO}}: 2012-11-??
+}}
+
+
+'''Fnatic''' (often stylized as '''FNATIC''' and abbreviated to '''FNC''') is a [[:Category:United Kingdom|British]] professional esports organization. Being founded on July 23, 2004, the organization has been a mainstay in the ''Counter-Strike'' scene, primarily hosting [[:Category:Sweden|Swedish]] lineups. They were notably the first organization to win three [[Majors]], having won the inaugural [[DreamHack/2013/Winter|DreamHack Winter 2013]], alongside [[ESL/One/2015/Katowice|ESL One: Katowice 2015]] and [[ESL/One/2015/Cologne|ESL One: Cologne 2015]].
+
+==History==
+{{See also|Fnatic/History|l1=History of Fnatic}}
+
+===Timeline===
+{{Tabs dynamic
+|name1=2004
+|name2=2005
+|name3=2006
+|name4=2007
+|name5=2008
+|name6=2009
+|name7=2010
+|name8=2011
+|name9=2012
+|name10=2013
+|name11=2014
+|name12=2015
+|name13=2016
+|name14=2017
+|name15=2018
+|name16=2019
+|name17=2020
+|name18=2021
+|name19=2022
+|name20=2023
+|name21=2024
+|name22=2025
+|name23=2026
+|This=23
+
+|content1=
+*July 23rd - '''Fnatic''' is formed. <ref>{{cite web|url=https://web.archive.org/web/20110928030043/http://www.fnatic.com/feature/3634/Fnatic-turns-2-years-old.html|title=Fnatic turns 2 years old!|publisher='''Fnatic'''}}</ref>
+
+|content2=
+*June 25th - '''Fnatic''' sign the former roster of [[SSV Lehnitz]] consisting of [[MegatoN]], [[solido]], [[Magix]], and [[diGitaL]]. Additionally, [[XeqtR]] from [[NoA]] is brought in as a temporary stand-in. <ref name="CS">{{cite web|url=https://fragbite.se/cs/news/8571|title=M&M från ESWC-kvalet går med i Fnatic|language={{Flag|se}} Swedish|trans_title=M&M from the ESWC-qualifier join Fnatic|date=2005-06-25|author=[[dr0nt]]|publisher=[[Fragbite]]}}</ref>
+*July 18th - '''Fnatic''' part ways with [[XeqtR]] and sign [[zAFFe]]. <ref name="+zAFFe">{{cite web|url=https://fragbite.se/cs/news/8748|title=zaffe går med i fnatic|language={{Flag|se}} Swedish|trans_title=zaffe joins Fnatic|date=2005-07-18|author=[[velox]]|publisher=[[Fragbite]]}}</ref>
+*October 24th - '''Fnatic''' part ways with [[solido]] and acquire [[dsn]] from [[Eyeballers_(Counter-Strike_team)|Eyeballers]]. <ref name="+dsn">{{cite web|url=https://fragbite.se/cs/news/9414|title=dsn ersätter solido i fnatic|language={{Flag|se}} Swedish|trans_title=dsn replaces solido in fnatic|date=2005-10-24|author=[[pik]]|publisher=[[Fragbite]]}}</ref>
+
+|content3=
+*January 5th - '''Fnatic''' part ways with [[MegatoN]], [[Magix]], [[diGitaL]], and [[zAFFe]] and sign [[Tentpole]], [[f0rest]], [[cArn]] and [[Archi]]. <ref name="06 rebuild">{{cite web|url=https://fragbite.se/cs/news/9906|title=f0rest, Tentpole, Archi och cArn i ny Fnatic-femma|language={{Flag|se}} Swedish|trans_title=f0rest, Tentpole, Archi and cArn in the new Fnatic five|date=2006-01-05|author=[[samot]]|publisher=[[Fragbite]]}}</ref><!--MegatoN, Magix, diGitaL and zAFFe contracts expired 2005-12-31, dsn signed until 2006-12-31-->
+* December 20th - '''Fnatic''' win the [[2006_CPL_Winter_Championship|CPL Winter Championship 2006]], defeating [[Meet Your Makers]] 2-0 in the grand final.
+
+|content4=
+*January 17th - '''Fnatic''' replace [[Tentpole]] with [[ins]]. <ref name="+ins">{{cite web|url=https://fragbite.se/cs/news/12024/ins-tar-tentpoles-plats-i-fnatic|title=ins tar Tentpoles plats i fnatic|date=2007-01-17|language={{Flag|se}} Swedish|trans_title=ins replace Tentpole in fnatic|author=Daniel "[[velox]]" Nilsson|publisher=[[Fragbite]]}}</ref>
+*February 18th - '''Fnatic''' integrate the [[:Category:Netherlands|Dutch]] ''[[Counter-Strike: Source|Source]]'' team Temp.css; their lineup consists of [[Blaze (Dutch player)|Blaze]], [[neonice]], [[Darky]], [[proph]], [[AirRaid]] and [[xertion]]. <ref name="temp.css">{{cite web|url=http://www.vakarm.net/news/read/Temp-css-devient-Fnatic-css/419|title=Temp.css devient Fnatic.css|date=2007-02-18|language={{Flag|fr}} French|trans_title=Temp.css become fnatic|author=nezqc|publisher=[[VaKarM]]}}</ref>
+
+|content5=
+*February 11th - [[yISs]] replaces [[Blaze (Dutch player)|Blaze]] in the ''[[Counter-Strike: Source|Source]]'' lineup. <ref name="yISs replaces blaze">{{cite web|url=http://www.vakarm.net/news/read/Ca-bouge-chez-fnatic/955|date=2008-02-11|title=Ca bouge chez fnatic|language={{Flag|fr}} French|author=L4p|publisher=[[VaKarM]]}}</ref>
+*June 25th - '''Fnatic''' part ways with their ''[[Counter-Strike: Source|Source]]'' roster. <ref name="Fnatic says Goodbye to CS:Source">{{cite web|url=http://www.vakarm.net/news/read/Au-revoir-Fnatic/1070|date=2008-06-25|title=Au revoir Fnatic !|language={{Flag|fr}} French|author=L4p|publisher=[[VaKarM]]}}</ref>
+
+|content6=
+*January 19th - '''Fnatic''' sign [[GeT_RiGhT]] to replace [[ins]]. <ref name="GeT_RiGhT replace ins">{{cite web|url=https://www.hltv.org/news/2047/get-right-in-ins-out-of-fnatic|title=GeT_RiGhT in, ins out of fnatic|date=2009-01-19|author=[[valde111]]|publisher=[[HLTV]]}}</ref>
+*February 24th - [[Gux]] replaces [[Archi]] as he retires from professional [[Counter-Strike]]. <ref name="Archi quit">{{cite web|url=https://www.hltv.org/news/2143/archi-quits-cs-gux-new-man-in-fnatic|title=Archi quits CS, Gux new man in fnatic|date=2009-02-24|author=Marc "[[Nix0n]]" Winther|publisher=[[HLTV]]}}</ref>
+* March 8th - '''Fnatic''' win the [[Intel_Extreme_Masters/Season_III/World_Championship|Intel Extreme Masters Season III]], defeating [[Meet Your Makers]] 16-13 in the grand final.
+*April 30th - '''Fnatic''' sign [[:Category:Denmark|Danish]] ''[[Counter-Strike: Source|Source]]'' team [[Ministry of Defence]], consisting of [[staRfire]], [[ruggah]], [[VH]], [[Herden]] and [[krogh]]. <ref name="Ministry of Defence">{{cite web|url=http://www.vakarm.net/news/read/Et-les-nouveaux-fnatic-sont/1302|date=2009-04-30|title=Et les nouveaux fnatic sont ..|trans_title=And the new fnatic are..|language={{Flag|fr}} French|author=Sheldon|publisher=[[VaKarM]]}}</ref>
+*July 31st - '''Fnatic''' part ways with their [[:Category:Denmark|Danish]] ''[[Counter-Strike: Source|Source]]'' lineup. <ref name="Goodbye Fnatic">{{cite web|url=http://www.vakarm.net/news/read/Goodbye-Fnatic/2728|date=2009-07-31|title=Goodbye Fnatic|language={{Flag|fr}} French|author=guBBs|publisher=[[VaKarM]]}}</ref>
+*October 13th - '''Fnatic''' sign the players of former ''[[Counter-Strike: Source|Source]]'' team [[4Kings]]: [[AirRaid]], [[proph]], [[xertion]], [[Kajsk1ng]] and [[Blaze (Dutch player)|Blaze]] join. <ref name="Former 4Kings">{{cite web|url=http://www.vakarm.net/news/read/Un-retour-aux-sources/1423|date=2009-10-13|title=Un retour aux sources|trans_title=A return to the roots|language={{Flag|fr}} French|author=guBBs|publisher=[[VaKarM]]}}</ref>
+
+|content7=
+*January 6th - [[Gux]] leaves '''Fnatic'''; he is replaced by [[THREAT]]. <ref name="GUX leaves">{{cite web|url=https://www.hltv.org/news/3489/gux-leaves-fnatic|title=Gux leaves fnatic|date=2010-01-06|author=Luís "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref><ref name="THREAT joins">{{cite web|url=https://www.hltv.org/news/3490/fnatic-sign-threat|title=fnatic sign threat|date=2010-01-06|author=Luís "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref>
+*January 18th - '''Fnatic''' bid farewell to their final ''[[Counter-Strike: Source|Source]]'' team. <ref name="Fnatic css end">{{cite web|url=https://www.facebook.com/fnatic/posts/260384525783?match=c291cmNl|date=2010-01-18|title=We bid farewell to our Counter Strike: Source team|author=Fnatic|publisher=Facebook}}</ref>
+*July 11th - '''Fnatic''' release [[THREAT]]. <ref name="THREAT leaves">{{cite web|url=https://www.hltv.org/news/4715/fnatic-release-threat|title=fnatic release threat|date=2010-07-11|author=Luís "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref> 
+*July 14th - [[Gux]] rejoins '''Fnatic'''. <ref name="Gux rejoin">{{cite web|url=https://www.hltv.org/news/4742/fnatic-explain-gux-situation|title=fnatic explain GuX situation|date=2010-07-14|author=Luís "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref>
+*December 7th - [[f0rest]], [[GeT_RiGhT]] and [[Gux]] leave '''Fnatic''', which sign [[Delpan]] and [[Xizt]]; the former two join [[SK Gaming]]. <ref name="f0rest and GeT RiGhT leave">{{cite web|url=https://www.hltv.org/news/5817/sk-announce-new-squad|title=SK announce new squad|date=2010-12-07|author=[[Pus]]|publisher=[[HLTV]]}}</ref><ref name="Delpan and Xizt join">{{cite web|url=https://www.hltv.org/news/5816/fnatic-sign-delpan-and-xizt|title=fnatic sign Delpan and Xizt|date=2010-12-07|author=[[Pus]]|publisher=[[HLTV]]}}</ref>
+*December 10th - '''Fnatic''' sign [[pita]]. <ref name="pita joins">{{cite web|url=https://www.hltv.org/news/5826/pita-transfers-to-fnatic|title=pita transfers to fnatic|date=2010-12-10|author=Marc "[[Nix0n]]" Winther|publisher=[[HLTV]]}}</ref>
+
+|content8=
+*May 29th - [[Delpan]] leaves '''Fnatic''' to join [[SK Gaming]] while still being under contract. <ref name="Delpan leaves">{{cite web|url=https://www.hltv.org/news/6898/official-sk-sign-delpan|title=Official: SK sign Delpan|date=2011-05-29|author=Luís "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref>
+*June 10th - '''Fnatic''' sign [[Gux]] and [[Manne]]; [[pita]] leaves. <ref name="Gux and Manne join">{{cite web|url=https://www.hltv.org/news/6943/official-fnatic-sign-gux-manne|title=Official: fnatic sign Gux & manne|date=2011-06-10|author=Marc "[[Nix0n]]" Winther|publisher=[[HLTV]]}}</ref>
+*June 21st - '''Fnatic''' replace [[Manne]] with [[pita]]. <ref name="pita rejoins">{{cite web|url=https://www.hltv.org/news/7029/fnatic-remove-manne-pita-returns|title=fnatic remove manne, pita returns|date=2011-06-21|author=Marc "[[Nix0n]]" Winther|publisher=[[HLTV]]}}</ref>
+*September 8th - [[dsn]] announces his retirement. <ref name="dsn retire">{{cite web|url=https://www.hltv.org/news/7450/dsn-retirement-confirmed|title=dsn retirement confirmed|date=2011-09-08|author=Marc "[[Nix0n]]" Winther|publisher=[[HLTV]]}}</ref>
+*September 9th - [[Friis]] joins '''Fnatic'''. <ref name="Friis joins">{{cite web|url=https://www.hltv.org/news/7452/official-friis-joins-fnatic|title=Official: Friis joins fnatic|date=2011-09-09|author=Marc "[[Nix0n]]" Winther|publisher=[[HLTV]]}}</ref>
+
+|content9=
+*January 29th - [[pita]] announces his retirement. <ref name="pita retire">{{cite web|url=https://www.hltv.org/news/8121/pita-retires-from-fnatic|title=pita retires from fnatic|date=2012-01-29|author=Marc "[[Nix0n]]" Winther|publisher=[[HLTV]]}}</ref>
+*January 30th - [[MODDII]] joins '''Fnatic'''. <ref name="MODDII joins">{{cite web|url=https://www.hltv.org/news/8129/fnatic-add-moddii-as-fifth|title=pfnatic add MODDII as fifth|date=2012-01-30|author=Marc "[[Nix0n]]" Winther|publisher=[[HLTV]]}}</ref>
+*March 10th - [[cArn]] announces his retirement. <ref name="cArn retire">{{cite web|url=https://www.hltv.org/news/8238/carn-to-retire-after-iem6-wc|title=cArn to retire after IEM6 WC|date=2012-03-04|author=[[Pus]]|publisher=[[HLTV]]}}</ref>
+*March 25th - [[karrigan]] joins '''Fnatic'''. <ref name="Karrigan joins">{{cite web|url=https://www.hltv.org/news/8355/karrigan-signs-with-fnatic|title=karrigan signs with fnatic|date=2012-03-25|author=Marc "[[Nix0n]]" Winther|publisher=[[HLTV]]}}</ref>
+*June 23rd - [[Gux]] announces his retirement. <ref name="Gux retire">{{cite web|url=https://www.hltv.org/news/8727/gux-retires-from-fnatic-and-cs|title=Gux retires from fnatic and CS|date=2012-06-23|author=Marc "[[Nix0n]]" Winther|publisher=[[HLTV]]}}</ref>
+*June 26th - [[trace]] joins '''Fnatic'''. <ref name="Trace joins">{{cite web|url=https://www.hltv.org/news/8734/fnatic-sign-trace|title=fnatic sign trace|date=2012-06-26|author=Marc "[[Nix0n]]" Winther|publisher=[[HLTV]]}}</ref>
+*August 10th - [[Xizt]] leaves '''Fnatic''' to join [[Ninjas in Pyjamas]]. <ref name="Xizt leaves">{{cite web|url=https://www.hltv.org/news/8917/nip-returns-for-csgo|title=NiP returns for CS:GO|date=2012-08-10|author=Marc "[[Nix0n]]" Winther|publisher=[[HLTV.]]}}</ref>
+*August 29th - [[FYRR73]] joins '''Fnatic'''. <ref name="FYRR73 joins">{{cite web|url=https://www.hltv.org/news/9009/fyrr73-joins-fnatic|title=FYRR73 joins fnatic|date=2012-08-29|author=Marc "[[Nix0n]]" Winther|publisher=[[HLTV]]}}</ref>
+*November 19th - '''Fnatic''' announce [[Rytter]] as a replacement for [[FYRR73]] in preparation for their first ''[[Counter-Strike: Global Offensive]]'' showing. <ref name="+Rytter">{{cite web|url=https://www.hltv.org/news/9558/fnatic-replace-fyrr73-with-rytter|title=fnatic replace FYRR73 with Rytter|date=2012-11-19|author=Luís "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref>
+*December 10th -  [[karrigan]] and [[moddii]] depart from '''Fnatic'''. <ref name="karrigan and MODDII depart from fnatic">{{cite web|url=https://www.hltv.org/news/9716-karrigan-moddii-depart-fnatic|title=karrigan & moddii depart fnatic|date=2012-12-10|author=Tomi "[[lurppis]]" Kovanen|publisher=[[HLTV]]}}</ref>
+
+|content10=
+*January 8th - '''Fnatic''' sign [[Xyp9x]]; they also bring in [[JOKERN]] as a stand-in. <ref name="fnatic add Xyp9x, JOKERN">{{cite web|url=https://www.hltv.org/news/9834/fnatic-add-xyp9x-jokern|title=fnatic add Xyp9x, JOKERN|date=2013-01-08|author=Luís "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref>
+*February 27th - [[MODDII]] and [[stingeR]] are announced as replacements for [[Rytter]] and [[JOKERN]]. <ref name="fnatic land MODDII, stingeR">{{cite web|url=https://www.hltv.org/news/10126/fnatic-land-moddii-stinger|title=fnatic land MODDII, stingeR|date=2013-02-27|author=Luís "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref>
+*May 20th - [[karrigan]] replaces [[stingeR]]. <ref name="karrigan replaces stingeR in fnatic">{{cite web|url=https://www.hltv.org/news/10722/karrigan-replaces-stinger-in-fnatic|title=karrigan replaces stingeR in fnatic|date=2013-05-20|author=Luís "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref>
+*July 2nd -  [[MODDII]] leaves '''Fnatic'''. <ref name="fnatic confirm MODDII departure">{{cite web|url=https://www.hltv.org/news/10913/fnatic-confirm-moddii-departure|title=fnatic confirm MODDII departure|date=2013-07-02|author=Luís "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref>
+*July 9th - '''Fnatic''' release their [[:Category:Denmark|Danish]] ''[[Counter-Strike: Global Offensive|Global Offensive]]'' lineup. <ref name="fnatic release CS:GO team">{{cite web|url=https://play.esea.net/news/12905|title=fnatic release CS:GO team; two join CphWolves|date=2013-07-09|author=[[Few]]|publisher=[[ESEA.net]]}}</ref>
+*August 6th - '''Fnatic''' sign the roster of [[SY_b]] consisting of [[JW]], [[flusha]], [[schneider]], [[Devilwalk]], and [[MODDII]]. <ref name="SY_b">{{cite web|url=https://www.hltv.org/n/11101|title=fnatic sign ex-Epsilon|date=2013-08-06|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*November 12th - [[pronax]] replaces [[MODDII]]. <ref name="fnatic sign pronax; MODDII out">{{cite web|url=https://www.hltv.org/news/11681/fnatic-sign-pronax-moddii-out|title=fnatic sign pronax; MODDII out|date=2013-11-12|author=Luís "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref>
+*December 1st - '''Fnatic''' win [[DreamHack Winter 2013]] after beating [[Ninjas in Pyjamas]] 2-1 in the grand final.
+
+|content11=
+*June 30th - '''Fnatic''' announce the signing of [[KRiMZ]] and [[olofm]], [[schneider]]'s departure, and [[Devilwalk]]'s move to coach. <ref name="KRiMZ and olofm join fnatic">{{cite web|url=https://www.hltv.org/news/12713-krimz-and-olofm-join-fnatic|title=KRiMZ and olofm join fnatic|date=2014-06-30|author=Milan "[[Striker (Czech journalist)|Striker]]" Švejda|publisher=[[HLTV]]}}</ref>
+
+|content12=
+*March 15th - '''Fnatic''' win [[ESL One: Katowice 2015]] after beating [[Ninjas in Pyjamas]] 2-1 in the grand final.
+*May 31st - [[Devilwalk]] steps down from his coach role and leaves '''Fnatic''' in order to reunite with [[schneider]] in [[1337]]. A few days later, it is confirmed that former [[Team Property]] coach [[vuggo]] will be joining the team as coach, after previously working as an analyst at [[ESL One: Katowice 2015]]. <ref name="Devilwalk leaves fnatic">{{cite web|url=https://www.hltv.org/news/15058-fnatic-confirm-devilwalk-exit|title=Devilwalk leaves fnatic|date=2015-05-31|author=Luís "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref>
+*August 23rd - '''Fnatic''' win [[ESL One: Cologne 2015]] after beating [[Team EnVyUs]] 2-0 in the grand final.
+*November 12th - [[pronax]] leaves the team, [[dennis]] joins as his replacement for an undisclosed fee. <ref name="pronax out dennis in">{{cite web|url=https://www.hltv.org/news/16361-fnatic-sign-dennis-pronax-out|title=fnatic sign dennis; pronax out|date=2015-11-12|author=Luís "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref>
+
+|content13=
+*April 8th - '''Fnatic''' announce that [[PlesseN]] has joined as a temporary stand-in for [[olofmeister]] while he deals with the wrist/hand issues that caused the team to pull out of [[DreamHack/2016/Malmo|DreamHack Masters Malmö]]. <ref name="fnatic sign a temporary player">{{cite web|url=http://www.fnatic.com/content/96648/fnatic-cs-go-official-update|title=Fnatic sign PlesseN, a temporary player|date=2016-04-08|author=WillOKelly}}</ref>
+*April 26th - [[wenton]] announces his departure from [[Team Preparation]] in order to join '''Fnatic''' on a temporary basis to stand-in for [[olofmeister]] and to replace [[PlesseN]]. <ref name="wenton to join fnatic">{{cite web|url=https://www.hltv.org/news/17654-wenton-to-join-fnatic|title=wenton to join fnatic|date=2016-04-26|author=Luís "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref>
+*June 13th - [[olofmeister]] announces his return after he recovered from his wrist injury. <ref name="olofmeister to return in ELEAGUE">{{cite web|url=https://www.hltv.org/news/18041-olofmeister-to-return-in-eleague|title=olofmeister to return in ELEAGUE|date=2016-06-13|author=Michal "[[stich]]" Malachowski|publisher=[[HLTV]]}}</ref>
+*August 15th - [[flusha]], [[JW]] and [[KRiMZ]] leave for [[GODSENT]] while [[twist]] and [[Lekr0]] join; [[wenton]] moves to the active line-up. <ref name="fnatic lose three">{{cite web|url=https://www.hltv.org/news/18410-fnatic-and-godsent-change-three|date=2016-08-15|title=fnatic and GODSENT change three|author=Milan "[[Striker (Czech journalist)|Striker]]" Švejda|publisher=[[HLTV]]}}</ref>
+*August 22nd - [[vuggo]] moves to manager, [[Jumpy]] joins as the new coach. <ref name="vuggo to manager, Jumpy coach">{{cite web|url=https://www.facebook.com/fnatic/photos/a.107427857589.94423.5985827589/10154605131777590/?type=3&theater|date=2016-08-22|title=Jimmy “Jumpy” Berndtsson will be joining the team as Head Coach|publisher='''Fnatic'''}}</ref>
+*October 24th - [[Lekr0]] and [[KRiMZ]] are swapped again; '''Fnatic''' regain their Legends spot for the [[ELEAGUE/2017/Major|ELEAGUE Major 2017]]. <ref name="+KRiMZ 2016">{{cite web|url=https://www.facebook.com/fnatic/photos/p.10154817268692590/10154817268692590/?type=3&theater|date=2016-10-24|title=We're happy to announce the return of Freddy “KRiMZ” Johansson|publisher='''Fnatic'''}}</ref> 
+*November 3rd - '''Fnatic''' replace [[wenton]] with [[disco doplan]]. <ref name="doplan in wenton out">{{cite web|url=http://fragbite.se/cs/news/39874/fnatic-acquire-disco-doplan-im-anxious-to-start-playing|title=Fnatic acquire disco doplan: "I'm anxious to start playing"|date=2016-11-03|author=André 'rich' Åkerblom|publisher=[[Fragbite.se]]}}</ref>
+
+|content14=
+*February 4th - '''Fnatic''' and [[GODSENT]] once again swap players, with [[flusha]] and [[JW]] returning to the former, and [[twist]] and [[disco doplan]] joining the latter. <ref name="JW and flusha return to fnatic">{{cite web|url=http://www.fnatic.com/content/96797|date=2017-02-04|title=Fnatic & Godsent Transfer Agreement|author=Robert "[[Inz]]" Wylie|publisher='''Fnatic'''}}</ref>
+*August 20th - [[olofmeister]] transfers to [[FaZe Clan]]; [[Golden]] is promoted to the main roster. [[Samuelsson]] is also promoted as Team Manager from [[Fnatic Academy]]. <ref name="olof to faze and golden promoted">{{cite web|url=https://fnatic.com/articles/cs-go-roster-update-olofmeister-departs|title=CS:GO Roster Update: Olofmeister Departs|author=Matthew|publisher='''Fnatic'''}}</ref>
+*August 21st - '''Fnatic''' trade [[dennis]] for [[Lekr0]] from [[GODSENT]]. <ref name="Lekr0 in dennis out">{{cite web|url=https://fnatic.com/articles/cs-go-roster-update-welcome-back-lekr0|date=2017-08-21|title=CS:GO Roster Update: Welcome Back, Lekr0!|author=Matthew|publisher='''Fnatic'''}}</ref>
+
+|content15=
+*May 25th - '''Fnatic''' sign [[Xizt]] and bench [[Lekr0]]. <ref name="Xizt joins Fnatic">{{cite web|url=https://fnatic.com/articles/csgo-the-return-of-xizt|date=2018-05-25|title=The Return of Xizt|publisher='''Fnatic'''}}</ref>
+*June 5th - [[Lekr0]] joins [[Ninjas in Pyjamas]]. <ref name="Lekr0 joins NiP">{{cite web|url=https://nip.gl/article/lekr0-arrives-to-ninjas-in-pyjamas/|date=2018-06-05|title=Lekr0 Arrives to Ninjas in Pyjamas!|author=Lukas "[[Kameeleon]]" Berć|publisher=[[Ninjas in Pyjamas]]}}</ref>
+*June 17th - [[draken (William Sundin)|draken]] replaces [[Golden]] in the lineup, and the latter goes inactive. <ref name="draken joins Fnatic">{{cite web|url=https://fnatic.com/articles/csgo-welcome-draken-thank-you-golden|date=2018-06-17|title=CSGO - Welcome Draken; Thank you Golden|publisher='''Fnatic'''}}</ref>
+*August 8th - [[Golden]] signs to [[Cloud9]]. <ref name="Golden joins Cloud9">{{cite web|url= http://cloud9.gg/news/csgo-golden|date=2018-08-08|title=Cloud9 Signs GOLDEN to CSGO Roster|publisher= [[Cloud9]]}}</ref>
+*September 21st - [[flusha]] is benched from the lineup. <ref name="flusha benched">{{cite web|url=https://fnatic.com/articles/csgo-post-faceit-major-roster-update|title=Post-FACEIT Major Roster Update|date=2018-09-21|publisher='''Fnatic'''}}</ref>
+*September 25th - [[flusha]] leaves the organisation to join [[Cloud9]]. <ref name="C9 flusha">{{cite web|url=http://cloud9.gg/news/csgo-flusha-styko|title=Cloud9 CS:GO Sign flusha, Release STYKO|date=2018-09-25|author=John Nomis|publisher=[[Cloud9]]}}</ref>
+*October 2nd - [[twist]] joins the team in the place of [[draken (William Sundin)|draken]], who is benched. <ref name="twist returns">{{cite web|url=https://fnatic.com/articles/csgo-twist-returns|title=twist Returns|date=2018-10-02|author=Brendan|publisher='''Fnatic'''}}</ref>
+*October 2nd - [[ScreaM_(Belgian_player)|ScreaM]] announces that he will continue to stand-in with '''Fnatic''' after having previously played with the team during [[ESL/One/2018/New_York|ESL One: New York 2018]].  <ref name="scream stand-in">{{cite web|url=https://twitter.com/nV_ScreaM_/status/1047137340966260736|date=2018-10-02|title=Im going to keep stand-in with Fnatic. Don’t know for how long|author=[[ScreaM_(Belgian_player)|ScreaM]]}}</ref> 
+*October 17th - '''Fnatic''' sign [[Brollan]] and move [[ScreaM_(Belgian_player)|ScreaM]] to a reserve position until the end of October. <ref name="+Brollan">{{cite web|archiveurl=https://web.archive.org/web/20190525054616/https://www.fnatic.com/articles/csgo-brollan-becomes-our-fifth/|archivedate=2019-05-25|url=https://www.fnatic.com/articles/csgo-brollan-becomes-our-fifth|title=Brollan becomes our fifth|date=2018-10-17|publisher='''Fnatic'''}}</ref>
+*October 26th - [[draken (William Sundin)|draken]] leaves '''Fnatic''' to join [[Red Reserve]]. <ref name="draken leaves">{{cite web|url=https://twitter.com/drakenCSGO/status/1055915030716338176|title=Happy to be apart of @RedReserve, playing DHW Qualifier atm|date=2018-10-26|author=[[draken (William Sundin)|draken]]}}</ref>
+*November 1st - [[ScreaM_(Belgian_player)|ScreaM]]'s reserve contract expires and he becomes a free agent. <ref name="+Brollan"/>
+
+|content16=
+*February 1st - [[JW]] and [[KRIMZ]] sign three-year contract extensions with '''Fnatic'''. <ref name="Three more years">{{cite web|url=https://twitter.com/FNATIC/status/1091397211735425025|title=Three more years|date=2019-02-01|author='''Fnatic'''}}</ref>
+*August 21st - [[Xizt]] and [[twist]] are benched after '''Fnatic''' fail to qualify for the [[StarLadder/2019/Major|StarLadder Berlin Major 2019]]. <ref name="xizt and twist benched">{{cite web|url=https://fnatic.com/articles/csgo-a-new-phase-for-csgo|title=A New Phase for CSGO|date=2019-08-21|author=Brendan|publisher='''Fnatic'''}}</ref>
+*September 3rd - '''Fnatic''' part ways with their coach, [[Jumpy]]. [[Samuelsson]] takes over the role of coach. <ref name="Jumpy leaves">{{cite web|url=https://fnatic.com/articles/csgo-a-coaching-update|title=A Coaching Update|date=2019-09-03|publisher='''Fnatic'''}}</ref>
+*September 16th - '''Fnatic''' sign [[flusha]] and acquire [[Golden]] on a loan from [[Cloud9]]. <ref name="flusha golden return">{{cite web|url=https://fnatic.com/articles/csgo-the-not-so-newcomers|title=The not-so newcomers|date=2019-09-16|publisher='''Fnatic'''}}</ref>
+*September 27th - [[twist]] is acquired by [[Ninjas in Pyjamas]]. <ref name="nip twist">{{cite web|url=https://shop.nip.gl/blogs/news/plot-twist-we-recruit-an-awp-er-cs-go-roster-update|title=Plot twist: we recruit an AWP:er - CS:GO Roster Update|date=2019-09-27|publisher=[[Ninjas in Pyjamas]]}}</ref>
+
+|content17=
+*January 16th - '''Fnatic''' part ways with [[Xizt]]. <ref name="Xizt leaves 2020">{{cite web|url=https://twitter.com/FNATIC/status/1217891519408922624|title=A farewell|date=2020-01-16|author='''Fnatic'''}}</ref>
+*January 17th - '''Fnatic''' sign [[Golden]] on a permanent basis. <ref name="Golden joins permamently">{{cite web|url=https://twitter.com/FNATIC/status/1218261863286366210|title=Welcome Golden, but permanently this time|date=2020-01-17|author='''Fnatic'''}}</ref>
+*September 8th - '''Fnatic''' sign [[Kevve (Swedish player)|Kevve]] as an analyst. <ref name="kevve analyst">{{cite web|url=https://twitter.com/FNATIC/status/1303334102674931714|title=Today we welcome a new analyst as the latest addition to our CS:GO backroom team|date=2020-09-08|author='''Fnatic'''}}</ref>
+
+|content18=
+*January 8th - '''Fnatic''' bench [[flusha]]. <ref name="flusha bench">{{cite web|url=https://twitter.com/fnatic/status/1347559011114217472?s=21|title=Robin "@flusha" Rönnquist has been transferred to the inactive roster of our CS:GO team|date=2021-01-08|author='''Fnatic'''}}</ref>
+*January 12th - '''Fnatic''' sign [[Jackinho]]. <ref name="+Jackinho">{{cite web|url=https://twitter.com/fnatic/status/1349053879942602759|title=@Jackinhocs joins Fnatic CS:GO|date=2021-01-12|author='''Fnatic'''}}</ref>
+*March 18th - [[Brollan]] signs a three-year contract extension with '''Fnatic''', keeping him tied to the organization until 2024. <ref name="Brollan contract">{{cite web|url=https://twitter.com/FNATIC/status/1372625700017037318|date=2021-03-18|title=Here's to 3 more years of @Brollan!|author='''Fnatic'''}}</ref>
+*April 12th - [[flusha]] is acquired by an undisclosed team. <ref name="-flusha 2021">{{cite web|url=https://fnatic.com/articles/flusha-leaves-fnatic|title=Flusha Leaves Fnatic|date=2021-04-12|author=[[Clement Murphy]]|publisher='''Fnatic'''}}</ref>
+*April 22nd - '''Fnatic''' sign [[Peppzor]]. <ref name="+Peppzor">{{cite web|url=https://fnatic.com/articles/the-future-of-fnatic-cs-go/|title=The Future of Fnatic CS:GO|date=2021-04-22|author=[[Clement Murphy]]|publisher='''Fnatic'''}}</ref>
+*July 6th - '''Fnatic''' bench [[Golden]]. <ref name="Golden bench 2021">{{cite web|url=https://fnatic.com/news/golden-moved-to-inactive-roster|title=Golden Moved to Inactive Roster|date=2021-07-06|publisher='''Fnatic'''}}</ref>
+*July 19th - [[Peppzor]] and [[Kevve_(Swedish_player)|Kevve]], the team's analyst, are transferred to [[Fnatic Rising]]. [[Samuelsson]] undertakes a team director role within the organization. <ref name="-pep -kev">{{cite web|url=https://twitter.com/FNATIC/status/1417091944216465411|title=As we build towards a new era of Fnatic CS:GO, we're excited to introduce our Season One Fnatic Rising roster|date=2021-07-19|author='''Fnatic'''}}</ref>
+*July 20th - '''Fnatic''' bench [[JW]]. <ref name="JW bench 2021">{{cite web|url=https://fnatic.com/news/jw-moves-to-inactive-roster|title=JW Moves to Inactive Roster|date=2021-07-20|publisher='''Fnatic'''}}</ref>
+*August 3rd - '''Fnatic''' sign [[ALEX (British player)|ALEX]] and acquire [[mezii]] from [[Endpoint]]. <ref name="+ALEX +mezii">{{cite web|url=https://fnatic.com/news/alex-and-mezii-join-fnatic-csgo|title=Alex and Mezii join Fnatic CS:GO|date=2021-08-03|publisher='''Fnatic'''}}</ref>
+*August 10th - '''Fnatic''' sign [[keita]] as their strategic coach as [[Samuelsson]] fully transitions to an organizational role. <ref name="+keita">{{cite web|url=https://fnatic.com/news/keita-joins-fnatic-csgo-pro-team|title=Keita Joins Fnatic CS:GO Pro Team|date=2021-08-10|publisher='''Fnatic'''}}</ref>
+*October 9th - '''Fnatic''' bench [[Jackinho]]. <ref name="Jackinho bench">{{cite web|url=https://twitter.com/FNATIC/status/1446822765806374915|title=CSGO Roster Update: @Jackinhocs has been moved to the substitute roster|date=2021-10-09|author='''Fnatic'''}}</ref>
+*October 14th - '''Fnatic''' release [[JW]]. <ref name="-JW 2021">{{cite web|url=https://twitter.com/JW1/status/1448662923123957781|title=THANK YOU @FNATIC|date=2021-10-14|author=[[JW]]}}</ref>
+*October 15th - '''Fnatic''' sign [[smooya]] on a three-month trial. <ref name="+smooya (T)">{{cite web|url=https://twitter.com/FNATIC/status/1448981991760621576|title=CS:GO Roster Update: We're excited to welcome back @smooyacs to our AWP position for a 3 month trial with extension rights|date=2021-10-15|author='''Fnatic'''}}</ref>
+*November 29th - '''Fnatic''' release [[Jackinho]]. <ref name="-Jackinho">{{cite web|url=https://twitter.com/FNATIC/status/1465320467833708555|title=Today we say our final farewells to @Jackinhocs|date=2021-11-29|author='''Fnatic'''}}</ref>
+*December 14th - '''Fnatic''' part ways with [[Golden]]. <ref name="-Golden">{{cite web|url=https://twitter.com/FNATIC/status/1470757070341296130|title=Today, we bid our final farewells to @goldenmajk|date=2021-12-14|author='''Fnatic'''}}</ref>
+
+|content19=
+*February 21st - '''Fnatic''' bench [[smooya]] and promote [[regali]] from [[Fnatic Rising]]. <ref name="+regali">{{cite web|url=https://fnatic.com/news/smooya-moves-to-inactive-roster|title=SMOOYA MOVES TO INACTIVE ROSTER|date=2022-02-21|publisher='''Fnatic'''}}</ref>
+*March 3rd - '''Fnatic''' part ways with [[smooya]] as he enters free agency. <ref name="-smooya">{{cite web|url=https://www.hltv.org/news/33369/smooya-enters-free-agency|title=smooya enters free agency|date=2022-03-03|author=[[Rizzolini]]|publisher=[[HLTV]]}}</ref>
+*March 22nd - [[Brollan]] is acquired by [[Ninjas in Pyjamas]]. <ref name="-Brollan">{{cite web|url=https://fnatic.com/news/brollan-departs-fnatic|title=Brollan Departs Fnatic|date=2022-03-22|publisher='''Fnatic'''}}</ref><ref name="Brollan NIP">{{cite web|url=https://nip.gl/pages/right-place-right-time|title=Right place, right time|date=2022-03-22|publisher=[[Ninjas in Pyjamas]]}}</ref>
+*March 24th - '''Fnatic''' move [[regali]] back to [[Fnatic Rising|the academy team]] and add [[poizon]] on trial and [[Peppzor]] as a stand-in. <ref name="March 2022">{{cite web|url=https://twitter.com/FNATIC/status/1506997420026118150|title=CS:GO Roster Update|date=2022-03-24|author='''Fnatic'''}}</ref>
+*May 19th - '''Fnatic''' bench [[ALEX (British player)|ALEX]] and [[poizon]] while [[Peppzor]] returns to [[Fnatic Rising|the academy team]]. <ref name="May 2022">{{cite web|url=https://fnatic.com/news/fnatic-csgo-roster-update|title=Fnatic CS:GO Roster Update|date=2022-05-19|publisher='''Fnatic'''}}</ref>
+*June 1st - '''Fnatic''' acquire [[nicoodoz]] and [[roeJ]] from [[Copenhagen Flames]]. <ref name="+cphf duo">{{cite web|url=https://fnatic.com/news/fnatic-csgo-welcomes-nicoodoz-and-roej|title=Fnatic CS:GO Roster Updates|date=2022-06-01|publisher='''Fnatic'''}}</ref>
+*August 5th - '''Fnatic''' acquire [[FASHR]] from [[ECSTATIC]]. <ref name="+FASHR">{{cite web|url=https://fnatic.com/news/fnatic-csgo-welcomes-fashr|title=Fnatic CS:GO Welcomes FASHR|date=2022-08-05|publisher='''Fnatic'''}}</ref>
+*August 15th - [[poizon]] leaves '''Fnatic''' following the expiration of his contract. <ref name="-poiz">{{cite web|url=https://twitter.com/poizonCSGO/status/1559203967216848896|title=Heyo, since my contract expired with @FNATIC i am now free agent and open to offers|date=2022-08-15|author=[[poizon]]}}</ref>
+
+|content20=
+*January 6th - [[keita]] and [[Samuelsson]] sign one-year contract extensions with '''Fnatic''', keeping them tied to the organization until the end of 2023. <ref>{{cite web|url=https://fnatic.com/news/2023-csgo-update|title=2023 CS:GO Update|date=2023-01-06|publisher='''Fnatic'''}}</ref>
+*June 30th - [[FASHR]] is acquired by [[OG]]. <ref name="-FASHR">{{cite web|url=https://twitter.com/FNATIC/status/1674802923954487296|title=CS Update: Today we bid farewell to Dion @itsFASHR Derksen from the roster as he departs for his new home at @OGcsgo|date=2023-06-30|author='''Fnatic'''}}</ref>
+*July 4th - '''Fnatic''' bench [[nicoodoz]]. <ref name="nicoodoz bench">{{cite web|url=https://twitter.com/FNATIC/status/1676229522549620737|title=CS Team Update: With the ongoing changes to our CS team, we bid our farewell to @nicoodoz as he is moved to the bench whilst he assesses his current opportunities|date=2023-07-04|author='''Fnatic'''}}</ref>
+*July 6th - '''Fnatic''' sign [[afro]] and [[dexter]]. <ref name="dex afro">{{cite web|url=https://twitter.com/FNATIC/status/1676954365415002115|title=WELCOME @afro_csgo AND @dextersjourney|date=2023-07-06|author='''Fnatic'''}}</ref>
+*July 30th - [[nicoodoz]] is acquired by [[Preasy Esport]]. <ref name="-nicoodoz">{{cite web|url=https://twitter.com/PreasyEsport/status/1685636369920745473|title=He's here and he's more electric than ever!|date=2023-07-30|author=[[Preasy Esport]]}}</ref>
+*November 2nd - '''Fnatic''' part ways with [[mezii]]. <ref name="-mezii">{{cite web|url=https://twitter.com/FNATIC/status/1720062672274673807|title=CS2 UPDATE|date=2023-11-02|author='''Fnatic'''}}</ref>
+*November 11th - [[roeJ]] is acquired by [[Preasy Esport]]. <ref name="-roej">{{cite web|url=https://twitter.com/FNATIC/status/1723324550195150861|title=As we continue the process of rebuilding our CS2 roster with the ambition of competing against the very best, today we say farewell to Fredrik ‘Roej’ Jørgensen|date=2023-11-11|author='''Fnatic'''}}</ref>
+*November 24th - '''Fnatic''' bench [[dexter]]. <ref name="dexter bench">{{cite web|url=https://twitter.com/FNATICCS2/status/1728096311554023462|title=ROSTER UPDATE: As we continue to rebuild and restructure our CS2 roster, Christopher “dexter” Nong has been moved to the inactive roster|date=2023-11-24|author='''Fnatic'''}}</ref>
+*November 27th - '''Fnatic''' acquire [[bodyy]] from [[Team Falcons]], [[matys]] from [[Team Sampi]], and [[kyuubii]] from [[Sangal Esports]]. <ref name="+bmk">{{cite web|url=https://fnatic.com/community/3526-fnatic-cs2-roster-update|title=FNATIC CS2 Roster Update|date=2023-11-27|publisher='''Fnatic'''}}</ref>
+*December 12th - [[dexter]] is acquired by [[Grayhound Gaming]]. <ref name="-dexter">{{cite web|url=https://twitter.com/FNATICCS2/status/1734500230115008564 |title=Best of luck @dextersjourney!|date=2023-12-12|author='''Fnatic'''}}</ref>
+
+|content21=
+*May 14th - '''Fnatic''' bench [[kyuubii]] and acquire [[blameF]] from [[Astralis]]. <ref name="+blamef">{{cite_web|url=https://fnatic.com/news/2024-cs2-roster-update|title=2024 CS2 Roster Update|date=2024-05-14|publisher='''Fnatic'''}}</ref>
+*May 15th - '''Fnatic''' sign [[Independent]] as an assistant coach. <ref name="+Independent">{{cite web|url=https://twitter.com/FNATICCS2/status/1790731069236351447|date=2024-05-15|title=Join us in welcoming Miks '@independentmcs' Siliņš as the Assistant Coach of FNATIC CS|author='''Fnatic'''}}</ref>
+*September 23rd - '''Fnatic''' bench [[afro]] and acquire [[nawwk]] on loan from [[BLEED Esports]]. <ref name="afro bench">{{cite web|url=https://fnatic.com/news/welcoming-nawwk-to-the-fnatic-cs2-roster|title=Welcoming @nawwk to the Fnatic CS2 Roster|date=2024-09-23|publisher='''Fnatic'''}}</ref>
+*December 12th - '''Fnatic''' part ways with [[keita]]. <ref name="-keita">{{cite web|url=https://x.com/FNATICCS2/status/1867239293556510833|title=Today we say farewell to Coach @keitaCSGO as we move in a new direction for 2025|date=2024-12-12|author='''Fnatic'''}}</ref>
+*December 31st - '''Fnatic''' release [[afro]]. <ref name="-afro">{{cite web|url=https://x.com/FNATICCS2/status/1867610626106814680|title=Today we say farewell to @afro_csgo and wish him the best of luck on his next endeavors|date=2024-12-13|author='''Fnatic'''}}</ref><ref name="-afro date">{{cite web|url=https://x.com/afro_csgo/status/1867617303820656846|title=Hey guys|date=2024-12-13|author=[[afro]]}}</ref>
+
+|content22=
+*January 2nd - '''Fnatic''' bench [[bodyy]]. <ref name="bodyy bench">{{cite web|url=https://x.com/FNATIC/status/1874820217844719962|title=As we begin the new year, we will be moving @bodyy to the inactive roster|date=2025-01-02|author='''Fnatic'''}}</ref>
+*January 8th - '''Fnatic''' bench [[nawwk]]. <ref name="nawwk bench">{{cite web|url=https://x.com/FNATICCS2/status/1877023758701256829|title=As we continue into 2025 and approach the new season, we've made the decision to move @nawwkcs to the inactive roster|date=2025-01-08|author='''Fnatic'''}}</ref>
+*January 10th - '''Fnatic''' sign [[fear]] and acquire [[Burmylov]] from [[MOUZ NXT]] while [[kyuubii]] is acquired by [[BIG]]. <ref name="ukrainian duo">{{cite web|url=https://fnatic.com/news/2025-cs2-update|title=2025 CS2 Roster Update|date=2025-01-10|publisher='''Fnatic'''}}</ref><ref name="-kyuubii">{{cite web|url=https://x.com/bigclangg/status/1877762333629387150|title=The wait is finally over!|date=2025-01-10|author=[[BIG]]}}</ref>
+*January 11th - '''Fnatic''' sign [[casle]] as coach. <ref name="+casle">{{cite web|url=https://x.com/FNATICCS2/status/1878109665000628568|title=To complete our 2025 CS2 roster|date=2025-01-11|author='''Fnatic'''}}</ref>
+*January 25th - [[nawwk]] is acquired by [[BC.Game Esports]]. <ref name="-nawwk">{{cite web|url=https://x.com/BCGameEsports/status/1883122733288173828|title=Can he hit the shot?|date=2025-01-25|author=[[BC.Game Esports]]}}</ref>
+*February 3rd - '''Fnatic''' release [[bodyy]]. <ref name="-bodyy">{{cite web|url=https://x.com/bodyy/status/1886452306939420691|title=Today marks the end of my journey with @FNATIC|date=2025-02-03|author=[[bodyy]]}}</ref>
+*March 21st - '''Fnatic''' bench [[Burmylov]] and acquire [[jambo]] from [[Passion UA]] as his replacement. <ref name="Burmylov bench">{{cite web|url=https://x.com/FNATIC/status/1903164226463731852|title=This news means we'll be moving Denys “Burmylov” Buraga to our in-active roster|date=2025-03-21|author='''Fnatic'''}}</ref><ref name="+jambo">{{cite web|url=https://x.com/FNATIC/status/1903164223493923178|title=Today, we're very excited to introduce Dmytro “jambo” Semera to our CS2 roster|date=2025-03-21|author='''Fnatic'''}}</ref>
+*May 8th - '''Fnatic''' bench [[casle]] while [[Independent]] takes over as interim coach. <ref name="casle bench">{{cite web|url=https://x.com/fnaticcs2/status/1920448726008500500|title=Following internal reviews and discussions with @casleCSGO regarding the team’s long-term structure and direction, he will be moved to the inactive roster|date=2025-05-08|author='''Fnatic'''}}</ref><ref name="ind interim">{{cite web|url=https://x.com/FNATICCS2/status/1920448729380794710|title=In the interim, @independentmcs will serve as coach as we battle on at Tippsport Conquest of Prague continuing this evening|date=2025-05-08|author='''Fnatic'''}}</ref>
+*July 7th - '''Fnatic''' release [[Burmylov]]. <ref name="-Burmylov">{{cite web|url=https://x.com/FNATICCS2/status/1942255752111849931|title=Best of luck in the future @Burmylov!|date=2025-07-07|author='''Fnatic'''}}</ref>
+*July 11th - [[matys]] is acquired by an undisclosed organization, later revealed to be [[G2 Esports]]. <ref name="-matys">{{cite web|url=https://x.com/FNATICCS2/status/1943704214602920412|title=Today we’re announcing @matys176's departure from Fnatic|date=2025-07-11|author='''Fnatic'''}}</ref>
+*July 28th - '''Fnatic''' acquire [[CYPHER]] from [[BC.Game Esports]]. <ref name="+cypher">{{cite web|url=https://x.com/FNATICCS2/status/1949821863762313295|title=We’re excited to announce that Cai ‘Cypher’ Watson will be joining the Fnatic CS2 team!|date=2025-07-28|author='''Fnatic'''}}</ref>
+*July 30th - '''Fnatic''' promote [[Independent]] to head coach on a permanent basis. <ref name="independent coach">{{cite web|url=https://x.com/FNATICCS2/status/1950572143105687885|title=Ahead of the upcoming Major cycle, we’re happy to confirm that after a strong interim spell, Miks ‘Independent’ Siliņš will step up as Coach of Fnatic CS2|date=2025-07-30|author='''Fnatic'''}}</ref>
+*October 10th - '''Fnatic''' bench [[CYPHER]] and acquire [[jackasmo]] on loan from [[Passion UA]] until the end of the season as his replacement. <ref name="CYPHER bench jackasmo loan">{{cite web|url=https://x.com/fnaticcs2/status/1976634834693873969|title=Ahead of our opening match at the CS Asia Championship against paiN Gaming next week, @jackASM0 joins the roster on loan until the end of the season, stepping in for @cyphercsgo_ for the duration of the tournament|date=2025-10-10|author='''Fnatic'''}}</ref>
+*November 17th - '''Fnatic''' loan [[CYPHER]] to [[500]] until the end of the season. <ref name="cypher 500">{{cite web|url=https://x.com/FNATICCS2/status/1990404775368659127|title=Today we're announcing our loan agreement with @500esports to take on @cyphercsgo_ for the remainder of the season|date=2025-11-17|author='''Fnatic'''}}</ref>
+
+|content23=
+*January 2nd - '''Fnatic''' part ways with [[CYPHER]]. <ref name="-CYPHER">{{inside source|date=2026-01-02|source=CYPHER}}</ref>
+*January 9th - '''Fnatic''' sign [[maden]] while [[blameF]] is acquired by [[BIG]]. <ref name="+maden -blameF">{{cite web|url=https://x.com/FNATICCS2/status/2009611217812258938|title=As we approach the 2026 season and a new Major cycle, we’re announcing a change to our Counter-Strike team|date=2026-01-09|author='''Fnatic'''}}</ref><ref name="blameF BIG">{{cite web|url=https://bigclan.gg/big-sign-blamef-tizian-returns-as-assistant-coach/|title=Major signing: BIG sign blameF from fnatic as Captain/IGL|date=2026-01-09|publisher=[[BIG]]}}</ref>
+*March 18th - '''Fnatic''' bench [[maden]] and acquire [[Br4tkO]] from [[Lazer Cats]] as his replacement. <ref name="maden bench +Br4tkO">{{cite web|url=https://x.com/FNATICCS2/status/2034314895106212172|title=We’re making a change to our CS roster ahead of BC.Game Masters & Draculan|date=2026-03-18|author='''Fnatic'''}}</ref>
+*April 23rd - '''Fnatic''' release [[maden]]. <ref name="-maden">{{cite web|url=https://x.com/madennCS/status/2047291103607468166|title=I’m now officially a FREE AGENT and open to new opportunities|date=2026-04-23|author=[[maden]]}}</ref>
+*June 5th - '''Fnatic''' bench [[KRIMZ]]. <ref name="KRIMZ bench">{{cite web|url=https://fnatic.com/news/krimz-update|title=Freddy “KRIMZ” Johansson steps away from Fnatic CS roster|date=2026-06-05|publisher='''Fnatic'''}}</ref>
+* June 22nd - [[KRIMZ]] is acquired by [[EYEBALLERS]]. <ref name="-KRIMZ">{{cite web|url=https://x.com/EYEBALLERS/status/2069096710568132811|title=Welcome home, Freddy|date=2026-06-22|author=[[EYEBALLERS]]}}</ref>
+* June 23rd - '''Fnatic''' acquire [[jackasmo]] from [[Passion UA]] on a permanent basis. <ref name="jackasmo sign">{{cite web|url=https://x.com/FNATICCS2/status/2069428975735054582|title=Jackasmo Contract News when|date=2026-06-23|author='''Fnatic'''}}</ref>
+* July 1st - '''Fnatic''' acquire [[cairne]] from [[Ninjas in Pyjamas]]. <ref name="+cairne">{{cite web|url=https://x.com/FNATICCS2/status/2072319441669406769|title=The wait's finally over|date=2026-07-01|author='''Fnatic'''}}</ref>
+* July 9th - '''Fnatic''' bench [[Br4tkO]] and acquire [[mazay]] from [[Team Spirit Academy]] as his replacement. <ref name="Br4tkO bench">{{cite web|url=https://x.com/FNATICCS2/status/2075267748431597696|title=With this move rounding out our 5, @br4tkocs will be moving to our inactive roster|date=2026-07-09|author='''Fnatic'''}}</ref><ref name="+mazay">{{cite web|url=https://x.com/FNATICCS2/status/2075267743406805147|title=Cat is well and truly out of the bag on this one!|date=2026-07-09|author='''Fnatic'''}}</ref>
+* October 15th - '''Fnatic''' release [[Br4tkO]]. <ref name="-Br4tkO">{{cite web|url=https://x.com/FNATICCS2/status/2110702267221365112|title=Following his time on the bench, we have released Viktor ‘Br4tkO’ Kondratets from his contract effective immediately|date=2026-10-15|author='''Fnatic'''}}</ref>
+}}
+
+==Player Roster==
+{{Tabs dynamic
+|name1={{GameNoLink/cs2}}&nbsp;CS2
+|name2={{GameNoLink/csgo}}&nbsp;CS:GO
+|name3={{GameNoLink/css}}&nbsp;CS:S
+|name4={{GameNoLink/cs16}}&nbsp;CS
+|This=1
+
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=ua|id=fear|igl=y|name=Rodion Smyk|joindate=2025-01-10 <ref name="ukrainian duo"/>}}
+|{{Person|flag=ua|id=jambo|name=Dmytro Semera|joindate=2025-03-21 <ref name="+jambo"/>}}
+|{{Person|flag=ua|id=jackasmo|name=Mykyta Skyba|joindate={{Abbr|2025-10-10|Was on loan from Passion UA until 2026-06-23}} <ref name="CYPHER bench jackasmo loan"/><ref name="jackasmo sign"/>}}
+|{{Person|flag=ua|id=cairne|name=Artem Mushynskyi|joindate=2026-07-01 <ref name="+cairne"/>}}
+|{{Person|flag=ua|id=mazay|name=Volodymyr Iorhachov|joindate=2026-07-09 <ref name="+mazay"/>}}
+|{{Person|flag=lv|id=Independent|name=Miks Siliņš|role=Coach|joindate={{Abbr|2025-05-08|Was an interim coach until 2025-07-30}} <ref name="ind interim"/><ref name="independent coach"/>}}
+}}
+
+===Inactive===
+{{Squad|status=inactive
+|{{Person|flag=dk|id=casle|role=Coach|name=Peter Ardenskjold|joindate=2025-01-11 <ref name="+casle"/>|inactivedate=2025-05-08 <ref name="casle bench"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=ua|id=Br4tkO|name=Viktor Kondratets|joindate=2026-03-18 <ref name="maden bench +Br4tkO"/>|inactivedate=2026-07-09 <ref name="Br4tkO bench"/>|leavedate=2026-10-15 <ref name="-Br4tkO"/>|newteam=}}
+|{{Person|flag=se|id=KRIMZ|name=Freddy Johansson|joindate=2016-10-24 <ref name="+KRiMZ 2016"/>|inactivedate=2026-06-05 <ref name="KRIMZ bench"/>|leavedate=2026-06-22 <ref name="-KRIMZ"/>|newteam=eyeballers}}
+|{{Person|flag=me|id=maden|name=Pavle Bošković|joindate=2026-01-09 <ref name="+maden -blameF"/>|inactivedate=2026-03-18 <ref name="maden bench +Br4tkO"/>|leavedate=2026-04-23 <ref name="-maden"/>|newteam=biga}}
+|{{Person|flag=dk|id=blameF|name=Benjamin Bremer|joindate=2024-05-14 <ref name="+blamef"/>|leavedate=2026-01-09 <ref name="+maden -blameF"/><ref name="blameF BIG"/>|newteam=big}}
+|{{Person|flag=uk|id=CYPHER|name=Cai Watson|joindate=2025-07-28 <ref name="+cypher"/>|inactivedate=2025-10-10 <ref name="CYPHER bench jackasmo loan"/><ref name="cypher 500"/>|leavedate=2026-01-02 <ref name="-CYPHER"/>|newteam=Monte}}
+|{{Person|flag=sk|id=matys|name=Matúš Šimko|joindate=2023-11-27 <ref name="dex afro"/>|leavedate=2025-07-11 <ref name="-matys"/>|newteam=g2}}
+|{{Person|flag=ua|id=Burmylov|name=Denys Buraha|joindate=2025-01-10 <ref name="ukrainian duo"/>|inactivedate=2025-03-21 <ref name="Burmylov bench"/>|leavedate=2025-07-07 <ref name="-Burmylov"/>|newteam=kono.ecf}}
+|{{Person|flag=fr|id=bodyy|igl=y|name=Alexandre Pianaro|joindate=2023-11-27 <ref name="+bmk"/>|inactivedate=2025-01-02 <ref name="bodyy bench"/>|leavedate=2025-02-03 <ref name="-bodyy"/>|newteam=3dmax}}
+|{{Person|flag=se|id=nawwk|team=bleed esports|role=Loan|name=Tim Jonasson|joindate=2024-09-23 <ref name="afro bench"/>|inactivedate=2025-01-08 <ref name="nawwk bench"/>|leavedate=2025-01-25 <ref name="-nawwk"/>|newteam=bc.game esports}}
+|{{Person|flag=de|id=kyuubii|name=Can Ali|joindate=2023-11-27 <ref name="+bmk"/>|inactivedate=2024-05-14 <ref name="+blamef"/>|leavedate=2025-01-10 <ref name="-kyuubii"/>|newteam=big}}
+|{{Person|flag=fr|id=afro|name=Aurélien Drapier|joindate=2023-07-06 <ref name="dex afro"/>|inactivedate=2024-09-23 <ref name="afro bench"/>|leavedate=2024-12-31 <ref name="-afro"/><ref name="-afro date"/>|newteam=persona grata}}
+|{{Person|flag=uk|id=keita|role=Strategic Coach|name=Jamie Hall|joindate=2021-08-10 <ref name="+keita"/>|leavedate=2024-12-12 <ref name="-keita"/>}}
+|{{Person|flag=au|id=dexter|igl=y|name=Christopher Nong|joindate=2023-07-06 <ref name="dex afro"/>|inactivedate=2023-11-24 <ref name="dexter bench"/>|leavedate=2023-12-12 <ref name="-dexter"/>|newteam=ghg}}
+|{{Person|flag=dk|id=roeJ|name=Fredrik Jørgensen|joindate=2022-06-01 <ref name="+cphf duo"/>|leavedate=2023-11-11 <ref name="-roej"/>|newteam=preasy esport}}
+|{{Person|flag=uk|id=mezii|name=William Merriman|joindate=2021-08-03 <ref name="+ALEX +mezii"/>|leavedate=2023-11-02 <ref name="-mezii"/>|newteam=vit}}
+}}
+
+|content2=
+===Former===
+{{Tabs dynamic
+|name1={{FlagNoLink|SE}} {{FlagNoLink|UK}} {{FlagNoLink|EU}} 2013 – 2023
+|name2={{FlagNoLink|DK}} 2012 – 2013
+|This=1
+
+|content1=
+{{Squad|status=former|title=Former Players
+|{{Person|flag=dk|id=nicoodoz|name=Nico Tamjidi|joindate=2022-06-01 <ref name="+cphf duo"/>|inactivedate=2023-07-04 <ref name="nicoodoz bench"/>|leavedate=2023-07-30 <ref name="-nicoodoz"/>|newteam=preasy esport}}
+|{{Person|flag=nl|id=FASHR|name=Dion Derksen|joindate=2022-08-05 <ref name="+FASHR"/>|leavedate=2023-06-30 <ref name="-FASHR"/>|newteam=OG}}
+|{{Person|flag=uk|id=ALEX|link=ALEX (British player)|igl=y|name=Alexander McMeekin|joindate=2021-08-03 <ref name="+ALEX +mezii"/>|inactivedate=2022-05-19 <ref name="May 2022"/>|leavedate=2022-??-??|newteam=inactive}}
+|{{Person|flag=bg|id=poizon|role=Trial|name=Valentin Vasilev|joindate=2022-03-24 <ref name="March 2022"/>|inactivedate=2022-05-19 <ref name="May 2022"/>|leavedate=2022-08-15 <ref name="-poiz"/>|newteam=tsm}}
+|{{Person|flag=se|id=Peppzor|role=Stand-in|team=Fnatic Rising 2021|name=Peppe Borak|joindate=2022-03-24 <ref name="March 2022"/>|leavedate=2022-05-19 <ref name="May 2022"/>|newteam=fncr}}
+|{{Person|flag=ro|id=regali|name=Iulian Harjău|joindate=2022-02-21 <ref name="+regali"/>|leavedate=2022-03-24 <ref name="March 2022"/>|newteam=FNCR}}
+|{{Person|flag=se|id=Brollan|name=Ludvig Brolin|joindate=2018-10-17 <ref name="+Brollan"/>|leavedate=2022-03-22 <ref name="-Brollan"/><ref name="Brollan NIP"/>|newteam=NIP}}
+|{{Person|flag=uk|id=smooya|name=Owen Butterfield|joindate={{Abbr|2021-10-15|Was on trial until 2022-02-??}} <ref name="+smooya (T)"/>|inactivedate=2022-02-21 <ref name="+regali"/>|leavedate=2022-03-03 <ref name="-smooya"/>|newteam=itb|newrole=Stand-in}}
+|{{Person|flag=se|id=Golden|igl=y|name=Maikil Selim|joindate=2020-01-17 <ref name="Golden joins permamently"/>|inactivedate=2021-07-06 <ref name="Golden bench 2021"/>|leavedate=2021-12-14 <ref name="-Golden"/>|newteam=savage (swedish team) 2022}}
+|{{Person|flag=se|id=Jackinho|name=Jack Ström Mattsson|joindate=2021-01-12 <ref name="+Jackinho"/>|inactivedate=2021-10-09 <ref name="Jackinho bench"/>|leavedate=2021-11-29 <ref name="-Jackinho"/>|newteam=Coalesce}}
+|{{Person|flag=se|id=JW|name=Jesper Wecksell|joindate=2017-02-04 <ref name="JW and flusha return to fnatic"/>|inactivedate=2021-07-20 <ref name="JW bench 2021"/>|leavedate=2021-10-14 <ref name="-JW 2021"/>|newteam=eyeballers}}
+|{{Person|flag=se|id=Samuelsson|role=Coach|name=Andreas Samuelsson|joindate=2019-09-03 <ref name="Jumpy leaves"/>|leavedate=2021-08-10 <ref name="+keita"/>|newteam=FNC|newrole=Team Director}}
+|{{Person|flag=se|id=Peppzor|name=Peppe Borak|joindate=2021-04-22 <ref name="+Peppzor"/>|leavedate=2021-07-19 <ref name="-pep -kev"/>|newteam=FNCR}}
+|{{Person|flag=se|id=flusha|name=Robin Rönnquist|joindate=2019-09-16 <ref name="flusha golden return"/>|inactivedate=2021-01-08 <ref name="flusha bench"/>|leavedate=2021-04-12 <ref name="-flusha 2021"/>|newteam=GORILLAZ}}
+|{{Person|flag=se|id=Golden|igl=y|team=cloud9 orig|role=Loan|name=Maikil Selim|joindate=2019-09-16 <ref name="flusha golden return"/>|leavedate=2020-01-17 <ref name="Golden joins permamently"/>|newteam=FNC}}
+|{{Person|flag=se|id=Xizt|name=Richard Landström|joindate=2018-05-25 <ref name="Xizt joins Fnatic"/>|inactivedate=2019-08-21 <ref name="xizt and twist benched"/>|leavedate=2020-01-16 <ref name="Xizt leaves 2020"/>|newteam=DIG}}
+|{{Person|flag=se|id=twist|name=Simon Eliasson|joindate=2018-10-02 <ref name="twist returns"/>|inactivedate=2019-08-21 <ref name="xizt and twist benched"/>|leavedate=2019-09-27 <ref name="nip twist"/>|newteam=NiP}}
+|{{Person|flag=se|id=Jumpy|role=Coach|name=Jimmy Berndtsson|joindate=2016-08-22 <ref name="vuggo to manager, Jumpy coach"/>|leavedate=2019-09-03 <ref name="Jumpy leaves"/>|newteam=North|newrole=Coach}}
+|{{Person|flag=be|id=ScreaM|link=ScreaM (Belgian player)|role=Stand-in|name=Adil Benrlitom|joindate=2018-09-21 <ref name="flusha benched"/><ref name="scream stand-in"/>|inactivedate=2018-10-17 <ref name="+Brollan"/>|leavedate=2018-11-01 <ref name="+Brollan"/>|newteam=NoChance}}
+|{{Person|flag=se|id=draken|link=Draken (William Sundin)|name=William Sundin|joindate=2018-06-17 <ref name="draken joins Fnatic"/>|inactivedate=2018-10-02 <ref name="twist returns"/>|leavedate=2018-10-26 <ref name="draken leaves"/>|newteam=Red Reserve}}
+|{{Person|flag=se|id=flusha|name=Robin Rönnquist|joindate=2017-02-04 <ref name="JW and flusha return to fnatic"/>|inactivedate=2018-09-21 <ref name="flusha benched"/>|leavedate=2018-09-25 <ref name="C9 flusha"/>|newteam=C9}}
+|{{Person|flag=se|id=Golden|name=Maikil Selim|joindate=2017-08-20 <ref name="olof to faze and golden promoted"/>|inactivedate=2018-06-17 <ref name="draken joins Fnatic"/>|leavedate=2018-08-08 <ref name="Golden joins Cloud9"/>|newteam=C9}}
+|{{Person|flag=se|id=Lekr0|name=Jonas Olofsson|joindate=2017-08-21 <ref name="Lekr0 in dennis out"/>|inactivedate=2018-05-25 <ref name="Xizt joins Fnatic"/>|leavedate=2018-06-05 <ref name="Lekr0 joins NiP"/>|newteam=NiP}}
+|{{Person|flag=se|id=dennis|name=Dennis Edman|joindate=2015-11-12 <ref name="pronax out dennis in"/>|leavedate=2017-08-21 <ref name="Lekr0 in dennis out"/>|newteam=GODSENT}}
+|{{Person|flag=se|id=olofmeister|name=Olof Kajbjer|joindate={{abbr|2014-06-30|Was inactive from 2016-04-08 to 2016-06-13}} <ref name="KRiMZ and olofm join fnatic"/><ref name="fnatic sign a temporary player"/><ref name="olofmeister to return in ELEAGUE"/>|leavedate=2017-08-20 <ref name="olof to faze and golden promoted"/>|newteam=FaZe}}
+|{{Person|flag=se|id=disco doplan|name=Joakim Gidetun|joindate=2016-11-03 <ref name="doplan in wenton out"/>|leavedate=2017-02-04 <ref name="JW and flusha return to fnatic"/>|newteam=GODSENT}}
+|{{Person|flag=se|id=twist|name=Simon Eliasson|joindate=2016-08-15 <ref name="fnatic lose three"/>|leavedate=2017-02-04 <ref name="JW and flusha return to fnatic"/>|newteam=GODSENT}}
+|{{Person|flag=se|id=wenton|name=John Eriksson|joindate={{abbr|2016-04-26|Was a stand-in from 2016-04-26 to 2016-06-13, a substitute from 2016-06-13 to 2016-08-15}} <ref name="wenton to join fnatic"/><ref name="olofmeister to return in ELEAGUE"/><ref name="fnatic lose three"/>|leavedate=2016-11-03 <ref name="doplan in wenton out"/>|newteam=qwerty}}
+|{{Person|flag=se|id=Lekr0|name=Jonas Olofsson|joindate=2016-08-15 <ref name="fnatic lose three"/>|leavedate=2016-10-24 <ref name="+KRiMZ 2016"/>|newteam=GODSENT}}
+|{{Person|flag=se|id=vuggo|role=Coach|name=Viktor Jendeby|joindate=2015-06-05 <ref name="Devilwalk leaves fnatic"/>|leavedate=2016-08-22 <ref name="vuggo to manager, Jumpy coach"/>|newteam=FNC|newrole=Manager}}
+|{{Person|flag=se|id=JW|name=Jesper Wecksell|joindate=2013-08-06 <ref name="SY_b"/>|leavedate=2016-08-15 <ref name="fnatic lose three"/>|newteam=GODSENT}}
+|{{Person|flag=se|id=flusha|name=Robin Rönnquist|joindate=2013-08-06 <ref name="SY_b"/>|leavedate=2016-08-15 <ref name="fnatic lose three"/>|newteam=GODSENT}}
+|{{Person|flag=se|id=KRIMZ|name=Freddy Johansson|joindate=2014-06-30 <ref name="KRiMZ and olofm join fnatic"/>|leavedate=2016-08-15 <ref name="fnatic lose three"/>|newteam=GODSENT}}
+|{{Person|flag=se|id=PlesseN|role=Stand-in|name=Niclas Plessen|joindate=2016-04-08 <ref name="fnatic sign a temporary player"/>|leavedate=2016-04-26 <ref name="wenton to join fnatic"/>|newteam=Fnatic Academy}}
+|{{Person|flag=se|id=pronax|igl=y|name=Markus Wallsten|joindate=2013-11-12 <ref name="fnatic sign pronax; MODDII out"/>|leavedate=2015-11-12 <ref name="pronax out dennis in"/>|newteam=TA}}
+|{{Person|flag=se|id=Devilwalk|role=Coach|name=Jonatan Lundberg|joindate=2014-06-30 <ref name="KRiMZ and olofm join fnatic"/>|leavedate=2015-05-31 <ref name="Devilwalk leaves fnatic"/>|newteam=1337}}
+|{{Person|flag=se|id=schneider|name=Andreas Lindberg|joindate=2013-08-06 <ref name="SY_b"/>|leavedate=2014-06-30 <ref name="KRiMZ and olofm join fnatic"/>|newteam=F3}}
+|{{Person|flag=se|id=Devilwalk|name=Jonatan Lundberg|joindate=2013-08-06 <ref name="SY_b"/>|leavedate=2014-06-30 <ref name="KRiMZ and olofm join fnatic"/>|newteam=FNC|newrole=Coach}}
+|{{Person|flag=se|id=cArn|role=Coach|name=Patrik Sättermon|joindate=2013-08-06 <ref name="SY_b"/>|leavedate=2014-06-30 <ref name="KRiMZ and olofm join fnatic"/>|newteam=FNC|newrole=Organization}}
+|{{Person|flag=se|id=MODDII|name=Andreas Fridh|joindate=2013-08-06 <ref name="SY_b"/>|leavedate=2013-11-12 <ref name="fnatic sign pronax; MODDII out"/>|newteam=F3}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=se|id=f0rest|name=Patrik Lindberg|forflag=se|for=KRIMZ|forname=Freddy Johansson|tournament={{LeagueIconSmall/iem}} [[Intel Extreme Masters/2023/Dallas|IEM Dallas 2023]] <ref>{{cite web|url=https://twitter.com/FNATIC/status/1661312796452085761|title=Due to personal reasons and the limited time there is between events, @Krimz is unable to attend IEM Dallas|date=2023-05-24|author='''Fnatic'''}}</ref>}}
+{{Stand-in|flag=se|id=Peppzor|team=fncr|name=Peppe Borak|forflag=se|for=KRIMZ|forname=Freddy Johansson|tournament={{LeagueIconSmall/elisa}} [[Elisa/Masters/2022|Elisa Masters Espoo 2022]] <ref>{{cite web|url=https://twitter.com/Krimz/status/1592850064544010240|title=Hand injury..|date=2022-11-16|author=[[KRIMZ]]}}</ref>}}
+{{Stand-in|flag=se|id=HEAP|name=Ludvig Alonso|tournament={{LeagueIconSmall/republeague}} [[REPUBLEAGUE/Season_3|REPUBLEAGUE Season 3]]}}
+{{Stand-in|flag=se|id=f0rest|team=Dignitas 2021|name=Patrik Lindberg|tournament={{LeagueIconSmall/pinnacle}} [[Pinnacle_Cup/Championship|Pinnacle Cup Championship]] <ref>{{cite web|url=https://twitter.com/FNATIC/status/1534143232073932801|title=We're beyond excited to welcome back @f0rest to the Black & Orange as a stand-in for our upcoming appearance at the #PinnacleCup!|date=2022-06-07|author='''Fnatic'''}}</ref>}}
+{{Stand-in|flag=bg|id=poizon|name=Valentin Vasilev|forflag=ro|for=regali|forname=Iulian Harjău|tournament={{LeagueIconSmall/esl pro league 2019 new}} [[ESL/Pro_League/Season_15|ESL Pro League Season 15]] <small>''(Group Stage)''</small> <ref name="EPL S15"/>}}
+{{Stand-in|flag=se|id=Peppzor|team=FNCR|name=Peppe Borak|forflag=se|for=Brollan|forname=Ludvig Brolin|tournament={{LeagueIconSmall/esl pro league 2019 new}} [[ESL/Pro_League/Season_15|ESL Pro League Season 15]] <small>''(Group Stage)''</small> <ref name="EPL S15">{{cite web|url=https://twitter.com/FNATIC/status/1501528730925256712|title=Update on our CS:GO #ESLProLeague roster|date=2022-03-09|author='''Fnatic'''}}</ref>}}
+{{Stand-in|flag=fi|id=Banjo|team=FNCR|name=Matias Kivistö|forflag=se|for=KRIMZ|forname=Freddy Johansson|tournament={{LeagueIconSmall/esl pro league 2019 new}} [[ESL/Pro_League/Season_15|ESL Pro League Season 15]] <small>''(Group Stage)''</small> <ref name="EPL S15"/>}}
+{{Stand-in|flag=ro|id=regali|team=FNCR|name=Iulian Harjău|tournament={{LeagueIconSmall/elisa invitational}} [[Elisa/Invitational/2021/Fall|Elisa Invitational Fall 2021]] <ref>{{cite web|url=https://twitter.com/FNATIC/status/1448648603120009219|title=Fnatic CS:GO take to the #ElisaInvitational today vs @CPHFlames, and we're excited to temporarily welcome @regalicsgo to the main roster for today's matchup|date=2021-10-14|author='''Fnatic'''}}</ref>}}
+{{Stand-in|flag=se|id=Brollan|team=passions|name=Ludvig Brolin|forflag=se|for=KRIMZ|forname=Freddy Johansson|tournament={{LeagueIconSmall/wesg 2017}} [[World_Electronic_Sports_Games/2017/Europe|WESG 2017 Europe]]}}
+{{Stand-in|id=Jumpy|team=Fnatic 2015|flag=se|name=Jimmy Berndtsson|forflag=se|for=flusha|forname=Robin Rönnquist|tournament={{LeagueIconSmall/ecs orig}} [[Esports_Championship_Series/Season_4/Europe/Week_1-4#Week_4|ECS Season 4 - Europe]] <small>''(vs. [[G2]])''</small>}}
+{{Stand-in|flag=se|id=Jumpy|team=Fnatic 2015|name=Jimmy Berndtsson|forflag=se|for=dennis|forname=Dennis Edman|tournament={{LeagueIconSmall/eleague}} [[ELEAGUE/Season_2|ELEAGUE Season 2]]}}
+{{Stand-in|flag=se|id=vuggo|team=Fnatic orig|name=Viktor Jendeby|forflag=se|for=olofmeister|forname=Olof Kajbjer|tournament={{LeagueIconSmall/esl esea pro league orig}} [[ESL_ESEA/Pro_League/Season/II/Europe|ESL ESEA Pro League Season 2]] <small>''(Week 8, vs. [[mousesports|mouz]], [[Na`Vi]])''</small>}}
+{{Stand-in|flag=se|id=dennis|team=G2 Esports 2015|name=Dennis Edman|forflag=se|for=pronax|forname=Markus Wallsten|tournament={{LeagueIconSmall/esl esea pro league orig}} [[ESL_ESEA/Pro_League/Season/II/Europe|ESL ESEA Pro League Season 2]] <small>''(Week 4, vs. [[SK]])''</small>}}
+{{Stand-in|flag=se|id=dennis|team=G2 Esports 2015|name=Dennis Edman|forflag=se|for=KRiMZ|forname=Freddy Johansson|tournament={{LeagueIconSmall/esl esea pro league orig}} [[ESL_ESEA/Pro_League/Season/II/Europe|ESL ESEA Pro League Season 2]] <small>''(Week 1, vs. [[HellRaisers]], [[NiP]], [[TSM]])''</small>}}
+{{Stand-in|flag=se|id=schneider|team=1337|name=Andreas Lindberg|forflag=se|for=olofmeister|forname=Olof Kajbjer|tournament={{LeagueIconSmall/esl esea pro league orig}} [[ESL_ESEA/Pro_League/Season/I/Europe|ESL ESEA Pro League Season 1]] <small>''(Week 4, vs [[EnVyUs]])''</small>}}
+{{Stand-in|flag=no|id=cENTRYZ|name=Martin Brandal|for=KRIMZ|forflag=se|forname=Freddy Johansson|tournament={{LeagueIconSmall/esl esea pro league orig}} [[ESL_ESEA/Pro_League/Season/I/Europe|ESL ESEA Pro League Season 1]] <small>''(Week 4, vs. [[EnVyUs]])''</small>}}
+{{Stand-in|flag=se|id=schneider|team=Team Property original|name=Andreas Lindberg|forflag=se|for=KRIMZ|forname=Freddy Johansson|tournament=[[PGL/Championship_Series/Kick-Off_Season/Regular_Season|PGL CS:GO Championship Series Kick-off Season: Regular Season]] <small>''(vs. [[FlipSid3 Tactics|FlipSid3]])''</small>}}
+{{Stand-in|flag=se|id=vuggo|role=Analyst|name=Viktor Jendeby|tournament={{LeagueIconSmall/esl one orig}} [[ESL/One/2015/Katowice|ESL One: Katowice 2015]]}}
+{{Stand-in|flag=se|id=cArn|team=Fnatic orig|role=Coach|name=Patrik Sättermon|forflag=se|for=Devilwalk|forname=Jonatan Lundberg|tournament={{LeagueIconSmall/mlg}} [[MLG/Aspen_Invitational|MLG X Games Aspen Invitational]]}}
+{{Stand-in|flag=no|id=cENTRYZ|name=Martin Brandal|forflag=se|for=Devilwalk|forname=Jonatan Lundberg|tournament={{LeagueIconSmall/starseries}} [[StarLadder/StarSeries/VII/Round_Robin|StarLadder StarSeries VII - League Stage]] <small>''(vs. [[CPLAY]])''</small>}}
+}}
+
+|content2=
+{{Squad|status=former
+|{{Person|flag=dk|id=Friis|name=Michael Jørgensen|joindate=2012-11-19 <ref name="+Rytter"/>|leavedate=2013-07-09 <ref name="fnatic release CS:GO team"/>|newteam=Wolves}}
+|{{Person|flag=dk|id=trace|name=Martin Heldt|joindate=2012-11-19 <ref name="+Rytter"/>|leavedate=2013-07-09 <ref name="fnatic release CS:GO team"/>|newteam=retired}}
+|{{Person|flag=dk|id=Xyp9x|name=Andreas Højsleth|joindate=2013-01-08 <ref name="fnatic add Xyp9x, JOKERN"/>|leavedate=2013-07-09 <ref name="fnatic release CS:GO team"/>|newteam=Wolves}}
+|{{Person|flag=dk|id=karrigan|igl=y|name=Finn Andersen|joindate=2013-05-20 <ref name="karrigan replaces stingeR in fnatic"/>|leavedate=2013-07-09 <ref name="fnatic release CS:GO team"/>|newteam=Playing Ducks}}
+|{{Person|flag=se|id=MODDII|name=Andreas Fridh|joindate=2013-02-27 <ref name="fnatic land MODDII, stingeR"/>|leavedate=2013-07-02 <ref name="fnatic confirm MODDII departure"/>|newteam=Epsilon}}
+}}
+
+{{Squad|status=former|title=Former Players
+|{{Person|flag=no|id=stingeR|name=Lasse Midtstue|joindate=2013-02-27 <ref name="fnatic land MODDII, stingeR"/>|leavedate=2013-05-20 <ref name="karrigan replaces stingeR in fnatic"/>|newteam=retired}}
+|{{Person|flag=dk|id=JOKERN|name=Magnus Barthel|joindate=2013-01-08 <ref name="fnatic add Xyp9x, JOKERN"/>|leavedate=2013-02-27 <ref name="fnatic land MODDII, stingeR"/>|newteam=unu.AiN}}
+|{{Person|flag=dk|id=Rytter|igl=y|name=Dennis Rytter|joindate=2012-11-19 <ref name="+Rytter"/>|leavedate=2013-02-27 <ref name="fnatic land MODDII, stingeR"/>|newteam=Server-Forge}}
+|{{Person|flag=se|id=moddii|name=Andreas Fridh|joindate=2012-11-19 <ref name="+Rytter"/>|leavedate=2012-12-10 <ref name="karrigan and MODDII depart from fnatic"/>|newteam=FNC}}
+|{{Person|flag=dk|id=karrigan|name=Finn Andersen|joindate=2012-11-19 <ref name="+Rytter"/>|leavedate=2012-12-10 <ref name="karrigan and MODDII depart from fnatic"/>|newteam=mouz}}
+}}
+}}
+
+|content3=
+===Former===
+{{Tabs dynamic
+|name1={{FlagNoLink|nl}} 2009 – 2010
+|name2={{FlagNoLink|dk}} 2009
+|name3={{FlagNoLink|nl}} 2007 – 2008
+|This=1
+
+|content1=
+{{Squad|status=former
+|{{Person|flag=nl|id=Blaze|link=Blaze (Dutch player)|name=Quint Spierenburg|joindate=2009-10-13 <ref name="Former 4Kings"/>|leavedate=2010-01-18 <ref name="Fnatic css end"/>|newteam=retired}}
+|{{Person|flag=nl|id=Xertion|name=Milan Veeger|joindate=2009-10-13 <ref name="Former 4Kings"/>|leavedate=2010-01-18 <ref name="Fnatic css end"/>|newteam=Archaic Esports}}
+|{{Person|flag=nl|id=AirRaid|name=Mark Koks|joindate=2009-10-13 <ref name="Former 4Kings"/>|leavedate=2010-01-18 <ref name="Fnatic css end"/>|newteam=retired}}
+|{{Person|flag=nl|id=prophet|name=Sandor Munk|joindate=2009-10-13 <ref name="Former 4Kings"/>|leavedate=2010-01-18 <ref name="Fnatic css end"/>|newteam=retired}}
+|{{Person|flag=nl|id=Kajsk1ng|name=Kaj van Staalduinen|joindate=2009-10-13 <ref name="Former 4Kings"/>|leavedate=2010-01-18 <ref name="Fnatic css end"/>|newteam=MCA}}
+}}
+
+|content2=
+{{Squad|status=former
+|{{Person|flag=dk|id=staRfire|name=Nicolai Bjorkvig|joindate=2009-04-30 <ref name="Ministry of Defence"/>|leavedate=2009-07-31 <ref name="Goodbye Fnatic"/>|newteam=SoA}}
+|{{Person|flag=dk|id=ruggah|name=Casper Due|joindate=2009-04-30 <ref name="Ministry of Defence"/>|leavedate=2009-07-31 <ref name="Goodbye Fnatic"/>|newteam=SoA}}
+|{{Person|flag=dk|id=VH|name=Mads Andreassen|joindate=2009-04-30 <ref name="Ministry of Defence"/>|leavedate=2009-07-31 <ref name="Goodbye Fnatic"/>|newteam=SoA}}
+|{{Person|flag=dk|id=Herden|name=Malte Boelt|joindate=2009-04-30 <ref name="Ministry of Defence"/>|leavedate=2009-07-31 <ref name="Goodbye Fnatic"/>|newteam=SoA}}
+|{{Person|flag=dk|id=krogh|name=Casper Krogh|joindate=2009-04-30 <ref name="Ministry of Defence"/>|leavedate=2009-07-31 <ref name="Goodbye Fnatic"/>|newteam=SoA}}
+}}
+
+|content3=
+{{Squad|status=former
+|{{Person|flag=nl|id=Blaze|link=Blaze (Dutch player)|name=Quint Spierenburg|joindate=2007-02-18 <ref name="temp.css"/>|leavedate=2008-06-25 <ref name="Fnatic says Goodbye to CS:Source"/>|newteam=Berlin Allianz}}
+|{{Person|flag=nl|id=Xertion|name=Milan Veeger|joindate=2007-02-18 <ref name="temp.css"/>|leavedate=2008-06-25 <ref name="Fnatic says Goodbye to CS:Source"/>|newteam=Berlin Allianz}}
+|{{Person|flag=nl|id=AirRaid|name=Mark Koks|joindate=2007-02-18 <ref name="temp.css"/>|leavedate=2008-06-25 <ref name="Fnatic says Goodbye to CS:Source"/>|newteam=Crossed}}
+|{{Person|flag=nl|id=prophet|name=Sandor Munk|joindate=2007-02-18 <ref name="temp.css"/>|leavedate=2008-06-25 <ref name="Fnatic says Goodbye to CS:Source"/>|newteam=Crossed}}
+|{{Person|flag=nl|id=Darky|name=Luuk Verink|joindate=2007-02-18 <ref name="temp.css"/>|leavedate=2008-06-25 <ref name="Fnatic says Goodbye to CS:Source"/>|newteam=}}
+|{{Person|flag=nl|id=ylSs|name=Rutger Smeding|joindate=2008-02-11 <ref name="yISs replaces blaze"/>|leavedate=2008-06-25 <ref name="Fnatic says Goodbye to CS:Source"/>|newteam=}}
+}}
+
+{{Squad|status=former|title=Former Players
+|{{Person|flag=nl|id=neonice|name=Kevin Dumans|joindate=2007-02-18 <ref name="temp.css"/>|leavedate=2007-??-??|newteam=}}
+}}
+}}
+
+|content4=
+===Former===
+{{Squad|status=former
+|{{Person|flag=dk|id=Friis|name=Michael Jorgensen|joindate=2011-09-09 <ref name="Friis joins"/>|leavedate=2012-11-19 <ref name="+Rytter"/>|newteam=FNC}}
+|{{Person|flag=se|id=MODDII|name=Andreas Fridh|joindate=2012-01-30 <ref name="MODDII joins"/>|leavedate=2012-11-19 <ref name="+Rytter"/>|newteam=FNC}}
+|{{Person|flag=dk|id=karrigan|name=Finn Andersen|joindate=2012-03-25 <ref name="Karrigan joins"/>|leavedate=2012-11-19 <ref name="+Rytter"/>|newteam=FNC}}
+|{{Person|flag=dk|id=trace|name=Martin Heldt|joindate=2012-06-26 <ref name="Trace joins"/>|leavedate=2012-11-19 <ref name="+Rytter"/>|newteam=FNC}}
+|{{Person|flag=se|id=FYRR73|name=Emil Karlsson|joindate=2012-08-29 <ref name="FYRR73 joins"/>|leavedate=2012-11-19 <ref name="+Rytter"/>|newteam=retired}}
+}}
+{{Squad|status=former|title=Former Players
+|{{Person|flag=se|id=Xizt|igl=y|name=Richard Landström|joindate=2010-12-07 <ref name="Delpan and Xizt join"/>|leavedate=2012-08-10 <ref name="Xizt leaves"/>|newteam=NiP}}
+|{{Person|flag=se|id=Gux|name=Rasmus Ståhl|joindate=2011-06-10 <ref name="Gux and Manne join"/>|leavedate=2012-06-23 <ref name="Gux retire"/>|newteam=retired}}
+|{{Person|flag=se|id=cArn|igl=y|name=Patrik Sättermon|joindate=2006-01-05 <ref name="06 rebuild"/>|leavedate=2012-03-10 <ref name="cArn retire"/>|newteam=Fnatic|newrole=CGO}}
+|{{Person|flag=se|id=pita|name=Faruk Pita|joindate=2011-06-21 <ref name="pita rejoins"/>|leavedate=2012-01-29 <ref name="pita retire"/>|newteam=Team X (Swedish team)}}
+|{{Person|flag=se|id=dsn|name=Harley Örwall|joindate=2005-10-24 <ref name="+dsn"/>|leavedate=2011-09-08 <ref name="dsn retire"/>|newteam=retired}}
+|{{Person|flag=se|id=manne|name=Manne Nordqvist|joindate=2011-06-10 <ref name="Gux and Manne join"/>|leavedate=2011-06-21 <ref name="pita rejoins"/>|newteam=retired}}
+|{{Person|flag=se|id=pita|name=Faruk Pita|joindate=2010-12-10 <ref name="pita joins"/>|leavedate=2011-06-10 <ref name="Gux and Manne join"/>|newteam=FNC}}
+|{{Person|flag=se|id=Delpan|name=Marcus Larsson|joindate=2010-12-07 <ref name="Delpan and Xizt join"/>|leavedate=2011-05-29 <ref name="Delpan leaves"/>|newteam=SK}}
+|{{Person|flag=se|id=Gux|name=Rasmus Ståhl|joindate=2010-07-14 <ref name="Gux rejoin"/>|leavedate=2010-12-07 <ref name="Delpan and Xizt join"/>|newteam=Oslo Lions}}
+|{{Person|flag=se|id=GeT_RiGhT|name=Christopher Alesund|joindate=2009-01-19 <ref name="GeT_RiGhT replace ins"/>|leavedate=2010-12-07 <ref name="f0rest and GeT RiGhT leave"/>|newteam=SK}}
+|{{Person|flag=se|id=f0rest|name=Patrik Lindberg|joindate=2006-01-05 <ref name="06 rebuild"/>|leavedate=2010-12-07 <ref name="f0rest and GeT RiGhT leave"/>|newteam=SK}}
+|{{Person|flag=se|id=THREAT|name=Björn Pers|joindate=2010-01-06 <ref name="THREAT joins"/>|leavedate=2010-07-11 <ref name="THREAT leaves"/>|newteam=H2k}}
+|{{Person|flag=se|id=Gux|name=Rasmus Ståhl|joindate=2009-02-24 <ref name="Archi quit"/>|leavedate=2010-01-06 <ref name="GUX leaves"/>|newteam=H2k}}
+|{{Person|flag=se|id=Archi|name=Oscar Torgersen|joindate=2006-01-05 <ref name="06 rebuild"/>|leavedate=2009-02-24 <ref name="Archi quit"/>|newteam=retired}}
+|{{Person|flag=se|id=ins|name=Oskar Holm|joindate=2007-01-17 <ref name="+ins"/>|leavedate=2009-01-19 <ref name="GeT_RiGhT replace ins"/>|newteam=retired}}
+|{{Person|flag=se|id=Tentpole|name=Kristoffer Nordlund|joindate=2006-01-05 <ref name="06 rebuild"/>|leavedate=2007-01-17 <ref name="+ins"/>|newteam=Begrip}}
+|{{Person|flag=se|id=MegatoN|name=Abdiwahab Mohamed|joindate=2005-06-25 <ref name="CS"/>|leavedate=2006-01-05 <ref name="06 rebuild"/>|newteam=MYM}}
+|{{Person|flag=fi|id=diGitaL|name=Benjamin Hilden|joindate=2005-06-25 <ref name="CS"/>|leavedate=2006-01-05 <ref name="06 rebuild"/>|newteam=astralis (Finnish team)}}
+|{{Person|flag=se|id=Magix|name=Magnus Berndtsson|joindate=2005-06-25 <ref name="CS"/>|leavedate=2006-01-05 <ref name="06 rebuild"/>|newteam=Raw Gaming}}
+|{{Person|flag=se|id=zAFFe|name=Micke Säflund|joindate=2005-07-18 <ref name="+zAFFe"/>|leavedate=2006-01-05 <ref name="06 rebuild"/>|newteam=Raw Gaming}}
+|{{Person|flag=se|id=solido|name=Yousef Rihai|joindate=2005-06-25 <ref name="CS"/>|leavedate=2005-10-24 <ref name="+dsn"/>|newteam=MYM}}
+|{{Person|flag=no|id=XeqtR|team=NoA|role=Stand-in|name=Jørgen Johannessen|joindate=2005-06-25 <ref name="CS"/>|leavedate=2005-07-18 <ref name="+zAFFe"/>|newteam=NoA}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=uk|id=zr0|name=Samuel Mathews|role=Co-Founder, {{abbr|CEO|Chief Executive Officer}}|joindate=2004-07-23}}
+|{{Person|flag=uk|id=|name=Anne Mathews|role=Co-Founder, Director|joindate=2004-07-23}}
+|{{Person|flag=se|id=cArn|name=Patrik Sättermon|role={{abbr|CGO|Chief Gaming Officer}}|joindate=2012-03-10 <ref name="cArn retire"/>}}
+|{{Person|flag=se|id=Samuelsson|manager=y|name=Andreas Samuelsson|role=Team Director|joindate=2021-07-19 <ref name="-pep -kev"/>}}
+|{{Person|flag=ie|id=RossR|name=Ross Rooney|role=Strategic and Analytics Lead|manager=y|joindate=2022-09-?? <ref name="+RossR">{{inside source|source=RossR}}</ref>}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=lv|id=Independent|name=Miks Siliņš|role=Assistant Coach|joindate=2024-05-15 <ref name="+Independent"/>|leavedate=2025-05-08 <ref name="ind interim"/>|newteam=fnc|newrole=Interim Coach}}
+|{{Person|flag=se|id=|name=Jens Hofer|role=Sports Psychologist|joindate=2019-04-10 <ref>{{cite web|url=https://twitter.com/jensmhofer/status/1116006128683556864|date=2019-04-10|title=I have decided to return to Fnatic and will be working full time with the CS:GO team starting this month!|author=[[Jens Hofer]]}}</ref>|leavedate=2023-02-01 <ref>{{cite web|url=https://twitter.com/jensmhofer/status/1618947111990743040|date=2023-01-27|title=My time with Fnatic is coming to an end as my contract runs out in February|author=[[Jens Hofer]]}}</ref>|newteam=heroic|newteamdate=2025-02-08|newrole=Performance Coach}}
+|{{Person|flag=se|id=Kevve|link=Kevve (Swedish player)|name=Kevin Bohlin|role=Analyst|joindate=2020-09-08 <ref name="kevve analyst"/>|leavedate=2021-07-19 <ref name="-pep -kev"/>|newteam=Fnatic Rising}}
+|{{Person|flag=se|id=SmX|link=heroes:SmX|name=Filip Liljeström|role=Team Manager|joindate=2019-09-30 <ref>{{cite web|url=https://twitter.com/Liljestrom/status/1178656714494808065|date=2019-09-30|title=I've taken on a new position within @FNATIC as the CS:GO Team manager|author=[[heroes:SmX|SmX]]}}</ref>|leavedate=2021-04-03 <ref>{{cite web|url=https://twitter.com/Liljestrom/status/1378447169590546440|date=2021-04-03|title=I have decided to not renew my contract with @FNATIC and therefore my time with the CS:GO roster has come to an end|author=[[heroes:SmX|SmX]]}}</ref>|newteam=}}
+|{{Person|flag=nl|id=|name=Wouter Sleijffers|role={{abbr|CEO|Chief Executive Officer}}|joindate=2015-01-??|leavedate=2019-05-01 <ref>{{cite web|url=https://fnatic.com/news/fnatic-secures-19m-in-series-a-funding|date=2019-05-01|title=Fnatic secures $19m in Series A funding|publisher='''Fnatic'''}}</ref>}}
+|{{Person|flag=se|id=Samuelsson|name=Andreas Samuelsson|role=Manager|joindate=2017-08-20 <ref name="olof to faze and golden promoted"/>|leavedate=2019-09-03 <ref name="Jumpy leaves"/>|newteam=FNC|newrole=Coach}}
+|{{Person|flag=se|id=vuggo|name=Viktor Jendeby|role=Manager|joindate=2016-08-22 <ref name="vuggo to manager, Jumpy coach"/>|leavedate=2017-07-03 <ref>{{cite web|url=https://www.fnatic.com/articles/cs-go-vuggo-to-depart|date=2017-07-03|title=vuggo to depart|publisher='''Fnatic'''}}</ref>|newteam=fragbite}}
+|{{Person|flag=nl|id=tuxie|name=Roy Van den Hove|role=Manager|joindate=|leavedate=|newteam=}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=Fnatic}}
+|name2=Recent Matches|content2={{Team recent matches table|team=Fnatic}}
+}}
+
+==Trivia==
+* Fnatic was a founding member of the, now defunct, [[G7 Teams]]. <ref>{{cite web|url=https://web.archive.org/web/20070801231945/http://www.g7teams.com/pr/2006-08-08_g7teams_forms.pdf|title=G7 teams launched|author=[[G7 Teams]]|date=August 8, 2006|website=[[www.g7teams.com]]|accessdate=August 12, 2020}}</ref>
+* Fnatic are the first team to win a major on home soil ([[DreamHack Winter 2013]] in Jönköping, Sweden).
+* Fnatic are the first organization to win multiple ''[[Counter-Strike: Global Offensive]]'' [[Majors|major championships]], winning three ([[DreamHack Winter 2013]], [[ESL One: Katowice 2015]] and [[ESL One: Cologne 2015]]). They are also the first organization to have won back-to-back titles, being the latter two aforementioned events. 
+* Fnatic's former four-player core consisting of [[JW]], [[flusha]], [[olofmeister]] and [[KRIMZ]] is considered to be one of the best of all time in ''[[Counter-Strike: Global Offensive]]''.
+* Fnatic have had the biggest and longest "Legend status" streak, of 12 consecutive majors. They first obtained "Legend status" from the first major, [[DreamHack Winter 2013]] up until [[ELEAGUE/2018/Major|ELEAGUE Major: Boston 2018]]. They lost their "Legend status" at [[FACEIT/2018/Major|FACEIT Major: London 2018]] where they fell to [[HellRaisers]] 2:1 in the group stage decider before making the playoffs. The organization behind them are [[Virtus.pro]] who were able to hold their "Legend status" for 10 majors in a row.
+
+==Features==
+<div>
+*{{ExternalMediaLink
+|date=2021-08-06
+|link=https://www.hltv.org/news/32131/expert-take-fnatics-international-move-ft-ynk-launders-pimp
+|title=Expert take: fnatic's international move (ft. YNk, launders, Pimp)
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=Miscellaneous
+}}
+*{{ExternalMediaLink
+|date=2021-09-15
+|link=https://www.hltv.org/news/32380/what-esl-pro-league-taught-us-about-fnatics-new-roster
+|title=What ESL Pro League taught us about fnatic's new roster
+|by=Rizzolini
+|of=HLTV
+|event=ESL Pro League Season 14
+|event-link=ESL/Pro_League/Season_14
+|type=Miscellaneous
+}}
+<div>
+
+==Gallery==
+===Rosters===
+====Global Offensive====
+<gallery mode="packed-hover" heights="200px">
+Fnatic EPL S10 Finals.jpg|Fnatic at [[ESL/Pro_League/Season_10/Finals|ESL Pro League Season 10: Finals]]<br><small>From left to right:</small><br>[[KRIMZ]] · [[JW]] · [[Brollan]] · [[flusha]] · [[Golden]]
+Fnatic DHM Malmo 2019.jpg|Fnatic upon winning [[DreamHack/2019/Malmö|DreamHack Masters Malmö 2019]]<br><small>From left to right:</small><br>[[JW]] · [[Golden]] · [[flusha]] · [[Brollan]] · [[KRIMZ]] · [[Samuelsson]]
+Fnatic Katowice 2019.jpg|Fnatic at the [[IEM Katowice 2019|IEM Katowice Major 2019]]<br><small>From left to right:</small><br>[[twist]] · [[Brollan]] · [[Xizt]] · [[JW]] · [[KRIMZ]]
+Fnatic ESL ONE NY 2018.jpg|Fnatic at [[ESL/One/2018/New_York|ESL One: New York 2018]]<br><small>From left to right:</small><br>[[ScreaM_(Belgian_player)|ScreaM]] · [[KRIMZ]] · [[Xizt]] · [[Draken_(William_Sundin)|draken]] · [[JW]]
+Fnatic at ESL Cologne 2018.jpg|Fnatic at [[ESL/One/2018/Cologne|ESL One: Cologne 2018]]<br><small>From left to right:</small><br>[[flusha]] · [[Draken_(William_Sundin)|draken]] · [[JW]] · [[Xizt]] · [[KRIMZ]]
+Fnatic Boston Major 2018.jpg|Fnatic at [[ELEAGUE/2018/Major|ELEAGUE Major: Boston 2018]]<br><small>From left to right:</small><br>[[KRIMZ]] · [[Lekr0]] · [[JW]] · [[Golden]] · [[flusha]]
+Fnatic Dallas 2017.jpg|Fnatic at [[ESL/Pro_League/Season_5/Finals|ESL Pro League Season 5: Finals]]<br><small>From left to right:</small><br>[[JW]] · [[dennis]] · [[flusha]] · [[KRIMZ]] · [[olofmeister]]
+Fnatic Katowice 2017.jpg|Fnatic at [[IEM Katowice 2017]]<br><small>From left to right:</small><br>[[flusha]] · [[olofmeister]] · [[KRIMZ]] · [[dennis]] · [[JW]]
+Fnatic EL Major 2017.jpg|Fnatic at [[ELEAGUE/2017/Major|ELEAGUE Major: Atlanta 2017]]<br><small>From left to right:</small><br>[[twist]] · [[olofmeister]] · [[dennis]] · [[KRIMZ]] · [[disco doplan]]
+Fnatic ELEAGUE Season 2.jpeg|Fnatic at [[ELEAGUE/Season_2|ELEAGUE Season 2]]<br><small>From left to right:</small><br>[[disco doplan]] · [[olofmeister]] · [[Jumpy]] · [[KRIMZ]] · [[twist]]
+Fnatic ESL One NY 2016.jpg||Fnatic at [[ESL/One/2016/New_York|ESL One: New York 2016]]<br><small>From left to right:</small><br>[[dennis]] · [[olofmeister]] · [[wenton]] · [[twist]] · [[Lekr0]]
+Fnatic IEM Katowice 2016.jpg|Fnatic at [[IEM Katowice 2016]]<br><small>From left to right:</small><br>[[KRIMZ]] · [[JW]] · [[olofmeister]] · [[flusha]] · [[dennis]]
+Fnatic at DH Open Winter 2015.jpg|Fnatic at [[FACEIT/League/2015/Stage_3/Finals|FACEIT League 2015 Stage 3 Finals]]<br><small>From left to right:</small><br>[[olofmeister]] · [[dennis]] · [[flusha]] · [[KRIMZ]] · [[JW]]
+Fnatic at DH Cluj 2015.jpg|Fnatic at [[DreamHack/2015/Cluj-Napoca|DreamHack Open Cluj-Napoca 2015]]<br><small>From left to right:</small><br>[[JW]] · [[flusha]] · [[pronax]] · [[KRIMZ]] · [[olofmeister]]
+Fnatic Dreamhack Winter 2013.jpg|Fnatic after winning [[DreamHack/2013/Winter|DreamHack Winter 2013]]<br><small>From left to right:</small><br><small>(top)</small> [[flusha]] · [[JW]] · [[schneider]]<br><small>(bottom)</small> [[pronax]] · [[Devilwalk]]
+Fnatic ESL Major Series One - Fall 2013.jpg|Fnatic at [[ESL_Major_Series_One/Fall/Main_Event|ESL Major Series One - Fall 2013]]<br><small>From left to right:</small><br>[[flusha]] · [[MODDII]] · [[JW]] · [[Devilwalk]] · [[schneider]]
+Fnatic ESL Major Series One - Summer 2013.jpg|Fnatic at [[ESL/Major_Series_One/Summer_2013|ESL Major Series One - Summer 2013]]<br><small>From left to right:</small><br>[[Friis]] · [[MODDII]] · [[karrigan]] · [[Xyp9x]] · [[trace]]
+Fnatic ESL Major Series One - Spring 2013.jpg|Fnatic at [[ESL_Major_Series_One/Spring/Main_Event|ESL Major Series One - Spring 2013]]<br><small>From left to right:</small><br>[[Friis]] · [[Xyp9x]] · [[MODDII]] · [[stingeR]] · [[trace]]
+Fnatic at DreamHack Winter 2012.jpg|Fnatic at [[DreamHack/2012/Winter|DreamHack Winter 2012]]<br><small>From left to right:</small><br>[[trace]] · [[MODDII]] · [[Friis]] · [[Rytter]] · [[Karrigan]]
+</gallery>
+
+====Source====
+<gallery mode="packed-hover" heights="200px">
+Fnatic Source.jpg|Fnatic's first lineup<br><small>From left to right:</small><br>[[darky]] · [[Blaze (Dutch player)|Blaze]] · [[AirRaid]] · [[xertion]] · [[proph]]
+</gallery>
+
+====Counter-Strike====
+<gallery mode="packed-hover" heights="200px">
+Fnatic at K1 League 2012.jpeg|Fnatic at [[K1_League/2012/Season 2|K1 League 2012 Season 2]]<br><small>From left to right:</small><br>[[Friis]] · [[FYRR73]] · [[trace]] · [[MODDII]] · [[karrigan]]
+FNC @ DHS12.jpg|Fnatic at [[DreamHack/2012/Summer|DreamHack Summer 2012]]<br><small>From left to right:</small><br>[[Friis]] · [[MODDII]] · [[karrigan]] · [[Xizt]] · [[Gux]]
+Fnatic at 3rd Generation Intel Core Challenge.jpg|Fnatic at [[3rd Generation Intel Core Challenge]]<br><small>From left to right:</small><br>[[Friis]] · [[Xizt]] · [[MODDII]] · [[karrigan]] · [[Gux]]
+Fnatic at Dreamhack Winter 2011.jpg|Fnatic at [[DreamHack/2011/Winter|DreamHack Winter 2011]]<br><small>From left to right:</small><br>[[pita]] · [[Gux]] · [[cArn]] · [[Friis]] · [[Xizt]]
+Fnatic at IEM V European Championship Finals 2011.jpg|Fnatic at [[Intel_Extreme_Masters/Season_V/European_Championship_Finals|IEM V European Championship Finals 2011]]<br><small>From left to right:</small><br>[[dsn]] · [[Xizt]] · [[pita]] · [[Delpan]] · [[cArn]]
+Fnatic at e-Stars 2010.jpg|Fnatic at [[WEG/e-Stars/2010|WEG e-Stars 2010]]<br><small>From left to right:</small><br>[[dsn]] · [[Gux]] · [[cArn]] · [[GeT_RiGhT]] · [[f0rest]]
+Fnatic at WEM 2009.jpg|Fnatic at [[WEM/2009|World eSports Masters 2009]]<br><small>From left to right:</small><br>[[cArn]] · [[dsn]] · [[f0rest]] · [[GeT_RiGhT]] · [[THREAT]]
+Fnatic at IEM 3 2009.jpg|Fnatic at [[Intel_Extreme_Masters/Season_III/European_Championship_Finals|IEM III European Championship Finals]]<br><small>From left to right:</small><br>[[cArn]] · [[GeT_RiGhT]] · [[f0rest]] · [[dsn]] · [[Gux]]
+Fnatic at ESWC 2007 Swedish Qual.jpg|Fnatic at [[Electronic_Sports_World_Cup_Sweden/2007|ESWC 2007 Swedish Qualifier]]<br><small>From left to right:</small><br>[[ins]] · [[Archi]] · [[dsn]] · [[f0rest]] · [[cArn]]
+Fnatic at Dreamhack Summer 2006.jpg|Fnatic at [[DreamHack/2006/Summer|DreamHack Summer 2006]]<br><small>From left to right:</small><br>[[Tentpole]] · [[f0rest]] · [[dsn]] · [[Archi]] · [[cArn]]
+Fnatic at CPL Winter 2005.jpg|Fnatic at [[2005 CPL Winter Championship]]<br><small>From left to right:</small><br>[[MegatoN]] · [[zaffe]] · American fan · [[dsn]] · [[Magix]]<br><small>([[diGitaL]] is missing)</small>
+Fnatic at WEG3 EU Qual.jpg|Fnatic at [[WEG 2005 03 European Qualifier]]<br><small>From left to right:</small><br>[[MegatoN]] · [[diGitaL]] · [[solido]] · [[zaffe]] · [[Magix]]
+</gallery>
+
+===Logos===
+<gallery mode="packed" heights="200px">
+Fnatic.png|Original logo<br><small>(prior to November 17, 2015)</small>
+Fnaticlogo.png|Second logo<br><small>(prior to January 24, 2020)</small>
+</gallery>
+
+==References==
+{{Reflist|2}}
+{{Team roster}}

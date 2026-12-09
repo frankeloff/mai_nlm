@@ -1,0 +1,216 @@
+{{Liquipedia links/Aurora}}
+{{for|the Danish player|AurorA}}
+{{for|the Norwegian player|aurora}}
+{{Tabs static
+|name1={{Team|aurora gaming}}
+|name2={{Team|aurora young blood}}
+|This=1
+}}
+{{Tabs static
+|name1=Overview|link1=Aurora Gaming
+|name2=Results|link2=Aurora Gaming/Results
+|name3=Matches|link3=Aurora Gaming/Matches
+}}
+{{Infobox team
+|name=Aurora Gaming
+|image=Aurora Gaming 2025 full allmode.png
+|location=Serbia
+|location2=Turkey
+|region=eu
+|founders={{Flag|ru}} Valerii Kharitonov
+|ceo={{Flag|az}} Adalyat Mamedov
+|manager={{Flag|xx}} [[Lk-]]<br>{{Flag|tr}} [[Sunvita]]
+|igl={{Flag|mk}} [[kyxsan]]
+|coaches={{Flag|uk}} [[ashhh]]
+|analysts={{Flag|tr}} [[gAndhi]]
+|website=
+|csgo=y
+|cs2=y
+|twitch=auroragaming_tv
+|twitter=AuroraCS2_GG
+|instagram=auroragamingg
+|vk=auroragamingg
+|telegram=AuroraTeam
+|youtube=@Aurora_CS2
+|youtube2=@AuroraCS2
+|faceit=162baa30-8de0-4536-83fe-97abe7f4765b
+|privsteam=
+|created={{Org}}: 2022-03-01<br>{{CSGO}}: 2022-08-31
+|disbanded=
+}}
+
+
+'''Aurora Gaming''' is a [[:category:Serbia|Serbian]] professional esports organization.
+
+==Timeline==
+{{tabs dynamic
+|name1=2022
+|name2=2023
+|name3=2024
+|name4=2025
+|name5=2026
+|This=5
+
+|content1=
+*August 31st - '''Aurora Gaming''' enter ''Counter-Strike'' with the signings of [[delus1onn]], [[KaiR0N-]], [[Lack1]], [[RAiLWAY]], [[sugaR]], [[starix]] and [[bullet (Russian player)|bullet]], with the latter two joining as coach and assistant coach, respectively. <ref name="Aurora Gaming">{{cite web|url=https://twitter.com/TheAurora_GG/status/1564931004866760704|title=It's finally here|language={{Flag|ru}} Russian|date=2022-08-31|author='''Aurora Gaming'''}}</ref>
+*October 11th - '''Aurora Gaming''' part ways with [[RAiLWAY]]. <ref name="-RAiLWAY">{{cite web|url=https://vk.com/wall-179073747_917|title=FREE AGENT|date=2022-10-11|author=[[RAiLWAY]]}}</ref>
+*November 1st - '''Aurora Gaming''' part ways with [[sugaR]]. <ref name="-sugaR">{{cite web|url=https://twitter.com/TheAurora_GG/status/1587441812632993793|title=Today we bid farewell to @sugaRfromAz|date=2022-11-01|author='''Aurora Gaming'''}}</ref>
+*November 9th - '''Aurora Gaming''' acquire [[Norwi]] from [[forZe]]. <ref name="+Norwi">{{cite web|url=https://twitter.com/TheAurora_GG/status/1587441812632993793|title=Today we bid farewell to @sugaRfromAz|date=2022-11-01|author='''Aurora Gaming'''}}</ref>
+*November 22nd - '''Aurora Gaming''' transfer-list [[KaiR0N-]]. <ref name="KaiR0N- TL">{{cite web|url=https://twitter.com/TheAurora_GG/status/1595110342967046145|title=KaiR0N- transferred from the main CS:GO roster and put up for transfer|date=2022-11-22|author='''Aurora Gaming'''}}</ref>
+*December 25th - '''Aurora Gaming''' acquire [[KENSi]] from [[forZe]]. <ref name="+KENSi">{{cite web|url=https://twitter.com/TheAurora_GG/status/1607013431873347584|title=Welcome, @KENSI_CS!|date=2022-12-25|author='''Aurora Gaming'''}}</ref>
+*December 28th - '''Aurora Gaming''' part ways with [[delus1onn]] and acquire [[lattykk]] from [[VP.Prodigy]]. <ref name="-delus1onn +lattykk">{{cite web|url=https://twitter.com/TheAurora_GG/status/1608087775756300296|title=Welcome, @latt1kk!|date=2022-12-28|author='''Aurora Gaming'''}}</ref>
+
+|content2=
+*January 8th - [[KaiR0N-]] is acquired by [[Virtus.pro]]. <ref name="-KaiR0N-">{{cite web|url=https://virtus.pro/en/articles/kair0n-prisoedinyaetsya-k-sostavu-virtuspro-po-csgo|title=KaiR0N- joins Virtus.pro CS:GO roster|date=2023-01-08|publisher=[[Virtus.pro]]}}</ref>
+*January 9th - '''Aurora Gaming''' sign [[SELLTER]]. <ref name="+SELLTER">{{cite web|url=https://twitter.com/TheAurora_GG/status/1612494417570500623|title=It’s time to introduce our CS:GO lineup for this season!|date=2023-01-09|author='''Aurora Gaming'''}}</ref>
+*May 2nd - '''Aurora Gaming''' part ways with [[starix]]. <ref name="-starix">{{cite web|url=https://twitter.com/TheAurora_GG/status/1653447125886173201|title=Now it's official: @starixCS is leaving Aurora|date=2023-05-02|author='''Aurora Gaming'''}}</ref>
+* June 24th - '''Aurora Gaming''' sign [[innersh1ne]] as coach. <ref name="+innersh1ne">{{cite web|url=https://twitter.com/TheAurora_GG/status/1672620872203378689|title=Welcome to the family @innersh1necsgo|date=2023-06-24|author='''Aurora Gaming'''}}</ref>
+* September 30th - '''Aurora Gaming''' part ways with [[innersh1ne]]. <ref name="-innersh1ne">{{cite web|url=https://twitter.com/innersh1necsgo/status/1708150845525606594|title=That’s it, my time in Aurora is over|date=2023-09-30|author=[[innersh1ne]]}}</ref>
+* November 1st - '''Aurora Gaming''' part ways with [[bullet (Russian player)|bullet]]. <ref name="-bullet">{{cite web|url=https://twitter.com/TheAurora_GG/status/1719790193421566463|title=Now it's really over|date=2023-11-01|author='''Aurora Gaming'''}}</ref>
+* November 8th - '''Aurora Gaming''' bench [[lattykk]], acquire [[deko]] from [[1win]], and sign [[hooch]] as coach. <ref name="nov 2023 changes">{{cite web|url=https://www.hltv.org/news/37464/aurora-complete-deko-signing-name-hooch-as-head-coach|title=Aurora complete deko signing, name hooch as head coach|date=2023-11-08|publisher=[[HLTV]]|author=[[MIRAA]]}}</ref>
+* November 30th - '''Aurora Gaming''' acquire [[brain]] from [[1win]] as an assistant coach. <ref name="+brain">{{cite web|url=https://twitter.com/TheAurora_GG/status/1730201451022946673|date=2023-11-30|title=Stepan Sivoronov becomes the new assistant coach of our CS2 lineup!|author='''Aurora Gaming'''}}</ref>
+
+|content3=
+* January 24th - '''Aurora Gaming''' bench [[SELLTER]]. <ref name="SELLTER bench">{{cite web|url=https://twitter.com/TheAurora_GG/status/1750201898676764915|date=2024-01-24|title=The final result at RMR could not go unnoticed by us|author='''Aurora Gaming'''}}</ref>
+* February 13th - '''Aurora Gaming''' bench [[hooch]]. <ref name="hooch bench">{{cite web|url=https://twitter.com/TheAurora_GG/status/1757382091887530403|date=2024-02-13|title=Dmitry hooch Bogdanov was put on the transfer list|author='''Aurora Gaming'''}}</ref>
+* February 27th - [[SELLTER]] is acquired by [[FORZE Esports]]. <ref name="-SELLTER">{{cite web|url=https://twitter.com/TheAurora_GG/status/1762492793291710552|date=2024-02-27|title=@selltercs moves to @forzegg|author='''Aurora Gaming'''}}</ref>
+* April 1st - '''Aurora Gaming''' promote [[brain]] from assistant coach to head coach. <ref name="brain coach">{{cite web|url=https://twitter.com/TheAurora_GG/status/1774798968641171559|date=2024-04-01|title=BETTER CALL STEPA|author='''Aurora Gaming'''}}</ref>
+* April 2nd - '''Aurora Gaming''' acquire [[r3salt]] from [[FORZE Esports]]. Additionally, they part ways with [[hooch]] by mutual agreement. <ref name="+r3salt">{{cite web|url=https://twitter.com/TheAurora_GG/status/1775131221606945254|title=We've signed @r3saltcs|date=2024-04-02|author='''Aurora Gaming'''}}</ref><ref name="-hooch">{{cite web|url=https://twitter.com/hoochR/status/1775132422805332372|title=We parted ways in mutual agreement with Aurora and that means I’m officially a free agent now!|date=2024-04-02|author=[[hooch]]}}</ref>
+* April 5th - [[lattykk]] is acquired by [[1win]]. <ref name="-lattykk">{{cite_web|url=https://twitter.com/1winesports/status/1776234331498762414|title=The jokes are over|date=2024-04-05|author=[[1win]]}}</ref>
+* August 17th - '''Aurora Gaming''' replace [[r3salt]] with [[clax]] in a swap deal with [[9Pandas]]. <ref name="+clax">{{cite_web|url=https://x.com/TheAurora_GG/status/1824763139117789315|title=Welcome to Aurora, @claxcs2!|date=2024-08-17|author='''Aurora Gaming'''}}</ref>
+* September 13th - '''Aurora Gaming''' acquire [[XomA]] from [[Virtus.pro]] as an assistant coach. <ref name="+xoma">{{cite web|url=https://x.com/TheAurora_GG/status/1834487822964982257|title=AURORA: +XOMA|date=2024-09-13|author='''Aurora Gaming'''}}</ref>
+* November 28th - [[deko]] steps down from the active lineup and takes a break from competitive ''Counter-Strike''. <ref name="deko inactive">{{cite web|url=https://x.com/AuroraCS2_GG/status/1862089079858360757|title=deko is taking a break in the competitive career|date=2024-11-28|author='''Aurora Gaming'''}}</ref>
+* December 5th - '''Aurora Gaming''' bench [[Lack1]] and swap [[brain]] and [[XomA]]'s roles as coach and assistant coach. <ref name="lack1 bench">{{cite web|url=https://x.com/AuroraCS2_GG/status/1864611214321393925|title=Lack1 moves to an inactive position and is now open for new opportunities|date=2024-12-05|author='''Aurora Gaming'''}}</ref><ref name="swap coach">{{cite web|url=https://x.com/auroracs2_gg/status/1864686369403977799|title=Xoma becomes the head coach of Aurora|date=2024-12-05|author='''Aurora Gaming'''}}</ref>
+* December 29th - '''Aurora Gaming''' promote [[gr1ks]] from the [[Aurora Young Blud|academy team]]. <ref name="+gr1ks">{{cite web|url=https://x.com/AuroraCS2_GG/status/1873398760174456873|title=Welcome, gr1ks|date=2024-12-29|author='''Aurora Gaming'''}}</ref>
+* December 31st - '''Aurora Gaming''' acquire [[Patsi]] from [[PARIVISION]]. <ref name="+patsi">{{cite web|url=https://x.com/auroracs2_gg/status/1874093266578399626|date=2024-12-31|title=Patsi joins Aurora Family|author='''Aurora Gaming'''}}</ref>
+
+|content4=
+* January 5th - '''Aurora Gaming''' part ways with [[brain]]. <ref name="-brain">{{inside source|source=Lk-}}</ref>
+* February 20th - [[Lack1]] is acquired by [[GUN5 Esports]]. <ref name="-Lack1">{{cite web|url=https://x.com/AuroraCS2_GG/status/1892553018253427079|date=2025-02-20|title=Lack1 moves to GUN5|author='''Aurora Gaming'''}}</ref>
+* March 1st - '''Aurora Gaming''' sign [[StRoGo]]. <ref name="+strogo">{{cite web|url=https://x.com/AuroraCS2_GG/status/1895868181056790748|date=2025-03-01|title=Jokes are over|author='''Aurora Gaming'''}}</ref>
+* April 5th - '''Aurora Gaming''' bench their roster and acquire the roster of [[Eternal Fire]], consisting of [[XANTARES]], [[MAJ3R]], [[Wicadia]], [[woxic]], [[jottAAA]], and [[Fabre]], the latter as coach. <ref name="disband 2025">{{cite web|url=https://x.com/AuroraCS2_GG/status/1908433642235240892|date=2025-04-05|title=Regarding Aurora CS2 roster|author='''Aurora Gaming'''}}</ref><ref name="roster 2025">{{cite web|url=https://x.com/AuroraCS2_GG/status/1908459555857514667|date=2025-04-05|title=Today we are happy to announce the beginning of a new milestone|author='''Aurora Gaming'''}}</ref>
+* May 1st - [[Norwi]], [[KENSi]], [[clax]], [[gr1ks]], [[Patsi]], and [[XomA]] are acquired by [[Astrum]]. <ref name="-ru roster">{{cite web|url=https://t.me/astrumcs2/5|date=2025-05-01|title=Astrum врывается в Counter-Strike 2 с мощным составом!|language={{Flag|ru}} Russian|trans_title=Astrum breaks into Counter-Strike 2 with a powerful lineup!|author=[[Astrum]]}}</ref>
+* July 12th - '''Aurora Gaming''' sign [[gAndhi]] as an analyst. <ref name="+gandhi snagito">{{cite web|url=https://x.com/AuroraCS2_GG/status/1943928468615413956|date=2025-07-12|title=Ready for us when we needed them most|author='''Aurora Gaming'''}}</ref>
+* December 23rd - '''Aurora Gaming''' sign [[forg1]] as a content creator. <ref name="+forg1">{{cite web|url=https://x.com/AuroraGaming_GG/status/2003526841454461361|date=2025-12-23|title=Did someone say ribbit?|author='''Aurora Gaming'''}}</ref>
+* December 27th - '''Aurora Gaming''' bench [[jottAAA]] by mutual agreement and acquire [[soulfly]] from [[Fire Flux Esports]] as his replacement. <ref name="bench jottAAA">{{cite web|url=https://x.com/AuroraCS2_GG/status/2004959230143484148|date=2025-12-27|title=jottAAA steps down from the active roster|author='''Aurora Gaming'''}}</ref><ref name="+soulfly">{{cite web|url=https://x.com/AuroraCS2_GG/status/2004960481543586018|date=2025-12-27|title=Fresh blood is here|author='''Aurora Gaming'''}}</ref>
+
+|content5=
+* February 2nd - [[jottAAA]] is loaned to [[Eternal Fire]]. <ref name="jottAAA loan">{{cite web|url=https://x.com/AuroraCS2_GG/status/2018406602840134037|date=2026-02-02|title=Official: @jotta_cs joins @eternalfiregg on loan|author='''Aurora Gaming'''}}</ref>
+* June 29th - '''Aurora Gaming''' bench [[Fabre]]. <ref name="Fabre bench">{{cite web|url=https://x.com/AuroraCS2_GG/status/2071594558119354536|date=2026-06-29|title=Today, we have to say goodbye to Fabre|author='''Aurora Gaming'''}}</ref>
+* July 2nd - '''Aurora Gaming''' bench [[MAJ3R]] and [[soulfly]]. <ref name="MAJ3R bench">{{cite web|url=https://x.com/AuroraCS2_GG/status/2072711910986785195|date=2026-07-02|title=TEŞEKKÜRLER MAJ3R!|language={{Flag|tr}} Turkish|trans_title=THANK YOU MAJ3R!|author='''Aurora Gaming'''}}</ref><ref name="soulfly bench">{{cite web|url=https://x.com/i/status/2072727019943608487|date=2026-07-02|title=Today, soulfly has been moved to the bench at Aurora Gaming|author='''Aurora Gaming'''}}</ref>
+* July 3rd - '''Aurora Gaming''' sign [[Jimpphat]] and [[ashhh]], the latter as the team's coach. <ref name="+Jimpphat">{{cite web|url=https://x.com/AuroraCS2_GG/status/2073104510189228086|title=Welcome to Aurora, Jimpphat|date=2026-07-03|author='''Aurora Gaming'''}}</ref><ref name="+ashhh">{{cite web|url=https://x.com/AuroraCS2_GG/status/2073089404143271946|title=Ashley “ash” Battye is the new coach|date=2026-07-03|author='''Aurora Gaming'''}}</ref>
+* July 8th - '''Aurora Gaming''' acquire [[kyxsan]] from [[Team Falcons]] to complete their roster. <ref name="+kyxsan">{{cite web|url=https://x.com/AuroraCS2_GG/status/2074841104046825746|title=Welcome, kyxsan!|date=2026-07-08|author='''Aurora Gaming'''}}</ref>
+* August 23rd - [[jottAAA]] and [[soulfly]] are acquired by [[Eternal Fire]], the former on a permanent basis. <ref name="-jottAAA -soulfly">{{cite web|url=https://x.com/AuroraCS2_GG/status/2091529732651135128|title=Oyuncularımız @jotta_cs ve @soulflycs, Eternal Fire'a transfer olmuştur|trans_title=Our players @jotta_cs and @soulflycs have transferred to Eternal Fire|language={{Flag|tr}} Turkish|date=2026-08-23|author='''Aurora Gaming'''}}</ref>
+* September 11th - [[Fabre]] is acquired by [[Eternal Fire]]. <ref name="-Fabre">{{cite web|url=https://x.com/eternalfiregg/status/2098466659354718276|title=Bu ev senin evin, bu aile senin ailen|trans_title=This is your home, this is your family|language={{Flag|tr}} Turkish|date=2026-09-11|author=[[Eternal Fire]]}}</ref>
+}}
+
+==Player Roster==
+{{tabs dynamic
+|name1={{GameNoLink/cs2}}&nbsp;CS2
+|name2={{GameNoLink/csgo}}&nbsp;CS:GO
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=tr|id=XANTARES|name=İsmailcan Dörtkardeş|joindate=2025-04-05 <ref name="roster 2025"/>}}
+|{{Person|flag=tr|id=Wicadia|name=Ali Haydar Yalçın|joindate=2025-04-05 <ref name="roster 2025"/>}}
+|{{Person|flag=tr|id=woxic|name=Özgür Eker|joindate=2025-04-05 <ref name="roster 2025"/>}}
+|{{Person|flag=fi|id=Jimpphat|name=Jimi Salo|joindate=2026-07-03 <ref name="+Jimpphat"/>}}
+|{{Person|flag=mk|id=kyxsan|igl=y|name=Damjan Stoilkovski|joindate=2026-07-08 <ref name="+kyxsan"/>}}
+|{{Person|flag=uk|id=ashhh|role=Coach|name=Ashley Battye|joindate=2026-07-03 <ref name="+ashhh"/>}}
+}}
+
+===Inactive===
+{{Squad|status=inactive
+|{{Person|flag=tr|id=MAJ3R|igl=y|name=Engin Küpeli|joindate=2025-04-05 <ref name="roster 2025"/>|inactivedate=2026-07-02 <ref name="MAJ3R bench"/>}}
+|{{Person|flag=ru|id=deko|name=Denis Zhukov|joindate=2023-11-08 <ref name="nov 2023 changes"/>|inactivedate=2024-11-28 <ref name="deko inactive"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=tr|id=Fabre|role=Coach|name=Sezgin Kalaycı|joindate=2025-04-05 <ref name="roster 2025"/>|inactivedate=2026-06-29 <ref name="Fabre bench"/>|leavedate=2026-09-11 <ref name="-Fabre"/>|newteam=ef|newrole=Coach}}
+|{{Person|flag=tr|id=jottAAA|name=Samet Köklü|role=On Loan|team=ef|joindate=2025-04-05 <ref name="roster 2025"/>|inactivedate=2025-12-27 <ref name="bench jottAAA"/><ref name="jottAAA loan"/>|leavedate=2026-08-23 <ref name="-jottAAA -soulfly"/>|newteam=ef}}
+|{{Person|flag=tr|id=soulfly|name=Caner Kesici|joindate=2025-12-27 <ref name="+soulfly"/>|inactivedate=2026-07-02 <ref name="soulfly bench"/>|leavedate=2026-08-23 <ref name="-jottAAA -soulfly"/>|newteam=ef}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=tr|id=xfl0ud|name=Yasin Koç|team=heroic|for=XANTARES|forflag=tr|forname=İsmailcan Dörtkardeş|tournament={{LeagueIconSmall/iem}} [[Intel Extreme Masters/2025/Cologne|IEM Cologne 2025]] <ref>{{cite web|url=https://x.com/AuroraCS2_GG/status/1943370261404762374|title=Yasin “xfl0ud” Koç will be playing for Aurora Gaming on loan as a temporal stand-in for IEM Cologne|date=2025-07-10|author='''Aurora Gaming'''}}</ref>}}
+}}
+
+
+{{Squad|status=former
+|{{Person|flag=ru|id=Norwi|name=Evgeniy Ermolin|igl=y|joindate=2022-11-09 <ref name="+Norwi"/>|inactivedate=2025-04-05 <ref name="disband 2025"/>|leavedate=2025-05-01 <ref name="-ru roster"/>|newteam=astrum (russian team)}}
+|{{Person|flag=ru|id=KENSi|name=Aleksandr Gurkin|joindate=2022-12-25 <ref name="+KENSi"/>|inactivedate=2025-04-05 <ref name="disband 2025"/>|leavedate=2025-05-01 <ref name="-ru roster"/>|newteam=astrum (russian team)}}
+|{{Person|flag=ru|id=clax|name=Timur Sabirov|joindate=2024-08-17 <ref name="+clax"/>|inactivedate=2025-04-05 <ref name="disband 2025"/>|leavedate=2025-05-01 <ref name="-ru roster"/>|newteam=astrum (russian team)}}
+|{{Person|flag=by|id=gr1ks|name=Gleb Gazin|joindate=2024-12-29 <ref name="+gr1ks"/>|inactivedate=2025-04-05 <ref name="disband 2025"/>|leavedate=2025-05-01 <ref name="-ru roster"/>|newteam=astrum (russian team)}}
+|{{Person|flag=ru|id=Patsi|name=Robert Isyanov|joindate=2024-12-31 <ref name="+patsi"/>|inactivedate=2025-04-05 <ref name="disband 2025"/>|leavedate=2025-05-01 <ref name="-ru roster"/>|newteam=astrum (russian team)}}
+|{{Person|flag=ru|id=XomA|role=Coach|name=Andrey Mironenko|joindate=2024-12-05 <ref name="swap coach"/>|inactivedate=2025-04-05 <ref name="disband 2025"/>|leavedate=2025-05-01 <ref name="-ru roster"/>|newteam=astrum (russian team)|newrole=Coach}}
+}}
+{{Squad|status=former|title=Former Players
+|{{Person|flag=ru|id=StRoGo|name=Ivan Shurpatov|joindate=2025-03-01 <ref name="+strogo"/>|leavedate=2025-04-05 <ref name="disband 2025"/>|newteam=ww team}}
+|{{Person|flag=kz|id=Lack1|name=Viktor Boldyrev|joindate=2022-08-31 <ref name="Aurora Gaming"/>|inactivedate=2024-12-05 <ref name="lack1 bench"/>|leavedate=2025-02-20 <ref name="-Lack1"/>|newteam=gun5}}
+|{{Person|flag=ru|id=brain|role=Coach|name=Stepan Sivoronov|joindate=2024-04-01 <ref name="brain coach"/>|leavedate=2024-12-05 <ref name="swap coach"/>|newteam=aurora gaming|newrole=Assistant Coach}}
+|{{Person|flag=ru|id=r3salt|name=Evgeniy Frolov|joindate=2024-04-02 <ref name="+r3salt"/>|leavedate=2024-08-17 <ref name="+clax"/>|newteam=9pandas}}
+|{{Person|flag=ru|id=lattykk|name=Vladislav Vydrin|joindate=2022-12-28 <ref name="-delus1onn +lattykk"/>|inactivedate=2023-11-08 <ref name="nov 2023 changes"/>|leavedate=2024-04-05 <ref name="-lattykk"/>|newteam=1win}}
+|{{Person|flag=ru|id=hooch|role=Coach|name=Dmitriy Bogdanov|joindate=2023-11-08 <ref name="nov 2023 changes"/>|inactivedate=2024-02-13 <ref name="hooch bench"/>|leavedate=2024-04-02 <ref name="-hooch"/>|newteam=c9|newrole=Assistant Coach}}
+|{{Person|flag=ru|id=SELLTER|name=Ivan Miroshnikov|joindate=2023-01-09 <ref name="+SELLTER"/>|inactivedate=2024-01-24 <ref name="SELLTER bench"/>|leavedate=2024-02-27 <ref name="-SELLTER"/>|newteam=forze esports}}
+|{{Person|flag=ru|id=innersh1ne|name=Viacheslav Britvin|role=Coach|joindate=2023-06-24 <ref name="+innersh1ne"/>|leavedate=2023-09-30 <ref name="-innersh1ne"/>|newteam=betboom|newrole=Coach}}
+}}
+
+|content2=
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=ua|id=starix|name=Serhii Ishchuk|role=Coach|joindate=2022-08-31 <ref name="Aurora Gaming"/>|leavedate=2023-05-02 <ref name="-starix"/>|newteam=Ursa|newrole=Coach}}
+|{{Person|flag=ru|id=KaiR0N-|name=Aleksandr Anashkin|joindate=2022-08-31 <ref name="Aurora Gaming"/>|inactivedate=2022-11-22 <ref name="KaiR0N- TL"/>|leavedate=2023-01-08 <ref name="-KaiR0N-"/>|newteam=Virtus.pro}}
+|{{Person|flag=ru|id=delus1onn|name=Evgeny Plottsov|joindate=2022-08-31 <ref name="Aurora Gaming"/>|leavedate=2022-12-28 <ref name="-delus1onn +lattykk"/>|newteam=}}
+|{{Person|flag=az|id=sugaR|name=Amin Azimov|joindate=2022-08-31 <ref name="Aurora Gaming"/>|leavedate=2022-11-01 <ref name="-sugaR"/>|newteam=websterz}}
+|{{Person|flag=ru|id=RAiLWAY|name=Artyom Gradovich|igl=y|joindate=2022-08-31 <ref name="Aurora Gaming"/>|leavedate=2022-10-11 <ref name="-RAiLWAY"/>|newteam=k23}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=ru|id=L3rich|name=Valerii Kharitonov|role=Founder|joindate=2022-??-??}}
+|{{Person|flag=az|id=krookie|name=Adalyat Mamedov|role=CEO|joindate=2024-07-01 <ref>{{cite web|url=https://x.com/AuroraCS2_GG/status/1908486140757250189|date=2025-04-05|title=A welcoming word to the fans of our new CS2 roster from Aurora Gaming CEO Adalet Mehmetoğlu|author='''Aurora Gaming'''}}</ref>}}
+|{{Person|flag=xx|id=Lk-|name=Alexander Lemeshev|role=Head of Esports|joindate=2025-06-21 <ref name="Lk head esports">{{inside source|source=Lk-}}</ref>}}
+|{{Person|flag=tr|id=Sunvita|name=Cenk Sevinç|role=Manager|joindate=2025-04-05 <ref name="roster 2025"/>}}
+|{{Person|flag=tr|id=gAndhi|name=Berker Kubat|role=Analyst|joindate=2025-07-12 <ref name="+gandhi snagito"/>}}
+|{{Person|flag=ar|id=forg1|name=Luciano Forgione|role=Content Creator|joindate=2025-12-23 <ref name="+forg1"/>}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=tr|id=Seren|name=Seren Akıncı|role=Sports Psychologist|joindate=2026-05-13 <ref>{{Cite web|url=https://x.com/AuroraCS2_GG/status/2054573415353254096|title=PGL Astana ve Major yolculuğumuzda, oyuncu performansı ve mental gelişim sürecini desteklemek adına spor psikoloğu Dr. Seren Akıncı ekibimize katılıyor|trans_title=Sports psychologist Dr. Seren Akıncı is joining our team to support player performance and mental development as we embark on our journey toward PGL Astana and the Major|language={{Flag|tr}} Turkish|date=2026-05-13|author='''Aurora Gaming'''}}</ref>|leavedate=2026-07-??|newteam= |newrole=}}
+|{{Person|flag=tr|id=Snagito|name=Oğuzhan Uğurerkan|role=Performance Coach|joindate=2025-07-12 <ref name="+gandhi snagito"/>|leavedate=2025-10-?? <ref>{{Cite web|url=https://x.com/OUgurerkan/status/1986443945530872103|title=Ekim ayı itibariyle @AuroraCS2_GG‘daki performans koçu rolümden ayrılmış bulunmaktayım|trans_title=As of October, I have stepped down from my role as performance coach at @AuroraCS2_GG|language={{Flag|tr}} Turkish|date=2025-11-06|author=[[Snagito]]}}</ref>|newteam=|newrole=}}
+|{{Person|flag=xx|id=Lk-|name=Alexander Lemeshev|role=Manager|joindate=2024-09-01 <ref name="+Lk">{{inside source|lp-author=Gravy|date=2024-09-27}}</ref>|leavedate=2025-06-21 <ref name="Lk head esports"/>|newteam=aurora|newrole=Head of Esports}}
+|{{Person|flag=ru|id=brain|name=Stepan Sivoronov|role=Assistant Coach|joindate=2024-12-05 <ref name="swap coach"/>|leavedate=2025-01-05 <ref name="-brain"/>|newteam=cybershoke|newrole=Coach}}
+|{{Person|flag=ru|id=XomA|name=Andrey Mironenko|role=Assistant Coach|joindate=2024-09-13 <ref name="+xoma"/>|leavedate=2024-12-05 <ref name="swap coach"/>|newteam=aurora gaming|newrole=Coach}}
+|{{Person|flag=ru|id=Showy|link=|name=Nikita Tikhomirov|role=Manager|joindate=2023-07-10 <ref name="staff replacements"/><ref>{{Cite web|url=https://twitter.com/showy1703/status/1682345740465586177|title=Time to move on. Nice to meet you Aurora|date=2023-07-21|author=[[Showy]]}}</ref>|leavedate=2024-09-01 <ref name="+Lk"/>|newteam=amkal|newrole=Manager}}
+|{{Person|flag=ru|id=Wh1te|link=apexlegends:Wh1te|name=Aleksandr Sokolov|role=CEO|joindate=2023-07-10 <ref name="staff replacements">{{inside source|lp-author=Alukaa|date=2024-03-09}}</ref>|leavedate=2024-06-30 <ref name="Wh1te leaves CEO">{{inside source|lp-author=Gravy|date=2025-04-05}}</ref>}}
+|{{Person|flag=ru|id=brain|name=Stepan Sivoronov|role=Assistant Coach|joindate=2023-11-30 <ref name="+brain"/>|leavedate=2024-04-01 <ref name="brain coach"/>|newteam=Aurora Gaming|newrole=Coach}}
+|{{Person|flag=ru|id=Wh1te|link=apexlegends:Wh1te|name=Aleksandr Sokolov|role=Manager|joindate=2023-07-10 <ref name="+SELLTER"/>|leavedate=2023-11-01 <ref name="staff replacements"/>|newteam=Aurora Gaming|newrole=CEO}}
+|{{Person|flag=ru|id=bullet|link=bullet (Russian player)|name=Evgeniy Batkin|role=Assistant Coach|joindate=2022-08-31 <ref name="Aurora Gaming"/>|leavedate=2023-11-01 <ref name="-bullet"/>|newteam=JiJieHao|newrole=Coach}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=Aurora Gaming}}
+|name2=Recent Matches|content2={{Team recent matches table|team=Aurora Gaming}}
+}}
+
+==Gallery==
+===Rosters===
+<gallery mode="packed-hover" heights="200px">
+Aurora Gaming at Esports World Cup 2026.jpg|Aurora Gaming at [[Esports World Cup/2026|Esports World Cup 2026]]<br><small>From left to right:</small><br>[[kyxsan]] ∙ [[XANTARES]] ∙ [[woxic]] ∙ [[Wicadia]] ∙ [[Jimpphat]]
+Aurora Gaming at IEM Cologne 2026.jpg|Aurora Gaming at [[Intel Extreme Masters/2026/Cologne|IEM Cologne Major 2026]]<br><small>From left to right:</small><br>[[woxic]] ∙ [[Wicadia]] ∙ [[MAJ3R]] ∙ [[XANTARES]] ∙ [[soulfly]]
+Aurora Gaming at Esports World Cup 2025.jpg|Aurora Gaming at [[Esports World Cup/2025|Esports World Cup 2025]]<br><small>From left to right:</small><br>[[jottAAA]] ∙ [[Wicadia]] ∙ [[woxic]] ∙ [[XANTARES]] ∙ [[MAJ3R]]
+Aurora at Skyesports Grand Slam 2024.jpg|Aurora Gaming upon winning [[Skyesports/Grand Slam/2024|Skyesports Grand Slam 2024]]<br><small>From left to right:</small><br>[[brain]] ∙ [[Norwi]] ∙ [[Lack1]] ∙ [[BELCHONOKK]] ∙ [[KENSi]] ∙ [[deko]]
+</gallery>
+
+===Logos===
+{{TeamLogoGallery|showPresentLogo=false}}
+
+==References==
+{{Reflist}}
+<br>
+{{Team roster}}

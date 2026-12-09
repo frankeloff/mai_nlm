@@ -1,0 +1,216 @@
+{{Liquipedia links/Nemiga Gaming}}
+{{Tabs static
+|name1={{Team|nemiga gaming}}
+|name2={{Team|zorka}}
+|This=1
+}}
+{{Person Tabs|team=1}}
+{{Infobox team
+|name=Nemiga Gaming
+|image=Nemiga Gaming 2020 red full allmode.png
+|location=Cyprus
+|location2=Russia
+|region=CIS
+|ceo={{Flag|by}} Sergey Voronovich
+|igl={{Flag|ru}} [[robo]]
+|coaches={{Flag|by}} [[boX]]
+|analysts={{Flag|by}} [[roman (Belarusian player)|roman]]
+|csgo=y
+|cs2=y
+|website=https://nemiga.gg
+|twitter=nemigagg
+|facebook=nemigagg
+|vk=nemigagg
+|telegram=nemigaGG
+|instagram=nemigagg
+|youtube=channel/UCJrtGWcV2QmBPGk_BKIb-DQ
+|twitch=nemigagg
+|esea=134645
+|faceit=f8be94a6-beab-4ee9-aa3c-1145bf66fc85
+|privsteam=nemiga
+|created={{Org}}: 2017-06-05<br>{{CSGO}}: 2017-06-05
+}}
+
+
+'''Nemiga Gaming''' is a [[:category:Belarus|Belarusian]] esports organization founded in June 2017. The organization has been based in [[:Category:Cyprus|Cyprus]] since 2025.
+
+==Timeline==
+{{tabs dynamic
+|name1=2017
+|name2=2018
+|name3=2019
+|name4=2020
+|name5=2021
+|name6=2022
+|name7=2023
+|name8=2024
+|name9=2025
+|name10=2026
+|This=10
+
+|content1=
+*June 5th - '''Nemiga Gaming''' sign [[K29]]. <ref name="Nemiga 2017">{{cite web|url=https://www.youtube.com/watch?v=oEqp9DwgOAk|date=2017-06-05|title=Nemiga CS:GO Team|publisher='''Nemiga Gaming'''}}</ref>
+*July 31st - [[dERZKIY]] leaves the team, [[mds]] joins as a replacement. <ref name="-dERZKIY +mds">{{cite web|url=https://www.hltv.org/news/21169/derzkiy-leaves-nemiga|date=2017-07-31|title=dERZKIY leaves Nemiga|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+
+|content2=
+*January 24th - [[CyberFocus]] leaves the team. <ref name="-CyberFocus">{{cite web|url=https://vk.com/wall-140227554_19105|date=2018-01-24|title=Команду покидает Роман <CyberFocus> Дергач, наш снайпер|language= {{Flag|ru}} Russian|trans_title=Roman <CyberFocus> Dergach, our sniper, leave the team today|publisher='''Nemiga Gaming'''}}</ref>
+*January - [[fAst]] joins '''Nemiga Gaming'''.
+*August  1st - [[lollipop21k]] replaces [[roman (Belarusian player)|roman]]. <ref name="-roman +lollipop21k">{{cite web|url=https://vk.com/wall-140227554_28605|date=2018-08-01|title=Изменения в составе Nemiga Gaming по CS:GO!|language={{Flag|ru}} Russian|trans_title=Changes in the composition of Nemiga Gaming CS: GO!|author='''Nemiga Gaming'''}}</ref>
+*October 14th - '''Nemiga Gaming''' replace [[fAst]] with [[Jyo]]. <ref name="-fAst +Jyo">{{cite web|url=https://twitter.com/nemigagg/status/1051386898550312961|title=There are some changes in the Nemiga Gaming team on CS:GO!|date=2018-10-14|author='''Nemiga Gaming'''}}</ref>
+
+|content3=
+*February 5th - '''Nemiga Gaming''' bench [[hitMouse]]. <ref name="hitMouse benched">{{cite web|url=https://vk.com/wall-140227554_37307|title=hitMouse steps down from the starting lineup|date=2019-02-05|language={{Flag|ru}} Russian|author='''Nemiga Gaming'''}}</ref>
+*February - [[boX]] joins '''Nemiga Gaming''' on trial.
+*March 11th - '''Nemiga Gaming''' part ways with [[hitMouse]]. <ref name="-hitMouse">{{cite web|url=https://vk.com/wall-140227554_39324|date=2019-03-11|title=Kirill hitMouse Tsarev leaves Nemiga Gaming|language={{Flag|ru}} Russian|author='''Nemiga Gaming'''}}</ref>
+*March 15th - '''Nemiga Gaming''' sign [[boX]] after the successful completion of the trial period. <ref name="+boX">{{cite web|url=https://twitter.com/nemigagg/status/1106525641975967744|title=We are glad to announce that after successful completion of trial period Anton "boX" Burko completes Nemiga CS:GO roster|date=2019-03-15|publisher='''Nemiga Gaming'''}}</ref>
+*September 17th - [[mds]] steps down from '''Nemiga Gaming'''<nowiki>'</nowiki>s active lineup due to a hand injury. <ref name="mds benched">{{cite web|url=https://vk.com/wall-140227554_58650|title= Александр "mds" Рубец пропустит начало CS:GO сезона из-за травмы руки|trans_title=Alexander "mds" Rubets will miss the beginning of the CS: GO season due to a hand injury|language={{Flag|ru}} Russian|date=2019-09-17|publisher='''Nemiga Gaming'''}}</ref>
+*September 18th - [[hutji]] joins '''Nemiga Gaming''' as a stand-in. <ref name="+hutji (SI)">{{cite web|url=https://vk.com/wall-140227554_58759|title=hutji заменит mds на ближайших матчах Nemiga|trans_title=hutji will replace mds in Nemiga|language={{Flag|ru}} Russian|publisher'''Nemiga Gaming'''|date=2019-09-18}}</ref>
+*October 8th - '''Nemiga Gaming''' part ways with [[hutji]]. As a result, [[mds]] returns from the bench. <ref name="-hutji (SI); mds returns">{{cite web|url=https://vk.com/wall-140227554_60509|title=hutji покидает место стендина в Nemiga|trans_title=hutji leaves his stand-in spot in Nemiga|language={{Flag|ru}} Russian|publisher='''Nemiga Gaming'''|date=2019-10-09}}</ref>
+*November 29th - [[ROBO]] leaves '''Nemiga Gaming'''. <ref name="-ROBO">{{cite web|url=https://twitter.com/nemigagg/status/1200384179411787778|title=ROBO is leaving Nemiga|date=2019-11-29|author='''Nemiga Gaming'''}}</ref>
+*November 30th - '''Nemiga Gaming''' sign [[spellfull]]. <ref name="+spellfull">{{cite web|url=https://twitter.com/nemigagg/status/1200734993359790081|title=spellfull joins Nemiga Gaming|date=2019-11-30|author='''Nemiga Gaming'''}}</ref>
+
+|content4=
+*January 8th - '''Nemiga Gaming''' part ways with [[spellfull]]. <ref name="-spellfull">{{cite web|url=https://vk.com/wall-140227554_67074|trans_title=Diyar "spellfull" Isakhanov leaves Nemiga Gaming|language={{Flag|ru}} Russian|title=Дияр "spellfull" Исаханов покидает Nemiga Gaming|date=2020-01-08|author='''Nemiga Gaming'''}}</ref>
+*January 24th - '''Nemiga Gaming''' acquire [[speed4k]] from [[Hard Legion Esports]]. <ref name="+speed4k">{{cite web|url=https://vk.com/wall-140227554_68103|title=Антон "speed4k" Титов присоединяется к CS:GO составу Nemiga|trans_title=Anton "speed4k" Titov joins Nemiga CS:GO lineup|date=2020-01-24|language={{Flag|ru}} Russian|author='''Nemiga Gaming'''}}</ref>
+*October 27th - '''Nemiga Gaming''' sign [[roman (Belarusian player)|roman]] as the team<nowiki>'</nowiki>s analyst. <ref name="+roman (A)">{{cite web|url=https://twitter.com/nemigagg/status/1321089307805929477|title=Roman "roman" Redikhin is back as analyst|date=2020-10-27|author='''Nemiga Gaming'''}}</ref>
+
+|content5=
+*April 2nd - '''Nemiga Gaming''' part ways with [[speed4k]] and acquire [[iDISBALANCE]] from [[Team Spirit]] as replacement. <ref name="-speed4k">{{cite web|url=https://vk.com/wall-140227554_116305|date=2021-04-02|title=Расстаемся с Антоном "speed4k"|language={{Flag|ru}} Russian|trans_title=Parting ways with Anton "speed4k"|author='''Nemiga Gaming'''}}</ref><ref name="+iDISBALANCE">{{cite web|url=https://vk.com/wall-140227554_116425|date=2021-04-02|title=IDISBALANCE присоединяется к Nemiga Gaming|language={{Flag|ru}} Russian|trans_title=IDISBALANCE joins Nemiga Gaming|author='''Nemiga Gaming'''}}</ref>
+*August 30th - '''Nemiga Gaming''' bench [[mds]] and replace him with [[1eeR]] from [[Zorka]]. <ref name="+1eeR">{{cite web|url=https://vk.com/wall-140227554_125658|date=2021-08-30|title=Изменения в CS:GO составе Nemiga Gaming|language={{Flag|ru}} Russian|trans_title=Changes in the Nemiga Gaming CS:GO roster|author='''Nemiga Gaming'''}}</ref>
+*October 31st - [[lollipop21k]] steps down from '''Nemiga Gaming'''<nowiki>'</nowiki>s active roster. <ref name="lollipop21k bench">{{cite web|url=https://twitter.com/lollipop21k/status/1454839903037141001|date=2021-10-31|title=I'm leaving Nemiga Gaming today|author=[[lollipop21k]]}}</ref>
+*November 24th - '''Nemiga Gaming''' part ways with [[mds]]. <ref name="-mds">{{cite web|url=https://vk.com/wall-140227554_138424|date=2021-11-24|title=С сегодняшнего дня Александр "mds" Рубец становится свободным агентом|language={{Flag|ru}} Russian|trans_title=From today Alexander "mds" Rubets becomes a free agent|author='''Nemiga Gaming'''}}</ref>
+
+|content6=
+*January 16th - '''Nemiga Gaming''' part ways with [[1eeR]] and add [[Chill]] and [[BELCHONOKK]] on trial. <ref name="-1eer">{{cite web|url=https://vk.com/wall-140227554_143059|date=2022-01-16|title=Встречайте обновленный CS:GO состав Nemiga Gaming (слева направо): keep3r, Chill, Jyo, BELCHONOKK, boX, iDISBALANCE!|language={{Flag|ru}} Russian|trans_title=Meet the updated CS:GO roster of Nemiga Gaming (from left to right): keep3r, Chill, Jyo, BELCHONOKK, boX, iDISBALANCE!|author='''Nemiga Gaming'''}}</ref>
+*June 3rd - [[lollipop21k]] is acquired by [[1WIN]]. <ref name="-lollipop21k">{{cite web|url=https://vk.com/wall-140227554_145613|date=2022-06-03|title=lollipop21k покидает организацию Nemiga Gaming|language={{Flag|ru}} Russian|trans_title=lollipop21k leaves Nemiga Gaming organization|author='''Nemiga Gaming'''}}</ref><ref name="-lollipop21k fa">{{cite web|url=https://twitter.com/lollipop21k/status/1524401009921077249|date=2022-05-11|title=Hi|author=[[lollipop21k]]}}</ref>
+*July 7th - '''Nemiga Gaming''' bench their lineup. <ref name="2K22 bench">{{cite web|url=https://twitter.com/nemigagg/status/1544957009816076288|date=2022-07-07|title=Changes in Nemiga Gaming Counter-Strike: Global Offensive roster|author='''Nemiga Gaming'''}}</ref>
+*August 5th - '''Nemiga Gaming''' move [[Jyo]], [[iDISBALANCE]], [[BELCHONOKK]] back to the active lineup while signing [[fostar]] and [[1eeR]]. <ref name="2K22 unbench">{{cite web|url=https://twitter.com/nemigagg/status/1555570235180290048|date=2022-08-05|title=Introducing the updated CS:GO team!|author='''Nemiga Gaming'''}}</ref>
+*August 6th - [[boX]] is acquired by [[PLATOON Alpha]]. <ref name="box platoon">{{cite web|url=https://vk.com/wall-144429511_5325|date=2022-08-06|title=Обновленный состав P2N Alpha по CS:GO готов к боевым рейдам!|trans_title=The updated P2N Alpha CS:GO roster is ready for combat raids!|language={{Flag|ru}} Russian|author=[[PLATOON]]}}</ref>
+*August 10th - '''Nemiga Gaming''' part ways with [[Chill]]. <ref name="-Chill">{{cite web|url=https://twitter.com/nemigagg/status/1557300946190884865|date=2022-08-10|title=boX and Chill leave Nemiga Gaming|author='''Nemiga Gaming'''}}</ref>
+*November 8th - [[Jyo]]'s contract expires and he leaves the team. <ref name="-Jyo">{{cite web|url=https://twitter.com/nemigagg/status/1589981257890340866|date=2022-11-08|title=Jyo leaves Nemiga Gaming|author='''Nemiga Gaming'''}}</ref>
+*November 9th - '''Nemiga Gaming''' part ways with [[fostar]]. <ref name="-fostar">{{cite_web|url=https://twitter.com/nemigagg/status/1590343468970545152|date=2022-11-09|title=fostar leaves Nemiga Gaming|author='''Nemiga Gaming'''}}</ref>
+*November 24th - '''Nemiga Gaming''' and [[K23]] trade [[iDISBALANCE]] and [[xsepower]]. <ref name="trade">{{cite_web|url=https://twitter.com/nemigagg/status/1595806958363504640|date=2022-11-24|title=Welcome to #NemigaFamily, Bogdan!|author='''Nemiga Gaming'''}}</ref>
+
+|content7=
+*February 5th - '''Nemiga Gaming''' sign [[synyx]] and [[faydett]]. <ref name="+synyx +faydett">{{inside source|date=2023-02-05|source=faydett}}</ref>
+*April 12th - '''Nemiga Gaming''' part ways with [[faydett]] and re-sign [[Jyo]]. <ref name="+Jyo -faydett">{{cite_web|url=https://twitter.com/nemigagg/status/1646142572358713344|date=2023-04-12|title=@JyoCSGO returns to our CS:GO team!|author='''Nemiga Gaming'''}}</ref>
+*August 24th - [[Jyo]] is acquired by [[sYnck]]. <ref name="Jyo out">{{cite_web|url=https://twitter.com/synckesports/status/1694726554126090739|date=2023-08-24|title=WELCOME TO SYNCK, @JyoCSGO!|author=[[sYnck]]}}</ref>
+*September 22nd - [[BELCHONOKK]] and [[xsepower]] are acquired by [[PARIVISION]]. <ref name="-BELCHONOKK -xsepower">{{cite_web|url=https://twitter.com/parivisiongg/status/1705176322446672143|date=2023-09-22|title=Начинаем наше киберспортивное видение с анонса состава по CS:GO|trans_title=We begin our esports vision with the announcement of the CS:GO roster|language={{Flag|ru}} Russian|author=[[PARIVISION]]}}</ref>
+*September 30th - '''Nemiga Gaming''' sign [[khaN]]. <ref name="+khaN">{{inside source|source=khaN}}</ref>
+*November 7th - '''Nemiga Gaming''' move [[keep3r]] to a Sports Director role, sign [[boX]] as their new coach and appoint [[roman (Belarusian player)|roman]] as an analyst on a permanent basis, leaving his duties as [[Nemiga Academy]]'s coach. <ref name="staff update">{{cite_web|url=https://twitter.com/nemigagg/status/1721813186410590530|date=2023-11-07|title=We are pleased to inform you about significant changes in the structure of our organization and the Counter-Strike roster|author='''Nemiga Gaming'''}}</ref>
+* November 16th - '''Nemiga Gaming''' part ways with [[sm3t]]. <ref name="-sm3t">{{cite_web|url=https://twitter.com/nemigagg/status/1725072661208875077|date=2023-11-16|title=Matvey"sm3t" Gogin is leaving Nemiga Gaming|author='''Nemiga Gaming'''}}</ref>
+* November 27th - '''Nemiga Gaming''' sign [[riskyb0b]]. <ref name="+riskyb0b">{{inside source|source=riskyb0b}}</ref>
+* December 15th - '''Nemiga Gaming''' replace [[almazer]] with [[Xant3r]]. <ref name="-almazer +Xant3r">{{cite_web|url=https://vk.com/wall-140227554_157692|date=2023-12-15|title=Алмаз <almazer> Асадуллин покидает Nemiga Gaming|trans_title=Almaz <almazer> Asadullin leaves Nemiga Gaming|language={{Flag|ru}} Russian|author='''Nemiga Gaming'''}}</ref>
+
+|content8=
+*May 8th - [[FL4MUS]] is acquired by [[GamerLegion]]. <ref name="-fl4mus">{{cite_web|url=https://twitter.com/nemigagg/status/1788237453213450257|date=2024-05-08|title=Timur FL4MUS Mariev will be transferred under the wing of @GamerLegion|author='''Nemiga Gaming'''}}</ref>
+*June 24th - '''Nemiga Gaming''' sign [[zweih]]. <ref name="+zweih">{{cite web|url=https://x.com/nemigagg/status/1805288928804540613|title=Ivan "zweih" Gogin officially joins Nemiga Gaming!|date=2024-06-24|author='''Nemiga Gaming'''}}</ref>
+
+|content9=
+*July 7th - [[zweih]] is acquired by [[Team Spirit]]. <ref name="-zweih">{{cite web|url=https://x.com/nemigagg/status/1942193124719182078|title=zweih has joined @Team__Spirit!|date=2025-07-07|author='''Nemiga Gaming'''}}</ref>
+*July 13th - '''Nemiga Gaming''' acquire [[Sowalio]] from [[RUBY]]. <ref name="+Sowalio">{{cite web|url=https://x.com/nemigagg/status/1944442097571877255|title=Maxim 'sowalio' Beketov joins Nemiga Gaming!|date=2025-07-13|author='''Nemiga Gaming'''}}</ref>
+*September 9th - [[boX]] steps down from the active lineup while '''Nemiga Gaming''' add [[XomA]] as a stand-in coach. <ref name="xoma stand in">{{cite web|url=https://x.com/nemigagg/status/1965426977973629285|title=ROSTER UPDATE|date=2025-09-09|author='''Nemiga Gaming'''}}</ref>
+*December 30th - '''Nemiga Gaming''' part ways with [[XomA]] as [[boX]] returns to his coaching position. <ref name="-xoma +box">{{cite web|url=https://x.com/nemigagg/status/2005984437272449529|title=boX returns as Xoma's loan comes to an end|date=2025-12-30|author='''Nemiga Gaming'''}}</ref>
+
+|content10=
+*January 6th - '''Nemiga Gaming''' bench and transfer-list [[1eeR]] and [[Xant3r]], acquire [[SYPH0]] on loan from [[Team Spirit Academy]], and sign [[KaiR0N-]]. <ref name="bench 1eer, xant3r">{{cite web|url=https://x.com/nemigagg/status/2008532139713704154|title=Alexander @1eeR24 Nagorny and Kirill @xant3r Kononov are benched and listed for transfer|date=2026-01-06|author='''Nemiga Gaming'''}}</ref><ref name="syph0 loan">{{cite web|url=https://x.com/nemigagg/status/2008562378737414165|title=Daniel "syph0" Ageev joins Nemiga on loan from @TSpirit_Academy|date=2026-01-06|author='''Nemiga Gaming'''}}</ref><ref name="+kair0n">{{cite web|url=https://x.com/nemigagg/status/2008562424975331741|title=Welcome, @KaiR0NN|date=2026-01-06|author='''Nemiga Gaming'''}}</ref>
+*February 9th - '''Nemiga Gaming''' bench [[riskyb0b]] and acquire [[shalfey]] on loan from [[9Pandas]]. <ref name="riskyb0b bench">{{cite web|url=https://x.com/nemigagg/status/2020830083108270209|title=Maksim @riskyb0b Churikov is transferred to the bench|date=2026-02-09|author='''Nemiga Gaming'''}}</ref><ref name="+shalfey">{{cite web|url=https://x.com/nemigagg/status/2020846421558046838|title=Aleksander @shalfey111 Marenov from @9pandasgg joins Nemiga on loan!|date=2026-02-09|author='''Nemiga Gaming'''}}</ref>
+*February 19th - '''Nemiga Gaming''' terminate the loan of [[shalfey]] by mutual agreement and reinstate [[1eeR]] to the starting lineup. <ref name="-shalfey, 1eeR back">{{cite web|url=https://x.com/nemigagg/status/2024461568377815456|title=Roster update: 1eeR returns as the IGL|date=2026-02-19|author='''Nemiga Gaming'''}}</ref>
+*July 1st - '''Nemiga Gaming''' release [[riskyb0b]] and [[Xant3r]]. <ref name="-riskyb0b -Xant3r">{{cite web|url=https://x.com/nemigagg/status/2072289746282225880|title=Maxim "riskyb0b" Churikov and Kirill "Xant3r" Kononov are now free agents and open to new offers|date=2026-07-01|author='''Nemiga Gaming'''}}</ref>
+*July 17th - '''Nemiga Gaming''' bench [[1eeR]] and add [[robo]] on a trial basis. <ref name="1eeR bench2">{{cite web|url=https://x.com/nemigagg/status/2078011864089289045|title=Aliaksandr @1eeR24 Nahorny steps down as an IGL for Nemiga Gaming|date=2026-07-17|author='''Nemiga Gaming'''}}</ref><ref name="+robo trial">{{cite web|url=https://x.com/nemigagg/status/2078027480099598786|title=Nikita robo Dushin joins us as a stand-in IGL at upcoming tournaments!|date=2026-07-17|author='''Nemiga Gaming'''}}</ref>
+*July 30th - '''Nemiga Gaming''' part ways with [[1eeR]]. <ref name="-1eeR">{{cite web|url=https://x.com/nemigagg/status/2082753065615335648|title=As of today, 1eeR is officially a free agent and is ready to face new challenges in his career|date=2026-07-30|author='''Nemiga Gaming'''}}</ref>
+* August 15th - '''Nemiga Gaming''' bench [[Sowalio]] and sign [[Xant3r]]. <ref name="Sowalio bench">{{cite web|url=https://x.com/nemigagg/status/2088680007870689653|title=Maksim sowalio Beketov steps down from the main roster and is open to transfer offers|date=2026-08-15|author='''Nemiga Gaming'''}}</ref><ref name="+Xant3r">{{cite web|url=https://x.com/nemigagg/status/2088683491558846660|title=@Xant3r is here once again!|date=2026-08-15|author='''Nemiga Gaming'''}}</ref>
+*September 21st - '''Nemiga Gaming''' release [[Sowalio]]. <ref name="-Sowalio">{{cite web|url=https://x.com/nemigagg/status/2102061261584269759|title=Maksim sowalio Beketov and Nemiga Gaming part ways by mutual agreement|date=2026-09-21|author='''Nemiga Gaming'''}}</ref>
+}}
+
+==Player Roster==
+{{tabs dynamic
+|name1={{GameNoLink/cs2}}&nbsp;CS2
+|name2={{GameNoLink/csgo}}&nbsp;CS:GO
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=kz|id=khaN|name=Beksūltan Ospan|joindate=2023-09-30 <ref name="+khaN"/>}}
+|{{Person|flag=kz|id=SYPH0|role=Loan|team=spirit academy|name=Daniel Ageyev|joindate=2026-01-06 <ref name="syph0 loan"/>}}
+|{{Person|flag=ru|id=KaiR0N-|name=Aleksandr Anashkin|joindate=2026-01-06 <ref name="+kair0n"/>}}
+|{{Person|flag=ru|id=robo|name=Nikita Dushin|role=Trial|igl=y|joindate=2026-07-17 <ref name="+robo trial"/>}}
+|{{Person|flag=ru|id=Xant3r|name=Kirill Kononov|joindate=2026-08-15 <ref name="+Xant3r"/>}}
+|{{Person|flag=by|id=boX|role=Coach|name=Anton Burko|joindate={{Abbr|2023-11-07|Was inactive from 2025-09-09 to 2025-12-30}} <ref name="staff update"/><ref name="xoma stand in"/><ref name="-xoma +box"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=ru|id=Sowalio|name=Maksim Beketov|joindate=2025-07-13 <ref name="+Sowalio"/>|inactivedate=2026-08-15 <ref name="Sowalio bench"/>|leavedate=2026-09-21 <ref name="-Sowalio"/>|newteam=PRIVATE}}
+|{{Person|flag=by|id=1eeR|team=ex-RUBY|name=Aleksandr Nahornyj|igl=y|joindate={{abbr|2022-08-05|Was inactive from 2026-02-09 to 2026-02-19}} <ref name="2K22 unbench"/><ref name="bench 1eer, xant3r"/><ref name="-shalfey, 1eeR back"/>|inactivedate=2026-07-17 <ref name="1eeR bench2"/>|leavedate=2026-07-30 <ref name="-1eeR"/>|newteam=ex-RUBY}}
+|{{Person|flag=ru|id=riskyb0b|igl=y|name=Maksim Churikov|joindate=2023-11-27 <ref name="+riskyb0b"/>|inactivedate=2026-02-09 <ref name="riskyb0b bench"/>|leavedate=2026-07-01 <ref name="-riskyb0b -Xant3r"/>|newteam=k27 academy|newrole=Coach}}
+|{{Person|flag=ru|id=Xant3r|team=tdk|name=Kirill Kononov|joindate=2023-12-15 <ref name="-almazer +Xant3r"/>|inactivedate=2026-01-06 <ref name="bench 1eer, xant3r"/>|leavedate=2026-07-01 <ref name="-riskyb0b -Xant3r"/>|newteam=tdk}}
+|{{Person|flag=ru|id=shalfey|igl=y|role=Loan|team=9pandas|name=Aleksandr Marenov|joindate=2026-02-09 <ref name="+shalfey"/>|leavedate=2026-02-19 <ref name="-shalfey, 1eeR back"/>|newteam=9pandas|newrole=Inactive}}
+|{{Person|flag=ru|id=XomA|team=astrum|role=Stand-in Coach|name=Andrey Mironenko|joindate=2025-09-09 <ref name="xoma stand in"/>|leavedate=2025-12-30 <ref name="-xoma +box"/>|newteam=baks|newrole=Coach}}
+|{{Person|flag=ru|id=zweih|name=Ivan Gogin|joindate=2024-06-24 <ref name="+zweih"/>|leavedate=2025-07-07 <ref name="-zweih"/>|newteam=spirit}}
+|{{Person|flag=ru|id=FL4MUS|name=Timur Maryev|joindate=2023-09-??|leavedate=2024-05-08 <ref name="-fl4mus"/>|newteam=gl}}
+|{{Person|flag=ru|id=almazer|name=Almaz Asadullin|joindate=2023-09-??|leavedate=2023-12-15 <ref name="-almazer +Xant3r"/>|newteam=}}
+|{{Person|flag=ru|id=sm3t|name=Matvey Gogin|joindate=2023-09-??|leavedate=2023-11-16 <ref name="-sm3t"/>|newteam=dms}}
+|{{Person|flag=by|id=keep3r|role=Coach|name=Jurij Mikulčik|joindate=2017-06-05 <ref name="Nemiga 2017"/>|leavedate=2023-11-07 <ref name="staff update"/>|newteam=nemiga|newrole=Sports Director}}
+|{{Person|id=synyx|flag=ua|name=Danyyl Mazur|joindate=2023-02-05 <ref name="+synyx +faydett"/>|leavedate=2023-09-??|newteam=the witchers}}
+}}
+
+|content2=
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=ru|id=BELCHONOKK|name=Andrey Yasinskiy|joindate={{Abbr|2022-01-16|Player was on trial until 2022-08-05 and inactive from 2022-07-07 to 2022-08-05}} <ref name="-1eer"/><ref name="2K22 bench"/><ref name="2K22 unbench"/>|leavedate=2023-09-22 <ref name="-BELCHONOKK -xsepower"/>|newteam=parivision}}
+|{{Person|id=xsepower|flag=ru|name=Bogdan Chernikov|joindate=2022-11-24 <ref name="trade"/>|leavedate=2023-09-22 <ref name="-BELCHONOKK -xsepower"/>|newteam=parivision}}
+|{{Person|flag=ee|id=Jyo|name=Rassim Valijev|joindate=2023-04-12 <ref name="+Jyo -faydett"/> |leavedate=2023-08-24 <ref name="Jyo out"/>|newteam=synck}}
+|{{Person|id=faydett|flag=ru|igl=y|name=Yuriy Martirosov|joindate=2023-02-05 <ref name="+synyx +faydett"/>|leavedate=2023-04-12 <ref name="+Jyo -faydett"/>|newteam=ynt}}
+|{{Person|flag=ru|id=iDISBALANCE|name=Artyom Egorov|joindate={{abbr|2021-04-02|Was inactive from 2022-07-07 to 2022-08-05}} <ref name="+iDISBALANCE"/><ref name="2K22 bench"/><ref name="2K22 unbench"/> |leavedate=2022-11-24 <ref name="trade"/>|newteam=k23}}
+|{{Person|flag=ua|id=fostar|name=Stanislav Ostashevskyi|joindate=2022-08-05 <ref name="2K22 unbench"/>|leavedate=2022-11-09 <ref name="-fostar"/>|newteam=melbet team}}
+|{{Person|flag=ee|id=Jyo|name=Rassim Valijev|joindate={{abbr|2018-10-14|Was inactive from 2022-07-07 to 2022-08-05}} <ref name="-fAst +Jyo"/><ref name="2K22 bench"/><ref name="2K22 unbench"/>|leavedate=2022-11-08 <ref name="-Jyo"/>|newteam=K23}}
+|{{Person|flag=by|id=Chill|role=Trial|name=Artem Mankevich|joindate=2022-01-16 <ref name="-1eer"/>|inactivedate=2022-07-07 <ref name="2K22 bench"/>|leavedate=2022-08-10 <ref name="-Chill"/>|newteam=bp5}}
+|{{Person|flag=by|id=boX|name=Anton Burko|joindate={{Abbr|2019-02-??|Was on trial until 2019-03-15}} <ref name="+boX"/>|inactivedate=2022-07-07 <ref name="2K22 bench"/>|leavedate=2022-08-06 <ref name="box platoon"/>|newteam=PLATOON Alpha}}
+|{{Person|id=lollipop21k|team=inde irae|flag=by|name=Ihor Sołodkov|joindate=2018-08-01 <ref name="-roman +lollipop21k"/>|inactivedate=2021-10-31 <ref name="lollipop21k bench"/><ref name="lollipop iie">{{cite web|url=https://vk.com/wall-206208520_736|date=2022-04-20|title=Салют, народ!|language={{Flag|ru}} Russian|trans_title=Salute, people!|author=[[bullet (Russian player)|bullet]]}}</ref>|leavedate=2022-06-03 <ref name="-lollipop21k"/><ref name="-lollipop21k fa"/>|newteam=1win}}
+|{{Person|id=1eeR|flag=by|name=Aleksandr Nahornyj|joindate=2021-08-30 <ref name="+1eeR"/> |leavedate=2022-01-16 <ref name="-1eer"/>|newteam=platoon alpha}}
+|{{Person|id=mds|flag=by|name=Aleksandr Rubiec|joindate={{Abbr|2017-07-31|Was inactive from 2019-09-17 to 2019-10-09}} <ref name="-dERZKIY +mds"/><ref name="mds benched"/><ref name="-hutji (SI); mds returns"/>|inactivedate=2021-08-30 <ref name="+1eeR"/>|leavedate=2021-11-24 <ref name="-mds"/>|newteam=platoon alpha}}
+|{{Person|id=speed4k|flag=ru|name=Anton Titov|joindate=2020-01-24 <ref name="+speed4k"/>|leavedate=2021-04-02 <ref name="-speed4k"/>|newteam=goodjob}}
+|{{Person|id=spellfull|flag=kz|name=Diyar İsahanov|joindate=2019-11-30 <ref name="+spellfull"/>|leavedate=2020-01-08 <ref name="-spellfull"/>|newteam=avangar q}}
+|{{Person|id=ROBO|flag=by|name=Vładimir Nieskiej|joindate=2017-06-05 <ref name="Nemiga 2017"/>|leavedate=2019-11-29 <ref name="-ROBO"/>|newteam=retired}}
+|{{Person|id=hutji|role=Stand-in|flag=ru|name=Pavel Lashkov|joindate=2019-09-18 <ref name="+hutji (SI)"/>|leavedate=2019-10-09 <ref name="-hutji (SI); mds returns"/>|newteam=Mustang Crew}}
+|{{Person|id=hitMouse|igl=y|flag=by|name=Kiriłł Cariov|joindate=2017-06-05 <ref name="Nemiga 2017"/>|inactivedate=2019-02-05 <ref name="hitMouse benched"/>|leavedate=2019-03-11 <ref name="-hitMouse"/>|newteam=zorka|newrole=Coach}}
+|{{Person|id=fAst|flag=by|name=Viačesłav Rubiec|joindate=2018-01-??|leavedate=2018-10-14 <ref name="-fAst +Jyo"/>|newteam=retired}}
+|{{Person|id=roman|link=roman (Belarusian player)|flag=by|name=Roman Redichin|joindate=2017-06-05 <ref name="Nemiga 2017"/>|leavedate=2018-08-01 <ref name="-roman +lollipop21k"/>|newteam=zorka}}
+|{{Person|id=CyberFocus|flag=by|name=Roman Dierhač|joindate=2017-06-05 <ref name="Nemiga 2017"/>|leavedate=2018-01-24 <ref name="-CyberFocus"/>|newteam=Evolution (russian team)}}
+|{{Person|id=dERZKIY|flag=by|name=Igor Radosavlevič|joindate=2017-06-05 <ref name="Nemiga 2017"/>|leavedate=2017-07-31 <ref name="-dERZKIY +mds"/>|newteam=Quantum Bellator Fire}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|id=BooMs|flag=by|name=Sergey Voronovich|role=Chief Executive Officer|joindate=2017-06-05 <ref name="Nemiga 2017"/>}}
+|{{Person|id=roman|link=roman (Belarusian player)|flag=by|name=Roman Redichin|role=Analyst|joindate=2020-10-27 <ref name="+roman (A)"/>}}
+|{{Person|id=kartash0v|flag=kz|name=Vladislav Kartashov|role=Commentator|joindate=2020-10-02}}
+|{{Person|id=keep3r|flag=by|name=Jurij Mikulčik|role=Sports Director|joindate=2023-11-07 <ref name="staff update"/>}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=Nemiga Gaming}}
+|name2=Recent Matches|content2={{Team recent matches table|team=Nemiga Gaming}}
+}}
+
+==Gallery==
+===Logos===
+<gallery mode="packed" heights="200px">
+Nemiga Gaming.png|Original logo<br><small>(prior to 2020)</small>
+Nemiga Gaming 2020logo.png|Second logo<br><small>(2020 - 2021)</small>
+</gallery>
+
+==Videos==
+*{{ExternalMediaLink  
+|date=2024-01-14
+|link=https://youtu.be/EUPvsXkn5so?si=rCaA401-JTok2aLr
+|title=VLOG: PGL CS2 RMR 2024 QUALIFIER
+}}
+
+==References==
+{{Reflist}}
+<br>
+{{Team roster}}

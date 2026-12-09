@@ -1,0 +1,31 @@
+{{for|the European team|The Imperial}}
+{{for|the Brazilian team|Imperial Esports}}
+{{infobox finish
+|description=
+|image-weapon=P2000
+|stattrak=yes
+|souvenir=no
+|wear-best=Factory New
+|wear-worst=Battle-Scarred
+|created_by=
+|style=Custom Paint Job
+}}
+
+'''Imperial''' is a weapon finish for the [[P2000]].
+
+==Available weapons==
+{{available weapons|Imperial}}
+
+==Wear levels==
+The graph below only represents the range of available wear levels; for most finishes, how common the different wear levels are defined by a bell curve (Field-Tested being the most common, Battle-Scarred and Factory New being the rarest, etc.)
+{{wear levels|0|20}}
+
+==History==
+
+==Trivia==
+
+
+==References==
+{{Reflist}}
+
+{{revolver collection navbox}}

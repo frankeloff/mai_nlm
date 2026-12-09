@@ -1,0 +1,248 @@
+{{Liquipedia links/DENDELE}}
+{{Tabs static
+|name1={{Team|DENDELE CS}}
+|name2={{Team|sharks youngsters}}
+|This=1
+}}
+{{Tabs static
+|name1=Overview|link1=DENDELE CS
+|name2=Results|link2=DENDELE CS/Results
+|name3=Matches|link3=DENDELE CS/Matches
+}}
+{{Infobox team
+|name=DENDELE CS
+|image=DENDELE CS allmode.png
+|location=Portugal
+|location2=Brazil
+|region=South America
+|ceo={{Flag|pt}} João Duarte
+|manager={{Flag|br}} Diego Hamao
+|igl={{Flag|br}} [[gafolo]]
+|coaches={{Flag|pt}} [[coachi]]<br>{{flag|pt}} [[D10S]]
+|analysts=
+|csgo=y
+|cs2=y
+|website=https://www.dendele.com.br/
+|facebook=sharksesportsgg
+|instagram=dendele_cs
+|twitter=dendelecs
+|gamersclub=44676
+|faceit=54f9a5a2-abd5-45d7-a9e3-d130cd03ab99
+|created={{Org}}: 2017-07-10<br>{{CSGO}}: 2017-07-18
+}}
+
+
+'''DENDELE CS''' (fomerly known as '''Sharks Esports''')  is a [[:Category:Portugal|Portuguese]]-[[:Category:Brazil|Brazilian]] esports organization founded in July 2017.
+
+On July 20th, 2026, Sharks Esports rebranded  to DENDELE CS after entering into a partnership with [[:wikipedia:Kings_League|Kings League Brazil]] team [https://kingsleague.pro/en/teams/161-dendele-fc DENDELE FC].
+
+==Timeline==
+{{tabs dynamic
+|name1=2017
+|name2=2018
+|name3=2019
+|name4=2020
+|name5=2021
+|name6=2022
+|name7=2023
+|name8=2024
+|name9=2025
+|name10=2026
+|This=10
+
+|content1=
+* July 17th - '''Sharks Esports''' sign a lineup consisting of [[nak]], [[leo_drunky]], [[exit]], [[GW]], [[KHTEX]], and [[coachi]], the latter as coach. <ref name="New squad with Brazilian players">{{cite web|url=https://www.hltv.org/news/21064/yng-sharks-confirm-roster|date=2017-07-17|title=yng Sharks confirm roster|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+* December 17th - '''Sharks Esports''' part ways with [[KHTEX]]. <ref name="KHTEX and Sharks to part ways">{{cite web|url=https://twitter.com/sharksesportsgg/status/942444552828391425|date=2017-12-17|title=Os yng Sharks e o jogador @KHTEX chegaram a acordo para terminar a sua ligação|trans_title=The yng Sharks and the player @KHTEX reached an agreement to end their connection|language={{Flag|br}} Portuguese|author='''Sharks Esports'''}}</ref>
+
+|content2=
+* January 14th - '''Sharks Esports''' sign [[jnt]]. <ref name="Sharks signs jnt">{{cite web|url=https://www.hltv.org/news/22469/sharks-complete-roster-with-jnt|date=2018-01-14|title=Sharks complete roster with jnt|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+* February 7th - '''Sharks Esports''' part ways with [[GW]]. <ref name="Sharks part ways with GW">{{cite web|url=https://www.facebook.com/SharksEsportsTeam/photos/a.205366766658305.1073741828.200803743781274/287420878452893/?type=3&theater|date=2018-02-07|title=YNG SHARKS e GW FECHAM ACORDO DE SAÍDA|trans_title=YNG SHARKS AND GW CLOSE EXIT AGREEMENT|language={{Flag|br}} Portuguese|author='''Sharks Esports'''}}</ref>
+* February 27th - '''Sharks Esports''' sign [[RCF]] to complete their lineup. <ref name="Sharks signs RCF">{{cite web|url=https://www.facebook.com/SharksEsportsTeam/posts/296210844240563|date=2018-02-27|title=RCF é o novo reforço da equipa de CS:GO dos yng Sharks|language={{Flag|br}} Portuguese|author='''Sharks Esports'''}}</ref>
+
+|content3=
+* June 21st - '''Sharks Esports''' sign [[peu]] as an analyst. <ref name="Peu analyst">{{cite web|url=https://twitter.com/sharksesportsgg/status/1142146481463463937|title=REFORÇO NO CS:GO|trans_title=REINFORCEMENT IN CS:GO|language={{Flag|br}} Portuguese|date=2019-06-21|author='''Sharks Esports'''}}</ref>
+* July 22nd - '''Sharks Esports''' bench [[nak]] and [[RCF]]. <ref name="nak RCF benched">{{cite web|url=https://www.hltv.org/news/27439/sharks-bench-nak-rcf-announce-na-plans|title=Sharks bench nak, RCF; announce NA plans|date=2019-07-22|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+* August 7th - [[nak]] is acquired by [[RED Canids]]. <ref name="nak to red canids">{{cite web|url=https://twitter.com/REDCanids/status/1159137537409081345|date=2019-08-07|title=Seja bem-vindo, Capitão!|trans_title=Welcome Captain!|language={{Flag|br}} Portuguese|author=[[RED Canids]]}}</ref>
+* August 7th - '''Sharks Esports''' sign [[meyern]]. <ref name="sharks meyern">{{cite web|url=https://twitter.com/sharksesportsgg/status/1159169559557005312|date=2019-08-07|title=Bienvenido meyern|trans_title=Welcome meyern|language={{Flag|br}} Portuguese|author='''Sharks Esports'''}}</ref>
+* August 26th - '''Sharks Esports''' acquire [[Luken]] from [[9z Team]]. <ref name="Luken joins">{{cite web|url=https://twitter.com/sharksesportsgg/status/1166108100622991360|date=2019-08-26|title=Lukn é a mais nova contratação do yng Sharks|trans_title=Luken is the newest contratation of YNG Sharks|language={{Flag|br}} Portuguese|author='''Sharks Esports'''}}</ref>
+* December 11th - [[meyern]] is acquired by [[MIBR]]. <ref name="meyern leaves Sharks">{{cite web|url=https://twitter.com/sharksesportsgg/status/1204906255510360064|date=2019-12-11|title=Hoje nos despedimos do atleta @nachomeyern|trans_title=Today we say goodbye to @nachomeyern|language={{Flag|br}} Portuguese|author='''Sharks Esports'''}}</ref><ref name="meyern joins MIBR">{{cite web|url=https://twitter.com/mibr/status/1204914068718440448|title=Welcome to the MIBR family @nachomeyern!|date=2019-12-11|author=[[MIBR]]}}</ref>
+
+|content4=
+* January 9th - [[RCF]] is acquired by [[YeaH Gaming]]. <ref name="yeah 2020">{{cite web|url=https://twitter.com/YeahGaming/status/1215408037944614914|title=Acabou o mistério!|trans_title=The mystery is over!|language={{Flag|br}} Portuguese|author=[[YeaH Gaming]]|date=2020-01-10}}</ref>
+* January 10th - '''Sharks Esports''' acquire [[heat (Brazilian player)|heat]] on loan from [[FURIA Academy]]. <ref name="heat loan from furia academy">{{cite web|url=https://twitter.com/furiagg/status/1215664889466970112|title=O nosso jogador heat, da FURIA Inagame, irá defender a camisa da sharksesportsgg por empréstimo até fevereiro|trans_title=Our heat player, from FURIA Inagame, will defend the shirt of sharksesportsgg on loan until February|date=2020-01-10|language={{Flag|br}} Portuguese|author=[[Furia eSports]]}}</ref>
+* February 6th - [[peu]] is acquired by [[W7M Gaming]]. <ref name="peu returns">{{cite web|url=https://twitter.com/W7MGaming/status/1225482279910301696|title=SEJA BEM-VINDO DE VOLTA @peuNpray!|trans_title=WELCOME @peuNpray BACK!|date=2020-02-06|language={{Flag|br}} Portuguese|author=[[W7M Gaming]]}}</ref>
+* April 15th - '''Sharks Esports''' add [[supLex]] as a stand-in as they part ways with [[heat (Brazilian player)|heat]] following the expiration of his loan. <ref name="suplex stand-in">{{cite web|url=https://twitter.com/sharksesportsgg/status/1250509543504740361|title=O jovem talento @supLexzin será o nosso stand-in durante o @CBCS|trans_title=The young talent @supLexzin will be our stand-in during @CBCS|date=2020-04-15|language={{Flag|br}} Portuguese|author='''Sharks Esports'''}}</ref><ref name="heat returns">{{cite web|url=https://twitter.com/sharksesportsgg/status/1250443703975645185|title=Hoje nos despedimos do jogador @heattfps após o fim do seu contrato de empréstimo|trans_title=Today we say goodbye to player @heattfps after the end of his loan contract|date=2020-04-15|language={{Flag|br}} Portuguese|author='''Sharks Esports'''}}</ref>
+* June 9th - '''Sharks Esports''' sign [[supLex]] on a permanent basis. <ref name="supLex sign">{{cite web|url=https://twitter.com/sharksesportsgg/status/1270452135122153475|title=@supLexzin renovou seu contrato com nossa equipe até o final de 2020|trans_title=@supLexzin renewed his contract with our team until the end of 2020|date=2020-06-09|language={{Flag|br}} Portuguese|author='''Sharks Esports'''}}</ref>
+* October 22nd - '''Sharks Esports''' bench [[Luken]] and part ways with [[supLex]]. <ref name="Luken benched, supLex leaves">{{cite web|url=https://www.hltv.org/news/30511/sharks-bench-luken-release-suplex|title=Sharks bench Luken, release supLex|date=2020-10-22|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+* October 23rd - '''Sharks Esports''' loan [[leo_drk]] to [[MIBR]] until the end of the year. <ref name="MIBR 2020 lineup">{{cite web|url=https://twitter.com/mibr/status/1319727190188183552|title=Toda história tem um recomeço. Esse é o nosso|language={{Flag|br}} Portuguese|trans_title=Every story has a new beginning. This is ours|date=2020-10-23|author=[[MIBR]]}}</ref>
+* October 27th - '''Sharks Esports''' acquire [[pancc]] from [[W7M Gaming]]. <ref name="pancc joins Sharks">{{cite web|url=https://twitter.com/sharksesportsgg/status/1321224586541862912|date=2020-10-27|title=Bem-vindo, @panccfps|trans_title=Welcome, @panccfps|language={{Flag|br}} Portuguese|author='''Sharks Esports'''}}</ref>
+* November 4th - '''Sharks Esports''' acquire [[Lucaozy]] from [[DETONA Gaming]]. <ref name="Lucaozy joins Sharks">{{cite web|url=https://twitter.com/sharksesportsgg/status/1324003869446254595|title=Bem-vindo, @Lucaozy|trans_title=Welcome, @Lucaozy|language={{Flag|br}} Portuguese|date=2020-11-04|author='''Sharks Esports'''}}</ref>
+* December 2nd - '''Sharks Esports''' sign [[danoco]]. <ref name="danoco joins Sharks">{{cite web|url=https://twitter.com/sharksesportsgg/status/1334225610403622915|title=Danoco é o novo tubarão dos yng Sharks!|trans_title=Danoco is the new shark of yng Sharks!|language={{Flag|br}} Portuguese|date=2020-12-02|author='''Sharks Esports'''}}</ref>
+* December 30th - '''Sharks Esports''' part ways with [[danoco]]. <ref name="danoco leaves Sharks">{{cite web|url=https://twitter.com/sharksesportsgg/status/1344386521122672640|title=Hoje nos despedimos do @danoco0, jogador que esteve conosco durante a GC Masters VI|trans_title=Today we say goodbye to @danoco0, player who was with us during GC Masters VI|language={{Flag|br}} Portuguese|date=2020-12-30|author='''Sharks Esports'''}}</ref>
+* December 31st - '''Sharks Esports''' reinstate [[leo_drk]] to their bench following the end of his loan to [[MIBR]]. <ref name="leo_drk returns from mibr">{{cite web|url=https://twitter.com/leo_drunky/status/1346594526689980419|title=Vídeo produzido durante meu empréstimo ao MIBR (...) Atualmente em contrato com o yng Sharks Esports|trans_title=Video produced during my loan to MIBR (...) Currently under contract with yng Sharks Esports|language={{Flag|br}} Portuguese|date=2021-01-05|author=[[leo_drk]]}}</ref>
+
+|content5=
+* January 8th - '''Sharks Esports''' suspend [[pancc]] for a period of four to six months following sexual harassment allegations. <ref name="pancc suspended">{{cite web|url=https://twitter.com/sharksesportsgg/status/1347658341716209665|title=Pancc é suspenso pelos yng Sharks|trans_title=Pancc is suspended by the yng Sharks|language={{Flag|br}} Portuguese|date=2021-01-08|author='''Sharks Esports'''}}</ref>
+* January 13th - '''Sharks Esports''' sign [[realziN]]. <ref name="realzin joins">{{cite web|url=https://twitter.com/sharksesportsgg/status/1349431036267155459|title=Grande reforço para os tubarões do yng Sharks: @realzinfps|trans_title=Big reinforcement for the yng Sharks: @realzinfps|language={{Flag|br}} Portuguese|date=2021-01-13|author='''Sharks Esports'''}}</ref>
+* February 8th - '''Sharks Esports''' acquire [[zevy (Brazilian player)|zevy]] from [[DETONA Gaming]]. <ref name="zevy joins">{{cite web|url=https://twitter.com/sharksesportsgg/status/1376897006245982208|title=ZEVY AGORA É YNG SHARKS!|language={{Flag|br}} Portuguese|trans_title=ZEVY NOW IS YNG SHARKS!|date=2021-02-08|author='''Sharks Esports'''}}</ref>
+* March 30th - [[exit]] is acquired by [[MIBR]]. <ref name="exit leaves Sharks">{{cite web|url=https://twitter.com/sharksesportsgg/status/1344386521122672640|title=Chegou a hora dos tubarões e do @exitfps tomarem caminhos diferentes no CS:GO após quase 4 anos de parceria|trans_title=It's time for Sharks and @exitfps part ways after almost 4 years of partnership|language={{Flag|br}} Portuguese|date=2021-03-30|author='''Sharks Esports'''}}</ref><ref name="exit joins MIBR">{{cite web|url=https://twitter.com/mibr/status/1376912195129335811|title=Today we add our 6th, welcome @exitfps!|date=2021-03-30|author=[[MIBR]]}}</ref>
+* March 31st - '''Sharks Esports''' reinstate [[pancc]] to the active lineup. <ref name="pancc active">{{cite web|url=https://twitter.com/sharksesportsgg/status/1377310389692665862|title=Informação yng Sharks Esports|trans_title=yng Sharks Esports Report|language={{Flag|br}} Portuguese|date=2021-03-31|author='''Sharks Esports'''}}</ref>
+* May 1st - '''Sharks Esports''' part ways with [[leo_drk]]. <ref name="leo_drk leaves">{{cite web|url=https://twitter.com/leo_drunky/status/1388328776308858881|title=A partir de hoje não faço mais parte da @sharksesportsgg, amanhã eu tenho um plano|trans_title=As of today I am no longer part of @sharksesportsgg, tomorrow I have a plan|language={{Flag|br}} Portuguese|date=2021-05-01|author=[[leo_drk]]}}</ref>
+* December 23rd - '''Sharks Esports''' part ways with [[realziN]]. <ref name="-realziN">{{cite web|url=https://twitter.com/sharksesportsgg/status/1474111562570940421|title=Hoje nos despedimos do @realzinfps e desejamos muito sucesso nos seus próximos desafios|trans_title=Today we say goodbye to @realzinfps and wish him success in his next challenges|language={{Flag|br}} Portuguese|date=2021-12-23|author='''Sharks Esports'''}}</ref>
+* December 28th - '''Sharks Esports''' part ways with [[Luken]]. <ref name="-Luken">{{cite web|url=https://twitter.com/sharksesportsgg/status/1475878264510025730|title=Hoje nos despedimos do @LuknCSGO, que por 119 vezes vestiu a camisa dos tubarões representando a Argentina pelo mundo|trans_title=Today we say goodbye to @LuknCSGO, who 119 times wore the sharks' shirt representing Argentina around the world|language={{Flag|br}} Portuguese|date=2021-12-28|author='''Sharks Esports'''}}</ref>
+* December 30th - '''Sharks Esports''' part ways with [[pancc]] by mutual agreement. <ref name="-pancc">{{cite web|url=https://twitter.com/sharksesportsgg/status/1476646245955424274|title=Hoje nos despedimos do @panccfps da nossa equipe de CS:GO|trans_title=Today we say goodbye to @panccfps from our CS:GO team|language={{Flag|br}} Portuguese|date=2021-12-30|author='''Sharks Esports'''}}</ref>
+
+|content6=
+* January 10th - '''Sharks Esports''' sign [[chay]]. <ref name="chay joins">{{cite web|url=https://twitter.com/sharksesportsgg/status/1480652670499270662|title=DESCULPA PAI, EU VI O @chayfps|trans_title=SORRY FATHER, I SAW THE @chayfps|language={{Flag|br}} Portuguese|date=2022-01-10|author='''Sharks Esports'''}}</ref>
+* January 17th - '''Sharks Esports''' acquire [[matios]] from [[SWS Gaming]]. <ref name="matios joins">{{cite web|url=https://twitter.com/sharksesportsgg/status/1483147051831599104|title=O QUINTO TUBARÃO CHEGOU!|trans_title=THE FIFTH SHARK ARRIVED!|language={{Flag|br}} Portuguese|date=2022-01-17|author='''Sharks Esports'''}}</ref>
+* April 28th - '''Sharks Esports''' bench [[matios]]. <ref name="matios benched">{{cite web|url=https://twitter.com/sharksesportsgg/status/1519768730569486341|title=Futuro Matios|trans_title=The future of Matios|language={{Flag|br}} Portuguese|date=2022-04-28|author='''Sharks Esports'''}}</ref>
+* May 1st - '''Sharks Esports''' bench [[jnt]]. <ref name="jnt benched">{{cite web|url=https://twitter.com/sharksesportsgg/status/1520797856453562368|title=Obrigado Capitão @jntcsgo|trans_title=Thank you Captain @jntcsgo|language={{Flag|br}} Portuguese|date=2022-05-01|author='''Sharks Esports'''}}</ref>
+* May 3rd - '''Sharks Esports''' acquire [[n1ssim]] on loan from [[Los Grandes]]. <ref name="+n1ssim">{{cite web|url=https://twitter.com/losgrandesgg/status/1521513738540564485|title=Hoje concretizamos o empréstimo do @n1ssimV para a Sharks|trans_title=Today we finalized the @n1ssimV loan to Sharks|language={{Flag|br}} Portuguese|date=2022-05-03|author=[[Los Grandes]]}}</ref>
+* May 18th - '''Sharks Esports''' acquire [[drg]] from [[B4 Esports]]. <ref name="+drg">{{cite web|url=https://twitter.com/sharksesportsgg/status/1527023971681673220|title=E pra finalizar nossa line-up de CSGO, deem as boas vindas ao nosso novo capitão!|trans_title=And to finish off our CSGO line-up, please welcome our new captain!|language={{Flag|br}} Portuguese|date=2022-05-18|author='''Sharks Esports'''}}</ref>
+* May 19th - '''Sharks Esports''' loan [[matios]] to [[B4 Esports]]. <ref name="matios loan">{{cite web|url=https://twitter.com/b4ofc/status/1527363468873158656|date=2022-05-19|title=O @matioscs é o novo reforço para o nosso time de CS:GO|trans_title=@matioscs is the new reinforcement for our CS:GO team|language={{Flag|br}} Portuguese|author=[[B4 Esports]]}}</ref>
+* August 9th - [[Lucaozy]] is acquired by [[Fluxo]]. <ref name="-Lucaozy">{{cite web|url=https://twitter.com/fluxogg/status/1557117018142294018|title=O Hype foi plantado|trans_title=The hype was planted|language={{Flag|br}} Portuguese|date=2022-08-09|author=[[Fluxo]]}}</ref>
+* August 11th - '''Sharks Esports''' part ways with [[zevy (Brazilian player)|zevy]], sign [[guizin]] and reinstate [[jnt]] to the starting lineup. <ref name="-zevy">{{cite web|url=https://twitter.com/sharksesportsgg/status/1557785736669167617|title=Hoje damos adeus para o @zevyfps|trans_title=Today we say goodbye to the @zevyfps|language={{Flag|br}} Portuguese|date=2022-08-11|author='''Sharks Esports'''}}</ref><ref name="+guizin">{{cite web|url=https://twitter.com/sharksesportsgg/status/1557799161394872321|title=Damos as boas vindas para o mais novo talento @guizin_y|trans_title=We welcome the newest talent @guizin_y|language={{Flag|br}} Portuguese|date=2022-08-11|author='''Sharks Esports'''}}</ref><ref name="re-sign jnt">{{cite web|url=https://twitter.com/sharksesportsgg/status/1557829774285967364|title=O @jntcsgo está pronto para representar os tubarões|trans_title=The @jntcsgo is ready to represent the sharks|language={{Flag|br}} Portuguese|date=2022-08-11|author='''Sharks Esports'''}}</ref>
+* September 1st - '''Sharks Esports''' part ways with [[guizin]] and sign [[togs]] as his replacement. <ref name="-guizin">{{cite web|url=https://twitter.com/sharksesportsgg/status/1565421106433081346|title=Obrigado, @guizin_y!|trans_title=Thank you, @guizin_y!|language={{Flag|br}} Portuguese|date=2022-09-01|author='''Sharks Esports'''}}</ref><ref name="+togs">{{cite web|url=https://twitter.com/sharksesportsgg/status/1565468466026520576|title=NOVO TUBARÃO NA ÁREA!!|trans_title=NEW SHARK IN THE AREA!!|language={{Flag|br}} Portuguese|date=2022-09-01|author='''Sharks Esports'''}}</ref>
+* October 1st - '''Sharks Esports''' reinstate [[matios]] to their bench following the end of his loan to [[B4 Esports]]. <ref name="matios loan end">{{inside source|date=2022-10-14|source=matios}}</ref>
+* December 7th - '''Sharks Esports''' release [[matios]]. <ref name="-matios">{{cite web|url=https://twitter.com/sharksesportsgg/status/1600615440404848640|title=A Sharks e @matioscs decidiram em comum acordo terminar a sua relação profissional|trans_title=Sharks and @matioscs have mutually decided to end their professional relationship|language={{Flag|br}} Portuguese|date=2022-12-07|author='''Sharks Esports'''}}</ref>
+* December 31st - '''Sharks Esports''' acquire [[n1ssim]] from [[Los Grandes]]. <ref name="n1ssim acquired">{{inside source|date=2023-01-17|source=n1ssim}}</ref>
+
+|content7=
+* January 16th - '''Sharks Esports''' bench [[jnt]] as they sign [[gafolo]] and [[rdnzao]]. Additionally, they loan [[n1ssim]] to [[Flamengo Esports]]. <ref name="jnt benched 2">{{cite web|url=https://twitter.com/sharksesportsgg/status/1615103553168896000|title=COMUNICADO|trans_title=COMMUNICATE|language={{Flag|br}} Portuguese|date=2023-01-16|author='''Sharks Esports'''}}</ref><ref name="+gafolo">{{cite web|url=https://twitter.com/sharksesportsgg/status/1615110002930327569|title=TEM TUBARÃO NOVO NA ÁREA!!|trans_title=THERE'S A NEW SHARK IN THE AREA!!|language={{Flag|br}} Portuguese|date=2023-01-16|author='''Sharks Esports'''}}</ref><ref name="+rdnzao">{{cite web|url=https://twitter.com/sharksesportsgg/status/1615145133187674113|title=TALENTO NÃO PARA DE CHEGAR! |trans_title=TALENT DOESN'T STOP ARRIVING!|language={{Flag|br}} Portuguese|date=2023-01-16|author='''Sharks Esports'''}}</ref><ref name="n1ssim loan">{{cite web|url=https://twitter.com/sharksesportsgg/status/1615142002705702913|title=A Sharks comunica que o player @n1ssimV, que tem contrato com a organização, está sendo emprestado para o @flaesports|trans_title=Sharks communicates that the player @n1ssimV, who has a contract with the organization, is being loaned to @flaesports|language={{Flag|br}} Portuguese|date=2023-01-16|author='''Sharks Esports'''}}</ref>
+* April 19th - '''Sharks Esports''' reinstate [[n1ssim]] to their bench as he part ways with [[Flamengo Esports]]. <ref name="-n1ssim flamengo">{{inside source|date=2023-04-20|source=n1ssim}}</ref>
+* May 15th - '''Sharks Esports''' release [[jnt]]. <ref name="jnt fa">{{cite web|url=https://twitter.com/sharksesportsgg/status/1658103894180765710|title=Muito obrigado por tudo, Capita|trans_title=Thank you so much for everything, Captain|language={{Flag|br}} Portuguese|date=2023-05-15|author='''Sharks Esports'''}}</ref>
+* June 28th - '''Sharks Esports''' bench and transfer-list [[chay]]. <ref name="chay benched">{{cite web|url=https://twitter.com/sharksesportsgg/status/1674085935313551360|title=O jogador chayJESUS foi movido ao banco de reservas e a partir deste momento encontra-se disponível na lista de transferência|trans_title=The player chayJESUS has been moved to the bench and from now on is available on the transfer list|language={{Flag|br}} Portuguese|date=2023-06-28|author='''Sharks Esports'''}}</ref>
+* June 30th - '''Sharks Esports''' sign [[doc]] to complete their lineup. <ref name="+doc">{{cite web|url=https://twitter.com/sharksesportsgg/status/1674809867641536512|title=Seja bem vindo à família, @doczincs|trans_title=Welcome to the family, @doczincs|language={{Flag|br}} Portuguese|date=2023-06-30|author='''Sharks Esports'''}}</ref>
+* October 25th -  [[chay]] is acquired by [[Fluxo]]. <ref name="-chay">{{cite web|url=https://twitter.com/sharksesportsgg/status/1717234344220414125|title=Hoje, dizemos adeus a um membro valioso da nossa equipe, @chayfps|trans_title=Today, we say goodbye to a valued member of our team, @chayfps|language={{Flag|br}} Portuguese|date=2023-10-25|author='''Sharks Esports'''}}</ref>
+* November 11th - '''Sharks Esports''' loan [[n1ssim]] to [[paiN Gaming]]. <ref name="n1ssim pain">{{cite web|url=https://twitter.com/sharksesportsgg/status/1723358009844232648|title=Chegou o momento de uma despedida temporária|trans_title=The time has come for a temporary farewell|language={{Flag|br}} Portuguese|date=2023-11-11|author='''Sharks Esports'''}}</ref>
+
+|content8=
+* March 15th - '''Sharks Esports''' place [[gafolo]] on medical leave. <ref name="gafolo benched">{{cite web|url=https://twitter.com/sharksesportsgg/status/1768789603698274313|title=Infelizmente, nosso tubarão Gafolo, por motivos de saúde, não conseguirá participar dos nossos próximos compromissos, incluindo a ESL PRO LEAGUE em Malta|trans_title=Unfortunately, our shark Gafolo, for health reasons, will not be able to participate in our upcoming commitments, including the ESL PRO LEAGUE in Malta|language={{Flag|br}} Portuguese|date=2024-03-15|author='''Sharks Esports'''}}</ref>
+* March 16th - '''Sharks Esports''' sign [[supLexN1]] to complete their lineup. <ref name="+supLexN1">{{cite web|url=https://twitter.com/sharksesportsgg/status/1768999079323853214|title=BOM FILHO A CASA TORNA|trans_title=GOOD SON COMES BACK HOME|language={{Flag|br}} Portuguese|date=2024-03-16|author='''Sharks Esports'''}}</ref>
+* March 31st - '''Sharks Esports''' reinstate [[n1ssim]] to their bench upon the end of his loan to [[paiN Gaming]]. <ref name="-n1ssim pain">{{cite_web|url=https://twitter.com/paiNGamingBR/status/1775168974193332685|title=SOBRE A LINE-UP DE CS2|trans_title=ABOUT THE CS2 LINE-UP|language={{Flag|br}} Portuguese|date=2024-04-02|author=[[paiN Gaming]]}}</ref>
+* April 30th - '''Sharks Esports''' bench [[supLexN1]] and reinstate [[gafolo]] to the starting lineup. <ref name="suplexn1 bench">{{cite web|url=https://twitter.com/sharksesportsgg/status/1785380214274666951|title=Viemos anunciar que o nosso jogador @supLexN1 irá para o banco|trans_title=We're here to announce that our player @supLexN1 will move to the bench|language={{Flag|br}} Portuguese|date=2024-04-30|author='''Sharks Esports'''}}</ref><ref name="gafolo back">{{cite web|url=https://twitter.com/sharksesportsgg/status/1785380474585567401|title=Após ausência devido a uma doença, o nosso querido gafolo (garfo + bolo) está de volta ao nosso line-up!|trans_title=After absence due to illness, our beloved gafolo (fork + cake) is back in our line-up!|language={{Flag|br}} Portuguese|date=2024-04-30|author='''Sharks Esports'''}}</ref>
+* May 21st - '''Sharks Esports''' bench [[drg]] and [[togs]], and acquire [[koala]] from [[Galorys]]. <ref name="drg togs benched">{{cite web|url=https://x.com/sharksesportsgg/status/1792918268128399730|title=Viemos anunciar que os nossos jogadores @drg_cs e @togsfps irão para o banco e estão transfer listed|trans_title=We've come to announce that our players @drg_cs and @togsfps will be on the bench and are transfer listed|language={{Flag|br}} Portuguese|date=2024-05-21|author='''Sharks Esports'''}}</ref><ref name="+koala">{{cite web|url=https://x.com/sharksesportsgg/status/1793031515137532157|title=Tem tubarão novo na área|trans_title=There's a new shark in the area|language={{Flag|br}} Portuguese|date=2024-05-21|author='''Sharks Esports'''}}</ref>
+* May 22nd - '''Sharks Esports''' promote [[pepe]] from [[Sharks Youngsters]] as a stand-in. <ref name="pepe stand-in">{{cite web|url=https://x.com/sharksesportsgg/status/1793373214045012369|title=As novidades não param|trans_title=The news doesn't stop|language={{Flag|br}} Portuguese|date=2024-05-22|author='''Sharks Esports'''}}</ref>
+* July 4th - '''Sharks Esports''' loan [[togs]] to [[ODDIK]]. <ref name="togs loan">{{cite web|url=https://x.com/ODDIKgg/status/1808878504911454565|title=Está chegando a hora de voltar aos servidores em busca do topo|trans_title=It's time to return to the servers in search of the top|language={{Flag|br}} Portuguese|date=2024-07-04|author=[[ODDIK]]}}</ref>
+* August 13th - [[drg]] is acquired by [[Team Solid]]. <ref name="-drg">{{cite web|url=https://x.com/TeamSolid_of/status/1823470239536791861|title=Veloz, furioso e VENCEDOR|trans_title=Fast, furious and WINNING|language={{Flag|br}} Portuguese|date=2024-08-13|author=[[Team Solid]]}}</ref>
+* September 2nd - '''Sharks Esports''' bench [[pepe]] and add [[hoax]] as a stand-in. <ref name="pepe benched">{{cite web|url=https://x.com/sharksesportsgg/status/1830699176998408391|title=Gostaríamos de anunciar que Hoax estará nos ajudando como stand-in nos próximos desafios, substituindo o @pepefps1|trans_title=We would like to announce that Hoax will be helping us as a stand-in in the upcoming challenges, replacing @pepefps1|language={{Flag|br}} Portuguese|date=2024-09-02|author='''Sharks Esports'''}}</ref>
+* September 18th - [[togs]] is acquired by [[ODDIK]]. <ref name="-togs">{{inside source|date=2024-12-11|source=Fegu}}</ref>
+* December 18th - '''Sharks Esports''' bench [[hoax]] and promote [[Nicks (Nicolas Paixão)|Nicks]] from [[Sharks Youngsters]] on trial. <ref name="December 2024">{{cite web|url=https://x.com/sharksesportsgg/status/1869473862976405537|title=Gostaríamos de agradecer ao @hoaxfps pelo tempo, dedicação e esforço com a 9FSharks|trans_title=We would like to thank @hoaxfps for his time, dedication and effort with 9FSharks|language={{Flag|br}} Portuguese|date=2024-12-18|author='''Sharks Esports'''}}</ref>
+* December 31st - '''Sharks Esports''' release [[n1ssim]] upon the expiration of his contract. <ref name="-n1ssim">{{inside source|date=2025-01-02|source=n1ssim}}</ref>
+
+|content9=
+* January 16th - [[pepe]] is acquired by [[Galorys]]. <ref name="-pepe">{{cite web|url=https://x.com/galorysgg/status/1879940717662859754|title=Chegou a hora de revelar o novo time de Counter-Strike da Galorys!|trans_title=It's time to reveal Galorys' new Counter-Strike team!|language={{Flag|br}} Portuguese|date=2025-01-16|author=[[Galorys]]}}</ref>
+* March 6th - '''Sharks Esports''' release [[hoax]]. <ref name="-hoax">{{cite web|url=https://x.com/sharksesportsgg/status/1897738758981927248|title=Hoje nos despedimos do player @hoaxfps e do coach @Mr2hua, que encerram a sua jornada na 9FSharks|trans_title=Today we say goodbye to player @hoaxfps and coach @Mr2hua, who are ending their journey at 9FSharks|language={{Flag|br}} Portuguese|date=2025-03-06|author='''Sharks Esports'''}}</ref>
+* May 6th - '''Sharks Esports''' part ways with [[n1cks]] and sign [[aNgelo]] as his replacement. <ref name="-n1cks+aNgelo">{{cite web|url=https://x.com/sharksesportsgg/status/1919799325162418446|title=Informamos que o @n1ckscs encerra hoje seu período conosco — agradecemos pela dedicação!|trans_title=We would like to inform you that @n1ckscs ends his time with us today — thank you for your dedication!|language={{Flag|br}} Portuguese|date=2025-05-06|author='''Sharks Esports'''}}</ref>
+* May 15th - '''Sharks Esports''' release [[supLexN1]]. <ref name="suplex released">{{cite web|url=https://www.dust2.com.br/noticias/61388/apos-um-ano-na-reserva-jogador-deixa-a-sharks|title=Após um ano na reserva, jogador deixa a Sharks|trans_title=After a year on the bench, player leaves Sharks|language={{Flag|br}} Portuguese|date=2025-05-15|publisher=[[Dust2 Brasil]]|author=[[gabrielpumba]]}}</ref>
+* August 26th - '''Sharks Esports''' part ways with [[aNgelo]] and sign [[maxxkor]] as his replacement. <ref name="-aNgelo+maxxkor">{{cite web|url=https://x.com/sharksesportsgg/status/1960342111166824577|title=Novo tubarão na área!|trans_title=New shark on the scene!|language={{Flag|br}} Portuguese|date=2025-08-26|author='''Sharks Esports'''}}</ref>
+
+|content10=
+* January 20th - '''Sharks Esports''' part ways with [[DUZ]]. <ref name="-DUZ">{{cite web|url=https://x.com/sharksesportsgg/status/2013613560392249545|title=Depois de tantos anos de história, impacto e dedicação, chegou o momento de nos despedirmos do @duz1ht|trans_title=After so many years of history, impact, and dedication, the time has come to say goodbye to @duz1ht|language={{Flag|br}} Portuguese|date=2026-01-20|author='''Sharks Esports'''}}</ref>
+* May 20th - [[doc]], [[gafolo]], and [[rdnzao]] sign contract extensions with '''Shark Esports''', keeping them tied to the organization until 2030. <ref name="2030 contracts">{{cite web|url=https://www.dust2.com.br/noticias/74008/sharks-estende-contrato-de-trio-ate-2030|title=Sharks estende contrato de trio até 2030|trans_title=Sharks extend trio's contract until 2030|language={{Flag|br}} Portuguese|date=2026-05-20|author=[[roque]]|publisher=[[Dust2 Brasil]]}}</ref>
+* July 20th - '''Sharks Esports''' rebrand to '''DENDELE CS''' after entering into a partnership with DENDELE FC. <ref name="dendele">{{cite web|url=https://x.com/dendelecs/status/2079342115444658311|trans_title=The wait is over|title=Acabou a espera|language={{Flag|br}} Portuguese|date=2026-07-20|author='''DENDELE CS'''}}</ref>
+}}
+
+==Player Roster==
+{{tabs dynamic
+|name1={{GameNoLink/cs2}}&nbsp;CS2
+|name2={{GameNoLink/csgo}}&nbsp;CS:GO
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|id=gafolo|flag=br|name=Victor Andrade|igl=y|joindate={{abbr|2023-01-16|Was inactive from 2024-03-15 to 2024-04-30}} <ref name="+gafolo"/><ref name="gafolo benched"/><ref name="gafolo back"/>}}
+|{{Person|id=rdnzao|flag=br|name=Daniel Monteiro|joindate=2023-01-16 <ref name="+rdnzao"/>}}
+|{{Person|id=doc|flag=br|name=Danilo Moraes|joindate=2023-06-30 <ref name="+doc"/>}}
+|{{Person|id=koala|flag=br|name=João Pedro|joindate=2024-05-21 <ref name="+koala"/>}}
+|{{Person|id=maxxkor|flag=ar|name=Máximo Cortina|joindate=2025-08-26 <ref name="-aNgelo+maxxkor"/>}}
+|{{Person|id=coachi|role=Coach|flag=pt|name=Hélder Sancho|joindate=2017-07-17 <ref name="New squad with Brazilian players"/>}}
+}}
+
+===Former===
+{{Squad|status=Former|title=Former Players
+|{{Person|id=aNgelo|flag=br|name=Rafhael Nascimento|joindate=2025-05-06 <ref name="-n1cks+aNgelo"/>|leavedate=2025-08-26 <ref name="-aNgelo+maxxkor"/>|newteam=yawara}}
+|{{Person|id=supLexN1|flag=br|name=Mateus Miranda|joindate=2024-03-16 <ref name="+supLexN1"/>|inactivedate=2024-04-30 <ref name="suplexn1 bench"/> |leavedate=2025-05-15 <ref name="suplex released"/>}}
+|{{Person|id=n1cks|flag=br|name=Nicolas Paixão|role=Trial|joindate=2024-12-18 <ref name="December 2024"/>|leavedate=2025-05-06 <ref name="-n1cks+aNgelo"/>|newteam=Vasco eSports}}
+|{{Person|id=hoax|flag=br|name=Marcos Henrique|joindate=2024-09-02 <ref name="pepe benched"/>|inactivedate=2024-12-18 <ref name="December 2024"/>|leavedate=2025-03-06 <ref name="-hoax"/>|newteam=}}
+|{{Person|id=pepe|flag=br|name=Pedro Inácio|joindate=2024-05-22 <ref name="pepe stand-in"/>|inactivedate=2024-09-02 <ref name="pepe benched"/>|leavedate=2025-01-16 <ref name="-pepe"/>|newteam=galorys}}
+|{{Person|id=n1ssim|flag=br|name=Vinicius Pereira|joindate={{abbr|2022-05-03|Was on loan from Los Grandes until 2022-12-31}} <ref name="+n1ssim"/><ref name="n1ssim acquired"/>|inactivedate={{abbr|2023-01-16|Was loaned to Flamengo Esports from 2023-01-16 to 2023-04-19 and to paiN Gaming from 2023-11-11 to 2024-03-31}} <ref name="n1ssim loan"/><ref name="-n1ssim flamengo"/><ref name="n1ssim pain"/><ref name="-n1ssim pain"/>|leavedate=2024-12-31 <ref name="-n1ssim"/>|newteam=legacy}}
+|{{Person|id=togs|flag=br|name=Victor Rapassi|team=ODDIK|role=On Loan|joindate=2022-09-01 <ref name="+togs"/>|inactivedate={{abbr|2024-05-21|Was loaned to ODDIK from 2024-07-04 to 2024-09-18}} <ref name="drg togs benched"/><ref name="togs loan"/>|leavedate=2024-09-18 <ref name="-togs"/>|newteam=oddik}}
+|{{Person|id=drg|igl=y|flag=br|name=Rodrigo Ausenka|joindate=2022-05-18 <ref name="+drg"/>|inactivedate=2024-05-21 <ref name="drg togs benched"/>|leavedate=2024-08-13 <ref name="-drg"/>|newteam=team solid}}
+|{{Person|id=chay|flag=br|name=Richard Seidy|joindate=2022-01-10 <ref name="chay joins"/>|inactivedate=2023-06-28 <ref name="chay benched"/>|leavedate=2023-10-25 <ref name="-chay"/>|newteam=fluxo}}
+}}
+{{Stand-ins table|
+{{Stand-in|id=DUZ|flag=br|team=Sharks Esports|role=Coach|name=Eduardo Macedo|for=coachi|forflag=pt|forname=Hélder Sancho|tournament= [[Desafio_Brasileiro_de_Esports/2024|DBE 2024]]<br>{{LeagueIconSmall/cbcs}} [[Circuito_Brasileiro_de_Counter-Strike/2024/Invitational|CBCS Invitational 2024]]<br>[[FERJEE/Circuito_Estadual/2024|Circuito Estadual FERJEE 2024]]}}
+}}
+
+|content2=
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|id=jnt|flag=br|name=Jhonatan Silva|joindate={{abbr|2018-01-14|Was inactive from 2022-05-01 to 2022-08-11}} <ref name="Sharks signs jnt"/><ref name="jnt benched"/><ref name="re-sign jnt"/>|inactivedate=2023-01-16 <ref name="jnt benched 2"/>|leavedate=2023-05-15 <ref name="jnt fa"/>|newteam=the union}}
+|{{Person|id=matios|flag=br|name=João Guedes|joindate=2022-01-17 <ref name="matios joins"/>|inactivedate={{abbr|2022-04-28|Was loaned to B4 Esports from 2022-05-19 to 2022-10-01}} <ref name="matios benched"/><ref name="matios loan"/><ref name="matios loan end"/>|leavedate=2022-12-07 <ref name="-matios"/>|newteam=oddik}}
+|{{Person|id=guizin|flag=br|name=Guilherme Ferreira|joindate=2022-08-11 <ref name="+guizin"/>|leavedate=2022-09-01 <ref name="-guizin"/>|newteam=cebolos}}
+|{{Person|id=zevy|link=zevy (Brazilian player)|flag=br|name=Romeu Rocco|joindate=2021-02-08 <ref name="zevy joins"/>|leavedate=2022-08-11 <ref name="-zevy"/>|newteam=pain}}
+|{{Person|id=Lucaozy|flag=br|name=Lucas Neves|joindate=2020-11-04 <ref name="Lucaozy joins Sharks"/>|leavedate=2022-08-09 <ref name="-Lucaozy"/>|newteam=fluxo}} 
+|{{Person|id=pancc|flag=br|name=Fillipe Martins|joindate={{abbr|2020-10-27|Was suspended from 2021-01-08 to 2021-03-31}} <ref name="pancc joins Sharks"/><ref name="pancc suspended"/><ref name="pancc active"/>|leavedate=2021-12-30 <ref name="-pancc"/>|newteam=Leviatán}} 
+|{{Person|id=Luken|flag=ar|name=Luca Nadotti|joindate=2019-08-26 <ref name="Luken joins"/>|inactivedate=2020-10-22 <ref name="Luken benched, supLex leaves"/>|leavedate=2021-12-28 <ref name="-Luken"/>|newteam=9z}}
+|{{Person|id=realziN|flag=br|name=Antonio Oliveira|joindate=2021-01-13 <ref name="realzin joins"/>|leavedate=2021-12-23 <ref name="-realziN"/>|newteam=b4 esports}}
+|{{Person|id=leo_drk|flag=br|name=Leonardo Oliveira|joindate=2017-07-17 <ref name="New squad with Brazilian players"/>|inactivedate={{abbr|2020-10-23|Was loaned to MIBR from 2020-10-23 to 2020-12-31}} <ref name="MIBR 2020 lineup"/><ref name="leo_drk returns from mibr"/>|leavedate=2021-05-01 <ref name="leo_drk leaves"/>|newteam=O Plano}} 
+|{{Person|id=exit|flag=br|name=Raphael Lacerda|joindate=2017-07-17 <ref name="New squad with Brazilian players"/>|leavedate=2021-03-30 <ref name="exit leaves Sharks"/><ref name="exit joins MIBR"/>|newteam=MIBR}} 
+|{{Person|id=danoco|flag=br|name=Daniel Morgado|joindate=2020-12-02 <ref name="danoco joins Sharks"/>|leavedate=2020-12-30 <ref name="danoco leaves Sharks"/>|newteam=MIBR}}
+|{{Person|id=supLex|flag=br|name=Mateus Miranda|joindate={{abbr|2020-04-15|Player was a stand-in until 2020-06-09}} <ref name="suplex stand-in"/><ref name="supLex sign"/>|leavedate=2020-10-22 <ref name="Luken benched, supLex leaves"/>|newteam=bravos gaming|newrole=Stand-in}}
+|{{Person|id=heat|role=Loan|team=furia academy|link=heat (Brazilian player)|flag=br|name=Olavo Marcelo|joindate=2020-01-10 <ref name="heat loan from furia academy"/>|leavedate=2020-04-15 <ref name="heat returns"/>|newteam=furia academy|newrole=Inactive}}
+|{{Person|id=RCF|flag=br|name=Rodrigo Figueiredo|joindate=2018-02-27 <ref name="Sharks signs RCF"/>|inactivedate=2019-07-22 <ref name="nak RCF benched"/>|leavedate=2020-01-09 <ref name="yeah 2020"/>|newteam=yeah gaming}}
+|{{Person|id=meyern|flag=ar|name=Ignacio Meyer|joindate=2019-08-07 <ref name="sharks meyern"/>|leavedate=2019-12-11 <ref name="meyern leaves Sharks"/><ref name="meyern joins MIBR"/>|newteam=mibr}}
+|{{Person|id=nak|flag=br|name=Renato Nakano|joindate=2017-07-17 <ref name="New squad with Brazilian players"/>|igl=yes|inactivedate=2019-07-22 <ref name="nak RCF benched"/>|leavedate=2019-08-07 <ref name="nak to red canids"/>|newteam=red canids}} 
+|{{Person|id=GW|flag=br|name=Wesley Vinícius|joindate=2017-07-17 <ref name="New squad with Brazilian players"/>|leavedate=2018-02-07 <ref name="Sharks part ways with GW"/>|newteam=DETONA Gaming}} 
+|{{Person|id=KHTEX|flag=br|name=Denner Barchfield|joindate=2017-07-17 <ref name="New squad with Brazilian players"/>|leavedate=2017-12-17 <ref name="KHTEX and Sharks to part ways"/>|newteam=virtue gaming}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=pt|id=|name=João Duarte|role={{abbr|CEO|Chief Executive Officer}}|joindate=2017-07-10 <ref>{{inside source|date=2023-02-25|source=Diego Hamao}}</ref>}}
+|{{Person|flag=br|id=|name=Diego Hamao|role=Team Manager|joindate=2022-02-10 <ref>{{cite web|url=https://twitter.com/hamao_diego/status/1491925253173526560|date=2022-02-10|title=É com muito orgulho que hoje anuncio minha entrada como Team Manager na @sharksesportsgg|trans_title=It is with great pride that today I announce my entry as Team Manager at @sharksesportsgg|language={{Flag|br}} Portuguese|author=[[Diego Hamao]]}}</ref>}}
+|{{Person|flag=br|id=|name=Carlos Martins|role=Performance Coach|joindate=2018-10-12 <ref>{{cite web|url=https://twitter.com/sharksesportsgg/status/1050790185754128385|date=2018-10-12|title=Yng Sharks contratam fisiologista|trans_title=Yng Sharks hire physiologist|language={{Flag|br}} Portuguese|author='''Sharks Esports'''}}</ref>}}
+|{{Person|flag=pt|id=D10S|name=Cristiano Carvalho|role=Assistant Coach|joindate={{abbr|2025-11-??|Coach was on trial until 2026-01-??}}}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=br|id=DUZ|name=Eduardo Macedo|role=Analyst|joindate=2021-11-02 <ref>{{cite web|url=https://twitter.com/sharksesportsgg/status/1455581587446378497|date=2021-11-02|title=Bem-vindo, @duz1ht|trans_title=Welcome @duz1ht|language={{Flag|br}} Portuguese|author='''Sharks Esports'''}}</ref>|leavedate=2026-01-20 <ref name="-DUZ"/>|newteam=|newrole=}}
+|{{Person|flag=br|id=Vampira|name=Sandy Francine|role=Streamer|joindate=2024-04-29 <ref>{{cite web|url=https://x.com/sharksesportsgg/status/1785019902601961943|date=2024-04-29|title=Quem? Conheça a @vampirafps, a nossa 1º Sharks Streamer Oficial!|trans_title=Who? Meet @vampirafps, our 1st Official Sharks Streamer!|language={{Flag|br}} Portuguese|author='''Sharks Esports'''}}</ref>|leavedate=2024-09-22 <ref>{{cite web|url=https://x.com/legacyggbr/status/1837974907046510765|date=2024-09-22|title=Dias especiais são comemorados com pessoas especiais|trans_title=Special days are celebrated with special people|language={{Flag|br}} Portuguese|author=[[Legacy]]}}</ref>|newteam=legacy|newrole=Streamer}}
+|{{Person|flag=br|id=Geto|manager=y|name=Augusto Nobre|role=Team Manager|joindate=2019-06-01 <ref>{{cite web|url=https://twitter.com/_Geto/status/1134974602172674049|date=2019-06-01|title=CS:GO, EU VOLTEI|trans_title=CS:GO I'M BACK|language={{Flag|br}} Portuguese|author=[[Geto]]}}</ref>|leavedate=2022-02-10 <ref>{{cite web|url=https://twitter.com/_Geto/status/1491853934595559425|date=2022-02-10|title=Fim de um ciclo. Obrigado YNG Sharks!|trans_title=End of a cycle. Thanks YNG Sharks!|language={{Flag|br}} Portuguese|author=[[Geto]]}}</ref>|newteam=mibr|newrole=Team Manager}}
+|{{Person|id=peu|flag=br|name=Pedro Lopes|role=Analyst|joindate=2019-06-21 <ref name="Peu analyst"/>|leavedate=2020-02-06 <ref name="peu returns"/>|newteam=w7m gaming|newrole=Coach}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=DENDELE CS}}
+|name2=Recent Matches|content2={{Team recent matches table|team=DENDELE CS}}
+}}
+
+==Gallery==
+===Rosters===
+====''Counter-Strike 2''====
+<gallery mode="packed-hover" heights="200px">
+Sharks Esports at Stake Ranked Episode 2.jpg|Sharks Esports at [[Stake Ranked/Episode 2|Stake Ranked Episode 2]]<br><small>From left to right:</small><br>[[maxxkor]] ∙ [[koala]] ∙ [[gafolo]] ∙ [[doc]] ∙ [[rdnzao]]
+</gallery>
+
+====''Global Offensive''====
+<gallery mode="packed-hover" heights="200px">
+Sharks EPL Odense 2018.jpg|Sharks Esports at [[ESL/Pro_League/Season_8/Finals|ESL Pro League Season 8 - Finals]]<br><small>From left to right:</small><br>[[RCF]] ∙ [[leo_drunky]] ∙ [[nak]] ∙ [[jnt]] ∙ [[exit]]
+Sharks Dallas 2018.jpg|Sharks Esports at [[ESL/Pro_League/Season_7/Finals|ESL Pro League Season 7 - Finals]]<br><small>From left to right:</small><br>[[leo_drunky]] ∙ [[exit]] ∙ [[nak]] ∙ [[jnt]] ∙ [[RCF]]
+</gallery>
+
+===Logos===
+<gallery mode="packed" heights="200px">
+Sharks_Esports.png|Original Sharks Esports logo<br><small>(prior to October 17th, 2023)</small>
+Sharks Esports 2023 full allmode.png|Second Sharks Esports logo<br><small>(prior to April 18th, 2024)</small>
+Sharks Esports 2024.png|Third Sharks Esports logo<br><small>(prior to March 1st, 2026)</small>
+Sharks Esports 2026 allmode.png|Fourth Sharks Esports logo<br><small>(prior to July 20th, 2026)</small>
+</gallery>
+
+==References==
+{{Reflist}}
+<br>
+{{Team roster}}

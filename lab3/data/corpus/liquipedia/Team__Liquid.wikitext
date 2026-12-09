@@ -1,0 +1,343 @@
+{{Liquipedia links/Team Liquid}}
+{{Person Tabs|team=1}}
+{{Infobox team
+|name=Team Liquid
+|image=Team Liquid 2024 full lightmode.png
+|imagedark=Team Liquid 2024 full darkmode.png
+|location=Netherlands
+|location2=North America
+|region=North America
+|founders={{Flag|nl}} [[starcraft2:Nazgul|Nazgul]]
+|ceo={{Flag|nl}} [[starcraft2:Nazgul|Nazgul]]<br>{{Flag|us}} Steve Arhancet
+|manager={{Flag|ca}} John Lewis<br>{{Flag|us}} [[jokasteve]]
+|igl={{Flag|za}} [[JT]]
+|coaches={{Flag|hu}} [[flashie]]
+|analysts={{Flag|ca}} [[DeMars DeRover]]
+|csgo=y
+|cs2=y
+|website=https://www.teamliquid.com
+|twitter=TeamLiquidCS
+|facebook=teamliquid
+|instagram=teamliquid
+|youtube=teamliquid
+|vk=teamliquid
+|weibo=teamliquid
+|twitch=team/teamliquid
+|esea=
+|faceit=541bea97-3c5a-4f2f-a532-90cccca0b5b0
+|privsteam=teamliquid-pro
+|created={{Org}}: 2000-??-??<br>{{CSGO}}: 2015-01-13
+}}
+
+
+'''Team Liquid''' is a professional esports organization founded in the [[:category:Netherlands|Netherlands]] in 2000. Originally a ''[[starcraft:StarCraft|StarCraft: Brood War]]'' clan, the team switched to ''[[starcraft2:StarCraft|StarCraft II]]'' during the beta in 2010, and became one of the most successful foreign teams. On January 13, 2015, it was announced that the team had formed a ''[[Counter-Strike: Global Offensive]]'' division. <ref name="TL 2015">{{cite web|url=https://www.teamliquid.com/news/2015/01/13/introducing-counter-strike-global-offensive|title=Introducing Counter-Strike: Global Offensive|date=2015-01-13|author=[[jokasteve]]|publisher='''Team Liquid'''}}</ref>
+
+==History==
+{{See also|Team Liquid/History|l1=History of Team Liquid}}
+
+===Timeline===
+{{Tabs dynamic
+|name1=2015
+|name2=2016
+|name3=2017
+|name4=2018
+|name5=2020
+|name6=2021
+|name7=2022
+|name8=2023
+|name9=2024
+|name10=2025
+|name11=2026
+|This=11
+
+|content1=
+* January 13th - '''Team Liquid''' enter ''[[Counter-Strike: Global Offensive]]'' by signing [[Chill guys]], a lineup consisting of [[adreN (American player)|adreN]], [[daps]], [[FugLy]], [[NAF]] and [[nitr0]]. Additionally, they sign [[Warden]] as coach. <ref name="TL 2015"/>
+* March 16th - '''Team Liquid''' part ways with [[Warden]]. <ref name="-Warden">{{cite web|url=https://play.esea.net/teams/67926/roster|title=Play - Teams - Team Liquid - Roster|publisher=[[ESEA]]}}</ref>
+* March 22nd - '''Team Liquid''' bench [[NAF]] and sign [[EliGE]] as his replacement. <ref name="+EliGE">{{cite web|url=https://www.teamliquid.com/news/2015/03/23/elige-joins-team-liquids-csgo-team|title=EliGE joins Team Liquid's CS:GO team|date=2015-03-22|publisher='''Team Liquid'''}}</ref>
+* May 11th - [[NAF]] is acquired by [[Luminosity Gaming]]. <ref name="-NAF">{{cite web|url=https://www.hltv.org/n/14954|title=Luminosity sign NAF-FLY|date=2015-05-11|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+* May 25th - '''Team Liquid''' sign [[flowsicK]]. <ref name="+flowsicK">{{cite web|url=https://www.hltv.org/n/15040|title=flowsicK signs for Liquid|date=2015-05-25|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+* June 2nd - '''Team Liquid''' part ways with [[daps]] upon the expiration of his contract. <ref name="-daps">{{cite web|url=http://www.twitlonger.com/show/n_1smgc7b|title=Today my contract with Team Liquid has officially ended|date=2015-06-02|author=[[daps]]}}</ref>
+* September 3rd - '''Team Liquid''' part ways with [[flowsicK]] and [[dmode]] and sign [[Hiko]] and [[GBJame^s]], the latter as coach. <ref name="+Hiko">{{cite web|url=https://www.teamliquid.com/news/2015/09/03/hiko-and-gbjames-joining-our-ranks|date=2015-09-03|title=Hiko and GBJames joining our ranks|publisher='''Team Liquid'''}}</ref>
+* September 20th - '''Team Liquid''' sign [[KJ]] as the team's analyst. <ref name="kj">{{inside source|source=KJ}}</ref>
+
+|content2=
+* January 2nd - '''Team Liquid''' part ways with [[FugLy]] and sign [[s1mple]] as his replacement. <ref name="+s1mple">{{cite web|url=https://www.teamliquid.com/news/2016/01/02/a-s1mple-pickup|date=2016-01-02|title=A s1mple pickup|author=[[Bumblebee]]|publisher='''Team Liquid'''}}</ref>
+* February 21st - '''Team Liquid''' bench [[adreN_(American player)|adreN]] and sign [[koosta]] as his replacement. <ref name="+koosta">{{cite web|url=https://www.hltv.org/n/17139|date=2016-02-21|title=Official: Liquid sign koosta|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>
+* April 6th - '''Team Liquid''' part ways with [[KJ]]. <ref name="-KJ">{{cite web|url=https://twitter.com/KJcsgo/status/717871117600305152|date=2016-04-06|title=Officially left @TeamLiquidPro|author=[[KJ]]}}</ref>
+* April 21st - '''Team Liquid''' bench [[s1mple]] by mutual agreement and reinstate [[adreN (American player)|adreN]] to the starting lineup. <ref name="s1mple bench">{{cite web|url=https://www.hltv.org/n/17611|date=2016-04-21|title=s1mple to seek new European team|author=[[stich]]|publisher=[[HLTV]]}}</ref>
+* April 23rd - '''Team Liquid''' part ways with [[GBJame^s]]. <ref name="-Jame^s">{{cite web|url=https://www.hltv.org/n/17631|date=2016-04-23|title=Jame^s parts ways with Liquid|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>
+* May 17th - '''Team Liquid''' sign [[peacemaker]] as coach. <ref name="+peacemaker">{{cite web|url=https://www.teamliquid.com/news/2016/05/17/peacemaker-to-coach-liquid|date=2016-05-17|title=Peacemaker to Coach Liquid|author=[[starcraft2:Nazgul|Nazgul]]|publisher='''Team Liquid'''}}</ref>
+* June 6th - '''Team Liquid''' part ways with [[adreN (American player)|adreN]]. <ref name="-adreN">{{cite web|url=https://www.hltv.org/n/17966|date=2016-06-06|title=s1mple returns to Liquid roster|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+* June 13th - '''Team Liquid''' and [[Counter Logic Gaming]] swap [[koosta]] and [[jdm64]]. <ref name="+jdm">{{cite web|url=https://www.hltv.org/n/18040|date=2016-06-13|title=Liquid and CLG swap jdm64, Koosta|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>
+* June 15th - '''Team Liquid''' sign [[Pimp]]. <ref name="+Pimp">{{cite web|url=https://www.teamliquid.com/news/2016/06/15/pimpin-the-csgo-roster|date=2016-06-15|title=Pimpin the CSGO Roster|author=[[shiroiusagi]]|publisher='''Team Liquid'''}}</ref>
+* August 4th - [[s1mple]] is acquired by [[Natus Vincere]]. <ref name="-s1mple">{{cite web|url=http://read.navi-gaming.com/en/team_news/s1mple_to_natus_vincere|date=2016-08-04|title=s1mple joins Natus Vincere!|author=[[Andersen]]|publisher=[[Natus Vincere]]|archiveurl=http://archive.fo/KlbR7|archivedate=2016-08-14}}</ref>
+* October 22nd - '''Team Liquid''' part ways with [[peacemaker]]. <ref name="-peacemaker">{{cite web|url=https://www.facebook.com/notes/team-liquid/team-liquid-and-peacemaker-part-ways/1331091366975973|title=Peacemaker parts ways with Team Liquid|author=[[Nazgul]]|publisher='''Team Liquid'''|archiveurl=http://archive.ph/UmBJa|archivedate=2018-12-03}}</ref>
+* November 11th - '''Team Liquid''' sign [[zews]] as their new coach. <ref name="+zews">{{cite web|url=https://www.hltv.org/n/19198|title=zews joins Team Liquid|author=[[Professeur]]|publisher=[[HLTV]]}}</ref><ref>{{cite web|url=https://twitter.com/LiQuiD112/status/797163480759476224|title=Yes, @wiltonzews will be coaching our CSGO team today in Montreal and in Oakland|author=[[LiQuiD112]]}}</ref>
+
+|content3=
+* February 3rd - '''Team Liquid''' sign [[stanislaw]]. <ref name="+stan">{{cite web|url=https://www.teamliquid.com/news/2017/02/03/liquidstanislaw|title=Liquid stanislaw|publisher='''Team Liquid'''}}</ref>
+* February 7th - '''Team Liquid''' part ways with [[Hiko]]. <ref name="-Hiko">{{cite web|url=https://twitter.com/TeamLiquid/status/829129799104942081|title=Today we say goodbye to a legend that helped us take great strides in CS|publisher='''Team Liquid'''}}</ref>
+* March 23rd - '''Team Liquid''' transfer-list [[Pimp]]. <ref name="Pimp transfer listed">{{cite web|url=https://www.hltv.org/n/20047|title=Pimp on his way out of Liquid|author=[[Striker (Czech journalist)|Striker]]|date=2017-03-23|publisher=[[HLTV]]}}</ref>
+* April 14th - '''Team Liquid''' acquire [[Twistzz]] from [[Misfits]]. <ref name="+Twistzz">{{cite web|url=https://www.teamliquid.com/news/2017/04/14/liquidtwistzz|title=Twistzz joins Team Liquid|date=2017-04-14|publisher='''Team Liquid'''}}</ref>
+* July 9th - '''Team Liquid''' release [[Pimp]] upon the expiration of his contract. <ref name="-Pimp">{{cite web|url=https://twitter.com/TeamLiquid/status/884110021512114178|title=Today we are officially releasing Pimp and thank him for his time in the #TLFam|date=2017-07-09|publisher='''Team Liquid'''}}</ref>
+* November 13th - '''Team Liquid''' bench [[stanislaw]] and sign [[steel_(Lucas_Lopes)|steel]] as his replacement. <ref name="+steel">{{cite web|url=https://www.teamliquid.com/news/2017/11/13/steelega-in-for-stanislaw|title=steelega in for Stanislaw|publisher='''Team Liquid'''}}</ref>
+
+|content4=
+* February 5th - '''Team Liquid''' bench [[jdm64]] and acquire [[NAF]] from [[Renegades]]. <ref name="+NAF">{{cite web|url=https://www.teamliquid.com/news/2018/02/05/csgo-roster-update-liquidnaf|title=CSGO Roster Update: Liquid`NAF|date=2018-02-05|publisher='''Team Liquid'''}}</ref>
+* February 7th - [[stanislaw]] is acquired by [[OpTic Gaming]]. <ref name="-stan">{{cite web|url=https://www.hltv.org/n/22738|title=OpTic unveil new roster|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+* April 6th - '''Team Liquid''' bench [[steel (Brazilian player)|steel]] and sign [[TACO]] as his replacement. <ref name="+TACO">{{cite web|url=https://www.teamliquid.com/news/2018/04/06/welcome-taco|title=Welcome, TACO!|date=2018-04-06|publisher='''Team Liquid'''}}</ref>
+* April 22nd - [[Steel_(Lucas_Lopes)|steel]] is acquired by [[Luminosity Gaming]]. <ref name="-steel">{{cite web|url=https://www.hltv.org/n/23388|title=steel and zakk join Luminosity|author=[[Striker (Czech journalist)|Striker]]|date=2018-04-22|publisher=[[HLTV]]}}</ref>
+* June 10th - '''Team Liquid''' release [[jdm64]] upon the expiration of his contract. <ref name="-jdm">{{cite web|url=https://twitter.com/jdmarzano/status/1002339155286691840|title=Starting June 10th I will be considered a free agent and no longer under contract w/ liquid|author=[[jdm64]]|date=2018-05-31}}</ref>
+* December 21st - '''Team Liquid''' and [[MIBR]] exchange [[TACO]] and [[zews]] for [[Stewie2K]]. <ref name="-TACO -zews +Stewie2K">{{cite web|url=https://www.teamliquid.com/news/2018/12/21/liquid-update-zews-taco-traded-for-stewie2k|title=Liquid Update: Zews & TACO traded for Stewie2K|date=2018-12-21|publisher='''Team Liquid'''}}</ref>
+* December 22nd - '''Team Liquid''' sign [[adreN_(American_player)|adreN]] as their new coach. <ref name="+adreN">{{cite web|url=https://www.teamliquid.com/news/2018/12/22/welcome-back-coach-adren|title=Welcome Back Coach adreN!|author='''Team Liquid'''|date=2018-12-22}}</ref>
+
+|content5=
+* July 17th - '''Team Liquid''' sign [[Hepa]] as an analyst. <ref name="+Hepa">{{cite web|url=https://twitter.com/HepaCS/status/1284232583052763136?s=20|title=Excited to announce that I will be joining @TeamLiquid as CS:GO Analyst. Eager to start working with them and do everything possible to win|author=[[Hepa]]|date=2020-07-17}}</ref>
+* August 1st - '''Team Liquid''' bench [[nitr0]]. <ref name="nitr0 benched">{{cite web|url=https://www.teamliquid.com/news/2020/08/01/thank-you-nitr0|title=Thank You Nitr0|date=2020-08-01|publisher='''Team Liquid'''}}</ref>
+* August 4th - '''Team Liquid''' acquire [[Grim]] from [[Triumph]]. <ref name="+Grim">{{cite web|url=https://www.teamliquid.com/news/2020/08/04/welcome-grim-to-tlgo|title=Welcome Grim to TLGO|date=2020-08-04|publisher='''Team Liquid'''}}</ref>
+* August 5th - '''Team Liquid''' sign [[pashaBiceps]] as a streamer. <ref name="+pasha">{{cite web|url=https://www.teamliquid.com/news/2020/08/05/stronger-together-pasha-joins-the-stream-team|title=Stronger Together - Pasha Joins the Stream Team|date=2020-08-05|publisher='''Team Liquid'''}}</ref>
+* August 9th - '''Team Liquid''' part ways with [[adreN (American player)|adreN]] and sign [[moses]] as head coach. <ref name="-adreN2">{{cite web|url=https://twitter.com/TeamLiquid/status/1292498612740435968|title=From the bottom of our hearts: Thank you, @adreN_Hoag|date=2020-08-09|author='''Team Liquid'''}}</ref><ref name="+moses">{{cite web|url=https://twitter.com/TeamLiquid/status/1292513831193731072|title=Our journey towards reclaiming first place begins today|date=2020-08-09|author='''Team Liquid'''}}</ref>
+* August 14th - [[nitr0]] retires from ''[[Counter-Strike: Global Offensive]]'' after being acquired by [[:valorant:100 Thieves|100 Thieves' ''VALORANT'' division]]. <ref name="-nitr0">{{cite web|url=https://twitter.com/100Thieves/status/1294348112505389056|title=America’s captain has a new look|date=2020-08-14|author=[[100 Thieves]]}}</ref>
+* December 22nd - '''Team Liquid''' bench [[Twistzz]] by mutual agreement. <ref name="Twistzz benched">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1341488683774578695|title=From a starry-eyed kid to a Grand Slam Title, @Twistzz has had quite the run and we're excited to see what he does next|date=2020-12-22|author='''Team Liquid'''}}</ref>
+
+|content6=
+* January 9th - '''Team Liquid''' acquire [[FalleN]] from [[MIBR]] on a three-year contract. <ref name="+FalleN">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1347966366737985539|title=A man who needs no intro. Welcome to Liquid, @FalleNCS|author='''Team Liquid'''|date=2021-01-09}}</ref>
+* January 30th - [[Twistzz]] is acquired by [[FaZe Clan]]. <ref name="-Twistzz">{{cite web|url=https://twitter.com/FaZeClan/status/1355561931889901580|title=Twistzz is here|author=[[FaZe Clan]]|date=2021-01-30}}</ref>
+* May 3rd -  '''Team Liquid''' part ways with [[moses]]. <ref name="-moses">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1389310316144648192|title=Today we say farewell to @MosesGG|author='''Team Liquid'''|date=2021-05-03}}</ref>
+* May 4th - '''Team Liquid''' re-sign [[adreN (American player)|adreN]] as head coach. <ref name="+adreN 2021">{{cite web|url=https://twitter.com/teamliquidcs/status/1389625872806776840|title=Welcome home @adreN_Hoag|author='''Team Liquid'''|date=2021-05-04}}</ref>
+* November 28th - '''Team Liquid''' sign a two-year contract extension with [[NAF]], keeping him tied to the organization until 2024. <ref name="NAF contract 2021">{{cite web|url=https://twitter.com/NAFFLY/status/1465049818603180049|date=2021-11-28|title=Officially resigned with @teamliquid through to 2024|author=[[NAF]]}}</ref>
+* November 29th - '''Team Liquid''' part ways with [[Hepa]]. <ref name="-hepa">{{cite web|url=https://twitter.com/HepaCS/status/1465383674849943557|date=2021-11-29|title=My time with @TeamLiquidCS has come to an end|author=[[Hepa]]}}</ref>
+* December 21st - '''Team Liquid''' bench [[Stewie2K]], [[Grim]], and [[FalleN]]. <ref name="Trio benched 2021">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1473352575298777090|date=2021-12-21|title=Hey all, we're going to be posting some roster updates in the coming weeks but wanted to drop this message from @jokasteve to let you know who will be stepping back|author='''Team Liquid'''}}</ref>
+* December 27th - '''Team Liquid''' acquire [[oSee]] from [[Extra Salt]]. <ref name="+oSee">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1475527146353344522|title=Today we welcome @oSeecs to our roster!|author='''Team Liquid'''|date=2021-12-27}}</ref>
+* December 29th - '''Team Liquid''' sign [[shox]]. <ref name="+shox">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1476251670002606081|title=Welcome the legendary @ShoxCSGO to our starting roster!|author='''Team Liquid'''|date=2021-12-29}}</ref>
+
+|content7=
+* January 15th - '''Team Liquid''' sign [[nitr0]] as he comes out of retirement. <ref name="+nitr0 2022">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1482412270621761537|title=Welcome back, @nitr0|author='''Team Liquid'''|date=2022-01-15}}</ref>
+* January 18th - [[Stewie2K]] and [[Grim]] are acquired by [[Evil Geniuses]] and [[Complexity Gaming]], respectively. <ref name="-Stewie2K">{{cite web|url=https://twitter.com/EvilGeniuses/status/1483499770190733313|title=Please join us in welcoming the Smoke Criminal himself to our CSGO lineup|author=[[Evil Geniuses]]|date=2022-01-18}}</ref><ref name="COL 2022">{{cite web|url=https://twitter.com/Complexity/status/1483499439667007492|title=A storied past renewed|author=[[Complexity Gaming]]|date=2022-01-18}}</ref>
+* February 16th - '''Team Liquid''' release [[FalleN]]. <ref name="-FalleN">{{cite web|url=https://twitter.com/FalleNCS/status/1493757403447259142|title=Oficialmente liberado da @TeamLiquid, obrigado por tudo!!|language={{Flag|br}} Portuguese|trans_title=Officially released from @TeamLiquid, thanks for everything!! |author=[[FalleN]]|date=2022-02-16}}</ref>
+* April 23rd - '''Team Liquid''' sign [[Lucid]] as an analyst. <ref name="+Lucid">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1517913691701882880|title=Welcome @Its_Lucid_ as our new CS:GO Analyst|date=2022-04-23|author='''Team Liquid'''}}</ref>
+* June 19th - '''Team Liquid''' bench [[shox]] and [[adreN (American player)|adreN]]. <ref name="shox adreN bench">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1538601392352374784|title=Today we are announcing that shox & adreN are stepping down from our active lineup|date=2022-06-19|author='''Team Liquid'''}}</ref>
+* June 20th - '''Team Liquid''' sign [[daps]] as the head coach. <ref name="+daps">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1538938406209589248|title=Welcome our new coach @daps!|date=2022-06-20|author='''Team Liquid'''}}</ref>
+* July 31st - '''Team Liquid''' release [[adreN (American player)|adreN]] upon the expiration of his contract. <ref name="adreN FA 2022">{{inside source|source=adreN}}</ref>
+* August 11th - [[shox]] is acquired by [[Apeks]]. <ref name="-shox">{{cite web|url=https://apeks.gg/we-welcome-a-legend-to-apeks|title=We welcome a legend to Apeks!|date=2022-08-11|publisher=[[Apeks]]}}</ref>
+* August 17th - '''Team Liquid''' part ways with [[pashaBiceps]]. <ref name="-pasha">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1559929627493093376|title=Thank you, Papito|date=2022-08-17|author='''Team Liquid'''}}</ref>
+* October 18th - '''Team Liquid''' sign [[YEKINDAR]]. <ref name="+YEKINDAR">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1582446665989902336|title=A new legend approaches...|date=2022-10-18|author='''Team Liquid'''}}</ref>
+* November 14th - '''Team Liquid''' part ways with [[Lucid]]. <ref name="-Lucid">{{cite web|url=https://www.dust2.us/news/32274/liquid-release-analyst|title=Liquid release analyst|date=2022-11-14|publisher=[[Dust2.us]]|author=[[Mnmzzz]]}}</ref>
+
+|content8=
+* May 3rd - '''Team Liquid''' sign [[DeMars DeRover]] as their data analyst. <ref name="+DeMars">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1653869015033577474|title=Welcome our new CS Data Analyst: @DeMarsDeRover !!!|date=2023-05-03|author='''Team Liquid'''}}</ref>
+* June 4th - '''Team Liquid''' bench [[nitr0]] as he retires from competitive ''[[Counter-Strike: Global Offensive]]''. <ref name="nitr0 retire">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1665412987773935619|title=Today marks the end of an era|date=2023-06-04|author='''Team Liquid'''}}</ref>
+* June 22nd - '''Team Liquid''' acquire [[Rainwaker]] and [[Patsi]] from [[500]] and [[Team Spirit]], respectively. Additionally, [[EliGE]] is acquired by [[Complexity Gaming]]. <ref name="+Rainwaker">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1671943846849318917|title=Welcome Rainwaker!|date=2023-06-22|author='''Team Liquid'''}}</ref><ref name="+Patsi">{{cite web|url=https://twitter.com/teamliquidcs/status/1671958986223157248|title=Welcome Patsi!|date=2023-06-22|author='''Team Liquid'''}}</ref><ref name="-elige">{{cite web|url=https://twitter.com/Complexity/status/1672020118337990658|title=Welcome @EliGE!|date=2023-06-22|author=[[Complexity Gaming]]}}</ref>
+* October 3rd - '''Team Liquid''' bench [[Rainwaker]]. <ref name="Rainwaker bench">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1709257239180308975|title=For BLAST Showdown, we will be moving Rainwaker to the bench and moving daps to our active roster|date=2023-10-03|author='''Team Liquid'''}}</ref>
+* November 18th - '''Team Liquid''' part ways with [[Patsi]]. <ref name="-patsi">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1725955582736363961|title=Today we are parting ways with @PatsiCSGO|date=2023-11-18|author='''Team Liquid'''}}</ref>
+* November 20th - '''Team Liquid''' part ways with [[daps]]. Additionally, [[NAF]] signs a contract extension with '''Team Liquid''', keeping him tied to the organization until mid-2026. <ref name="-daps coach">{{cite_web|url=https://twitter.com/TeamLiquidCS/status/1726692252582543524|title=Our time with @daps comes to a close ahead of 2024|date=2023-11-20|author='''Team Liquid'''}}</ref><ref name="NAF 2026">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1726724661516587459|title=Cheers to a few more years with Counter-Strike's favorite sloth|date=2023-11-20|author='''Team Liquid'''}}</ref>
+* November 21st - '''Team Liquid''' bench and transfer-list [[oSee]]. <ref name="-osee">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1727054641169588405|title=Our time with @oSeecs comes to a close|date=2023-11-21|author='''Team Liquid'''}}</ref>
+* November 22nd - '''Team Liquid''' release [[Rainwaker]]. <ref name="-rainwaker">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1727417163605311930|title=Today we are releasing @Rainwakercs|date=2023-11-22|author='''Team Liquid'''}}</ref>
+*November 28th - [[oSee]] is acquired by [[NRG]]. <ref name="osee to NRG">{{cite web|url=https://twitter.com/NRGgg/status/1729670532205777010|title=NA, WE'RE SO BACK|author=[[NRG]]|date=2023-11-28}}</ref>
+* December 4th - '''Team Liquid''' sign [[skullz]]. <ref name="+skullz">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1731750453116067994|title=Vamo @skullzcs|author='''Team Liquid'''|date=2023-12-04}}</ref>
+* December 5th - '''Team Liquid''' sign [[zews]] as coach. <ref name="+zews2023">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1732097640710668659|title=The fire behind the boys|author='''Team Liquid'''|date=2023-12-05}}</ref>
+* December 6th - '''Team Liquid''' acquire [[cadiaN]] from [[Heroic]] as their new in-game leader. <ref name="+cadiaN">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1732469223816053081|title=Welcome Cadian to Team Liquid!|author='''Team Liquid'''|date=2023-12-06}}</ref>
+* December 7th - '''Team Liquid''' sign [[Twistzz]] to complete their roster. <ref name="+twistzz 2023">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1732837267042148506|title=The moment you've been waiting for... our CS2 roster is finally complete|date=2023-12-07|author='''Team Liquid'''}}</ref>
+
+|content9=
+* January 4th - [[nitr0]] is acquired by [[:valorant:m80|M80's ''VALORANT'' division]]. <ref name="-nitr0 2024">{{cite web|url=https://twitter.com/M80gg/status/1742984250842910734|title=M80 VALORANT is back|date=2024-01-04|author=[[M80]]}}</ref>
+* June 17th - '''Team Liquid''' bench [[cadiaN]]. <ref name="cadian bench">{{cite web|url=https://x.com/TeamLiquidCS/status/1802758931468681622|title=Today we are moving @caspercadiaN from the active roster to the bench for the purposes of exploring a transfer|date=2024-06-17|author='''Team Liquid'''}}</ref>
+* June 25th - '''Team Liquid''' part ways with [[zews]]. <ref name="-zews">{{cite web|url=https://x.com/TeamLiquidCS/status/1805650248020508808|title=We would like to thank @zews for his time with us and his passion for the project|date=2024-06-25|author='''Team Liquid'''}}</ref>
+* July 9th - [[skullz]] is acquired by [[FURIA Esports]]. <ref name="-skullz">{{cite web|url=https://x.com/TeamLiquidCS/status/1810714600750600297|title=Today we part ways with @skullzcs as he heads to @FURIA|date=2024-07-09|author='''Team Liquid'''}}</ref>
+*July 11th - '''Team Liquid''' sign [[mithR]] as their new coach. <ref name="+mithR">{{cite web|url=https://x.com/TeamLiquidCS/status/1811476075207369014|title=Say hello to @mithRTV|date=2024-07-11|author='''Team Liquid'''}}</ref>
+*July 12th - '''Team Liquid''' sign [[ultimate]] and [[jks]]. <ref name="+ultimate">{{cite web|url=https://x.com/TeamLiquidCS/status/1811807963319009316|title=Welcome @ultimatecs_go to Team Liquid CS|date=2024-07-12|author='''Team Liquid'''}}</ref><ref name="+jks>{{cite web|url=https://x.com/teamliquidcs/status/1811838423336108285|title=Welcome @jks_CS to Team Liquid|date=2024-07-12|author='''Team Liquid'''}}</ref>
+*September 17th - [[cadiaN]] is acquired by [[Astralis]]. <ref name="-cadian">{{cite web|url=https://x.com/TeamLiquidCS/status/1836077694678908981|title=Thank you to @caspercadiaN for your time here at TL, we had big hopes for the team but things don't always go as planned|date=2024-09-17|author='''Team Liquid'''}}</ref>
+*December 27th - '''Team Liquid''' bench [[YEKINDAR]]. <ref name="yekindar bench">{{cite web|url=https://x.com/yek1ndar/status/1872701973646196778|title=As of today, I am officially benched and open to offers|date=2024-12-27|author=[[YEKINDAR]]}}</ref>
+
+|content10=
+*January 6th - '''Team Liquid''' acquire [[NertZ]] from [[HEROIC]]. <ref name="+nertz">{{cite web|url=https://x.com/TeamLiquidCS/status/1876313108299518001|title=Completing our 2025 roster|date=2025-01-06|author='''Team Liquid'''}}</ref>
+*March 28th - '''Team Liquid''' part ways with [[mithR]] while [[DeMars DeRover]] takes over as interim coach. <ref name="-mithR">{{cite web|url=https://x.com/TeamLiquidCS/status/1905637164396024192|title=Thank you @mithRTV for your time at Team Liquid|date=2025-03-28|author='''Team Liquid'''}}</ref>
+*April 4th - '''Team Liquid''' bench [[jks]] and acquire [[siuhy]] from [[MOUZ]] on a trial loan until the end of the [[BLAST/Major/2025/Austin|Austin Major]]. <ref name="jks bench>{{cite web|url=https://x.com/teamliquidcs/status/1908097217476587628|title=As of today, we are moving JKS off of our starting roster|date=2025-04-04|author='''Team Liquid'''}}</ref><ref name="+siuhy loan">{{cite web|url=https://x.com/TeamLiquidCS/status/1908104762341413128|title=Roster Update|date=2025-04-04|author='''Team Liquid'''}}</ref>
+*April 22nd - '''Team Liquid''' part ways with [[YEKINDAR]]. <ref name="-yekindar>{{cite web|url=https://x.com/TeamLiquidCS/status/1914764644172083491|title=After 3 years together, we are parting ways with @YEK1NDAR|date=2025-04-22|author='''Team Liquid'''}}</ref>
+*June 11th - '''Team Liquid''' acquire [[siuhy]] from [[MOUZ]] on a permanent basis. <ref name="+siuhy">{{cite web|url=https://x.com/TeamLiquidCS/status/1932841552121823372|title=Welcome @siuhycs to Team Liquid!|date=2025-06-11|author='''Team Liquid'''}}</ref>
+*July 9th - '''Team Liquid''' sign [[flashie]] as their new coach and move [[DeMars DeRover]] back to a data analyst role while [[jks]] is acquired by [[FlyQuest]]. <ref name="+flashie">{{cite web|url=https://x.com/TeamLiquidCS/status/1942916647976939767|title=Welcome @flashieCS2 to Team Liquid CS!|date=2025-07-09|author='''Team Liquid'''}}</ref><ref name="demars analyst 2025">{{cite web|url=https://x.com/TeamLiquidCS/status/1943010947620311509|title=Want to shoutout @DeMarsDeRover for his time filling in as coach|date=2025-07-09|author='''Team Liquid'''}}</ref><ref name="-jks">{{cite web|url=https://x.com/TeamLiquidCS/status/1942886458316005622|title=Thank you @jks_CS for your time at Team Liquid and being part of our Shanghai Major run - wishing you the best in your future|date=2025-07-09|author='''Team Liquid'''}}</ref>
+*September 20th - [[Twistzz]] is acquired by [[FaZe Clan]]. <ref name="-twistzz 2025">{{cite web|url=https://x.com/TeamLiquidCS/status/1966977836864205251|title=After two years back on Team Liquid, @Twistzz will be transferring from our team at the end of Fissure|date=2025-09-14|author='''Team Liquid'''}}</ref>
+*September 25th - '''Team Liquid''' acquire [[EliGE]] from [[FaZe Clan]]. <ref name="+EliGE 2025">{{cite web|url=https://x.com/TeamLiquidCS/status/1971198009821319638|title=He's coming home|date=2025-09-25|author='''Team Liquid'''}}</ref>
+
+|content11=
+*March 13th - '''Team Liquid''' and [[G2 Esports]] swap [[NertZ]] and [[malbsMd]]. <ref name="-nertz">{{cite web|url=https://x.com/TeamLiquidCS/status/2032439415117950988|title=thank you @NertzCS|date=2026-03-13|author='''Team Liquid'''}}</ref><ref name="+malbsmd">{{cite web|url=https://x.com/TeamLiquidCS/status/2032441855632359446|title=welcome @malbsMd|date=2026-03-13|author='''Team Liquid'''}}</ref>
+* April 12th - [[cogu]] joins '''Team Liquid''' as a content creator. <ref name="cogu">{{cite web|url=https://x.com/TeamLiquidBR/status/2043363364378939736|trans_title=Some names are forever etched in the history of the game|title=Alguns nomes ficam gravados na história do jogo para sempre|language={{flag|br}} Portuguese|date=2026-04-12|author='''Team Liquid'''}}</ref>
+* July 9th - '''Team Liquid''' bench [[ultimate]] and acquire [[Jorko]] from [[FOKUS]] as his replacement. <ref name="ultimate bench">{{cite web|url=https://x.com/TeamLiquidCS/status/2075206482509840799|title=As we shift our focus to the upcoming season, @ultimatecs_go will be moving to the bench|date=2026-07-09|author='''Team Liquid'''}}</ref><ref name="+Jorko">{{cite web|url=https://x.com/TeamLiquidCS/status/2075249069161599048|title=We are thrilled to announce that 17-year-old Bulgarian talent @JorkoTwitch  has officially joined our Counter-Strike 2 team as our new AWPer!|date=2026-07-09|author='''Team Liquid'''}}</ref>
+* July 21st - '''Team Liquid''' bench [[siuhy]]. <ref name="siuhy bench">{{cite web|url=https://x.com/teamliquidcs/status/2079598613458571571|title=Saying goodbye to an IGL is never easy|date=2026-07-21|author='''Team Liquid'''}}</ref>
+* July 22nd - '''Team Liquid''' acquire [[JT]] from [[Passion UA]]. <ref name="+JT">{{cite web|url=https://x.com/TeamLiquidCS/status/2079884187255923048|title=The elephant in the room has finally been addressed, and the rumors are true|date=2026-07-22|author='''Team Liquid'''}}</ref>
+* August 11th - [[ultimate]] is acquired by [[Betclic Apogee Esports]]. <ref name="-ultimate">{{cite web|url=https://x.com/BetclicApogee/status/2087207700450910399|title=ROLAND BACK IN POLAND|date=2026-08-11|author=[[Betclic Apogee Esports]]}}</ref>
+* October 2nd - '''Team Liquid''' release [[siuhy]]. <ref name="-siuhy">{{cite web|url=https://x.com/siuhycs/status/2106008138180911386|title=My time in @TeamLiquid has officially ended|date=2026-10-02|author=[[siuhy]]}}</ref>
+}}
+
+==Player Roster==
+{{tabs dynamic
+|name1={{GameNoLink/cs2}}&nbsp;CS2
+|name2={{GameNoLink/csgo}}&nbsp;CS:GO
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=ca|id=NAF|name=Keith Markovic|joindate=2018-02-05 <ref name="+NAF"/>}}
+|{{Person|flag=us|id=EliGE|name=Jonathan Jablonowski|joindate=2025-09-25 <ref name="+EliGE 2025"/>}}
+|{{Person|flag=gt|id=malbsMd|name=Mario Samayoa|joindate=2026-03-13 <ref name="+malbsmd"/>}}
+|{{Person|flag=bg|id=Jorko|name=Georgi Mitev|joindate=2026-07-09 <ref name="+Jorko"/>}}
+|{{Person|flag=za|id=JT|igl=y|name=Johnny Theodosiou|joindate=2026-07-22 <ref name="+JT"/>}}
+|{{Person|flag=hu|id=flashie|name=Viktor Bea|role=Coach|joindate=2025-07-09 <ref name="+flashie"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=pl|id=siuhy|igl=y|name=Kamil Szkaradek|joindate={{abbr|2025-04-04|Was on trial loan from MOUZ until 2025-06-11}} <ref name="+siuhy loan"/><ref name="+siuhy"/>|inactivedate=2026-07-21 <ref name="siuhy bench"/>|leavedate=2026-10-02 <ref name="-siuhy"/>|newteam=astralis}}
+|{{Person|flag=pl|id=ultimate|name=Roland Tomkowiak|joindate=2024-07-12 <ref name="+ultimate"/>|inactivedate=2026-07-09 <ref name="ultimate bench"/>|leavedate=2026-08-11 <ref name="-ultimate"/>|newteam=apogee}}
+|{{Person|flag=il|id=NertZ|name=Guy Iluz|joindate=2025-01-06 <ref name="+nertz"/>|leavedate=2026-03-13 <ref name="-nertz"/>|newteam=g2}}
+|{{Person|flag=ca|id=Twistzz|name=Russel Van Dulken|joindate=2023-12-07 <ref name="+twistzz 2023"/>|leavedate=2025-09-20 <ref name="-twistzz 2025"/>|newteam=faze}}
+|{{Person|flag=ca|id=DeMars DeRover|name=Jay Li|role=Interim Coach|joindate=2025-03-28 <ref name="-mithR"/>|leavedate=2025-07-09 <ref name="demars analyst 2025"/>|newteam=tl|newrole=Data Analyst}}
+|{{Person|flag=au|id=jks|name=Justin Savage|joindate=2024-07-12 <ref name="+jks"/>|inactivedate=2025-04-04 <ref name="jks bench"/>|leavedate=2025-07-09 <ref name="-jks"/>|newteam=fq}}
+|{{Person|flag=lv|id=YEKINDAR|name=Mareks Gaļinskis|joindate=2022-10-18 <ref name="+YEKINDAR"/>|inactivedate=2024-12-27 <ref name="yekindar bench"/>|leavedate=2025-04-22 <ref name="-yekindar"/>|newteam=furia|newrole=Stand-in}}
+|{{Person|flag=dk|id=mithR|name=Torbjørn Nyborg|role=Coach|joindate=2024-07-11 <ref name="+mithR"/>|leavedate=2025-03-28 <ref name="-mithR"/>|newteam=jijiehao|newrole=Coach}}
+|{{Person|flag=dk|id=cadiaN|name=Casper Møller|igl=y|joindate=2023-12-06 <ref name="+cadiaN"/>|inactivedate=2024-06-17 <ref name="cadian bench"/>|leavedate=2024-09-17 <ref name="-cadian"/>|newteam=astralis}}
+|{{Person|flag=br|id=skullz|name=Felipe Medeiros|joindate=2023-12-04 <ref name="+skullz"/>|leavedate=2024-07-09 <ref name="-skullz"/>|newteam=furia}}
+|{{Person|flag=br|id=zews|name=Wilton Prado|role=Coach|joindate=2023-12-05 <ref name="+zews2023"/>|leavedate=2024-06-25 <ref name="-zews"/>|newteam=}}
+|{{Person|flag=us|id=nitr0|igl=y|name=Nicholas Cannella|joindate=2022-01-15 <ref name="+nitr0 2022"/>|inactivedate=2023-06-04 <ref name="nitr0 retire"/>|leavedate=2024-01-04 <ref name="-nitr0 2024"/>|newteam=retired}}
+|{{Person|flag=us|id=oSee|name=Joshua Ohm|joindate=2021-12-27 <ref name="+oSee"/> |inactivedate=2023-11-21 <ref name="-osee"/>|leavedate=2023-11-28 <ref name="osee to NRG"/>|newteam=nrg}}
+|{{Person|flag=bg|id=Rainwaker|name=Aleks Petrov|joindate=2023-06-22 <ref name="+Rainwaker"/>|inactivedate=2023-10-03 <ref name="Rainwaker bench"/>|leavedate=2023-11-22 <ref name="-rainwaker"/>|newteam=500}}
+|{{Person|flag=ca|id=daps|role=Coach|name=Damian Steele|joindate=2022-06-20 <ref name="+daps"/> |leavedate=2023-11-20 <ref name="-daps coach"/>|newteam=nrg}}
+|{{Person|flag=ru|id=Patsi|name=Robert Isyanov|joindate=2023-06-22 <ref name="+Patsi"/> |leavedate=2023-11-18 <ref name="-patsi"/>|newteam=parivision}}
+}}
+
+{{Stand-ins table|	
+{{Stand-in|flag=ca|id=DeMars DeRover|team=tl|name=Jay Li|role=Coach|forflag=hu|for=flashie|forname=Viktor Bea|tournament={{LeagueIconSmall/custom|Logitech G icon allmode.png|link=Logitech G Play Connect/2026}} [[Logitech G Play Connect/2026|Logitech G Play Connect 2026]] <ref>{{cite web|url=https://x.com/TeamLiquidCS/status/2100673653428163041|title=Update ahead of Logitech G Play Connect|date=2026-09-17|author='''Team Liquid'''}}</ref>}}
+{{Stand-in|flag=rs|id=VLDN|team=ex-z10|name=Vladan Radević|forflag=gt|for=malbsMd|forname=Mario Samayoa|tournament={{LeagueIconSmall/custom|Logitech G icon allmode.png|link=Logitech G Play Connect/2026}} [[Logitech G Play Connect/2026|Logitech G Play Connect 2026]] <ref>{{cite web|url=https://x.com/TeamLiquidCS/status/2100296540984393967|title=Roster update for Logitech G Play Connect 2026|date=2026-09-16|author='''Team Liquid'''}}</ref>}}
+{{Stand-in|flag=pl|id=ultimate|team=tl|name=Roland Tomkowiak|forflag=bg|for=Jorko|forname=Georgi Mitev|tournament={{LeagueIconSmall/custom|BLAST Bounty icon allmode.png|link=BLAST/Bounty/2026/Summer/Qualifier}} [[BLAST/Bounty/2026/Summer/Qualifier|BLAST Bounty Summer 2026: Closed Qualifier]] <ref>{{cite web|url=https://x.com/TeamLiquidCS/status/2078139482860077209|title=ROSTER UPDATE|date=2026-07-17|author='''Team Liquid'''}}</ref>}}
+{{Stand-in|flag=hu|id=flashie|team=tl|name=Viktor Bea|forflag=gt|for=malbsMd|forname=Mario Samayoa|tournament={{LeagueIconSmall/cs asia championships}} [[CS_Asia_Championships/2026|CS Asia Championships 2026]] <small>''(Day 1)''</small> <ref>{{cite web|url=https://x.com/TeamLiquidCS/status/2056911307044184511|title=Due to a brief visa delay, Flashie will be standing in for Malbs for our first match at CAC|date=2026-05-20|author='''Team Liquid'''}}</ref>}}
+{{Stand-in|flag=lt|id=jL|team=navi|name=Justinas Lekavičius|forflag=il|for=NertZ|forname=Guy Iluz|tournament={{LeagueIconSmall/custom|Roman Imperium Cup 2026 icon lightmode.png|darkmode=Roman Imperium Cup 2026 icon darkmode.png|link=Roman Imperium Cup/6}} [[Roman Imperium Cup/6|Roman Imperium Cup VI]] <ref>{{cite web|url=https://x.com/TeamLiquidCS/status/2031069114102591801|title=Due to travel restrictions from the conflict in the Middle East, @NertzCS is sadly unable to travel to Imperium Cup|date=2026-03-09|author='''Team Liquid'''}}</ref>}}
+{{Stand-in|flag=de|id=Krimbo|team=big|name=Karim Moussa|forflag=ca|for=NAF|forname=Keith Markovic|tournament={{LeagueIconSmall/iem}} [[Intel Extreme_Masters/2026/Kraków|IEM Kraków 2026]] <ref>{{cite web|url=https://x.com/TeamLiquidCS/status/2015137936468291614|title=Due to urgent family matters, NAF will not be attending IEM Krakow|date=2026-01-24|author='''Team Liquid'''}}</ref>}}
+}}
+
+|content2=
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=us|id=EliGE|name=Jonathan Jablonowski|joindate=2015-03-22 <ref name="+EliGE"/>|leavedate=2023-06-22 <ref name="-elige"/>|newteam=complexity}}
+|{{Person|flag=fr|id=shox|name=Richard Papillon|joindate=2021-12-29 <ref name="+shox"/>|inactivedate=2022-06-19 <ref name="shox adreN bench"/>|leavedate=2022-08-11 <ref name="-shox"/>|newteam=Apeks}}
+|{{Person|flag=us|id=adreN|link=adreN (American player)|role=Coach|name=Eric Hoag|joindate=2021-05-04 <ref name="+adreN 2021"/>|inactivedate=2022-06-19 <ref name="shox adreN bench"/>|leavedate=2022-07-31 <ref name="adreN FA 2022"/>|newteam=nouns esports|newrole=Co-Coach}}
+|{{Person|flag=br|id=FalleN|team=Last Dance|igl=y|name=Gabriel Toledo|joindate=2021-01-09 <ref name="+FalleN"/>|inactivedate=2021-12-21 <ref name="Trio benched 2021"/>|leavedate=2022-02-16 <ref name="-FalleN"/>|newteam=Last Dance}}
+|{{Person|flag=us|id=Stewie2K|name=Jacky Yip|joindate=2018-12-21 <ref name="-TACO -zews +Stewie2K"/>|inactivedate=2021-12-21 <ref name="Trio benched 2021"/>|leavedate=2022-01-18 <ref name="-Stewie2K"/>|newteam=EG}}
+|{{Person|flag=us|id=Grim|name=Michael Wince|joindate=2020-08-04 <ref name="+Grim"/>|inactivedate=2021-12-21 <ref name="Trio benched 2021"/>|leavedate=2022-01-18 <ref name="COL 2022"/>|newteam=COL}}
+|{{Person|flag=us|id=moses|role=Coach|name=Jason O'Toole|joindate=2020-08-09 <ref name="+moses"/>|leavedate=2021-05-03 <ref name="-moses"/>|newteam=retired}}
+|{{Person|flag=ca|id=Twistzz|name=Russel Van Dulken|joindate=2017-04-14 <ref name="+Twistzz"/>|inactivedate=2020-12-22 <ref name="Twistzz benched"/>|leavedate=2021-01-30 <ref name="-Twistzz"/>|newteam=FaZe}}
+|{{Person|flag=us|id=nitr0|igl=y|name=Nicholas Cannella|joindate=2015-01-13 <ref name="TL 2015"/>|inactivedate=2020-08-01 <ref name="nitr0 benched"/>|leavedate=2020-08-14 <ref name="-nitr0"/>|newteam=retired}}
+|{{Person|flag=us|id=adreN|link=adreN (American player)|role=Coach|name=Eric Hoag|joindate=2018-12-22 <ref name="+adreN"/>|leavedate=2020-08-09 <ref name="-adreN2"/>|newteam=Mythic}}
+|{{Person|flag=br|id=TACO|name=Epitácio de Melo|joindate=2018-04-06 <ref name="+TACO"/>|leavedate=2018-12-21 <ref name="-TACO -zews +Stewie2K"/>|newteam=MIBR}}
+|{{Person|flag=br|id=zews|role=Coach|name=Wilton Prado|joindate=2016-11-10 <ref name="+zews"/>|leavedate=2018-12-21 <ref name="-TACO -zews +Stewie2K"/>|newteam=MIBR|newrole=Coach}}
+|{{Person|flag=us|id=jdm64|name=Joshua Marzano|joindate=2016-06-13 <ref name="+jdm"/>|inactivedate=2018-02-05 <ref name="+NAF"/>|leavedate=2018-06-10 <ref name="-jdm"/>|newteam=NV}}
+|{{Person|flag=br|id=steel|link=steel (Lucas Lopes)|name=Lucas Lopes|joindate=2017-11-13 <ref name="+steel"/>|inactivedate=2018-04-06 <ref name="+TACO"/>|leavedate=2018-04-22 <ref name="-steel"/>|newteam=LG}}
+|{{Person|flag=ca|id=stanislaw|name=Peter Jarguz|joindate=2017-02-03 <ref name="+stan"/>|inactivedate=2017-11-13 <ref name="+steel"/>|leavedate=2018-02-07 <ref name="-stan"/>|newteam=OpTic}}
+|{{Person|flag=dk|id=Pimp|name=Jacob Winneche|joindate=2016-06-15 <ref name="+Pimp"/>|inactivedate=2017-03-23 <ref name="Pimp transfer listed"/>|leavedate=2017-07-09 <ref name="-Pimp"/>|newteam=DIG|newrole=Streamer}}
+|{{Person|flag=us|id=Hiko|name=Spencer Martin|joindate=2015-09-03 <ref name="+Hiko"/>|inactivedate=2017-02-03 <ref name="+stan"/>|leavedate=2017-02-07 <ref name="-Hiko"/>|newteam=Rogue}}
+|{{Person|flag=br|id=peacemaker|role=Coach|name=Luis Tadeu|joindate=2016-05-07 <ref name="+peacemaker"/>|leavedate=2016-10-22 <ref name="-peacemaker"/>|newteam=NRG|newrole=Coach}}
+|{{Person|flag=ua|id=s1mple|name=Oleksandr Kostyliev|joindate=2016-01-02 <ref name="+s1mple"/>|inactivedate=2016-04-21 <ref name="s1mple bench"/>|leavedate=2016-08-03 <ref name="-s1mple"/>|newteam=NAVI}}
+|{{Person|flag=us|id=koosta|name=Kenneth Suen|joindate=2016-02-21 <ref name="+koosta"/>|leavedate=2016-06-13 <ref name="+jdm"/>|newteam=CLG}}
+|{{Person|flag=us|id=adreN|link=adreN (American player)|igl=y|name=Eric Hoag|joindate={{abbr|2015-01-13|Was previously benched from 2016-02-21 to 2016-04-21}} <ref name="TL 2015"/><ref name="+koosta"/><ref name="s1mple bench"/>|leavedate=2016-06-06 <ref name="-adreN"/>|newteam=Mythic}}
+|{{Person|flag=us|id=GBJame^s|role=Coach|name=James O'Connor|joindate=2015-09-03 <ref name="+Hiko"/>|leavedate=2016-04-23 <ref name="-Jame^s"/>|newteam=Team Prospects|newrole=Coach}}
+|{{Person|flag=us|id=FugLy|name=Jacob Medina|joindate=2015-01-13 <ref name="TL 2015"/>|leavedate=2016-01-02 <ref name="+s1mple"/>|newteam=CLG}}
+|{{Person|flag=ca|id=miKnutty|role=Substitute|name=Michael Vitaterna|joindate=2015-01-13 <ref name="TL 2015"/>|leavedate=2015-09-16|newteam=Nexus eSports}}
+|{{Person|flag=us|id=flowsicK|name=Kyle Mendez|joindate=2015-05-25 <ref name="+flowsicK"/>|leavedate=2015-09-03 <ref name="+Hiko"/>|newteam=Winterfox}}
+|{{Person|flag=us|id=dmode|role=Coach|name=Donald Cahill|joindate=2015-04-06|leavedate=2015-09-03 <ref name="+Hiko"/> |newteam=retired}}
+|{{Person|flag=ca|id=daps|name=Damien Steele|joindate=2015-01-13 <ref name="TL 2015"/>|leavedate=2015-06-02 <ref name="-daps"/>|newteam=elevate}}
+|{{Person|flag=ca|id=NAF|name=Keith Markovic|joindate=2015-01-13 <ref name="TL 2015"/>|inactivedate=2015-03-22 <ref name="+EliGE"/>|leavedate=2015-05-11 <ref name="-NAF"/>|newteam=LG}}
+|{{Person|flag=us|id=Warden|role=Coach|name=Matthew Dickens|joindate=2015-01-13 <ref name="TL 2015"/>|leavedate=2015-03-16 <ref name="-Warden"/>|newteam=TS|newrole=Coach}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=ca|id=daps|team=tl|name=Damian Steele|tournament={{LeagueIconSmall/blast premier}} [[BLAST/Premier/2023/Fall/Showdown/Americas|BLAST Premier: Fall American Showdown 2023]] <ref name="Rainwaker bench"/>}}
+{{Stand-in|flag=lv|id=YEKINDAR|team=virtus.pro 2019|name=Mareks Gaļinskis|tournament={{LeagueIconSmall/iem}} [[Intel Extreme Masters/2022/Rio/Americas|IEM Road to Rio 2022: American RMR]]<br>{{LeagueIconSmall/epl}} [[ESL/Pro_League/Season_16|ESL Pro League Season 16]]<br>{{LeagueIconSmall/blast premier}} [[BLAST/Premier/2022/Fall/Groups|BLAST Premier: Fall Groups 2022]] <ref>{{cite web|url=https://www.hltv.org/news/34380/liquid-confirm-yekindar-for-blast-premier-fall-groups|title=Liquid confirm YEKINDAR for BLAST Premier Groups|date=2022-08-11|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref><br>{{LeagueIconSmall/iem}} [[Intel Extreme Masters/Season XVII/Cologne|IEM Cologne 2022]] <ref>{{cite web|url=https://twitter.com/TeamLiquidCS/status/1539337836976959488|title=Yekindar will be filling in for us during IEM Cologne|date=2022-06-21|author='''Team Liquid'''}}</ref>}}
+{{Stand-in|flag=us|id=jokasteve|role=Coach|team=team liquid 2020|name=Steve Perino|forflag=us|for=adreN|forlink=adreN (American player)|forname=Eric Hoag|tournament={{LeagueIconSmall/esl pro league 2019 new}} [[ESL/Pro_League/Season_15|ESL Pro League Season 15]] <ref>{{cite web|url=https://www.dust2.us/news/27715/adren-to-miss-start-of-esl-pro-league-season-15|title=adreN to miss start of ESL Pro League Season 15|author=[[Mnmzzz]]|publisher=[[Dust2.us]]|date=2022-03-15}}</ref><br>{{LeagueIconSmall/pgl}} [[PGL/2021/Stockholm|PGL Major Stockholm 2021]] <ref>{{cite web|url=https://www.instagram.com/p/CVLt3rDgpZA/|title=I will be sitting out the major due to the upcoming timing of my son's birth. @jokasteve will be taking over the reigns while I'm gone|date=2021-10-18|author=[[adreN (American player)|adreN]]}}</ref>}}
+{{Stand-in|flag=us|id=jokasteve|role=Coach|team=team liquid 2017|name=Steve Perino|forflag=br|for=zews|forname=Wilton Prado|tournament={{LeagueIconSmall/eleague}} [[ELEAGUE/2018/Premier|ELEAGUE CS:GO Premier 2018]]<br>{{LeagueIconSmall/minor_championship default}} [[Minor_Championship/2018/Boston/Americas|Americas Minor Championship - Boston 2018]]}}
+{{Stand-in|flag=br|id=zews|team=team liquid 2017|name=Wilton Prado|forflag=br|for=steel|forlink=steel (Lucas Lopes)|forname=Lucas Lopes|tournament={{LeagueIconSmall/eleague}} [[ELEAGUE/2018/Major|ELEAGUE Major: Boston 2018]]<br>{{LeagueIconSmall/esl pro league 2016}} [[ESL/Pro_League/Season 6/Finals|ESL Pro League Season 6 - Finals]]}}
+{{Stand-in|flag=br|id=steel|link=steel (Lucas Lopes)|role=Coach|team=team liquid 2017|name=Lucas Lopes|forflag=br|for=zews|forname=Wilton Prado|tournament={{LeagueIconSmall/esl pro league 2016}} [[ESL/Pro_League/Season 6/Finals|ESL Pro League Season 6 - Finals]]}}
+{{Stand-in|flag=us|id=hazed|name=James Cobb|tournament={{LeagueIconSmall/ibp}} [[IBUYPOWER/Invitational/2017/Spring|iBUYPOWER Invitational 2017 - Spring]]}}
+{{Stand-in|flag=us|id=jokasteve|role=Coach|team=team liquid orig|name=Steve Perino|tournament={{LeagueIconSmall/esl pro league 2016}} [[ESL/Pro_League/Season 4/Finals|ESL Pro League Season 4 - Finals]]<br>{{LeagueIconSmall/esl pro league 2016}} [[ESL/Pro_League/Season 3/Finals|ESL Pro League Season 3 - Finals]]<br>{{LeagueIconSmall/dreamhack}} [[DreamHack/2016/Austin|DreamHack Open Austin 2016]]}}
+{{Stand-in|flag=ua|id=s1mple|team=team liquid orig|name=Oleksandr Kostyliev|forflag=dk|for=Pimp|forname=Jacob Winneche|tournament={{LeagueIconSmall/esl one 2016}} [[ESL/One/2016/Cologne|ESL One: Cologne 2016]]<br>{{LeagueIconSmall/ecs orig}} [[Esports_Championship_Series/Season_1|ECS Season 1 - Finals]]}}
+{{Stand-in|flag=us|id=adreN|link=adreN (American player)|team=team liquid orig|name=Eric Hoag|forflag=us|for=koosta|forname=Kenneth Suen|tournament={{LeagueIconSmall/mlg}} [[MLG/2016/Columbus|MLG Major Championship: Columbus]]<br>{{LeagueIconSmall/mlg}} [[MLG/2016/Columbus/Offline_Qualifier|MLG Major Championship: Columbus - Qualifier]]}}
+{{Stand-in|flag=fi|id=allu|name=Aleksi Jalli|forflag=us|for=FugLy|forname=Jacob Medina|tournament={{LeagueIconSmall/eleague}} [[ELEAGUE/Road_to_Vegas/North_America|ELEAGUE Road to Vegas: North American Qualifier]] <ref>{{cite web|url=https://www.hltv.org/n/16641|date=2015-12-16|title=allu to try out for Liquid|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>}}
+{{Stand-in|flag=us|id=mOE|name=Mohamad Assad|forflag=us|for=EliGE|forname=Jonathan Jablonowski|tournament={{LeagueIconSmall/esl esea pro league orig}} [[ESL ESEA/Pro League/Season/II/Finals|ESL ESEA Season 2 - Finals]] <small>''(Day 1)''</small>}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=nl|id=Nazgul|link=starcraft2:Nazgul|name=Victor Goossens|role=Founder, Co-{{abbr|CEO|Chief Executive Officer}}|joindate=2000-??-??}}
+|{{Person|flag=us|id=LiQuiD112|name=Steve Arhancet|role=Co-{{abbr|CEO|Chief Executive Officer}}|joindate=2015-01-06 <ref name="curse merge">{{cite web|url=https://www.teamliquid.com/news/2015/01/06/team-liquid-and-former-curse-become-one|date=2015-01-06|title=Team Liquid and Former Curse Become One|publisher='''Team Liquid'''}}</ref>}}
+|{{Person|flag=ca|id=Tephus|manager=y|name=John Lewis|role=Director of Esports|joindate=2017-08-??}}
+|{{Person|flag=us|id=7Teen|link=pubg:7Teen|name=Tanner Curtis|role=Performance Coach|joindate=2025-09-03 <ref name="+7Teen">{{inside source|source=7Teen (Liquid)|liquipedia-author=Kanoodles}}</ref>}}
+|{{Person|flag=us|id=jokasteve|manager=y|name=Steve Perino|role=General Manager|joindate=2015-01-06 <ref name="curse merge"/>}}
+|{{Person|flag=ca|id=DeMars DeRover|name=Jay Li|role=Data Analyst|joindate=2025-07-09 <ref name="+flashie"/>}}
+|{{Person|flag=br|id=cogu|name=Raphael Camargo|role=Content Creator|joindate=2026-04-12 <ref name="cogu"/>}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=us|id=|name=Edward Cleland|role=Performance Coach|joindate=2023-12-08 <ref>{{cite web|url=https://twitter.com/TeamLiquidCS/status/1733180997645267049|title=We're excited to announce the final member of our CS Staff|date=2023-12-08|author='''Team Liquid'''}}</ref>|leavedate=2025-06-25 <ref>{{cite web|url=https://x.com/TeamLiquidCS/status/1937923806049562729|title=As we part ways with @MindBodyEsports, we want to thank him for all his contributions to our team over the last 18 months|date=2025-06-25|author='''Team Liquid'''}}</ref>}}
+|{{Person|flag=ca|id=DeMars DeRover|name=Jay Li|role=Data Analyst|joindate=2023-05-03 <ref name="+DeMars"/>|leavedate=2025-03-28 <ref name="-mithR"/>|newteam=tl|newrole=Interim Coach}}
+|{{Person|flag=us|id=ThixNation|name=Mike Milanov|role={{abbr|CBDO|Chief Business Development Officer}}|joindate=2020-11-17 <ref name="ThixNation promoted"/>|leavedate=2023-04-07 <ref>{{cite web|url=https://twitter.com/ThixNation/status/1644407300495663105|date=2023-04-07|title=Career Update - Team Liquid|author=[[ThixNation]]}}</ref>}}
+|{{Person|flag=us|id=Lucid|name=Hunter Tucker|role=Analyst|joindate=2022-04-23 <ref name="+Lucid"/> |leavedate=2022-11-14 <ref name="-Lucid"/>|newteam=party astronauts|newrole=Coach}}
+|{{Person|flag=pl|id=pashaBiceps|name=Jarosław Jarząbkowski|role=Streamer|joindate=2020-08-05 <ref name="+pasha"/>|leavedate=2022-08-17 <ref name="-pasha"/>|newteam=|newrole=}}
+|{{Person|flag=es|id=Hepa|name=Juan Borges|role=Analyst|joindate=2020-07-17 <ref name="+Hepa"/>|leavedate=2021-11-29 <ref name="-hepa"/>|newteam=eg|newrole=Analyst}}
+|{{Person|flag=us|id=ThixNation|name=Mike Milanov|role=Director of Operations|joindate=2015-10-??|leavedate=2020-11-17 <ref name="ThixNation promoted">{{cite web|url=https://esportsinsider.com/2020/11/mike-milanov-promoted-to-chief-business-development-officer-at-team-liquid|date=2020-11-17|title=Mike Milanov promoted to Chief Business Development Officer at Team Liquid|author=[[Cody Luongo]]|publisher=[[Esports Insider]]}}</ref>|newteam=team liquid|newrole=CBDO}}
+|{{Person|flag=de|id=Swani|name=Jan Müller|role=Analyst|joindate=2017-02-27|leavedate=2017-11-16 <ref>{{cite web|url=http://www.twitlonger.com/show/n_1sqar1e|date=2017-11-16|title=New Chapter - Leaving @TeamLiquid to join @SKGaming|author=[[Swani]]}}</ref>|newteam=SK|newrole=Analyst}}
+|{{Person|flag=dk|id=Bumblebee|link=sc2:Bumblebee (Danish player)|name=Robin Nymann|role=Head of Esports|joindate=2011-03-??|leavedate=2017-02-01|newteam=DreamHack|newrole=Product Manager}}
+|{{Person|flag=ca|id=KJ|name=Kieran Playfair|role=Analyst|joindate=2015-09-20 <ref name="kj"/>|leavedate=2016-04-06 <ref name="-KJ"/> |newteam=tsm|newrole=Analyst}}
+|{{Person|flag=us|id=dmode|name=Donald Cahill|joindate=2015-01-??|leavedate=2015-03-??|role=Analyst|newteam=tl|newrole=Coach}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=Team Liquid}}
+|name2=Recent Matches|content2={{Team recent matches table|team=Team Liquid}}
+}}
+
+==Trivia==
+*Became the first [[:category:North_America|North American]] team to reach a CS:GO [[Majors|Major]] grand final at [[ESL/One/2016/Cologne|ESL One: Cologne 2016]].
+*Previously won the most prize money from one big event with a stand-in. The event being [[ESL/One/2016/Cologne|ESL One: Cologne 2016]] with [[s1mple]] standing in. The record was beaten by [[SK Gaming]] after winning [[EPICENTER/2017|EPICENTER 2017]] using Ricardo "[[boltz]]" Prass as a stand-in, winning $100,000 more than '''Team Liquid'''.
+*Had the second-longest LAN {{abbr/Bo3}}/{{abbr/Bo5}} win streak at 22 series won, which began in [[DreamHack/2019/Dallas|DreamHack Masters Dallas 2019]] and ended in the quarterfinals of [[StarLadder/2019/Major|StarLadder Berlin Major 2019]]. <ref name="Bo3">{{cite web|url=https://www.hltv.org/results?startDate=2019-05-28&endDate=2019-09-06&team=5973&matchType=Lan|title=Liquid's 2019 LAN winstreak|publisher=[[HLTV]]}}</ref>
+*Has the third-longest [[List_of_Longest_LAN_winning_streaks|LAN matches win streak at 23 matches]], doing so from June 2019 to August 2019, when it was broken by [[NRG]].
+* Completed the [[Intel/Grand_Slam/2|Intel Grand Slam]] in a record-breaking 63 days by consecutively winning [[Intel_Extreme_Masters/Season_XIV/Sydney|IEM Sydney 2019]], [[DreamHack/2019/Dallas|Dreamhack Masters Dallas 2019]], [[ESL/Pro_League/Season_9/Finals|ESL Pro League Season 9 Finals]], and [[ESL/One/2019/Cologne|ESL One Cologne 2019]].
+
+==Gallery==
+===Rosters===
+====''Counter-Strike 2''====
+<gallery mode="packed-hover" heights="200px">
+Team Liquid at IEM Melbourne 2025.jpg|Team Liquid at [[Intel Extreme Masters/2025/Melbourne|IEM Melbourne 2025]]<br><small>From left to right:</small><br>[[NertZ]] ∙ [[NAF]] ∙ [[siuhy]] ∙ [[Twistzz]] ∙ [[ultimate]]
+</gallery>
+
+====''Global Offensive''====
+<gallery mode="packed-hover" heights="200px">
+Team Liquid at BLAST Paris Major 2023.jpeg|Team Liquid at [[BLAST/Major/2023/Paris|BLAST.tv Paris Major 2023]]<br><small>From left to right:</small><br>[[NAF]] ∙ [[YEKINDAR]] ∙ [[nitr0]] ∙ [[EliGE]] ∙ [[oSee]]
+Liquid at Antwerp Major 2022 America RMR.jpg|Team Liquid at [[PGL/2022/Antwerp/Americas|PGL Major Antwerp 2022: American RMR]]<br><small>From left to right:</small><br>[[shox]] ∙ [[NAF]] ∙ [[EliGE]] ∙ [[nitr0]] ∙ [[oSee]] ∙ [[adreN (American player)|adreN]]
+TL @ IEM Chicago 2019.jpg|Team Liquid upon winning [[IEM Chicago 2019]]<br><small>From left to right:</small><br>[[nitr0]] ∙ [[NAF]] ∙ [[Stewie2K]] ∙ [[Twistzz]] ∙ [[EliGE]] ∙ [[adreN (American player)|adreN]]
+Liquid IEM Katowice 2019.jpg|Team Liquid at [[IEM Katowice 2019|IEM Katowice Major 2019]]<br><small>From left to right:</small><br>[[NAF]] ∙ [[Stewie2K]] ∙ [[nitr0]] ∙ [[EliGE]] ∙ [[Twistzz]]
+Liquid EPL S7.jpg|Team Liquid at [[ESL/Pro_League/Season_7/Finals|ESL Pro League Season 7 - Finals]]<br><small>From left to right:</small><br>[[TACO]] ∙ [[EliGE]] ∙ [[nitr0]] ∙ [[Twistzz]] ∙ [[NAF]]
+Team Liquid IEM Katowice 2018.jpg|Team Liquid at [[Intel_Extreme_Masters/Season_XII/World_Championship|IEM Katowice 2018]]<br><small>From left to right:</small><br>[[steel (Lucas Lopes)|steel]] ∙ [[NAF]] ∙ [[nitr0]] ∙ [[EliGE]] ∙ [[Twistzz]]
+Team Liquid Boston Major.jpg.jpg|Team Liquid at [[ELEAGUE/2018/Major|ELEAGUE Major: Boston 2018]]<br><small>From left to right:</small><br>[[zews]] ∙ [[jdm64]] ∙ [[nitr0]] ∙ [[Twistzz]] ∙ [[EliGE]]
+Liquid-iem-oakland-2017.jpg|Team Liquid at [[Intel Extreme Masters/Season XII/Oakland|IEM Oakland 2017]]<br><small>From left to right:</small><br>[[Twistzz]] ∙ [[nitr0]] ∙ [[jdm64]] ∙ [[EliGE]] ∙ [[steel (Lucas Lopes)|steel]]
+Team Liquid at Dreamhack Austin 2017.jpg|Team Liquid at [[DreamHack/2017/Austin|DreamHack Open Austin 2017]]<br><small>From left to right:</small><br>[[jdm64]] ∙ [[nitr0]] ∙ [[stanislaw]] ∙ [[Twistzz]] ∙ [[EliGE]]
+Liquid IEM Oakland 2016.jpg|Team Liquid at [[Intel_Extreme_Masters/Season_XI/Oakland|IEM Oakland 2016]]<br><small>From left to right:</small><br>[[jdm64]] ∙ [[EliGE]] ∙ [[Hiko]] ∙ [[Pimp]] ∙ [[nitr0]]
+Team Liquid ELEAGUE Season 1.jpeg|Team Liquid at [[ELEAGUE/Season_1|ELEAGUE Season 1]]<br><small>From left to right:</small><br>[[EliGE]] ∙ [[nitr0]] ∙ [[AdreN_(American_player)|adreN]] ∙ [[Hiko]] ∙ [[koosta]]
+Team Liquid at DH Masters Malmo 2016.jpg|Team Liquid at [[DreamHack/2016/Malmö|DreamHack Masters Malmö 2016]]<br><small>From left to right:</small><br>[[s1mple]] ∙ [[nitr0]] ∙ [[koosta]] ∙ [[EliGE]] ∙ [[Hiko]]
+Team Liquid at DH Cluj 2015.jpg|Team Liquid at [[DreamHack/2015/Cluj-Napoca|DreamHack Open Cluj-Napoca 2015]]<br><small>From left to right:</small><br>[[AdreN_(American_player)|adreN]] ∙ [[EliGE]] ∙ [[nitr0]] ∙ [[FugLy]] ∙ [[Hiko]]
+Liquid DreamHack Valencia 2015.jpg|Team Liquid at [[FACEIT/League/2015/Stage_2/Finals|FACEIT 2015 Stage 2 Finals]]<br><small>From left to right:</small><br>[[FugLy]] ∙ [[nitr0]] ∙ [[EliGE]] ∙ [[flowsicK]] ∙ [[AdreN_(American_player)|adreN]]
+</gallery>
+
+===Logos===
+{{Gallery
+|{{Json|lightmode=Team Liquid logo orig notext.png|darkmode=Team Liquid logo orig notext.png|caption=Original logo<br><small>(until January 17<sup>th</sup>, 2017)</small>}}
+|{{Json|lightmode=Team Liquid 2017 lightmode.png|darkmode=Team Liquid 2017 darkmode.png|caption=Second logo<br><small>(until September 17<sup>th</sup>, 2019)</small>}}
+|{{Json|lightmode=Team Liquid 2019 lightmode.png|darkmode=Team Liquid 2019 darkmode.png|caption=Third logo<br><small>(until February 4<sup>th</sup>, 2020)</small>}}
+|{{Json|lightmode=Team Liquid 2020 lightmode.png|darkmode=Team Liquid 2020 darkmode.png|caption=Fourth logo<br><small>(until February 21<sup>st</sup>, 2023)</small>}}
+|{{Json|lightmode=Team Liquid 2023 lightmode.png|darkmode=Team Liquid 2023 darkmode.png|caption=Fifth logo<br><small>(until February 20<sup>th</sup>, 2024)</small>}}
+}}
+
+==References==
+{{Reflist|2}}
+<br>
+{{Team roster}}

@@ -1,0 +1,177 @@
+{{Liquipedia Links/B8}}
+{{Tabs static
+|name1={{Team|b8}}
+|name2={{Team|b8 academy}}
+|name3={{Team|b8 youngsters}}
+|This=1
+}}
+{{Tabs static
+|name1=Overview|link1=B8
+|name2=Results|link2=B8/Results
+|name3=Matches|link3=B8/Matches
+}}
+{{Infobox team
+|name=B8
+|image=B8 lightmode.png
+|imagedark=B8 darkmode.png
+|location=United Kingdom
+|location2=Ukraine
+|region=Europe
+|founders={{Flag|ua}} [[dota2:Dendi|Dendi]]<br>{{Flag|ua}} Ivan Mamchur
+|ceo={{Flag|ua}} [[arch]]
+|manager={{Flag|ua}} [[manka]]
+|igl={{Flag|ua}} [[alex666]]
+|coaches={{Flag|xx}} [[Maddened]]
+|analysts={{Flag|ua}} [[Candy (Ukrainian analyst)|Candy]]
+|website=https://www.b8esports.gg/
+|sponsor=
+|csgo=y
+|cs2=y
+|twitter=B8esportsGG
+|instagram=B8esportsGG
+|facebook=B8esportsGG
+|telegram=B8esportsGG
+|youtube=@B8Esports
+|faceit=d218beee-5f7e-4ec9-ab82-dbf5e05a2540
+|privsteam=
+|created={{Org}}: 2020-01-27<br>{{CSGO}}: 2021-08-06
+|disbanded=
+}}
+
+
+'''B8''' is a [[:category:Ukraine|British]] professional esports organization founded by [[dota2:Dendi|Dendi]].
+
+==Timeline==
+{{tabs dynamic
+|name1=2021
+|name2=2022
+|name3=2023
+|name4=2024
+|name5=2025
+|name6=2026
+|This=6
+
+|content1=
+* August 6th - '''B8''' enter ''[[Counter-Strike: Global Offensive]]'' with the signing of [[ex-Marlian eSports]]. <ref name="B8 CS:GO">{{cite web|url=https://twitter.com/B8esportsGG/status/1423672083708530693|title=Fire in the hole!|date=2021-08-06|author='''B8'''}}</ref>
+* October 12th - '''B8''' part ways with [[nat1ve]]. <ref name="-nat1ve">{{cite web|url=https://twitter.com/B8esportsGG/status/1447957515723939842|title=Our ways with nat1ve are going a part|date=2021-10-12|author='''B8'''}}</ref>
+* October 23rd - '''B8''' sign [[cptkurtka023]]. <ref name="+cptkurtka023">{{cite web|url=https://www.instagram.com/p/CVVwi5Qh1wu/|title=Welcome cptKurtka, our new fighter in CS:GO team|date=2021-10-23|author='''B8'''}}</ref>
+* November 18th - '''B8''' sign [[DemQQ]]. <ref name="+DemQQ">{{cite web|url=https://twitter.com/B8esportsGG/status/1461404835996045313|title=Update in our CS:GO roster|date=2021-11-18|author='''B8'''}}</ref>
+* December 8th - [[OWNER]] is acquired by [[HellRaisers]]. <ref name="-OWNER">{{cite web|url=https://twitter.com/HELLRAISERSgg/status/1468564715735592963|title=Hey! WE ARE BACK and breaking into your news feeds with the CS:GO roster announcement|date=2021-12-08|author=[[HellRaisers]]}}</ref>
+
+|content2=
+* August 3rd - '''B8''' part ways with [[DemQQ]]. <ref name="-DemQQ">{{cite web|url=https://twitter.com/B8esportsGG/status/1554753392274194432|title=WE HAD A GOOD RUN WITH DEMQQ|date=2022-08-03|author='''B8'''}}</ref>
+* August 9th - '''B8''' bench [[kr1vda]] and sign [[amster]] and [[alex666]]. <ref name="+amster +alex666">{{cite web|url=https://twitter.com/B8esportsGG/status/1557041242709659648|title=Please welcome|date=2022-08-09|author='''B8'''}}</ref>
+* August 12th - '''B8''' part ways with [[rjy]] and promote [[Maddened]] to the role of head coach. <ref name="-rjy">{{inside source|source=Hkta}}</ref>
+* October 19th - '''B8''' bench [[Hkta]]. <ref name="Hkta inactive">{{cite web|url=https://twitter.com/B8esportsGG/status/1582743354755846145|title=Hkta is looking for a new team|date=2022-10-19|author='''B8'''}}</ref>
+* November 12th - [[kr1vda]] is acquired by [[LeoGaming]]. <ref name="-kr1vda">{{cite web|url=https://www.instagram.com/p/Ck2-eVyt_VO/|title=Офіційно, Богдан 'Kr1vda" приєднується до нашого складу з CS:GO|trans_title=Officially, Bohdan 'Kr1vda' is joining our CS:GO lineup|language={{Flag|ua}} Ukrainian|date=2022-11-12|author=[[LeoGaming]]}}</ref>
+* November 15th - '''B8''' release [[Hkta]]. <ref name="-Hkta">{{inside source|date=2023-05-20|source=Hkta}}</ref>
+
+|content3=
+* January 26th - '''B8''' acquire [[OWNER]] from [[Team Spirit Academy]]. <ref name="owner returns b8">{{cite web|url=https://www.instagram.com/p/Cn4oVDDNh8K/|title=Probably many of you have noticed that @ownerenko has joined our CS:GO gang|date=2023-01-26|author='''B8'''}}</ref>
+* April 20th - '''B8''' bench [[alex666]] and add [[kAlash]] on trial. <ref name="alex666 bench">{{cite web|url=https://twitter.com/B8esportsGG/status/1649147967679393809|title=We are sad to announce that alex666 will be leaving our team|date=2023-04-20|author='''B8'''}}</ref><ref name="kAlash">{{cite web|url=https://twitter.com/B8esportsGG/status/1676653370818306053|title=kAlash leaves B8 CS:GO squad, becoming free agent|date=2023-07-05|author='''B8'''}}</ref>
+* July 5th - '''B8''' part ways with [[kAlash]]. <ref name="kAlash"/>
+* July 9th - '''B8''' acquire [[npl]] on loan from [[Natus Vincere]]. <ref name="+npl">{{cite web|url=https://twitter.com/B8esportsGG/status/1678027107765481473|title=npl Joins the B8 CS:GO Squad|date=2023-07-09|author='''B8'''}}</ref>
+* August 18th - [[alex666]] is acquired by [[MelBet Team]]. <ref name="-alex666">{{cite web|url=https://t.me/melbet_esports/5|title=Представляем наш ростер по CS:GO — MelBet Team!|language={{Flag|ru}} Russian|trans_title=Introducing our CS:GO roster — MelBet Team!|date=2023-08-18|author=[[MelBet Team]]}}</ref>
+
+|content4=
+* January 19th - '''B8''' bench [[amster]]. <ref name="amster bench">{{cite web|url=https://twitter.com/B8esportsGG/status/1748415957393973512|title=CS2 Roster News!|date=2024-01-19|author='''B8'''}}</ref>
+* January 22nd - '''B8''' sign [[esenthial]]. <ref name="+esenthial">{{cite web|url=https://twitter.com/B8esportsGG/status/1749381366695825702|title=Team Updates!|date=2024-01-22|author='''B8'''}}</ref>
+* March 16th - '''B8''' release [[amster]]. <ref name="-amster">{{cite web|url=https://twitter.com/B8esportsGG/status/1769008563458879514|title=Amster became a free agent|date=2024-03-16|author='''B8'''}}</ref>
+* April 2nd - [[r1nkle]] is acquired by [[Ninjas in Pyjamas]]. <ref name="-r1nkle">{{cite web|url=https://twitter.com/B8esportsGG/status/1775148218256379962|title=Our journey in CS started with a young team full of Ukrainian talents, but there was one very special guy|date=2024-04-02|author='''B8'''}}</ref>
+* April 5th - '''B8''' acquire [[headtr1ck]] and [[baz]] from [[Ninjas in Pyjamas]] and [[Team Spirit Academy]], respectively. <ref name="+ua duo">{{cite web|url=https://twitter.com/B8esportsGG/status/1776246677478764986|title=@headtr1ckcs and Oleg «baz» have joined the B8 CS2 Squad|date=2024-04-05|author='''B8'''}}</ref>
+* April 12th - '''B8''' bench [[OWNER]]. <ref name="owner bench">{{cite web|url=https://twitter.com/B8esportsGG/status/1778881317536424177|title=OWNER taking a step back and is now open to new opportunities|date=2024-04-12|author='''B8'''}}</ref>
+* April 30th - '''B8''' acquire [[alex666]] from [[Betera Esports]]. <ref name="+alex666">{{cite web|url=https://twitter.com/betera_esports/status/1785368573419954340|title=Alexey @alex666cs Yarmoshchuk is leaving the ranks of Betera and joining @B8esportsGG|date=2024-04-30|author=[[Betera Esports]]}}</ref>
+* May 7th - '''B8''' release [[OWNER]]. <ref name="-owner">{{cite web|url=https://twitter.com/b8esportsgg/status/1787835724173099294|title=OWNER thanks again, bro|date=2024-05-07|author='''B8'''}}</ref>
+* December 28th - '''B8''' part ways with [[cptkurtka023]] and acquire [[kensizor]] from [[kONO.ECF]] as his replacement. <ref name="-cpt">{{cite web|url=https://x.com/B8esportsGG/status/1873057066643755255|title=We’re saying goodbye to @cptkurtka023 as he takes the next step in his journey|date=2024-12-28|author='''B8'''}}</ref><ref name="+kensizor">{{cite web|url=https://x.com/B8esportsGG/status/1873034326641918468|title=One more Ukrainian in our squad – welcome kensizor to B8 CS2|date=2024-12-28|author='''B8'''}}</ref>
+
+|content5=
+* August 4th - '''B8''' acquire [[npl]] from [[Natus Vincere]] on a permanent basis. <ref name="+npl permanent">{{cite_web|url=https://x.com/B8esportsGG/status/1952369425258086612|title=It’s been a little over two years since Andrii “npl” Kukharskyi joined us on loan from @natusvincere|date=2025-08-04|author='''B8'''}}</ref>
+
+|content6=
+* January 16th - '''B8''' bench and transfer-list [[headtr1ck]]. <ref name="headtr1ck bench">{{cite_web|url=https://x.com/B8esportsGG/status/2012231929710436761|title=We’d like to share a small update regarding Danya headtr1ck|date=2026-01-16|author='''B8'''}}</ref>
+* February 1st - '''B8''' acquire [[s1zzi]] on loan from [[Team Spirit Academy Black]]. <ref name="+s1zzi">{{cite web|url=https://x.com/b8esportsgg/status/2017976369422967141|title=Roster update|date=2026-02-01|author='''B8'''}}</ref>
+* March 11th - '''B8''' release [[headtr1ck]]. <ref name="-headtr1ck">{{cite_web|url=https://x.com/B8esportsGG/status/2031735092234608934|title=Danya @headtr1ckcs officially becomes a free agent|date=2026-03-11|author='''B8'''}}</ref>
+}}
+
+==Player Roster==
+{{Tabs dynamic
+|name1={{GameNoLink/cs2}}&nbsp;CS2
+|name2={{GameNoLink/csgo}}&nbsp;CS:GO
+|This=1
+
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=ua|id=npl|name=Andrii Kukharskyi|joindate={{abbr|2023-07-09|Player was on loan from Natus Vincere until 2025-08-04}} <ref name="+npl"/><ref name="+npl permanent"/>}}
+|{{Person|flag=ua|id=esenthial|name=Dmytro Tsvir|joindate=2024-01-22 <ref name="+esenthial"/>}} 
+|{{Person|flag=ua|id=alex666|igl=y|name=Oleksii Yarmoshchuk|joindate=2024-04-30 <ref name="+alex666"/>}}
+|{{Person|flag=ua|id=kensizor|name=Artem Kapran|joindate=2024-12-28 <ref name="+kensizor"/>}}
+|{{Person|flag=ua|id=s1zzi|name=Danylo Vinnyk|team=spirit black|role=Loan|joindate=2026-02-01 <ref name="+s1zzi"/>}} 
+|{{Person|flag=xx|id=Maddened|name=Ivan Iordanidi|role=Coach|joindate=2022-08-12 <ref name="-rjy"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=ua|id=headtr1ck|name=Danyyl Valitov|joindate=2024-04-05 <ref name="+ua duo"/>|inactivedate=2026-01-16 <ref name="headtr1ck bench"/>|leavedate=2026-03-11 <ref name="-headtr1ck"/>|newteam=inner circle}}
+|{{Person|flag=ua|id=cptkurtka023|name=Arsenyi Derevynskyi|joindate=2021-10-24 <ref name="+cptkurtka023"/>|leavedate=2024-12-28 <ref name="-cpt"/>|newteam=kono.ecf}}
+|{{Person|flag=ua|id=OWNER|name=Mykhailo Lymar|joindate=2023-01-26 <ref name="owner returns b8"/>|inactivedate=2024-04-12 <ref name="owner bench"/>|leavedate=2024-05-07 <ref name="-owner"/>|newteam=betera}}
+|{{Person|flag=ua|id=baz|name=Oleh Kulynych|joindate=2024-04-05 <ref name="+ua duo"/>|leavedate=2024-04-??}}
+|{{Person|flag=ua|id=r1nkle|name=Artem Moroz|joindate=2021-08-06 <ref name="B8 CS:GO"/>|leavedate=2024-04-02 <ref name="-r1nkle"/>|newteam=nip}}
+|{{Person|flag=ua|id=amster|name=Denys Liashenko|joindate=2022-08-09 <ref name="+amster +alex666"/>|inactivedate=2024-01-19 <ref name="amster bench"/>|leavedate=2024-03-16 <ref name="-amster"/>|newteam=tba.ecf}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=ua|id=arch|team=b8|role=Coach|name=Vladyslav Svistov|forflag=xx|for=Maddened|forname=Ivan Iordanidi|tournament={{LeagueIconSmall/iem}} [[Intel Extreme Masters/2026/Atlanta|IEM Atlanta 2026]] <ref>{{cite web|url=https://x.com/B8esportsGG/status/2053503220966621487|title=Unfortunately, our coach Ivan «maddened» Iordanidi wasn’t able to get his US visa in time, so at the tournament the guys will have B8 CEO and former pro player Vladyslav «arch» Svistov behind them|date=2026-05-10|author='''B8'''}}</ref>}}
+{{Stand-in|flag=ua|id=segukawa|name=Mykhailo-Nazarii Bybel|team=b8 academy|tournament={{LeagueIconSmall/iem}} [[Intel Extreme Masters/2026/Kraków|IEM Kraków 2026]] <ref>{{cite_web|url=https://x.com/B8esportsGG/status/2012224026156978314|title=Welcome segukawa to B8 Esports CS2|date=2026-01-16|author='''B8'''}}</ref>}}
+{{Stand-in|flag=pl|id=kRaSnaL|name=Szymon Mrozek|team=Inner Circle|forflag=ua|for=kensizor|forname=Artem Kapran|tournament={{LeagueIconSmall/cs:go asia championships}} [[CS_Asia_Championships/2025|CS Asia Championships 2025]] <ref>{{cite web|url=https://x.com/b8esportsgg/status/1977344488881213667|title=Roster update for CS Asia Championships 2025|date=2025-10-12|author='''B8'''}}</ref>}}
+}}
+
+|content2=
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=ua|id=alex666|name=Oleksii Yarmoshchuk|joindate=2022-08-09 <ref name="+amster +alex666"/>|inactivedate=2023-04-20 <ref name="alex666 bench"/>|leavedate=2023-08-18 <ref name="-alex666"/>|newteam=melbet team}}
+|{{Person|flag=kz|id=kAlash|name=Altair Asqarov|role=Trial|joindate=2023-04-20 <ref name="kAlash"/>|leavedate=2023-07-05 <ref name="kAlash"/>|newteam=dms}}
+|{{Person|flag=ua|id=Hkta|igl=y|name=Nykyta Reva|joindate=2021-08-06 <ref name="B8 CS:GO"/>|inactivedate=2022-10-19 <ref name="Hkta inactive"/>|leavedate=2022-11-15 <ref name="-Hkta"/>|newteam=lazer cats}}
+|{{Person|flag=ua|id=kr1vda|name=Bohdan Kryvda|joindate=2021-08-06 <ref name="B8 CS:GO"/>|inactivedate=2022-08-09 <ref name="+amster +alex666"/>|leavedate=2022-11-12 <ref name="-kr1vda"/>|newteam=leogaming}}
+|{{Person|flag=ua|id=rjy|name=Dmytryi Chumak|role=Coach|joindate=2021-08-06 <ref name="B8 CS:GO"/>|leavedate=2022-08-12 <ref name="-rjy"/>|newteam=team scythe|newrole=Coach}}
+|{{Person|flag=ua|id=DemQQ|name=Serhii Demchenko|joindate=2021-11-18 <ref name="+DemQQ"/>|leavedate=2022-08-03 <ref name="-DemQQ"/>|newteam=monte (ukrainian team)}}
+|{{Person|flag=ua|id=OWNER|name=Mykhailo Lymar|joindate=2021-08-06 <ref name="B8 CS:GO"/>|leavedate=2021-12-08 <ref name="-OWNER"/>|newteam=hellraisers}}
+|{{Person|flag=ua|id=nat1ve|name=Danylo Bakin|joindate=2021-08-06 <ref name="B8 CS:GO"/>|leavedate=2021-10-12 <ref name="-nat1ve"/>|newteam=run or die}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=ua|id=|name=Ivan Mamchur|role=Co-Founder|joindate=2020-01-27 <ref name="B8 founded"/>}}
+|{{Person|flag=ua|id=Dendi|link=dota2:Dendi|name=Danylo Ishutin|role=Co-Founder|joindate=2020-01-27 <ref name="B8 founded">{{cite web|url=https://twitter.com/B8esportsGG/status/1221814882070421504|title=The Golden Years have not passed, The Golden Years are continuing!|date=2020-01-27|author='''B8'''}}</ref>}}
+|{{Person|flag=ua|id=arch|name=Vladyslav Svistov|role=CEO|joindate=2025-10-21 <ref name="arch">{{cite web|url=https://x.com/b8esportsgg/status/1995151535181844492|title=From Player to CEO|date=2025-11-30|author='''B8'''}}</ref><ref name="arch date">{{inside source|source=arch}}</ref>}}
+|{{Person|flag=ua|id=manka|name=Oleksandra Kruspe|role=Content Creator, Team Manager|joindate=2025-05-23 <ref>{{cite web|url=https://t.me/B8esportsGG/2751|title=А ви вже знайомі з нашим новим хостом?|language={{Flag|ua}} Ukrainian|trans_title=Have you met our new host yet?|date=2025-05-23|author='''B8'''}}</ref><ref>{{cite web|url=https://x.com/B8esportsGG/status/2100150727913992234|title=Host by day, Team Manager by... also day|date=2026-09-16|author='''B8'''}}</ref>}}
+|{{Person|flag=ua|id=Candy|link=Candy (Ukrainian analyst)|name=Dmytro Vlasenko|role=Analyst|joindate=2024-10-16 <ref>{{inside source|date=2024-02-07|source=Maddened}}</ref>}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=ua|id=arch|name=Vladyslav Svistov|role=COO|joindate=2024-12-10 <ref name="arch"/><ref name="arch date"/>|leavedate=2025-10-21 <ref name="arch"/><ref name="arch date"/>|newteam=b8|newrole=CEO}}
+|{{Person|flag=ua|id=Candy|link=Candy (Ukrainian analyst)|name=Dmytro Vlasenko|role=Analyst|joindate=2023-01-04 <ref name="Candy">{{inside source|date=2024-02-07|source=Ivan Mamchur}}</ref>|leavedate=2024-01-30 <ref name="Candy"/>|newteam=B8|newrole=Analyst}}
+|{{Person|flag=xx|id=Maddened|name=Ivan Iordanidi|role=Analyst|joindate=2021-11-15|leavedate=2022-08-12 <ref name="-rjy"/>|newteam=B8|newrole=Coach}}
+|{{Person|flag=by|id=Ugin|name=Jevgenij Jerofejev|role=Head of Esports|joindate=2021-04-01|leavedate=2022-??-??}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=true
+|name1=Achievements |content1={{Team achievements table|team=B8}}
+|name2=Recent Matches |content2={{Team recent matches table|team=B8}}
+}}
+
+==Gallery==
+===Rosters===
+<gallery mode="packed-hover" heights="200px">
+B8 at Esports World Cup 2026.jpg|B8 at [[Esports World Cup/2026|Esports World Cup 2026]]<br><small>From left to right:</small><br>[[kensizor]] · [[s1zzi]] · [[alex666]] · [[npl]] · [[esenthial]]
+B8 at Elisa Masters Espoo 2024.jpg|B8 at [[Elisa/Masters/2024|Elisa Masters Espoo 2024]]<br><small>From left to right:</small><br>[[esenthial]] · [[Maddened]] · [[alex666]] · [[cptkurtka023]] · [[headtr1ck]] · [[npl]]
+</gallery>
+
+==References==
+{{Reflist}}
+<br>
+{{Team roster}}

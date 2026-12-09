@@ -1,0 +1,1349 @@
+{{DISPLAYTITLE:DreamHack Winter 2014}}{{Liquipedia links|fighters=DreamHack/2014/Winter}}
+{{Majors Navbox}}
+{{DH Navbox}}<br>
+{{DHW2014Tabs}}
+{{Infobox league
+|name=DreamHack Winter 2014
+|image=DreamHack Winter 2014.png
+|icon=DreamHack icon.png
+|series=DreamHack
+|organizer=DreamHack
+|sponsor=[http://www.kingston.com/HyperX HyperX]<br>[http://www.roccat.org/ ROCCAT]<br>[http://www.bredbandsbolaget.se/ Bredbandsbolaget]<br>[http://www.bjorksbuss.se/ Björks Buss]<br>[http://www.infernoonline.com/ Inferno Online]<br>[http://www.qualityinn.com/ QUALITY Hotel]
+|game=csgo
+|type=Offline
+|prizepoolusd=250,000
+|publishertier=Major
+|liquipediatier=S-Tier
+|valvemajor=true
+|country=Sweden
+|city=Jönköping
+|venue=[http://www.elmia.se Elmia]
+|sdate=2014-11-27
+|edate=2014-11-29
+|web=http://www.dreamhack.se/
+|map1=Cache
+|map2=Cobblestone
+|map3=Dust II
+|map4=Inferno
+|map5=Mirage
+|map6=Nuke
+|map7=Overpass
+|team_number=16
+|previous=ESL/One/2014/Cologne{{!}}ESL Cologne 2014
+|next=ESL/One/2015/Katowice{{!}}ESL Katowice 2015
+}}
+
+==About==
+[[DreamHack]] and [[Valve]] announced a $250,000 prize pool for the DreamHack CS:GO Championship at '''DreamHack Winter 2014'''. Taking place in Jönköping, Sweden from November 27–29, the [[Counter-Strike: Global Offensive]] tournament featured the eight quarterfinalists from [[ESL/One/Cologne 2014|ESL One Cologne 2014]]. They were joined by a further eight teams, decided by regional qualifiers. <ref>[http://blog.counter-strike.net/index.php/2014/10/10332/ Official Tournament announcement] ''blog.counter-strike.net''</ref>
+
+===Broadcast Talent===
+{{box|start|padding=1em}}
+{{BroadcasterCard
+|position=Host
+|b1=SirScoots 
+}}
+{{BroadcasterCard
+|position=Stage Host
+|b1=James Duffield |b1flag=uk
+}}
+{{BroadcasterCard
+|position=Analyst
+|b1=Thorin
+}}
+{{box|break}}
+{{BroadcasterCard
+|position=Commentator
+|b1=Semmler
+|b2=Anders
+|b3=Fifflaren
+|b4=TosspoT
+}}
+{{box|end}}
+
+===Format===
+* '''Group Stage:'''
+** Four double-elimination format (GSL) Groups
+*** Each group has 4 teams
+*** All matches are {{Abbr/Bo1}}
+** Top two teams from each group advance to the Playoffs
+
+* '''Playoffs:'''
+** Single-Elimination bracket
+** All matches are {{Abbr/Bo3}}
+
+===Prize Pool===
+$250,000 {{Abbr/USD}} are spread among the teams as seen below:
+{{prize pool start |points=seed |cutafter=8}}
+{{prize pool slot|place=1 |usdprize=100,000 |points=[[ESL/One/2015/Katowice|ESL One Katowice 2015]] 
+|ldlc |lastvs1=nip |lastscore1=2 |lastvsscore1=1
+}}
+{{prize pool slot|place=2 |usdprize=50,000 |points=[[ESL/One/2015/Katowice|ESL One Katowice 2015]] 
+|nip |lastvs1=ldlc |lastscore1=1 |lastvsscore1=2
+}}
+{{prize pool slot|place=3-4 |usdprize=22,000 |points=[[ESL/One/2015/Katowice|ESL One Katowice 2015]]
+|virtus.pro |lastvs1=nip |lastscore1=1 |lastvsscore1=2
+|natus vincere |lastvs2=ldlc.com |lastscore2=0 |lastvsscore2=2
+}}
+{{prize pool slot|place=5-8|usdprize=10,000 |points=[[ESL/One/2015/Katowice|ESL One Katowice 2015]]
+|hellraisers |lastvs1=nip |lastscore1=0 |lastvsscore1=2 |date1=2014-11-28
+|penta sports |lastvs2=virtus.pro |lastscore2=0 |lastvsscore2=2 |date2=2014-11-28
+|fnatic |lastvs3=ldlc.com |lastscore3=1 |lastvsscore3=2 |date3=2014-11-28
+|dignitas |lastvs4=navi |lastscore4=0 |lastvsscore4=2 |date4=2014-11-28
+}}
+{{prize pool slot|place=9-12|usdprize=2,000
+|cloud9 |lastvs1=fnatic |lastscore1=5 |lastvsscore1=16 |date1=2014-11-27
+|ibuypower |lastvs2=penta |lastscore2=13 |lastvsscore2=16 |date2=2014-11-27
+|esc gaming |lastvs3=nip |lastscore3=13 |lastvsscore3=16 |date3=2014-11-27
+|flipsid3 tactics |lastvs4=navi |lastscore4=15 |lastvsscore4=19 |date4=2014-11-27
+}}
+{{prize pool slot|place=13-16|usdprize=2,000
+|bravado gaming |lastvs1=c9 |lastscore1=1 |lastvsscore1=16 |date1=2014-11-27
+|copenhagen wolves |lastvs2=penta |lastscore2=12 |lastvsscore2=16 |date2=2014-11-27
+|planetkey dynamics |lastvs3=esc |lastscore3=13 |lastvsscore3=16 |date3=2014-11-27
+|myxmg |lastvs4=f3 |lastscore4=11 |lastvsscore4=16 |date4=2014-11-27
+}}
+{{Prize pool end}}
+
+==Participants==
+{{TeamCardToggleButton|playerinfo=true}}
+===Legends===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Ninjas in Pyjamas
+|image=Ninjas in Pyjamas.png
+|notes=6
+|p1=f0rest
+|p2=GeT_RiGhT
+|p3=Xizt
+|p4=friberg
+|p5=Maikelele
+|c=pita
+|qualifier=[[ESL/One/2014/Cologne|ESL One Cologne 2014]]
+}}
+{{TeamCard
+|team=Fnatic
+|image=
+|p1=JW
+|p2=flusha
+|p3=pronax
+|p4=olofmeister
+|p5=KRIMZ
+|c=Devilwalk
+|qualifier=[[ESL/One/2014/Cologne|ESL One Cologne 2014]]
+}}
+{{TeamCard
+|team=Team Dignitas
+|image=Team Dignitas.png
+|notes=5
+|p1=FeTiSh
+|p2=dupreeh
+|p3=Xyp9x
+|p4=device
+|p5=cajunb
+|c=3k2
+|qualifier=[[ESL/One/2014/Cologne|ESL One Cologne 2014]]
+}}
+{{TeamCard
+|team=Natus Vincere
+|image=Natus Vincere.png
+|p1=Zeus |p1link=Zeus (Ukrainian player)
+|p2=starix
+|p3=seized
+|p4=Edward
+|p5=GuardiaN
+|qualifier=[[ESL/One/2014/Cologne|ESL One Cologne 2014]]
+}}
+{{TeamCard
+|team=Virtus.pro
+|image=Virtus.png
+|p1=TaZ
+|p2=NEO
+|p3=pashaBiceps
+|p4=Snax
+|p5=byali
+|qualifier=[[ESL/One/2014/Cologne|ESL One Cologne 2014]]
+}}
+{{TeamCard
+|team=Cloud9
+|image=Cloud9.png
+|p1=Hiko
+|p2=seang@res
+|p3=SEMPHIS
+|p4=n0thing
+|p5=shroud
+|qualifier=[[ESL/One/2014/Cologne|ESL One Cologne 2014]]
+}}
+{{TeamCard columns end}}
+
+{{FormerParticipants|title=Former Participants <sup>2, 3</sup>
+|{{TeamCard columns start|cols=4}}
+{{TeamCard
+|ref=
+|notes=1, 8
+|team=<span style="font-size:95%">Titan</span>
+|link=Titan
+|hideroster=true
+|qualifier=[[ESL/One/2014/Cologne|ESL One Cologne 2014]]
+}}
+{{TeamCard
+|ref=
+|notes=2, 3, 4, 9
+|team=<span style="font-size:95%">Epsilon eSports</span>
+|link=Epsilon eSports
+|hideroster=true
+|qualifier=[[ESL/One/2014/Cologne|ESL One Cologne 2014]]
+}}
+{{TeamCard columns end}}
+}}
+
+===Challengers===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|notes=1, 2
+|team=Team LDLC.com
+|p1=NBK-
+|p2=SmithZz
+|p3=kioShiMa
+|p4=shox
+|p5=Happy
+|c=MoMaN
+|qualifier=[[/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=Planetkey Dynamics
+|p1=strux1
+|p2=stavros
+|p3=alexRr
+|p4=Troubley
+|p5=nex
+|qualifier=[[/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=PENTA Sports
+|p1=fel1x
+|p2=kRYSTAL
+|p3=r0bs3n
+|p4=denis
+|p5=Spiidi
+|qualifier=[[/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=ESC Gaming
+|p1=innocent
+|p2=SZPERO
+|p3=mouz |p3link=mouz (Polish player)
+|p4=MINISE
+|p5=rallen
+|qualifier=[[/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=HellRaisers
+|notes=10
+|p1=ANGE1
+|p2=Dosia
+|p3=markeloff
+|p4=kUcheR
+|p5=s1mple
+|c=B1ad3
+|qualifier=[[/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=myXMG
+|p1=MSL
+|p2=HUNDEN
+|p3=AcilioN
+|p4=Friis
+|p5=smF
+|qualifier=[[/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=Team iBUYPOWER
+|notes=7
+|p1=AZK
+|p2=Skadoodle
+|p3=swag
+|p4=nitr0
+|p5=desi
+|c=Irukandji
+|qualifier=[[/North America|North American Qualifier]]
+}}
+{{TeamCard
+|team=Copenhagen Wolves
+|notes=8, 9
+|p1=gla1ve
+|p2=Pimp
+|p3=tenzki
+|p4=Kjaerbye
+|p5=cadiaN
+|qualifier=[[/Last Chance Qualifier|Last Chance Qualifier]]
+}}
+{{TeamCard
+|team=FlipSid3 Tactics
+|notes=8, 9
+|p1=twist
+|p2=berg
+|p3=zende
+|p4=BENDJI
+|p5=Dumas
+|qualifier=[[/Last Chance Qualifier|Last Chance Qualifier]]
+}}
+{{TeamCard
+|team=Bravado Gaming
+|p1=Cent
+|p2=Detrony
+|p3=Racno
+|p4=bLacKpoisoN
+|p5=deviaNt
+|qualifier=Invited
+}}
+{{TeamCard columns end}}
+<div>
+:<sup>1</sup> Post-"French Shuffle", '''[[Titan]]''' receives '''[[Team LDLC.com]]''''s spot from '''ESL One Cologne''' by signing {{player|Maniac|flag=ch}}, {{player|KQLY|flag=fr}}, and {{player|apEX|flag=fr}} in {{player|NBK-|flag=fr}}, {{player|SmithZz|flag=fr}} and {{player|ScreaM|link=ScreaM (Belgian player)|flag=be}}'s places. {{player|NBK-|flag=fr}} and {{player|SmithZz|flag=fr}} move over to '''[[Mercenary]]'''.
+:<sup>2</sup> Post-"French Shuffle", The players of '''[[Epsilon eSports]]''' also leave the organization and continue as '''[[BST]]'''. {{player|kioShiMa|flag=fr}} and {{player|shox|flag=fr}} also both move over to '''[[Mercenary]]''' and are replaced by former '''[[Team LDLC.com]]''' player {{player|Uzzziii|flag=fr}}, and former [[Titan]] player {{player|ScreaM|link=ScreaM (Belgian player)|flag=be}}.
+:<sup>3</sup> '''[[BST]]''' are signed by '''[[Epsilon eSports]]'''. <ref name="epsilon sign bst">{{cite web|url=http://www.epsilon-esports.com/news/epsilon-csgo-formalizes-the-arrival-of-scream-and-uzzziii|title=Epsilon CS:GO formalizes the arrival of ScreaM and Uzzziii|date=2014-09-10|author=Alexandre Picq|publisher=Epsilon}}</ref><ref name="bst and mercenary">{{cite web|url=https://www.hltv.org/news/13157-scream-in-new-team-for-faceit|title=ScreaM in new team for FACEIT|publisher=[[HLTV]]|author=[[MIRAA]]}}</ref>
+:<sup>4</sup> '''[[Epsilon eSports]]''' replace {{player|fxy0|flag=fr}} for {{player|sixeR|flag=fr}}. The fate of their legend's status is currently unknown due to only having two players from the previous major's '''[[Epsilon eSports|Epsilon]]''' lineup. <ref name="Epsilon removes fxy0, adds sixeR">[http://www.epsilon-esports.com/news/epsilon-csgo-removes-fxy0-adds-sixer/ Epsilon removes fxy0, adds sixeR] ''epsilon-esports.com''</ref>
+:<sup>5</sup> '''[[Team Dignitas]]''' replace {{player|aizy|flag=dk}} for returning player {{player|cajunb|flag=dk}}. <ref name="cajunb returns">[http://team-dignitas.net/articles/news/CSGO/6124/Team-Dignitas-CSGO-cajunb-replaces-aizy Team Dignitas CSGO: cajunb replaces aizy], ''Team-Dignitas.net''</ref>
+:<sup>6</sup> {{player|Fifflaren|flag=se}} retires and '''[[Ninjas in Pyjamas]]''' the next day sign {{player|Maikelele|flag=se}} (formerly known as [[eksem]]). <ref name="Fifflaren leaves NiP">{{cite web|url=https://www.hltv.org/news/13555-fifflaren-leaves-nip|date=2014-11-03|title=Fifflaren leaves NiP|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref><ref name="Maikelele joins NiP">{{cite web|url=https://www.hltv.org/news/13560-maikelele-joins-nip|date=2014-11-04|title=Maikelele joins NiP|author=Luis "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref>
+:<sup>7</sup> After qualifying for the major, '''[[Team iBUYPOWER]]''' release {{player|DaZeD|flag=us}} and {{player|steel|link=steel (Joshua Nissan)|flag=ca}} and eventually sign {{player|desi|flag=us}} and {{player|nitr0|flag=us}}. {{player|Irukandji|flag=us}} also joins on board as a coach. <ref name="dazed, steel">{{cite web|url=https://www.hltv.org/news/13567-ibuypower-dismiss-steel-dazed|title=iBUYPOWER dismiss steel, DaZeD|publisher=[[HLTV]]|author=[[MIRAA]]}}</ref><ref name="desi joins iBP as a permanent player">[http://www.gosugamers.net/counterstrike/news/29049-volcano-replaces-desi-in-team-elevate-desi-joins-ibuypower desi joins iBUYPOWER as a substitute for DreamHack Winter 2014] ''gosugamers.net''</ref>
+:<sup>8</sup> '''[[Titan]]''' is disqualified due to {{player|KQLY|flag=fr}} receiving a VAC ban, also leaving only two players from the old '''[[Team LDLC.com]]''' team. The spot is to be filled at a qualifier hosted at Inferno Online Stockholm. <ref name="titanepsilon">{{cite web|url=https://www.hltv.org/news/13642-titan-epsilon-disqualified-from-dhw|title=Titan, Epsilon disqualified from DHW|publisher=[[HLTV]]|author=[[MIRAA]]}}</ref>
+:<sup>9</sup> '''[[Epsilon eSports]]''' is also later disqualified due to {{player|Sf|flag=fr}} receiving a VAC ban. The spot is to be filled at a qualifier hosted at Inferno Online Stockholm. <ref name="titanepsilon"/>
+:<sup>10</sup> '''[[HellRaisers]]''' confirm that {{player|B1ad3|flag=ua}} will be coaching their team. <ref name="B1ad3 HellRaisers Coach">{{cite web|url=https://www.hltv.org/news/13653/hellraisers-confirm-b1ad3-as-coach|date=2014-11-22|title=HellRaisers confirm B1ad3 as Coach|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+</div>
+
+==Results==
+===Group Stage===
+{{Toggle group start|state=show}}
+{{box|start|padding=2em}}
+===={{hiddenSort|Group A}}====
+{{GroupTableStart| Group A |width=400px}}
+{{GroupTableSlot|{{Team|hr}} |place=1|win_m=2|lose_m=0|win_r=32|lose_r=19|bg=u}}
+{{GroupTableSlot|{{Team|fnc}} |place=2|win_m=2|lose_m=1|win_r=46|lose_r=23|bg=u}}
+{{GroupTableSlot|{{Team|c9}} |place=3|win_m=1|lose_m=2|win_r=26|lose_r=33|bg=d}}
+{{GroupTableSlot|{{Team|bravado}} |place=4|win_m=0|lose_m=2|win_r=3|lose_r=32|bg=d}}
+{{GroupTableEnd}}
+{{Matchlist|id=NHE3U7W52M|width=400px|attached=true|collapsed=true|gsl=winnersfirst|title=Group A Matches
+|{{Match
+	|opponent1={{TeamOpponent|fnc}}|opponent2={{TeamOpponent|bravado}}
+	|date=November 27, 2014 - 12:40 {{Abbr/CET}}|finished=true
+	|stream=dreamhackcs|vod=https://www.youtube.com/watch?v=7Q9UBgpZES4
+	|hltv=2293550
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=3|t1ct=13|t2t=2|t2ct=0
+		|stats=18691}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|c9}}|opponent2={{TeamOpponent|hr}}
+	|date=November 27, 2014 - 13:35 {{Abbr/CET}}|finished=true
+	|stream=dreamhackcs|vod=https://www.youtube.com/watch?v=UQIJSPQJT_0
+	|hltv=2293551
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=3|t1ct=2|t2t=13|t2ct=3
+		|stats=18696}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|fnc}}|opponent2={{TeamOpponent|hr}}
+	|date=November 27, 2014 - 14:40 {{Abbr/CET}}|finished=true
+	|stream=dreamhackcs|vod=https://www.youtube.com/watch?v=4YMXJCHJQS4
+	|hltv=2293620
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=3|t1ct=11|t2t=4|t2ct=12
+		|stats=18694}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|bravado}}|opponent2={{TeamOpponent|c9}}
+	|date=November 27, 2014 - 16:05 {{Abbr/CET}}|finished=true
+	|stream=dreamhackcs|vod=https://www.youtube.com/watch?v=8dh-PSLaJqY
+	|hltv=2293622
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=t|t1t=0|t1ct=1|t2t=1|t2ct=15
+		|stats=18697}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|fnc}}|opponent2={{TeamOpponent|c9}}
+	|date=November 27, 2014 - 17:00 {{Abbr/CET}}|finished=true
+	|stream=dreamhackcs|vod=https://www.youtube.com/watch?v=urlJqMzL37I
+	|hltv=2293624
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=4|t1ct=12|t2t=3|t2ct=2
+		|stats=18698}}
+}}
+}}
+{{box|break|padding=2em}}
+
+===={{hiddenSort|Group B}}====
+{{GroupTableStart| Group B |width=400px}}
+{{GroupTableSlot|{{Team|dig}} |place=1|win_m=2|lose_m=0|win_r=32|lose_r=16|bg=up}}
+{{GroupTableSlot|{{Team|penta}} |place=2|win_m=2|lose_m=1|win_r=41|lose_r=41|bg=u}}
+{{GroupTableSlot|{{Team|ibp}} |place=2|win_m=1|lose_m=2|win_r=36|lose_r=36|bg=d}}
+{{GroupTableSlot|{{Team|cphw}} |place=4|win_m=0|lose_m=2|win_r=16|lose_r=32|bg=d}}
+{{GroupTableEnd}}
+{{Matchlist|id=NBCDOEB6H1|width=400px|attached=true|collapsed=true|gsl=winnersfirst|title=Group B Matches
+|{{Match
+	|opponent1={{TeamOpponent|dig}}|opponent2={{TeamOpponent|penta}}
+	|date=November 27, 2014 - 12:20 {{Abbr/CET}}|finished=true
+	|stream=faceittv|vod=https://www.youtube.com/watch?v=3HvTgbZ5RD0
+	|hltv=2293602
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=3|t1ct=13|t2t=2|t2ct=7
+		|stats=18690}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|ibp}}|opponent2={{TeamOpponent|cphw}}
+	|date=November 27, 2014 - 13:00 {{Abbr/CET}}|finished=true
+	|stream=faceittv|vod=https://www.youtube.com/watch?v=4QhwIBys1jM
+	|hltv=2293603
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=4|t1ct=12|t2t=3|t2ct=1
+		|stats=18693}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|dig}}|opponent2={{TeamOpponent|ibp}}
+	|date=November 27, 2014 - 14:00 {{Abbr/CET}}|finished=true
+	|stream=faceittv|vod=https://www.youtube.com/watch?v=xqeT2rbiGr4
+	|hltv=2293621
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=3|t1ct=13|t2t=2|t2ct=5
+		|stats=18695}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|penta}}|opponent2={{TeamOpponent|cphw}}
+	|date=November 27, 2014 - 15:10 {{Abbr/CET}}|finished=true
+	|stream=faceittv|vod=https://www.youtube.com/watch?v=PlQsPzxHo5w
+	|hltv=2293623
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=6|t1ct=10|t2t=5|t2ct=7
+		|stats=18692}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|ibp}}|opponent2={{TeamOpponent|penta}}
+	|date=November 27, 2014 - 16:15 {{Abbr/CET}}|finished=true
+	|stream=faceittv|vod=https://www.youtube.com/watch?v=-EkBGvAPXpQ
+	|hltv=2293625
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=0|t1ct=13|t2t=2|t2ct=14
+		|stats=18700}}
+}}
+}}
+{{box|end}}
+
+{{box|start|padding=2em}}
+===={{hiddenSort|Group C}}====
+{{GroupTableStart| Group C |width=400px}}
+{{GroupTableSlot|{{Team|ldlc}} |place=1|win_m=2|lose_m=0|win_r=32|lose_r=17|bg=u}}
+{{GroupTableSlot|{{Team|nip}} |place=2|win_m=2|lose_m=1|win_r=45|lose_r=31|bg=u}}
+{{GroupTableSlot|{{Team|esc}} |place=3|win_m=1|lose_m=2|win_r=33|lose_r=45|bg=d}}
+{{GroupTableSlot|{{Team|pkd}} |place=4|win_m=0|lose_m=2|win_r=15|lose_r=32|bg=d}}
+{{GroupTableEnd}}
+{{Matchlist|id=2UUXJRKPIB|width=400px|attached=true|collapsed=true|gsl=winnersfirst|title=Group C Matches
+|{{Match
+	|opponent1={{TeamOpponent|ldlc}}|opponent2={{TeamOpponent|esc}}
+	|date=November 27, 2014 - 18:30 {{Abbr/CET}}|finished=true
+	|stream=dreamhackcs|vod=https://www.youtube.com/watch?v=4zDDPgTrguU
+	|hltv=2293554
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=1|t1ct=15|t2t=0|t2ct=4
+		|stats=18699}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|nip}}|opponent2={{TeamOpponent|pkd}}
+	|date=November 27, 2014 - 20:00 {{Abbr/CET}}|finished=true
+	|stream=dreamhackcs|vod=https://www.youtube.com/watch?v=pMJEH8CdxYQ
+	|hltv=2293555
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=ct|t1t=3|t1ct=13|t2t=2|t2ct=0
+		|stats=18703}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|ldlc}}|opponent2={{TeamOpponent|nip}}
+	|date=November 27, 2014 - 20:30 {{Abbr/CET}}|finished=true
+	|stream=dreamhackcs|vod=https://www.youtube.com/watch?v=Ti1IUIz4pEM
+	|hltv=2293626
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=ct|t1t=6|t1ct=10|t2t=5|t2ct=8
+		|stats=18704}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|esc}}|opponent2={{TeamOpponent|pkd}}
+	|date=November 27, 2014 - 21:30 {{Abbr/CET}}|finished=true
+	|stream=dreamhackcs|vod=https://www.youtube.com/watch?v=hElfa-9wqUw
+	|hltv=2293628
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=9|t1ct=7|t2t=7|t2ct=6
+		|stats=18706}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|nip}}|opponent2={{TeamOpponent|esc}}
+	|date=November 27, 2014 - 23:45 {{Abbr/CET}}|finished=true
+	|stream=dreamhackcs|vod=https://www.youtube.com/watch?v=wp9P2416xMA
+	|hltv=2293630
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=5|t1ct=11|t2t=4|t2ct=9
+		|stats=18708}}
+}}
+}}
+{{box|break|padding=2em}}
+
+===={{hiddenSort|Group D}}====
+{{GroupTableStart| Group D |width=400px}}
+{{GroupTableSlot|{{Team|vp}} |place=1|win_m=2|lose_m=0|win_r=32|lose_r=4|bg=u}}
+{{GroupTableSlot|{{Team|navi}} |place=2|win_m=2|lose_m=1|win_r=37|lose_r=39|bg=u}}
+{{GroupTableSlot|{{Team|f3}} |place=3|win_m=1|lose_m=2|win_r=39|lose_r=46|bg=d}}
+{{GroupTableSlot|{{Team|myxmg}} |place=4|win_m=0|lose_m=2|win_r=13|lose_r=32|bg=d}}
+{{GroupTableEnd}}
+{{Matchlist|id=MHGIHLQ8IB|width=400px|attached=true|collapsed=true|gsl=winnersfirst|title=Group D Matches
+|{{Match
+	|opponent1={{TeamOpponent|vp}}|opponent2={{TeamOpponent|myxmg}}
+	|date=November 27, 2014 - 18:30 {{Abbr/CET}}|finished=true
+	|stream=faceittv|vod=https://www.youtube.com/watch?v=vWfyVv5WuG0
+	|hltv=2293556
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=2|t1ct=14|t2t=1|t2ct=1
+		|stats=18701}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|navi}}|opponent2={{TeamOpponent|f3}}
+	|date=November 27, 2014 - 19:45 {{Abbr/CET}}|finished=true
+	|stream=faceittv|vod=https://www.youtube.com/watch?v=Btb-fEvE-dg
+	|hltv=2293604
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=3|t1ct=13|t2t=2|t2ct=6
+		|stats=18702}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|vp}}|opponent2={{TeamOpponent|navi}}
+	|date=November 27, 2014 - 20:30 {{Abbr/CET}}|finished=true
+	|stream=faceittv|vod=https://www.youtube.com/watch?v=vBWzkSpW-ZE
+	|hltv=2293627
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=2|t1ct=14|t2t=1|t2ct=1
+		|stats=18705}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|myxmg}}|opponent2={{TeamOpponent|f3}}
+	|date=November 27, 2014 - 21:30 {{Abbr/CET}}|finished=true
+	|stream=faceittv|vod=https://www.youtube.com/watch?v=tSZVZEKbOoM
+	|hltv=2293629
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=8|t1ct=3|t2t=9|t2ct=7
+		|stats=18707}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|navi}}|opponent2={{TeamOpponent|f3}}
+	|date=November 27, 2014 - 23:45 {{Abbr/CET}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=caiw8W21GeU
+	|hltv=2293631
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=ct|t1t=7|t1ct=8|t2t=7|t2ct=8
+		|o1t1firstside=t|o1t1t=3|o1t1ct=1|o1t2t=0|o1t2ct=0
+		|stats=18709}}
+}}
+}}
+{{box|end}}
+{{Toggle group end}}
+<br/>
+
+===Playoffs===
+{{Bracket|Bracket/8|id=7K13GP4LXA|matchWidth=200
+<!-- Quarterfinals -->
+|R1M1={{Match
+	|opponent1={{TeamOpponent|hr|score=0}}|opponent2={{TeamOpponent|nip|score=2}}
+	|date=November 28, 2014 - 11:05 {{Abbr/CET}}|finished=true
+	|stream=
+	|hltv=2293632
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=3|t1ct=2|t2t=13|t2ct=3
+		|stats=18711|vod=https://www.youtube.com/watch?v=C3SSKlQzoME}}
+	|map2={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=5|t1ct=1|t2t=6|t2ct=10
+		|stats=18712|vod=https://www.youtube.com/watch?v=JywVQjpMYcg}}
+	|map3={{Map|map=Overpass|finished=skip}}
+}}
+|R1M2={{Match
+	|opponent1={{TeamOpponent|vp|score=2}}|opponent2={{TeamOpponent|penta|score=0}}
+	|date=November 28, 2014 - 14:30 {{Abbr/CET}}|finished=true
+	|stream=
+	|hltv=2293633
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=4|t1ct=12|t2t=3|t2ct=6
+		|stats=18713|vod=https://www.youtube.com/watch?v=zkiGQw_0GVY}}
+	|map2={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=12|t1ct=4|t2t=2|t2ct=3
+		|stats=18714|vod=https://www.youtube.com/watch?v=jh9QvSsBMCk}}
+	|map3={{Map|map=Nuke|finished=skip}}
+}}
+|R1M3={{Match
+	|opponent1={{TeamOpponent|ldlc|score=2}}|opponent2={{TeamOpponent|fnc|score=1}}
+	|date=November 28, 2014 - 17:30 {{Abbr/CET}}|finished=true
+	|stream=
+	|hltv=2293634
+	|comment=Map 3, Overpass, originally ended 13-16 with Fnatic winning the map and the series. However, Team LDLC.com filled a complaint against "pixel-walking", suggesting that Fnatic had performed a boost that was against the rules. DreamHack originally decided that the second half of the map would be replayed for the reason that the position of the boosted player allowed the player to see through transparent textures. Fnatic then filed a complaint against a boost that LDLC performed, which also allowed them to see through transparent textures. Additionally, DreamHack announced that they discovered that both positions allowed for an "immortal bug". <noinclude><ref>{{cite web|url=https://www.hltv.org/news/13726-dh-overpass-will-be-replayed|title=DH: "Overpass will be replayed"|publisher=[[HLTV]]|author=[[Striker (Czech journalist)|Striker]]}}</ref></noinclude> Fnatic ended up forfeiting.<noinclude><ref>[https://twitter.com/DreamHack/status/538686133992177664 DreamHack announces that Fnatic have decided to forfeit the match], ''twitter.com/DreamHack''</ref></noinclude>
+	|nostats=true
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=10|t1ct=6|t2t=5|t2ct=5
+		|stats=18715|vod=https://www.youtube.com/watch?v=HJ-gaQwaUJg}}
+	|map2={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=4|t1ct=4|t2t=11|t2ct=5
+		|stats=18716|vod=https://www.youtube.com/watch?v=vSiFMpt4Kbo}}
+	|map3={{Map|map=Overpass|finished=true
+		|t1firstside=|t1t=|t1ct=|t2t=|t2ct=
+		|stats=|vod=https://www.youtube.com/watch?v=mVGgT1lyp3A}}
+}}
+|R1M4={{Match
+	|opponent1={{TeamOpponent|dig|score=0}}|opponent2={{TeamOpponent|navi|score=2}}
+	|date=November 28, 2014 - 21:30 {{Abbr/CET}}|finished=true
+	|stream=
+	|hltv=2293635
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=t|t1t=3|t1ct=0|t2t=4|t2ct=12
+		|stats=18718|vod=https://www.youtube.com/watch?v=CvPdboCj-i4}}
+	|map2={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=1|t1ct=12|t2t=3|t2ct=13
+		|stats=18719|vod=https://www.youtube.com/watch?v=LUXxzcjM6w8}}
+	|map3={{Map|map=Overpass|finished=skip}}
+}}
+
+<!-- Semifinals -->
+|R2M1={{Match
+	|opponent1={{TeamOpponent|nip|score=2}}|opponent2={{TeamOpponent|vp|score=1}}
+	|date=November 29, 2014 - 13:00 {{Abbr/CET}}|finished=true
+	|stream=
+	|hltv=2293636
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=t|t1t=3|t1ct=12|t2t=3|t2ct=12
+		|o1t1firstside=ct|o1t1t=2|o1t1ct=1|o1t2t=2|o1t2ct=1
+		|o2t1firstside=t|o2t1t=3|o2t1ct=1|o2t2t=2|o2t2ct=0
+		|stats=18724|vod=https://www.youtube.com/watch?v=2MllAuS06OI}}
+	|map2={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=5|t1ct=5|t2t=10|t2ct=6
+		|stats=18723|vod=https://www.youtube.com/watch?v=DDsCnOsnINk}}
+	|map3={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=2|t1ct=14|t2t=1|t2ct=7
+		|stats=18724|vod=https://www.youtube.com/watch?v=S8Ch2M1Sdyo}}
+}}
+|R2M2={{Match
+	|opponent1={{TeamOpponent|ldlc|score=2}}|opponent2={{TeamOpponent|navi|score=0}}
+	|date=November 29, 2014 - 16:30 {{Abbr/CET}}|finished=true
+	|stream=
+	|hltv=2293637
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=6|t1ct=10|t2t=2|t2ct=9
+		|stats=18725|vod=https://www.youtube.com/watch?v=zO9NwtlViaY}}
+	|map2={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=3|t1ct=13|t2t=2|t2ct=9
+		|stats=18726|vod=https://www.youtube.com/watch?v=rGuBdPmS5cQ}}
+	|map3={{Map|map=Overpass|finished=skip}}
+}}
+
+<!-- Grand Final -->
+|R3M1={{Match
+	|opponent1={{TeamOpponent|nip|score=1}}|opponent2={{TeamOpponent|ldlc|score=2}}
+	|date=November 29, 2014 - 21:00 {{Abbr/CET}}|finished=true
+	|stream=
+	|hltv=2293638
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=9|t1ct=1|t2t=10|t2ct=6
+		|stats=18727|vod=https://www.youtube.com/watch?v=mq0jc4oor98}}
+	|map2={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=5|t1ct=11|t2t=4|t2ct=0
+		|stats=18728|vod=https://www.youtube.com/watch?v=FC-TffJ1Y2E}}
+	|map3={{Map|map=Overpass|finished=true
+		|t1firstside=ct|t1t=4|t1ct=11|t2t=4|t2ct=11
+		|o1t1firstside=t|o1t1t=1|o1t1ct=0|o1t2t=2|o1t2ct=2
+		|stats=18729|vod=https://www.youtube.com/watch?v=Gq5kmdI3TN0}}
+}}
+}}
+
+==Additional Content==
+===Previews===
+* {{ExternalMediaLink  
+|date=2014-11-26
+|link=https://www.hltv.org/news/13668/dreamhack-winter-viewers-guide
+|title=DreamHack Winter viewer's guide
+|by=lurppis
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink  
+|date=2014-11-26
+|link=https://www.hltv.org/news/13619/biggest-storylines-for-dreamhack
+|title=Biggest storylines for DreamHack 
+|by=lurppis
+|of=HLTV
+|type=preview
+}}
+
+===Conclusions===
+* {{ExternalMediaLink  
+|date=2014-12-02
+|link=https://www.hltv.org/news/13695/what-did-we-learn-from-dh-winter
+|title=What did we learn from DH Winter 
+|by=lurppis
+|of=HLTV
+|type=conclusion
+}}
+
+===Interviews===
+====HLTV.org====
+* {{TeamIcon|vp}}  {{ExternalMediaLink  
+|date=2014-11-25
+|link=https://www.hltv.org/news/13665-taz-in-valve-i-trust
+|title=TaZ: "In Valve I trust"
+|by=lurppis
+|of=HLTV
+|player=TaZ
+|type=interview
+}}
+* {{TeamIcon|myxmg}}  {{ExternalMediaLink
+|date=2014-11-25
+|link=https://www.hltv.org/news/13666-friis-i-want-a-clean-scene
+|title=Friis: "I want a clean scene"
+|by=lurppis
+|of=HLTV
+|player=Friis
+|type=interview
+}}
+* {{TeamIcon|dig}}  {{ExternalMediaLink
+|date=2014-11-25
+|link=https://www.hltv.org/news/13667-dupreeh-no-more-chokerino
+|title=dupreeh: "No more chokerino!"
+|by=lurppis
+|of=HLTV
+|player=dupreeh
+|type=interview
+}}
+* {{TeamIcon|ldlc}}  {{ExternalMediaLink
+|date=2014-11-25
+|link=https://www.hltv.org/news/13678-nbk-the-villains-are-always-ahead
+|title=NBK: "The villains are always ahead"
+|by=lurppis
+|of=HLTV
+|player=NBK
+|type=interview
+}}
+* {{TeamIcon|bravado}}  {{ExternalMediaLink
+|date=2014-11-26
+|link=https://www.hltv.org/news/13679-blackpoison-we-feel-prepared
+|title=bLacKpoisoN: "We feel prepared"
+|by=stich
+|of=HLTV
+|player=bLacKpoisoN
+|type=interview
+}}
+* {{TeamIcon|cph wolves}}  {{ExternalMediaLink
+|date=2014-11-26
+|link=https://www.hltv.org/news/13681-cadian-i-hope-that-we-surprise
+|title=cadiaN: "I hope that we [surprise&#93;"
+|by=lurppis
+|of=HLTV
+|player=cadiaN
+|type=interview
+}}
+* {{TeamIcon|ibp}}  {{ExternalMediaLink
+|date=2014-11-26
+|link=https://www.hltv.org/news/13683-ibp-must-play-our-best-at-all-times
+|title=iBP: "Must play our best at all times"
+|by=lurppis
+|of=HLTV
+|player=swag
+|player2=Skadoodle
+|type=interview
+}}
+* {{TeamIcon|c9}}  {{ExternalMediaLink
+|date=2014-11-26
+|link=https://www.hltv.org/news/13682-n0thing-sgares-is-calling-again
+|title=n0thing: "[sgares&#93; is calling again"
+|by=lurppis
+|of=HLTV
+|player=n0thing
+|type=interview
+}}
+* {{TeamIcon|fnc}}  {{ExternalMediaLink
+|date=2014-11-26
+|link=https://www.hltv.org/news/13677-jw-we-will-stay-united
+|title=JW: "We will stay united"
+|by=lurppis
+|of=HLTV
+|player=JW
+|type=interview
+}}
+* {{TeamIcon|esc}}  {{ExternalMediaLink
+|date=2014-11-26
+|link=https://www.hltv.org/news/13685-innocent-no-mercy-for-cheaters
+|title=innocent: "No mercy for cheaters"
+|by=MIRAA
+|of=HLTV
+|player=innocent
+|type=interview
+}}
+* {{TeamIcon|pkd}}  {{ExternalMediaLink
+|date=2014-11-27
+|link=https://www.hltv.org/news/13689-troubley-i-see-us-in-the-top-four
+|title=Troubley: "I see us in the top four"
+|by=MIRAA
+|of=HLTV
+|player=Troubley
+|type=interview
+}}
+* {{TeamIcon|hr}}  {{ExternalMediaLink
+|date=2014-11-27
+|link=https://www.youtube.com/watch?v=vW9Jhdgrvmo
+|title=ANGE1: "B1ad3 is [the IGL&#93;"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=ANGE1
+|type=interview
+}}
+* {{TeamIcon|penta}}  {{ExternalMediaLink
+|date=2014-11-27
+|link=https://www.youtube.com/watch?v=O0OH-ZX1lzY
+|title=fel1x: "We stood like a wall [as CT&#93;"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=fel1x
+|type=interview
+}}
+* {{TeamIcon|c9}}  {{ExternalMediaLink
+|date=2014-11-27
+|link=https://www.youtube.com/watch?v=rsQi9ASSXRo
+|title=sgares: "dignitas are my favourites"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=sgares
+|type=interview
+}}
+* {{TeamIcon|nip}}  {{ExternalMediaLink
+|date=2014-11-27
+|link=https://www.youtube.com/watch?v=Z11sCradX7Q
+|title=Maikelele: "[NiP&#93; let me do whatever I want"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Maikelele
+|type=interview
+}}
+* {{TeamIcon|navi}}  {{ExternalMediaLink
+|date=2014-11-28
+|link=https://www.youtube.com/watch?v=WZ_0oB5o8cA
+|title=GuardiaN: "I'm not judging anybody"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=GuardiaN
+|type=interview
+}}
+* {{TeamIcon|nip}}  {{ExternalMediaLink
+|date=2014-11-28
+|link=https://www.youtube.com/watch?v=a8m55g-s7c8
+|title=GeT_RiGhT: "Happy with Maikelele"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=GeT_RiGhT
+|type=interview
+}}
+* {{TeamIcon|vp}}  {{ExternalMediaLink
+|date=2014-11-28
+|link=https://www.youtube.com/watch?v=z3TslnZreWA
+|title=Neo: "We know what to expect"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=NEO
+|type=interview
+}}
+* {{TeamIcon|faceit}}  {{ExternalMediaLink
+|date=2014-11-28
+|link=https://www.youtube.com/watch?v=L7l2NVq33zM
+|title=schneider: "I'm coming back for sure"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=schneider
+|type=interview
+}}
+* {{TeamIcon|dreamhack}}  {{ExternalMediaLink
+|date=2014-11-28
+|link=https://www.youtube.com/watch?v=Wor34WKxkpM
+|title=DreamHack tournament director: "Overpass will be replayed"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Hellspawn
+|type=interview
+}}
+* {{TeamIcon|esc}}  {{ExternalMediaLink
+|date=2014-11-29
+|link=https://www.youtube.com/watch?v=5KIbZ2SAyz4
+|title=innocent: "We were well prepared"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=innocent
+|type=interview
+}}
+* {{TeamIcon|ldlc}}  {{ExternalMediaLink
+|date=2014-11-29
+|link=https://www.youtube.com/watch?v=4rkZeaI6SVg
+|title=Happy: "It has been a rollercoaster"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Happy
+|type=interview
+}}
+* {{TeamIcon|ldlc}}  {{ExternalMediaLink
+|date=2014-11-29
+|link=https://www.youtube.com/watch?v=9_Bk5Grlrbc
+|title=shox: "Don't hate fnatic"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=shox
+|type=interview
+}}
+
+====Fragbite====
+* {{TeamIcon|c9}}  {{ExternalMediaLink
+|date=2014-11-26
+|link=http://fragbite.se/fragtv/video/2080/hiko-infor-dreamhack-maikelele-destroyed-us-in-practice
+|title=Hiko: "Maikelele destroyed us in practice"
+|by=Wndwrt
+|of=Fragbite
+|player=Hiko
+|type=interview
+}}
+* {{TeamIcon|cph wolves}}  {{ExternalMediaLink
+|date=2014-11-27
+|link=https://www.youtube.com/watch?v=1-ccg8ptAAo
+|title=cadiaN: "A lot of people believe that we're gonna go through"
+|by=vuggo
+|of=Fragbite
+|player=cadiaN
+|type=interview
+}}
+* {{TeamIcon|hr}}  {{ExternalMediaLink
+|date=2014-11-27
+|link=https://www.youtube.com/watch?v=6j6_fXONPgA
+|title=markeloff: "Our coach, B1ad3, tells us everything"
+|by=vuggo
+|of=Fragbite
+|player=markeloff
+|type=interview
+}}
+* {{TeamIcon|bravado}}  {{ExternalMediaLink
+|date=2014-11-27
+|link=https://www.youtube.com/watch?v=dWTPBmcp1Ss
+|title=racno: "The differences are so minute"
+|by=vuggo
+|of=Fragbite
+|player=Racno
+|type=interview
+}}
+* {{TeamIcon|myxmg}}  {{ExternalMediaLink
+|date=2014-11-27
+|link=https://www.youtube.com/watch?v=sOXLFz5fFb4
+|title=Friis: "We are lucky to be here"
+|by=vuggo
+|of=Fragbite
+|player=Friis
+|type=interview
+}}
+* {{TeamIcon|esc}}  {{ExternalMediaLink
+|date=2014-11-27
+|link=https://www.youtube.com/watch?v=0kziLu-MCzY
+|title=innocent about the event: "I was like WOW"
+|by=vuggo
+|of=Fragbite
+|player=innocent
+|type=interview
+}}
+* {{TeamIcon|vp}}  {{ExternalMediaLink
+|date=2014-11-27
+|link=https://www.youtube.com/watch?v=OmZF-HzsY5s
+|title=Neo after group victory: "We came here to win"
+|by=vuggo
+|of=Fragbite
+|player=NEO
+|type=interview
+}}
+* {{TeamIcon|nip}}  {{ExternalMediaLink
+|date=2014-11-28
+|link=https://www.youtube.com/watch?v=YvDCGaSQMfI
+|title=Xizt: "Det är inte så svårt att calla då, när alla spelar så bra"
+|trans_title="It's not that hard to call when everyone is playing so well"
+|by=vuggo
+|of=Fragbite
+|language=se
+|player=Xizt
+|type=interview
+}}
+
+====ESEA====
+* {{TeamIcon|dreamhack}}  {{ExternalMediaLink
+|date=2014-11-27
+|link=https://www.youtube.com/watch?v=T0VB8ZqGqhg
+|title=DreamHack Head of eSports: "This will be one of the most secure CS:GO tournaments"
+|by=Jack Westerman
+|of=ESEA
+|player=
+|type=interview
+}}
+* {{TeamIcon|bravado}}  {{ExternalMediaLink
+|date=2014-11-27
+|link=https://www.youtube.com/watch?v=4spRWBg7xIU
+|title=Interview with Bravado eSports
+|by=Jack Westerman
+|of=ESEA
+|player=Cent
+|type=interview
+}}
+* {{TeamIcon|ibp}}  {{ExternalMediaLink
+|date=2014-11-27
+|link=https://www.youtube.com/watch?v=xTTPvh2DYB0
+|title=Skadoodle and desi discuss DreamHack/2014/Winter#Groups|groups
+|by=Jack Westerman
+|of=ESEA
+|player=Skadoodle
+|player2=desi
+|type=interview
+}}
+* {{TeamIcon|c9}}  {{ExternalMediaLink
+|date=2014-11-27
+|link=https://www.youtube.com/watch?v=JGb48bYyj20
+|title=Hiko: "A couple of my teammates are convinced that fnatic cheat"
+|by=Jack Westerman
+|of=ESEA
+|player=Hiko
+|type=interview
+}}
+* {{TeamIcon|ldlc}}  {{ExternalMediaLink
+|date=2014-11-28
+|link=https://www.youtube.com/watch?v=hEfcbS-QFxk
+|title=NBK: "I feel sorry for Titan"
+|by=Jack Westerman
+|of=ESEA
+|player=NBK
+|type=interview
+}}
+* {{TeamIcon|nip}}  {{ExternalMediaLink
+|date=2014-11-28
+|link=https://www.youtube.com/watch?v=YsIHCL3i8D4
+|title=HeatoN: "I don't think we could have cut Fifflaren"
+|by=Jack Westerman
+|of=ESEA
+|player=HeatoN
+|type=interview
+}}
+* {{TeamIcon|vp}}  {{ExternalMediaLink
+|date=2014-11-28
+|link=https://www.youtube.com/watch?v=dH880gMQ0po
+|title=Virtus Pro neo discusses quarter-final
+|by=Jack Westerman
+|of=ESEA
+|player=NEO
+|type=interview
+}}
+* {{TeamIcon|nip}}  {{ExternalMediaLink
+|date=2014-11-29
+|link=https://www.youtube.com/watch?v=-Tb7h80Gefk
+|title=NiP Xizt: "Fnatic's boost was a dirty trick"
+|by=Jack Westerman
+|of=ESEA
+|player=Xizt
+|type=interview
+}}
+* {{TeamIcon|vp}}  {{ExternalMediaLink
+|date=2014-11-29
+|link=https://www.youtube.com/watch?v=Sp_KNNq6liI
+|title=Virtus.pro TaZ: "I'm truly pissed."
+|by=Jack Westerman
+|of=ESEA
+|player=TaZ
+|type=interview
+}}
+* {{TeamIcon|ldlc}}  {{ExternalMediaLink
+|date=2014-11-29
+|link=https://www.youtube.com/watch?v=2ezWD1aSuVM
+|title=NBK discusses boosting, Fnatic and the Grand Finals
+|by=Jack Westerman
+|of=ESEA
+|player=NBK 
+|type=interview
+}}
+
+====99Damage====
+* {{TeamIcon|penta}}  {{ExternalMediaLink
+|date=2014-11-27
+|link=http://csgo.99damage.de/de/interviews/23315-fel1x-haben-noch-viel-potenzial-nach-oben
+|title=fel1x: "Haben noch viel Potenzial nach oben"
+|language=de
+|player=fel1x
+|of=99Damage
+|type=interview
+}}
+* {{TeamIcon|pkd}}  {{ExternalMediaLink
+|date=2014-11-27
+|link=http://csgo.99damage.de/de/interviews/23327-alexrr-ich-hoffe-mal,-dass-wir-auf-der-dreamhack-was-reien-werden
+|title=alexRr: "Ich hoffe mal, dass wir auf der DreamHack was reißen werden"
+|language=de
+|of=99Damage
+|player=alexRr
+|type=interview
+}}
+* {{TeamIcon|penta}}  {{ExternalMediaLink
+|date=2014-11-27
+|link=http://csgo.99damage.de/de/interviews/23331-denis-momentan-sind-wir-einfach-nur-glcklich
+|title=denis: "Momentan sind wir einfach nur glücklich!"
+|language=de
+|of=99Damage
+|player=denis
+|type=interview
+}}
+
+===Videos and Photos===
+====Galleries====
+* {{ExternalMediaLink
+|date=2014-11-27
+|link=https://www.hltv.org/gallery/6306/dreamhack-winter-2014-day-1
+|title=DreamHack Winter 2014 - Day 1
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2014-11-28
+|link=https://www.hltv.org/gallery/6312/dreamhack-winter-2014-day-2
+|title=DreamHack Winter 2014 - Day 2
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2014-11-28
+|link=https://www.hltv.org/gallery/6317/dreamhack-winter-2014-day-3
+|title=DreamHack Winter 2014 - Day 3
+|by=HLTV
+|type=gallery
+}}
+<!--
+* {{ExternalMediaLink
+|date=
+|link=
+|title= - Day X
+|by=HLTV
+|type=
+}}
+-->
+
+====Highlights====
+* {{TeamIcon|hr}} {{ExternalMediaLink
+|date=2014-11-27
+|link=https://www.youtube.com/watch?v=Jn5Itn6B8zY
+|title=HellRaisers' winning moment
+|by=
+|of=HLTV
+|player=
+|type=highlight
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2014-11-27
+|link=https://www.youtube.com/watch?v=MpKpkZ1SOWM
+|title=pronax vs. HellRaisers
+|by=brcho
+|of=HLTV
+|player=pronax 
+|type=highlight
+}}
+* {{TeamIcon|c9}} {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2014-11-27
+|link=https://www.youtube.com/watch?v=32VDXNiZKXc
+|title=Hiko and JW
+|by=brcho
+|of=HLTV
+|player=Hiko 
+|player2=JW
+|type=highlight
+}}
+* {{TeamIcon|penta}} {{ExternalMediaLink
+|date=2014-11-27
+|link=https://www.youtube.com/watch?v=T5EvpDmTV80
+|title=PENTA's winning moment
+|by=
+|of=HLTV
+|player=
+|type=highlight
+}}
+* {{TeamIcon|planetkey dynamics}} {{ExternalMediaLink
+|date=2014-11-27
+|link=https://www.youtube.com/watch?v=5vp0VdgRLag
+|title=Troubley vs. NiP
+|by=proutounz
+|of=HLTV
+|player=Troubley 
+|type=highlight
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2014-11-28
+|link=https://www.youtube.com/watch?v=LcSH_ZbqUqA
+|title=friberg vs. LDLC
+|by=proutounz
+|of=HLTV
+|player=friberg 
+|type=highlight
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2014-11-28
+|link=https://www.youtube.com/watch?v=AAkDU7uxoTk
+|title=f0rest vs. HellRaisers
+|by=brcho
+|of=HLTV
+|player=f0rest 
+|type=highlight
+}}
+* {{TeamIcon|ldlc}} {{ExternalMediaLink
+|date=2014-11-29
+|link=https://www.youtube.com/watch?v=lpMRs68bofw
+|title=NBK vs. fnatic
+|by=proutounz
+|of=HLTV
+|player=NBK 
+|type=highlight
+}}
+* {{TeamIcon|ldlc}} {{ExternalMediaLink
+|date=2014-11-29
+|link=https://www.youtube.com/watch?v=T8Gqh2ENrQ4
+|title=LDLC's winning moment
+|by=
+|of=HLTV
+|player=
+|type=highlight
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2014-11-29
+|link=https://www.youtube.com/watch?v=u6fnWhl5GeM
+|title=Maikelele vs. LDLC
+|by=brcho
+|of=HLTV
+|player=Maikelele
+|type=highlight
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2014-11-29
+|link=https://www.youtube.com/watch?v=Xwr1BALps7w
+|title=f0rest vs. LDLC
+|by=proutounz
+|of=HLTV
+|player=f0rest
+|type=highlight
+}}
+* {{TeamIcon|dreamhack}} {{ExternalMediaLink
+|date=2014-12-21
+|link=https://www.youtube.com/watch?v=OP83XhXag_M
+|title=DreamHack Winter 2014: The Movie
+|by=MAKKU
+|of=HLTV
+|type=highlight
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2014-XX-XX
+|link=
+|title=
+|by=
+|of=HLTV
+|player=PLAYER NAME
+|type=
+}}
+-->
+
+===Country Representation===
+{| class="sortable wikitable" style="text-align:left;"
+!class="unsortable"|#
+! Country/Region
+! #P
+! ΔPrev. Major
+!class="unsortable"| [[Majors/players|Players]]
+|-
+| 1
+| {{Flag|dk}} [[:Category:Denmark|Denmark]]
+| 15
+| +5
+| [[FeTiSh]], [[Xyp9x]], [[device]], [[dupreeh]], [[cajunb]], [[MSL]], [[HUNDEN]], [[AcilioN]], [[Friis]], [[smF]], [[gla1ve]], [[Pimp]], [[tenzki]], [[Kjaerbye]], [[cadiaN]]
+|-
+| 2
+| {{Flag|se}} [[:Category:Sweden|Sweden]]
+| 13
+| +3
+| [[f0rest]], [[GeT_RiGhT]], [[friberg]], [[Xizt]], [[Maikelele]], [[flusha]], [[JW]], [[pronax]], [[olofmeister]], [[KRiMZ]], [[twist]], [[berg]], [[zende]]
+|-
+| 3
+| {{Flag|pl}} [[:Category:Poland|Poland]]
+| 10
+| +5
+| [[TaZ]], [[NEO]], [[pashaBiceps]], [[Snax]], [[byali]], [[innocent]], [[SZPERO]], [[mouz]], [[MINISE]], [[rallen]]
+|-
+| 4
+| {{Flag|de}} [[:Category:Germany|Germany]]
+| 9
+| +9
+| [[strux1]], [[alexRr]], [[Troubley]], [[nex]], [[fel1x]], [[kRYSTAL]], [[r0bs3n]], [[denis]], [[Spiidi]]
+|-
+| 5
+| {{Flag|us}} [[:Category:USA|USA]]
+| 7
+| +1
+| [[Hiko]], [[n0thing]], [[sgares]], [[nitr0]], [[Skadoodle]], [[swag]], [[desi]]
+|-
+| 6
+| {{Flag|ua}} [[:Category:Ukraine|Ukraine]]
+| 6
+| -1
+| [[Zeus (Ukrainian player)|Zeus]], [[starix]], [[Edward]], [[ANGE1]], [[markeloff]], [[s1mple]]
+|-
+| 7
+| {{Flag|fr}} [[:Category:France|France]]
+| 5
+| -7
+| [[NBK-]], [[shox]], [[kioShiMa]], [[Happy]], [[SmithZz]]
+|-
+| 7
+| {{Flag|za}} [[:Category:South_Africa|South Africa]]
+| 5
+| +5
+| [[Cent]], [[Detrony]], [[Racno]], [[bLacKpoisoN]], [[deviaNt]]
+|-
+| 9
+| {{Flag|ca}} [[:Category:Canada|Canada]]
+| 3
+| -1
+| [[SEMPHIS]], [[shroud]], [[AZK]]
+|-
+| 9
+| {{Flag|ru}} [[:Category:Russia|Russia]]
+| 3
+| -3
+| [[seized]], [[Dosia]], [[kUcheR]]
+|-
+| 11
+| {{Flag|ba}} [[:Category:Bosnia_and_Herzegovina|Bosnia and Herzegovina]]
+| 2
+| +2
+| [[BENDJI]], [[Dumas]]
+|-
+| 12
+| {{Flag|gr}} [[:Category:Greece|Greece]]
+| 1
+| +1
+| [[stavros]]
+|-
+| 12
+| {{Flag|sk}} [[:Category:Slovakia|Slovakia]]
+| 1
+| 0
+| [[GuardiaN]]
+|-
+|}
+
+==References==
+{{Reflist}}

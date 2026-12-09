@@ -1,0 +1,260 @@
+{{Liquipedia links/SINNERS Esports}}
+{{Tabs static
+|name1={{Team|sinners}}
+|name2={{Team|sinners academy}}
+|This=1
+}}
+{{Person Tabs|team=1}}
+{{Infobox team
+|name=SINNERS Esports
+|image=SINNERS Esports full allmode.png
+|location=Czech Republic
+|region=eu
+|founders={{Flag|cz}} Petr Syrovátko Jr.<br>{{Flag|cz}} Moritz Straube<br>{{Flag|cz}} Max Euler
+|ceo=
+|manager={{Flag|cz}} [[efron]]
+|coaches={{Flag|cz}} [[bfull]]
+|analysts={{Flag|sk}} [[Bajo]]<br>{{Flag|sk}} [[BORO]]
+|igl={{Flag|cz}} [[beastik]]
+|csgo=y
+|cs2=y
+|website=https://www.sinners.gg
+|twitter=SINNERS_Esports
+|facebook=sinnersesports
+|instagram=sinnersesports
+|youtube=channel/UCugCCPlVHCuY3em-tIMvXsQ
+|twitch=SINNERS_Esports
+|esea=8749866
+|faceit=63727283-6362-4d39-abfa-2a64ea752fce
+|pubsteam=sinners_esports
+|privsteam=sinnersesportsclan
+|created={{org}}: 2020-01-27<br>{{CSGO}}: 2020-01-27
+}}
+
+
+'''SINNERS Esports''' is a [[:Category:Czech Republic|Czech]] professional esports organization.
+
+==Timeline==
+{{tabs dynamic
+|name1=2020
+|name2=2021
+|name3=2022
+|name4=2023
+|name5=2024
+|name6=2025
+|name7=2026
+|This=7
+
+|content1=
+*January 27th - '''SINNERS Esports''' enter ''[[Counter-Strike: Global Offensive]]'' by signing a lineup consisting of [[CaNNiE]], [[beastik]], [[ZEDKO]], [[SHOCK]], and [[NEOFRAG]]. <ref name="CS">{{cite web|url=https://www.facebook.com/sinnersesports/posts/194959041897958|title=Sinners Esports Introduction to the world!|date=2020-01-27|author='''SINNERS Esports'''}}</ref>
+*March 11th - '''SINNERS Esports''' sign [[efron]] as coach. <ref name="efron">{{cite web|url=https://www.facebook.com/sinnersesports/photos/a.190749008985628/231768458217016|title=Today we officially announce our new trainer EFRON!|date=2020-03-11|author='''SINNERS Esports'''}}</ref>
+*October 10th - '''SINNERS Esports''' sign [[Dukkha]] as an analyst. <ref name="Dukkha">{{cite web|url=https://www.facebook.com/sinnersesports/posts/410700746990452|title=Welcome in SINNERS, Bruno "Dukkha" Lopes|date=2020-10-10|author='''SINNERS Esports'''}}</ref>
+*November 30th - '''SINNERS Esports''' bench [[CaNNiE]]. <ref name="CaNNiE bench">{{cite web|url=https://www.facebook.com/sinnersesports/posts/455879685805891|title=Hubert "Cannie" Ludwig is now benched|date=2020-11-30|author='''SINNERS Esports'''}}</ref>
+*December 1st - '''SINNERS Esports''' sign [[oskar]]. <ref name="oskar">{{cite web|url=https://www.facebook.com/sinnersesports/posts/456408269086366|title=Tomáš "Oskar" Šťastný is a Sinner!|date=2020-12-01|author='''SINNERS Esports'''}}</ref>
+
+|content2=
+*January 8th - '''SINNERS Esports''' part ways with [[Dukkha]]. <ref name="-Dukkha">{{cite web|url=https://twitter.com/Dukkhacs/status/1347644406002810883|title=Not Sinning anymore if any team needs a coach/analyst then don't hesitate to contact me|date=2021-01-08|author=[[Dukkha]]}}</ref>
+*January 22nd - [[CaNNiE]] departs '''SINNERS Esports''' as he retires from competitive ''[[Counter-Strike: Global Offensive]]''. <ref name="-CaNNiE">{{cite web|url=https://www.facebook.com/canniecsgo/posts/1079726909209158|title=Moje kariéra profesionálního CS:GO hráče je dnešním dnem oficiálně u konce|language={{Flag|cz}} Czech|trans_title=My career as a professional CS:GO player is officially done as of today|date=2021-01-22|author=[[CaNNiE]]}}</ref>
+*March 19th - '''SINNERS Esports''' part ways with [[KETUBOR]]. <ref name="-KETU">{{cite web|url=https://twitter.com/SINNERS_ESPORTS/status/1372970230650114049|title=Today we're sad to announce that we are parting ways with @KETUBOR1|date=2021-03-19|author='''SINNERS Esports'''}}</ref>
+*June 1st - '''SINNERS Esports''' sign [[tomkeejs]] as coach. <ref name="+tomkeejs">{{cite web|url=https://sinners.gg/article.asp?id=tomkeejs-takes-over-the-CS-GO-team-as-a-coach-76|title=tomkeejs takes over the CS:GO team as a coach|date=2021-06-01|publisher='''SINNERS Esports'''}}</ref>
+
+|content3=
+*January 12th - [[oskar]] is acquired by an undisclosed team. '''SINNERS Esports''' acquire [[forsyy]] from [[ENTERPRISE esports]] to complete the roster. <ref name="-oskar">{{cite web|url=https://twitter.com/SINNERS_Esports/status/1481191344236371970|title=Thank you for everything, @CSGOoskar|date=2022-01-12|author='''SINNERS Esports'''}}</ref><ref name="+forsyy">{{cite web|url=https://twitter.com/sinners_esports/status/1481212035392327681|title=Welcome to SINNERS Esports, @forsyy_|date=2022-01-12|author='''SINNERS Esports'''}}</ref>
+*May 27th - [[NEOFRAG]] is acquired by [[OG]]. <ref name="-NEO">{{cite web|url=https://twitter.com/SINNERS_Esports/status/1530171967889756160|title=Today marks the last day of @neofragcs wearing our jersey|date=2022-05-27|author='''SINNERS Esports'''}}</ref>
+*July 15th - '''SINNERS Esports''' acquire [[Zero]] from [[Team GamerLegion]]. <ref name="+Zero">{{cite web|url=https://twitter.com/SINNERS_Esports/status/1547928984465309696|title=The only Zero we take and appreciate|date=2022-07-15|author='''SINNERS Esports'''}}</ref>
+*November 23rd - '''SINNERS Esports''' bench and transfer-list [[forsyy]] and re-sign [[oskar]]. <ref name="forsyy tf">{{cite web|url=https://twitter.com/SINNERS_Esports/status/1595386680743104512|title=What a year it has been|date=2022-11-23|author='''SINNERS Esports'''}}</ref><ref name="+oskar2">{{cite web|url=https://twitter.com/SINNERS_Esports/status/1595401783853035527|title=He's back|date=2022-11-23|author='''SINNERS Esports'''}}</ref>
+
+|content4=
+*February 24th - '''SINNERS Esports''' promote [[outex]] on trial from their [[SINNERS Academy|academy team]] as [[Zero]] steps down from the roster due to personal reasons. <ref name="+outex">{{cite web|url=https://twitter.com/SINNERS_Esports/status/1629085185072414721|title=#SINCSGO roster update|date=2023-02-24|author='''SINNERS Esports'''}}</ref>
+*March 17th - '''SINNERS Esports''' demote [[outex]] to their [[SINNERS Academy|academy team]] and add [[KWERTZZ]] on trial. <ref name="-outex +KWERTZ">{{cite web|url=https://twitter.com/SINNERS_Esports/status/1636720311100928000|title=With this tournament, @kwt_cs will begin his trial period with the #SINCSGO team|date=2023-03-17|author='''SINNERS Esports'''}}</ref>
+*March 20th - [[Zero]] departs '''SINNERS Esports''' as he retires from competitive ''[[Counter-Strike: Global Offensive]]''. <ref name="-Zero">{{cite web|url=https://twitter.com/SINNERS_Esports/status/1637793670899351560|title=Today with a heavy heart we would like to announce that @PatrikZero has decided to retire as a professional CS:GO player|date=2023-03-20|author='''SINNERS Esports'''}}</ref>
+*March 22nd - '''SINNERS Esports''' sign [[KWERTZZ]] on a permanent basis. <ref name="+KWERTZ">{{cite web|url=https://twitter.com/SINNERS_Esports/status/1638556259472273410|title=You’ve already seen him in action with the #SINCSGO boys, now it’s time to make it official|date=2023-03-22|author='''SINNERS Esports'''}}</ref>
+*July 5th - [[forsyy]] is acquired by [[Entropiq]]. <ref name="-forsyy">{{cite web|url=https://twitter.com/SINNERS_Esports/status/1676637075993493509|title=As of today our boy @forsyy_ is officially no longer a part of SINNERS Esports|date=2023-07-05|author='''SINNERS Esports'''}}</ref>
+*December 13th - '''SINNERS Esports''' bench [[KWERTZZ]]. <ref name="KWERTZZ bench">{{cite web|url=https://twitter.com/SINNERS_Esports/status/1734981762885808166|title=As of today, we’re saying goodbye to the one and only, @kwt_cs|date=2023-12-13|author='''SINNERS Esports'''}}</ref>
+*December 15th - '''SINNERS Esports''' re-sign [[NEOFRAG]] and acquire [[AJTT]] from [[Sprout Academy]]. Additionally, [[ZEDKO]] is acquired by [[Team Sampi]]. <ref name="+NEOFRAG +AJTT">{{cite web|url=https://twitter.com/SINNERS_Esports/status/1735691191759311065|title=Putting SINNERS back on the map|date=2023-12-15|author='''SINNERS Esports'''}}</ref><ref name="-ZEDKO">{{cite web|url=https://twitter.com/SINNERS_Esports/status/1735645912502809041|title=Undisputed 5-time MČR champion, an amazing player and a great friend|date=2023-12-15|author='''SINNERS Esports'''}}</ref>
+*December 31st - '''SINNERS Esports''' release [[KWERTZZ]] upon the expiration of his contract. <ref name="-KWERTZZ">{{inside source|date=2023-12-13|source=SINNERS}}</ref>
+
+|content5=
+*May 13th - '''SINNNERS Esports''' bench [[NEOFRAG]] and promote [[majky]] from [[SINNERS Academy]] on a trial basis. <ref name="neofrag bench">{{cite web|url=https://twitter.com/SINNERS_Esports/status/1790048317927268739|title=#SINCS2 roster update|date=2024-05-13|author='''SINNERS Esports'''}}</ref>
+*June 16th - '''SINNNERS Esports''' bench [[AJTT]] and add [[MoriiSko]] on a trial basis. <ref name="ajtt bench">{{cite web|url=https://x.com/SINNERS_Esports/status/1802345220966596789|title=#SINCS2 roster update|date=2024-06-16|author='''SINNERS Esports'''}}</ref>
+*July 16th - '''SINNNERS Esports''' release [[NEOFRAG]] by mutual agreement. <ref name="-NEOFRAG">{{cite web|url=https://x.com/neofragcs/status/1813213366795608225|title=As of today I’m officially a FREE AGENT after mutual termination of the contract with @SINNERS_Esports|date=2024-07-16|author=[[NEOFRAG]]}}</ref>
+*July 29th - '''SINNERS Esports''' sign [[majky]] and [[MoriiSko]] on a permanent basis. <ref name="+majky +moriisko">{{cite web|url=https://x.com/SINNERS_Esports/status/1817929836062765469|title=Surprise surprise|date=2024-07-29|author='''SINNERS Esports'''}}</ref>
+*August 8th - '''SINNERS Esports''' release [[AJTT]] upon the expiration of his contract. <ref name="-AJT">{{cite web|url=https://x.com/SINNERS_Esports/status/1821489639267385836|title=As of today, we’re officially parting ways with @Ajtt_cs  as his contract expires|date=2024-08-08|author='''SINNERS Esports'''}}</ref>
+*December 30th - [[beastik]] signs a contract extension with '''SINNERS Esports''', keeping him tied to the organization for 2025. <ref>{{cite web|url=https://x.com/SINNERS_Esports/status/1873692944915661017|title=Another year with beast(ik)|date=2024-12-30|author='''SINNERS Esports'''}}</ref>
+*December 31st - '''SINNERS Esports''' bench [[majky]] and part ways with [[tomkeejs]]. <ref name="majky bench">{{cite web|url=https://x.com/SINNERS_Esports/status/1874113674119684424|title=As of today, we are moving @majkycs & @tomkejs1 to the inactive roster|date=2024-12-31|author='''SINNERS Esports'''}}</ref><ref name="-tomkeejs">{{inside source|date=2026-07-14|source=SINNERS}}</ref>
+
+|content6=
+*January 6th - [[oskar]] is acquired by an undisclosed organization, later releaved to be [[Inner Circle Esports]]. <ref name="-oskar2">{{cite web|url=https://x.com/sinners_esports/status/1876324389035155552|title=A legend, an amazing friend, the GOAT, one of a kind|date=2025-01-06|author='''SINNERS Esports'''}}</ref>
+*January 7th - '''SINNERS Esports''' sign [[ZEDKO]], [[Pepo]], and [[bfull]], the latter as coach. <ref name="Roster 2025">{{cite web|url=https://x.com/SINNERS_Esports/status/1876584856534303209|title=Ready to fuck shit up|date=2025-01-07|author='''SINNERS Esports'''}}</ref>
+*May 1st - '''SINNERS Esports''' part ways with [[majky]] as his contract expires. <ref name="-majky">{{cite web|url=https://x.com/majkycs/status/1917876528303783954|title=Hello, as today my contract with @SINNERS_Esports ended and Im free agent|date=2025-05-01|author=[[majky]]}}</ref>
+*June 30th - '''SINNERS Esports''' bench [[MoriiSko]] and [[ZEDKO]]. <ref name="bench duo">{{cite web|url=https://x.com/SINNERS_Esports/status/1939730730042454484|title=#SINCS2 roster update|date=2025-06-30|author='''SINNERS Esports'''}}</ref>
+*July 21st - '''SINNERS Esports''' sign [[kisserek]] and [[stressarN]]. <ref name="+kisserek +stressarN">{{cite web|url=https://x.com/SINNERS_Esports/status/1947295600031965186|title=SINNERS ARE GOING INTERNATIONAL!|date=2025-07-21|author='''SINNERS Esports'''}}</ref>
+*August 14th - [[MoriiSko]] is acquired by [[UNiTY esports]]. <ref name="-MoriiSko">{{cite web|url=https://x.com/SINNERS_Esports/status/1956056884676362243|title=As of today, we officially confirm the transfer of @CSMoriiSko from our inactive roster to @UNiTYesports_eu|date=2025-08-14|author='''SINNERS Esports'''}}</ref>
+*December 27th - '''SINNERS Esports''' bench [[Pepo]]. <ref name="pepo bench">{{cite web|url=https://x.com/SINNERS_Esports/status/2004990705966489684|title=From an academy stand-in to a triple LAN champion and a top 40 team player in less than one year|date=2025-12-27|author='''SINNERS Esports'''}}</ref>
+
+|content7=
+*January 2nd - '''SINNERS Esports''' sign [[MoDo]]. <ref name="+modo">{{cite web|url=https://x.com/SINNERS_Esports/status/2007070729477734478|title=It's time to put SINNERS back on the map|date=2026-01-02|author='''SINNERS Esports'''}}</ref>
+*January 26th - '''SINNERS Esports''' release [[ZEDKO]]. <ref name="-ZEDKO 2026">{{cite web|url=https://x.com/SINNERS_Esports/status/2015801932628029823|title=The legend, OG member of SINNERS, a real one from day one|date=2026-01-26|author='''SINNERS Esports'''}}</ref>
+*March 5th - '''SINNERS Esports''' release [[Pepo]]. <ref name="pepo fa">{{cite web|url=https://x.com/SINNERS_Esports/status/2029633855125131379|title=As of today, @PepoCS2's contract has ended and becomes a free agent|date=2026-03-05|author='''SINNERS Esports'''}}</ref>
+}}
+
+==Player Roster==
+{{tabs dynamic
+|name1={{GameNoLink/cs2}}&nbsp;CS2
+|name2={{GameNoLink/csgo}}&nbsp;CS:GO
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=cz|id=beastik|igl=y|name=Sebastian Daňo|joindate=2020-01-27 <ref name="CS"/>}}
+|{{Person|flag=cz|id=SHOCK|name=Max Kvapil|joindate=2020-01-27 <ref name="CS"/>}}
+|{{Person|flag=pl|id=kisserek|name=Kamil Banak|joindate=2025-07-21 <ref name="+kisserek +stressarN"/>}}
+|{{Person|flag=mk|id=stressarN|name=Jordan Manevski|joindate=2025-07-21 <ref name="+kisserek +stressarN"/>}}
+|{{Person|flag=ro|id=MoDo|name=Mădălin-Andrei Mirea|joindate=2026-01-02 <ref name="+modo"/>}}
+|{{Person|flag=cz|id=bfull|role=Coach|name=Jakub Kokoška|joindate=2025-01-07 <ref name="Roster 2025"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=sk|id=Pepo|name=Peter Ružička|joindate=2025-01-07 <ref name="Roster 2025"/>|inactivedate=2025-12-27 <ref name="pepo bench"/>|leavedate=2026-03-05 <ref name="pepo fa"/>}}
+|{{Person|flag=cz|id=ZEDKO|name=Jindřich Chyba|joindate=2025-01-07 <ref name="Roster 2025"/>|inactivedate=2025-06-30 <ref name="bench duo"/>|leavedate=2026-01-26 <ref name="-ZEDKO 2026"/>|newteam=BRUTE}}
+|{{Person|flag=cz|id=MoriiSko|name=Josef Maurenc|joindate={{abbr|2024-06-16|Was on trial until 2024-07-29}} <ref name="ajtt bench"/><ref name="+majky +moriisko"/>|inactivedate=2025-06-30 <ref name="bench duo"/>|leavedate=2025-08-14 <ref name="-MoriiSko"/>|newteam=unity.sk}}
+|{{Person|flag=cz|id=majky|name=Michal Švancara|joindate={{abbr|2024-05-13|Was on trial until 2024-07-29}} <ref name="neofrag bench"/><ref name="+majky +moriisko"/>|inactivedate=2024-12-31 <ref name="majky bench"/>|leavedate=2025-05-01 <ref name="-majky"/>|newteam=energyultra}}
+|{{Person|flag=cz|id=oskar|name=Tomáš Šťastný|joindate=2022-11-23 <ref name="+oskar2"/>|leavedate=2025-01-06 <ref name="-oskar2"/>|newteam=inner circle esports}}
+|{{Person|flag=cz|id=tomkeejs|role=Coach|name=Tomáš Tomka|joindate=2021-06-01 <ref name="+tomkeejs"/>|leavedate=2024-12-31 <ref name="-tomkeejs"/>}}
+|{{Person|flag=cz|id=AJTT|name=Filip Dolenský|joindate=2023-12-15 <ref name="+NEOFRAG +AJTT"/>|inactivedate=2024-06-16 <ref name="ajtt bench"/>|leavedate=2024-08-08 <ref name="-AJT"/>|newteam=retired}}
+|{{Person|flag=cz|id=NEOFRAG|name=Adam Zouhar|joindate=2023-12-15 <ref name="+NEOFRAG +AJTT"/>|inactivedate=2024-05-13 <ref name="neofrag bench"/>|leavedate=2024-07-16 <ref name="-NEOFRAG"/>|newteam=UNiTY esports}}
+|{{Person|flag=cz|id=KWERTZZ|name=Simon Horák|joindate={{Abbr|2023-03-17|Was on trial until 2023-03-22}} <ref name="-outex +KWERTZ"/><ref name="+KWERTZ"/>|inactivedate=2023-12-13 <ref name="KWERTZZ bench"/>|leavedate=2023-12-31 <ref name="-KWERTZZ"/>|newteam=tsm}}
+|{{Person|flag=cz|id=ZEDKO|name=Jindřich Chyba|joindate=2020-01-27 <ref name="CS"/>|leavedate=2023-12-15 <ref name="-ZEDKO"/>|newteam=team sampi}}
+}}
+
+|content2=
+===Former===
+{{Squad|status=former|title=Former Players|inactive-dates=y
+|{{Person|flag=cz|id=forsyy|name=David Bílý|joindate=2022-01-12 <ref name="+forsyy"/>|inactivedate=2022-11-23 <ref name="forsyy tf"/>|leavedate=2023-07-05 <ref name="-forsyy"/>|newteam=entropiq}}
+|{{Person|flag=sk|id=Zero|name=Patrik Žúdel|joindate=2022-07-15 <ref name="+Zero"/>|inactivedate=2023-02-24 <ref name="+outex"/>|leavedate=2023-03-20 <ref name="-Zero"/>|newteam=retired}}
+|{{Person|flag=sk|id=outex|role=Trial|name=Patrik Tomko|joindate=2023-02-24 <ref name="+outex"/>|leavedate=2023-03-17 <ref name="-outex +KWERTZ"/>|newteam=sinners academy}}
+|{{Person|flag=cz|id=NEOFRAG|name=Adam Zouhar|joindate=2020-01-27 <ref name="CS"/>|leavedate=2022-05-27 <ref name="-NEO"/>|newteam=OG}}
+|{{Person|flag=cz|id=oskar|name=Tomáš Šťastný|joindate=2020-12-01 <ref name="oskar"/>|leavedate=2022-01-12 <ref name="-oskar"/>|newteam=GORILLAZ}}
+|{{Person|flag=sk|id=KETUBOR|role=Coach|name=Michal Csontoš|joindate=2020-11-?? |leavedate=2021-03-19 <ref name="-KETU"/>|newteam=retired}}
+|{{Person|flag=cz|id=CaNNiE|name=Hubert Ludwig|joindate=2020-01-27 <ref name="CS"/>|inactivedate=2020-11-30 <ref name="CaNNiE bench"/>|leavedate=2021-01-22 <ref name="-CaNNiE"/>|newteam=retired}}
+|{{Person|flag=cz|id=efron|role=Coach|name=Tomáš Pechman|joindate=2020-03-11 <ref name="efron"/>|leavedate=2020-09-??|newteam=SINNERS|newrole=Manager}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=cz|id=|name=Petr Syrovátko Jr.|role=Co-Founder|joindate=2020-01-27}}
+|{{Person|flag=cz|id=efron|name=Tomáš Pechman|role={{abbr|COO|Chief Operating Officer}}|manager=y|joindate=2020-09-??}}
+|{{Person|flag=cz|id=Askadar|name=Moritz Straube|role=Co-Founder, Advisor|joindate=2020-01-27 <ref>{{cite web|url=https://x.com/SINNERS_Esports/status/1805994881191383213|title=Once a SINNER, always a SINNER|date=2024-06-26|author='''SINNERS Esports'''}}</ref>}}
+|{{Person|flag=cz|id=Eukos|name=Max Euler|role=Co-Founder, General Manager|joindate=2020-01-27}}
+|{{Person|flag=cz|id=oskar|name=Tomáš Šťastný|role=Ambassador|joindate=2026-08-29 <ref>{{cite web|url=https://x.com/SINNERS_Esports/status/2093685216929792011|date=2026-08-29|title=The GOAT is back!|author='''SINNERS Esports'''}}</ref>}}
+|{{Person|flag=sk|id=Bajo|name=Blažej Madaj|role=Analyst|joindate=2021-??-??}}
+|{{Person|flag=sk|id=BORO|name=Boris Jánoš|role=Analyst|joindate=2025-??-??}}
+|{{Person|flag=cz|id=DeeThane|name=Damien Dante|role=Content Creator|joindate=2020-07-18 <ref>{{cite web|url=https://sinners.gg/article.asp?id=DeeThane-has-SINNED-17|title=DeeThane has SINNED|date=2020-07-18|publisher='''SINNERS Esports'''}}</ref>}}
+|{{Person|flag=us|id=Dugaid|name=Douglas Coley|role=Content Creator|joindate=2021-02-05 <ref>{{cite web|url=https://sinners.gg/article.asp?id=Dugaid-is-a-Sinner-66|title=Dugaid is a Sinner!|date=2021-02-05|publisher='''SINNERS Esports'''}}</ref>}}
+|{{Person|flag=cz|id=Straty|name=Matěj Cihlář|role=Content Creator|joindate=2022-04-13 <ref>{{cite web|url=https://twitter.com/SINNERS_Esports/status/1514264690687451142|title=You really thought one announcement was all we got?|date=2022-04-13|author='''SINNERS Esports'''}}</ref>}}
+|{{Person|flag=cz|id=blade|link=blade (Czech player)|name=Roman Pilný|role=Content Creator|joindate=2023-05-04 <ref>{{cite web|url=https://www.facebook.com/sinnersesports/videos/teď-už-můžeš-vítej-v-sinners-esports-roman-blade-pilný-%EF%B8%8Fwearesinners/752249999953714|title=Teď už můžeš|language={{flag|cz}} Czech|trans_title=Now you can|date=2023-05-04|author='''SINNERS Esports'''}}</ref>}}
+
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=cz|id=m1LDex|name=Milan Hýbl|role={{abbr|CEO|Chief Executive Officer}}|joindate=2024-06-26|leavedate=2025-12-18 <ref>{{cite web|url=https://x.com/SINNERS_Esports/status/2001627198239785308|title=After more than 5 years of unwavering commitment and dedication to SINNERS, @m1ldex  is stepping down from the CEO position to focus on his family|date=2025-12-18|author='''SINNERS Esports'''}}</ref>}}
+|{{Person|flag=cz|id=Miley|name=Ljudmila Mikitová|role=Content Creator|joindate=2022-04-13 <ref>{{cite web|url=https://twitter.com/SINNERS_Esports/status/1514242008604454916|title=It was just about time to extend the SINNERS family again|date=2022-04-13|author='''SINNERS Esports'''}}</ref>|leavedate=2023-??-??}}
+|{{Person|flag=cz|id=|name=Jiří Urban Jr.|role=Team Manager|joindate=2020-01-27|leavedate=2021-??-??}}
+|{{Person|flag=ch|id=Dukkha|name=Bruno Lopes|role=Analyst|joindate=2020-10-10 <ref name="Dukkha"/>|leavedate=2021-01-08 <ref name="-Dukkha"/>}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=SINNERS Esports}}
+|name2=Recent Matches|content2={{Team recent matches table|team=SINNERS Esports}}
+}}
+
+==Interviews==
+<div>
+*{{ExternalMediaLink
+|date=2020-03-13
+|link=https://sazkaeleague.cz/article/video-navstivili-jsme-sinners-chceme-byt-jako-ajax-ci-benfica-rika-sef
+|title=Navštívili jsme SINNERS. Chceme být jako Ajax či Benfica, říká šéf
+|trans_title=We visited SINNERS. We want to be like Ajax or Benfica, says chief
+|language=cz
+|by=Sazka eLEAGUE
+|type=interview
+}}
+*{{ExternalMediaLink
+|date=2020-10-10
+|link=https://www.playzone.cz/cs/video/rozhovor-s-moritzem-z-tymu-sinners-po-vitezstvi-v-tipsport-cool-lize
+|title=Rozhovor s Moritzem z týmu SINNERS po vítězství v Tipsport COOL lize
+|trans_title=Interview with Moritz from team SINNERS after the win at Tipsport COOL league
+|language=cz
+|by=gosukara
+|of=PLAYzone
+|event=1. COOL League Season 8
+|event-link=COOL_League/Season_8
+|type=interview
+}}
+*{{ExternalMediaLink
+|date=2021-09-10
+|link=https://esport.sazka.cz/clanky/zahranicni-scena/efron-o-ucasti-sinners-primo-v-closed-kvalifikaci-na-iem-fall-2021
+|title=Manager CS:GO sekce SINNERS: Closed kvalifikace je velká úleva, ušetřili jsme 30-40 hodin
+|trans_title=Manager of SINNERS CS:GO section: Closed qualifier is a big relief, we saved 30-40 hours
+|language=cz
+|by=Wango
+|of=Sazka Esport
+|type=interview
+}}
+*{{ExternalMediaLink
+|date=2021-10-15
+|link=https://www.e15.cz/byznys/startupy/esport-nema-hranice-proto-do-nej-investujeme-rika-petr-syrovatko-ze-syneru-1384336
+|title=Esport nemá hranice, proto do něj investujeme, říká Petr Syrovátko ze Syneru
+|trans_title=Esport doesn't have boundaries, that's why we're investing into it, says Petr Syrovátko from Syner
+|language=cz
+|by=Filip Zelenka
+|by2=joohann
+|of=E15
+|type=interview
+}}
+*{{ExternalMediaLink
+|date=2021-10-28
+|link=https://www.playzone.cz/video/naklady-na-nas-csgo-tym-se-pohybuji-v-radech-statisicu-prozradil-ceo-sinners-moritz-straube
+|title=Náklady na náš CS:GO tým se pohybují v řádech statisíců, prozradil CEO Sinners Moritz Straube
+|trans_title=The expenses of our CS:GO team are in the hundreds of thousands, Sinners CEO Moritz Straube revealed
+|language=cz
+|by=gosukara
+|of=PLAYzone
+|type=interview
+}}
+*{{ExternalMediaLink
+|date=2022-05-06
+|link=https://sazkaeleague.cz/article/penize-v-esportu-verim-ze-milionovych-prestupu-jeste-uvidim-hodne-rika-ceo-sinners
+|title=PENÍZE V ESPORTU: Věřím, že milionových přestupů ještě uvidím hodně, říká CEO Sinners
+|trans_title=MONEY IN ESPORT: I believe I will see a lot of million transfers, says Sinners' CEO
+|language=cz
+|by=David Randuška
+|of=Sazka eLEAGUE
+|type=interview
+}}
+*{{ExternalMediaLink
+|date=2022-09-25
+|link=https://www.playzone.cz/clanky/209813-ceo-sinners-straube-chce-cas-do-svetove-top-30-patrime
+|title=CEO SINNERS Straube: Chce to čas. Do světové top 30 patříme
+|trans_title=SINNERS CEO Straube: It takes time. We belong to the world's top 30
+|language=cz
+|by=Chechtaa
+|of=PLAYzone
+|type=interview
+}}
+</div>
+
+==Gallery==
+===Rosters===
+<gallery mode="packed-hover" heights="200px">
+SINNERS Esports at LORGAR RANKINGS Season 1.jpg|SINNERS Esports upon winning [[LORGAR RANKINGS/Season 1|LORGAR RANKINGS Season 1]]<br><small>From left to right:</small><br>[[kisserek]] ∙ [[MoDo]] ∙ [[beastik]] ∙ [[SHOCK]] ∙ [[bfull]] ∙ [[stressarN]]
+</gallery>
+
+==References==
+{{Reflist}}
+<br>
+{{Team roster}}

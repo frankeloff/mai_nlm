@@ -1,0 +1,123 @@
+{{Liquipedia links/Futbolist}}
+{{Tabs static
+|name1={{team|FUT Esports}}
+|name2={{team|FUT Turkuaz}}
+|name3={{team|FUT Academy}}
+|This=1
+}}
+{{Person Tabs|team=1}}
+{{Infobox team
+|name=FUT Esports
+|image=Futbolist 2021 lightmode.png
+|imagedark=Futbolist 2021 darkmode.png
+|location=Turkey
+|location2=Europe
+|region=Europe
+|founders={{Flag|tr}} Cesur Sünnetçioğlu<br>{{Flag|tr}} Sinan Dursunoğlu
+|igl={{Flag|xk}} [[Krabeni]]
+|coaches={{Flag|hu}} [[coolio]]<br>{{Flag|pl}} [[trochu]]
+|manager={{Flag|fr}} [[Garrixer]]
+|cs2=y
+|website=https://futesports.gg/
+|facebook=futesports
+|twitter=futesportsgg
+|twitch=futbolistco
+|discord=cdX4taKYS2
+|tiktok=futesportsgg
+|youtube=FutbolistCo
+|instagram=futesportsgg
+|faceit=5c03fb5e-4b6f-4af9-9d7e-20feae7c66b8
+|created={{Org}}: 2017-04-??<br>{{CS2}}: 2025-05-26
+}}
+
+
+'''FUT Esports''' (formerly known as '''Futbolist''') is a [[:Category:Turkey|Turkish]] esports organization.
+
+==Timeline==
+{{Tabs dynamic
+|name1=2025
+|name2=2026
+|This=2
+
+|content1=
+*May 26th - '''FUT Esports''' enter ''[[Counter-Strike 2]]'' with a lineup consisting of [[devoduvek]], [[drac]], [[JACKZ]], [[misutaaa]], [[Nivera]], and [[falco]] as coach. <ref name="FUT">{{cite web|url=https://x.com/FUTesportsgg/status/1927047087180435792|title=FUT CS2 has joined the server|date=2025-05-26|author='''FUT Esports'''}}</ref>
+*August 1st - '''FUT Esports''' bench their roster except for [[misutaaa]] and acquire the roster of [[Natus Vincere Junior]] consisting of [[dem0n]], [[Krabeni]], [[cmtry]], [[dziugss]], and [[coolio]] as coach. <ref name="FUT NAVI JR">{{cite web|url=https://x.com/FUTesportsgg/status/1951312039546151162|title=Future is FUT|date=2025-08-01|author='''FUT Esports'''}}</ref>
+*August 4th - '''FUT Esports''' release [[devoduvek]], [[drac]], [[JACKZ]], [[Nivera]], and [[falco]]. <ref name="-FR FUT">{{cite web|url=https://x.com/FUTesportsgg/status/1952375941847728567|title=We have come to the end of a story|date=2025-08-04|author='''FUT Esports'''}}</ref>
+*August 22nd - '''FUT Esports''' bench [[misutaaa]] and acquire [[lauNX]] from [[Nexus Gaming]] as his replacement. <ref name="bench misutaaa">{{cite web|url=https://x.com/FUTesportsgg/status/1958907042049176002|title=We thank @misutaaaCSGO for his efforts and contributions|date=2025-08-22|author='''FUT Esports'''}}</ref><ref name="+launx">{{cite web|url=https://x.com/FUTesportsgg/status/1958907037863022891|title=Fresh energy, new fire|date=2025-08-22|author='''FUT Esports'''}}</ref>
+*September 18th - [[misutaaa]] is acquired by an undisclosed organization, later revealed to be [[GenOne]]. <ref name="-misutaaa">{{cite web|url=https://x.com/FUTesportsgg/status/1968676332637725031|title=Today, we say farewell to our player @misutaaaCSGO and wish him the best of luck with his new team|date=2025-09-18|author='''FUT Esports'''}}</ref>
+
+|content2=
+*January 9th - '''FUT Esports''' part ways with [[zander (Portuguese player)|zander]]. <ref name="-zander">{{cite web|url=https://x.com/FUTesportsgg/status/2009557124431667268|title=We have parted ways with Zander, analyst for our main CS2 team|date=2026-01-09|author='''FUT Esports'''}}</ref>
+*February 13th - '''FUT Esports''' sign [[trochu]] as an assistant coach. <ref name="+trochu">{{cite web|url=https://x.com/FUTesportsgg/status/2022279623925477379|title=Experience, vision, and a winning mentality|date=2026-02-13|author='''FUT Esports'''}}</ref>
+*July 7th - '''FUT Esports''' bench [[lauNX]] and acquire [[xfl0ud]] from [[HEROIC]] as his replacement. <ref name="lauNX bench">{{cite web|url=https://x.com/FUTesportsgg/status/2074418199571968384|title=Effective today, we are moving lauNX to the bench|date=2026-07-07|author='''FUT Esports'''}}</ref><ref name="+xfl0ud">{{cite web|url=https://x.com/FUTesportsgg/status/2074508798320918940|title=Now, he is one of us|date=2026-07-07|author='''FUT Esports'''}}</ref>
+*October 1st - '''FUT Esports''' bench [[cmtry]] and acquire [[SunPayus]] from [[G2 Esports]] as his replacement. <ref name="+sunpayus">{{cite web|url=https://x.com/FUTesportsgg/status/2105643978754240655|title=We are thrilled to announce that Álvaro "SunPayus" García will be our new AWPer|date=2026-10-01|author='''FUT Esports'''}}</ref>
+*October 13th - '''FUT Esports''' loan [[cmtry]] to [[Astralis]]. <ref name="cmtry loan">{{cite web|url=https://x.com/AstralisCS/status/2110076802257330183|title=We would like to welcome @siuhycs & @cmtrycs to Astralis|date=2026-10-13|author=[[Astralis]]}}</ref>
+*November 17th - [[cmtry]] returns to the bench following the expiration of his loan to [[Astralis]]. <ref name="cmtry bench 2">{{cite web|url=https://www.dust2.dk/nyheder/80011/cmtry-er-ude-af-astralis|title=cmtry er ude af Astralis|language={{Flag|dk}} Danish|trans_title=cmtry out of Astralis|date=2026-11-17|author=[[unclejakes]]|publisher=[[Dust2.dk]]}}</ref>
+}}
+
+==Player Roster==
+===Active===
+{{Squad|status=active
+|{{Person|flag=ua|id=dem0n|name=Dmytro Myroshnychenko|joindate=2025-08-01 <ref name="FUT NAVI JR"/>}}
+|{{Person|flag=xk|id=Krabeni|name=Aulon Fazlija|igl=y|joindate=2025-08-01 <ref name="FUT NAVI JR"/>}}
+|{{Person|flag=lt|id=dziugss|name=Džiugas Steponavičius|joindate=2025-08-01 <ref name="FUT NAVI JR"/>}}
+|{{Person|flag=tr|id=xfl0ud|name=Yasin Koç|joindate=2026-07-07 <ref name="+xfl0ud"/>}}
+|{{Person|flag=es|id=SunPayus|name=Álvaro García|joindate=2026-10-01 <ref name="+sunpayus"/>}}
+|{{Person|flag=hu|id=coolio|role=Coach|name=András Fercsák|joindate=2025-08-01 <ref name="FUT NAVI JR"/>}}
+}}
+
+===Inactive===
+{{Squad|status=inactive
+|{{Person|flag=ro|id=lauNX|name=Laurențiu Țârlea|joindate=2025-08-22 <ref name="+launx"/>|inactivedate=2026-07-07 <ref name="lauNX bench"/>}}
+|{{Person|flag=ua|id=cmtry|name=Mykyta Samolotov|joindate=2025-08-01 <ref name="FUT NAVI JR"/>|inactivedate={{abbr|2026-10-01|Was on loan to Astralis from 2026-10-13 to 2026-11-17}} <ref name="+sunpayus"/><ref name="cmtry loan"/><ref name="cmtry bench 2"/>}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=pl|id=trochu|role=Coach|name=Maksymilian Trocha|for=coolio|forname=András Fercsák|forflag=hu|tournament={{LeagueIconSmall/custom|BLAST Rivals icon allmode.png|link=BLAST/Rivals/2026/Fall}} [[BLAST/Rivals/2026/Fall|BLAST Rivals Fall 2026]]}}
+{{Stand-in|flag=hu|id=coolio|name=András Fercsák|for=Krabeni|forname=Aulon Fazlija|forflag=xk|tournament={{LeagueIconSmall/custom|BLAST Rivals icon allmode.png|link=BLAST/Rivals/2026/Fall}} [[BLAST/Rivals/2026/Fall|BLAST Rivals Fall 2026]] <ref>{{cite web|url=https://x.com/FUTesportsgg/status/2120215108840272158|title=Roster update for BLAST Rivals 2026 Season 2|date=2026-11-10|author='''FUT Esports'''}}</ref>}}
+{{Stand-in|flag=pl|id=trochu|role=Coach|name=Maksymilian Trocha|for=coolio|forname=András Fercsák|forflag=hu|tournament={{LeagueIconSmall/custom|BLAST Rivals icon allmode.png|link=BLAST/Rivals/2026/Spring}} [[BLAST/Rivals/2026/Spring|BLAST Rivals Spring 2026]]}}
+{{Stand-in|flag=hu|id=coolio|name=András Fercsák|for=lauNX|forname=Laurențiu Țârlea|forflag=ro|tournament={{LeagueIconSmall/custom|BLAST Rivals icon allmode.png|link=BLAST/Rivals/2026/Spring}} [[BLAST/Rivals/2026/Spring|BLAST Rivals Spring 2026]] <ref>{{cite web|url=https://x.com/FUTesportsgg/status/2048787888049942951|title=OFFICIAL STATEMENT|date=2026-04-27|author='''FUT Esports'''}}</ref>}}
+}}
+
+
+{{Squad|status=former
+|{{Person|flag=fr|id=misutaaa|name=Kévin Rabier|joindate=2025-05-26 <ref name="FUT"/>|inactivedate=2025-08-22 <ref name="bench misutaaa"/>|leavedate=2025-09-18 <ref name="-misutaaa"/>|newteam=genone}}
+|{{Person|flag=fr|id=devoduvek|name=David Dobrosavljevic|joindate=2025-05-26 <ref name="FUT"/>|inactivedate=2025-08-01 <ref name="FUT NAVI JR"/>|leavedate=2025-08-04 <ref name="-FR FUT"/>|newteam=mousquetaires}}
+|{{Person|flag=fr|id=drac|name=Etienne Salaün|joindate=2025-05-26 <ref name="FUT"/>|inactivedate=2025-08-01 <ref name="FUT NAVI JR"/>|leavedate=2025-08-04 <ref name="-FR FUT"/>|newteam=mousquetaires}}
+|{{Person|flag=fr|id=JACKZ|name=Audric Jug|joindate=2025-05-26 <ref name="FUT"/>|inactivedate=2025-08-01 <ref name="FUT NAVI JR"/>|leavedate=2025-08-04 <ref name="-FR FUT"/>|newteam=mousquetaires}}
+|{{Person|flag=be|id=Nivera|name=Nabil Benrlitom|joindate=2025-05-26 <ref name="FUT"/>|inactivedate=2025-08-01 <ref name="FUT NAVI JR"/>|leavedate=2025-08-04 <ref name="-FR FUT"/>|newteam=Clutchain}}
+|{{Person|flag=fr|id=falco|name=François-Xavier Collinet|role=Coach|joindate=2025-05-26 <ref name="FUT"/>|inactivedate=2025-08-01 <ref name="FUT NAVI JR"/>|leavedate=2025-08-04 <ref name="-FR FUT"/>|newteam=mousquetaires|newrole=Coach}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=tr|id=Cesur Sünnetçioğlu|name=Cesur Sünnetçioğlu|role=CEO|joindate=2017-04-?? <ref name="Owners">{{inside source|source=FUT}}</ref>}}
+|{{Person|flag=tr|id=Sinan Dursunoğlu|name=Sinan Dursunoğlu|role=CEO|joindate=2017-04-?? <ref name="Owners">{{inside source|source=FUT}}</ref>}}
+|{{Person|flag=fr|id=Garrixer|name=Nathan Cloirec|role=Manager|joindate=2025-05-26 <ref name="FUT"/>}}
+|{{Person|flag=pl|id=trochu|name=Maksymilian Trocha|role=Assistant Coach|joindate=2026-02-13 <ref name="+trochu"/>}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=be|id=ScreaM|link=ScreaM (Belgian player)|name=Adil Benrlitom|role=Content Creator|joindate=2025-05-26 <ref name="FUT"/>|leavedate=2025-08-04 <ref name="-FR FUT"/>|newteam=clutchain}}
+|{{Person|flag=pt|id=zander|link=zander (Portuguese player)|role=Assistant Coach & Analyst|name=Lucas Carvalho|joindate=2025-09-??|leavedate=2026-01-09 <ref name="-zander"/>|newteam=100 thieves|newrole=Assistant Coach}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=FUT Esports}}
+|name2=Recent Matches|content2={{Team recent matches table|team=FUT Esports}}
+}}
+
+==Gallery==
+===Rosters===
+<gallery mode="packed-hover" heights="200px">
+FUT Esports at Esports World Cup 2026.jpg|FUT Esports at [[Esports World Cup/2026|Esports World Cup 2026]]<br><small>From left to right:</small><br>[[dem0n]] · [[cmtry]] · [[Krabeni]] · [[xfl0ud]] · [[dziugss]]
+FUT Esports at PGL Bucharest 2026.jpg|FUT Esports upon winning [[PGL/2026/Bucharest|PGL Bucharest 2026]]<br><small>From left to right:</small><br>[[dziugss]] · [[cmtry]] · [[Garrixer]] · [[dem0n]] · [[lauNX]] · [[Krabeni]] · [[coolio]] · [[trochu]]
+</gallery>
+
+==References==
+{{Reflist}}
+<br>
+{{Team roster}}

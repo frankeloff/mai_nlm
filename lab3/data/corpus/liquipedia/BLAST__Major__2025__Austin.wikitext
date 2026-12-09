@@ -1,0 +1,4410 @@
+{{DISPLAYTITLE:BLAST.tv Austin Major 2025}}
+{{Majors Navbox}}<br/>
+{{Summer Major 2025 Tabs|1}}
+{{Infobox league
+|name=BLAST.tv Austin Major 2025
+|image=BLAST.tv Austin Major 2025 lightmode.png
+|imagedark=BLAST.tv Austin Major 2025 darkmode.png
+|icondarkmode=BLAST Paris Major 2023 icon darkmode.png
+|icon=BLAST Paris Major 2023 icon lightmode.png
+|shortname=Austin Major 2025
+|organizer=BLAST
+|type=Offline
+|prizepoolusd=1,250,000
+|liquipediatier=S-Tier
+|publishertier=Major
+|country=United States
+|city=Austin
+|venue=[https://moodycenteratx.com/ Moody Center]
+|venuedesc=Playoffs
+|sdate=2025-06-03
+|edate=2025-06-22
+|web=https://blast.tv/cs/tournaments/austin-major-2025-finals
+|sponsor=
+|rulebook=https://liquipedia.net/commons/images/3/35/BLASTtv_Austin_Major_Rulebook.pdf
+|twitter=BLASTtv
+|facebook=BLASTPremier
+|instagram=BLASTPremier
+|youtube=BLASTPremier
+|twitch=BLASTPremier
+|game=cs2
+|map1=Ancient
+|map2=Anubis
+|map3=Dust II
+|map4=Inferno
+|map5=Mirage
+|map6=Nuke
+|map7=Train
+|team_number=32
+|previous=Perfect World/Major/2024/Shanghai{{!}}PW Shanghai 2024
+|next=StarLadder/2025/Major{{!}}SL Budapest 2025
+}}
+
+==About==
+===Broadcast Talent===
+{{Tabs dynamic|name1=English Broadcast|name2=European Broadcasts|name3=Russian Broadcast|name4=Ukrainian Broadcast|This=1}}
+{{Tabs dynamic/tab|1}}
+{{box|start|padding=1em}}
+{{BroadcasterCard
+|position=Stage Host|lang=English
+|b1=Sjokz
+|b2=stunna
+}}
+{{BroadcasterCard
+|position=Desk Host/Interviewer|lang=English
+|b1=Freya
+|b2=James Banks
+}}
+{{BroadcasterCard
+|position=Content Reporter|lang=English
+|b1=DarfMike
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Analyst|lang=English
+|b1=Pimp
+|b2=dupreeh
+|b3=Mauisnake
+|b4=moses
+|b5=mahone
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Commentator|lang=English
+|b1=Scrawny
+|b2=launders
+|b3=Anders
+|b4=ddk
+|b5=Hugo Byron
+|b6=JustHarry
+|b7=SPUNJ
+|b8=Machine
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Observer|lang=English
+|b1=shev
+|b2=jeyrazz
+|b3=Klusia
+|b4=Milo
+|b5=encg
+|b6=Chezpuf
+|b7=Cameron King|b7flag=us
+|b8=42Firehawk|b8name=Amy Curtland|b8flag=us
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Producer|lang=English
+|b1=Kejser
+|b2=Rynch|b2name=Rasmus Opstrup|b2flag=dk
+|b3=Pinqu
+|b4=kilmo|b4name=Mikkel Juul|b4flag=dk
+}}
+{{box|end}}
+
+{{Tabs dynamic/tab|2}}
+{{box|start|padding=2em}}
+{{broadcasterCard
+|title='''Danish Commentators:'''
+|position=Commentator|lang=Danish
+|b1=Wonderbai
+|b2=torben
+}}
+{{broadcasterCard
+|title='''Bulgarian Commentators:'''
+|position=Commentator|lang=Bulgarian
+|b1=Tedd
+|b2=Martin Stoichkov
+|b3=Dolan
+}}
+{{broadcasterCard
+|position=Commentator|lang=French
+|title='''French Commentators:'''
+|b1=Cnd
+|b2=KRL
+|b3=Cudder
+|b4=Jawed
+|b5=Ozstrik3r
+|b6=hAdji
+}}
+{{BroadcasterCard
+|title='''Finnish Commentators:'''
+|position=Commentator|lang=Finnish
+|b1=Olvari
+|b2=Samppa
+|b3=oonraimo
+|b4=sLowi
+|b5=peku
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|title='''Hungarian Commentators:'''
+|position=Commentator|lang=Hungarian
+|b1=Benccce
+|b2=bodito
+|b3=Rix
+|b4=SPRAY
+|b5=Balázs
+|b6=Hemi
+|b7=Mach0
+|b8=Sc0rch
+|b9=Márk
+|b10=Zsokker
+|b11=Bengac
+|b12=Cobain
+|b13=sl3nd
+|b14=xelex|b14flag=hu|b14name=Adrian Vincze
+|b15=SZLOBESZKOV
+|b16=coolio
+|b17=kim|b17flag=hu|b17link=Kim (Hungarian player)|b17name=Réka Luca
+|b18=fleav
+|b19=Aaron
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|title='''Polish Commentators:'''
+|position=Commentator|lang=Polish
+|b1=izak
+|b2=Morgen
+|b3=KubiK
+|b4=Hermes
+|b5=Szeregowy
+|b6=Swelder
+|b7=Mad1
+|b8=CHERRY5
+|b9=Urf
+|b10=ThoreQ
+|b11=Assassino
+}}
+{{broadcasterCard
+|title='''Swedish Commentators:'''
+|position=Commentator|lang=Swedish
+|b1=slop3
+|b2=rdl
+|b3=friberg
+|b4=pita
+|b5=hallonkraem
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|title='''Slovenian Commentators:'''
+|position=Commentator|lang=Slovenian
+|b1=saveeey
+|b2=CirmaN
+|b3=oversiard
+<!--|b4=Primo
+|b5=Vidmy-->
+}}
+{{broadcasterCard
+|position=Commentator|lang=Serbian
+|title='''Serbian Commentators:'''
+|b1=Lesko
+|b2=Gibo|b2name=Bogdan Petrović|b2flag=rs
+|b3=Svojke
+|b4=Cane|b4name=Nemanja Draganić|b4flag=rs
+}}
+{{broadcasterCard
+|title='''Portuguese Commentators:'''
+|position=Commentator|lang=Portuguese
+|b1=BhT-
+|b2=NABOWOW
+|b3=Coontag
+|b4=Iúri
+|b5=PIKA
+|b6=rmn
+|b7=Tavares
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|title='''Romanian Commentators:'''
+|position=Commentator|lang=Romanian
+|b1=jaxi
+|b2=Werty
+}}
+{{broadcasterCard
+|title='''Spanish Commentators:'''
+|position=Commentator|lang=Spanish
+|b1=Pitu Herranz
+|b2=x9nium
+}}
+{{broadcasterCard
+|title='''Turkish Commentators:'''
+|position=Commentator|lang=Turkish
+|b1=root
+}}
+{{box|end}}
+
+{{Tabs dynamic/tab|3}}
+{{box|start|padding=1em}}
+{{BroadcasterCard
+|position=Host|lang=Russian
+|title='''Russian Hosts:'''
+|b1=Toll
+|b2=Zloba
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Analyst|lang=Russian
+|title='''Russian Analysts:'''
+|b1=1uke
+|b2=almazer
+|b3=Dima
+|b4=brain
+|b5=FpSSS
+|b6=alpha
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Commentator|lang=Russian
+|title='''Russian Commentators:'''
+|b1=mouseTT
+|b2=Sheyl
+|b3=GromoZeka
+|b4=fANDER
+|b5=BAC9CKOPOCTb
+|b6=PASHANOJ
+|b7=XRYST_T
+}}
+{{box|end}}
+{{Tabs dynamic/tab|4}}
+{{box|start|padding=1em}}
+{{broadcasterCard
+|position=Host|lang=Ukrainian
+|b1=Solodana
+|b2=KvaN 
+|b3=Olsior
+|b4=Yukio
+|b5=ASkalone|b5flag=ua |b5name=Andriy Sukhetskyi
+}}
+{{broadcasterCard
+|position=Analyst|lang=Ukrainian
+|b1=muR|b1flag=ua|b1name=Serhii Hres
+|b2=Thunder
+|b3=Serhman|b3flag=ua|b3name=Serhii Davydiuk
+|b4=Shiny|b4flag=ua|b4name=Artem Boyarchuk
+|b5=SlaxerCast
+|b6=zbr4
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|position=Commentator|lang=Ukrainian
+|b1=HomeR
+|b2=shevalustik|b2flag=ua|b2name=Danylo Shevchenko
+|b3=Leniniw
+|b4=Ceh9
+|b5=Shoker
+|b6=Petrovich
+|b7=twistyyz95|b7flag=ua|b7name=Oleksandr Petriuk
+|b8=UAMert|b8flag=ua|b8name=Slava Rodous
+}}
+{{box|end}}
+{{Tabs dynamic/end}}
+
+===Format===
+<!--<span class="mobile-hide">[[File:Swiss System Graphic.png|thumbnail|335px|A graphical explanation of the Swiss System format]]</span>-->
+* '''Stage 1:''' ''June 3<sup>rd</sup> – 6<sup>th</sup>, 2025''
+** 16 Team Swiss System Format
+*** Elimination and Advancement matches are {{Abbr/Bo3}}
+*** All other matches are {{Abbr/Bo1}}
+** Top 8 Teams proceed to ''Stage 2''
+** Bottom 8 Teams are eliminated
+
+* '''Stage 2:''' ''June 7<sup>th</sup> – 10<sup>th</sup>, 2025''
+** 16 Team Swiss System Format
+*** Elimination and Advancement matches are {{Abbr/Bo3}}
+*** All other matches are {{Abbr/Bo1}}
+** Top 8 Teams proceed to ''Stage 3''
+** Bottom 8 Teams are eliminated
+
+* '''Stage 3:''' ''June 12<sup>th</sup> – 15<sup>th</sup>, 2025''
+** 16 Team Swiss System Format
+*** Elimination and Advancement matches are {{Abbr/Bo3}}
+*** All other matches are {{Abbr/Bo1}}
+** Top 8 Teams proceed to the ''Playoffs''
+** Bottom 8 Teams are eliminated
+
+* '''Playoffs:''' ''June 19<sup>th</sup> – 22<sup>nd</sup>, 2025''
+** Single-Elimination bracket
+** All matches are {{Abbr/Bo3}}
+
+===Prize Pool===
+{{TeamPrizePool|prizesummary=true|cutafter=8
+|tournament1=#Stage 1|tournament2=#Stage 2|tournament3=#Stage 3
+|tournament4=BLAST/Major/2025/Austin/Playoffs
+|{{Slot|usdprize=500,000}}
+|{{Slot|usdprize=170,000}}
+|{{Slot|usdprize=80,000|count=2}}
+|{{Slot|usdprize=45,000|count=4}}
+|{{Slot|usdprize=15,000|count=3}}
+|{{Slot|usdprize=15,000|count=3}}
+|{{Slot|usdprize=15,000|count=2}}
+|{{Slot|usdprize=10,000|count=3}}
+|{{Slot|usdprize=10,000|count=3}}
+|{{Slot|usdprize=10,000|count=2}}
+|{{Slot|usdprize=5,000|count=3}}
+|{{Slot|usdprize=5,000|count=3}}
+|{{Slot|usdprize=5,000|count=2}}
+}}
+
+==Participants==
+{{TeamCardToggleButton|playerinfo=true|p_extra=2|note='''Note:''' Following the conclusion of the regional qualifiers, all teams will be seeded solely based on Valve's [https://github.com/ValveSoftware/counter-strike_regional_standings/blob/main/invitation/2025/standings_global_2025_05_05.md Global Standings] within their opening stage.}}
+===Stage 3 Invites===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Team Vitality
+|p1=apEX
+|p2=ZywOo
+|p3=flameZ
+|p4=mezii
+|p5=ropz
+|c=XTQZZZ
+|s1=MaT|s1dnp=true
+|qualifier={{VRS|eu|20250407}}
+}}
+{{TeamCard
+|team=MOUZ
+|p1=torzsi
+|p2=xertioN
+|p3=Jimpphat
+|p4=Brollan
+|p5=Spinx
+|c=sycrone
+|s1=Xyp9x|s1dnp=true
+|qualifier={{VRS|eu}}
+}}
+{{TeamCard
+|team=Team Spirit
+|p1=chopper
+|p2=magixx
+|p3=zont1x
+|p4=donk
+|p5=sh1ro
+|c=hally
+|qualifier={{VRS|eu}}
+}}
+{{TeamCard
+|team=G2 Esports
+|p1=huNter-
+|p2=malbsMd
+|p3=Snax
+|p4=HeavyGod
+|p5=hades
+|c=TaZ
+|qualifier={{VRS|eu}}
+|inotes={{NoteBig
+|n1=April 14th - {{player|m0NESY|flag=ru}} is acquired by '''[[Team Falcons]]'''. <ref name="Falcons m0NESY">{{cite web|url=https://x.com/FalconsEsport/status/1911776545049305226|date=2025-04-14|title=Brace yourselves!|author=[[Team Falcons]]}}</ref>
+|n2=April 15th - '''[[G2 Esports]]''' acquire {{player|hades|flag=pl}} from '''[[Monte]]''' on loan until the end of June. <ref>{{cite web|url=https://x.com/G2CSGO/status/1912159010846802426|title=Roster update: hades will be joining G2 until the end of June on loan from @Monte_Esports|date=2025-04-15|author=[[G2 Esports]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=The MongolZ
+|p1=bLitz
+|p2=Techno4K
+|p3=910
+|p4=mzinho
+|p5=Senzu
+|c=maaRaa
+|qualifier={{VRS|as}}
+}}
+{{TeamCard
+|team=Aurora Gaming
+|p1=XANTARES
+|p2=MAJ3R
+|p3=Wicadia
+|p4=woxic
+|p5=jottAAA
+|c=Fabre
+|s1=Calyx|s1team=ef|s1dnp=true
+|qualifier={{VRS|eu}}
+}}
+{{TeamCard
+|team=Natus Vincere
+|p1=b1t
+|p2=Aleksib
+|p3=jL
+|p4=iM
+|p5=w0nderful
+|c=B1ad3
+|s1=makazze|s1dnp=true
+|qualifier={{VRS|eu}}
+}}
+{{TeamCard
+|team=Team Liquid
+|p1=NAF
+|p2=Twistzz
+|p3=ultimate
+|p4=NertZ
+|p5=siuhy
+|c=DeMars DeRover|cflag=us
+|qualifier={{VRS|am}}
+|inotes={{NoteBig
+|n1=June 11th - '''[[Team Liquid]]''' acquire {{player|siuhy|flag=pl}} from '''[[MOUZ]]''' on a permanent basis. <ref>{{cite web|url=https://x.com/TeamLiquidCS/status/1932841552121823372|title=Welcome @siuhycs to Team Liquid!|date=2025-06-11|author=[[Team Liquid]]}}</ref>
+}}
+}}
+{{TeamCard columns end}}
+
+===Stage 2 Invites===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Team Falcons
+|p1=Magisk
+|p2=NiKo
+|p3=TeSeS
+|p4=kyxsan
+|p5=m0NESY
+|c=zonic
+|s1=Perfecto|s1dnp=true
+|qualifier={{VRS|eu}}
+|inotes={{NoteBig
+|n1=April 14th - '''[[Team Falcons]]''' bench {{player|degster|flag=ru}} and acquire {{player|m0NESY|flag=ru}} from '''[[G2 Esports]]''' as his replacement. <ref>{{cite web|url=https://x.com/FalconsEsport/status/1911760427131842846|title=Thank you for everything @degsterof|date=2025-04-14|author=[[Team Falcons]]}}</ref><ref name="Falcons m0NESY"/>
+}}
+}}
+{{TeamCard
+|team=FaZe Clan
+|p1=rain
+|p2=broky|p2dnp=true
+|p3=karrigan
+|p4=frozen
+|p5=EliGE
+|c=NEO
+|s1=s1mple |s1result=true
+|qualifier={{VRS|eu}}
+|inotes={{NoteBig
+|n1=May 5th - '''[[FaZe Clan]]''' bench {{player|broky|flag=lv}} and acquire {{player|s1mple|flag=ua}} on loan from '''[[Natus Vincere]]''' until the end of the '''Austin Major'''. <ref>{{cite web|url=https://x.com/fazeesports/status/1919331282124722453|title=FAZE COUNTER-STRIKE ROSTER UPDATE|date=2025-05-05|author=[[FaZe Clan]]}}</ref><ref>{{cite_web|url=https://x.com/FaZeEsports/status/1919346358915309594|title=The CSGOAT is back - and he's on our side now|date=2025-05-05|author=[[FaZe Clan]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=3DMAX
+|p1=Lucky |p1link=Lucky (French player)
+|p2=Ex3rcice
+|p3=Maka
+|p4=Graviti
+|p5=bodyy
+|c=wasiNk
+|qualifier={{VRS|eu}}
+}}
+{{TeamCard
+|team=Virtus.pro
+|p1=FL1T
+|p2=fame
+|p3=electroNic
+|p4=FL4MUS
+|p5=ICY
+|c=F_1N
+|s1=n0rb3r7|s1dnp=true
+|qualifier={{VRS|eu}}
+|inotes={{NoteBig
+|n1=April 22nd - '''[[Virtus.pro]]''' part ways with {{player|PASHANOJ|flag=ru}}. <ref>{{cite web|url=https://virtus.pro/en/articles/pashanoj-pokidaet-virtuspro|title=PASHANOJ leaves Virtus.pro|date=2025-04-22|publisher=[[Virtus.pro]]}}</ref>
+|n2=April 25th - '''[[Virtus.pro]]''' sign {{player|F_1N|flag=ru}} as their new coach. <ref>{{cite web|url=https://virtus.pro/en/articles/f-1n-novyi-trener-virtuspro-po-cs2|title=F_1N joins Virtus.pro as new CS2 coach|date=2025-04-25|publisher=[[Virtus.pro]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=paiN Gaming
+|p1=biguzera
+|p2=nqz
+|p3=snow
+|p4=dav1deuS
+|p5=dgt
+|c=rikz
+|s1=deemO|s1flag=br|s1dnp=true
+|qualifier={{VRS|am}}
+|inotes={{NoteBig
+|n1=April 24th - '''[[paiN Gaming]]''' sign {{player|dgt|flag=uy}}. <ref>{{cite web|url=https://x.com/paiNGamingBR/status/1915511098733719859|title=bienvenido, @dgtcsgo!|trans_title=welcome, @dgtcsgo!|language={{flag|br}} Portuguese|date=2025-04-24|author=[[paiN Gaming]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=FURIA
+|p1=yuurih
+|p2=KSCERATO
+|p3=FalleN
+|p4=skullz|p4dnp=true
+|p5=molodoy
+|c=sidde
+|s1=YEKINDAR |s1result=true
+|qualifier={{VRS|am}}
+|inotes={{NoteBig
+|n1=April 11th - '''[[FURIA]]''' bench {{player|chelo|flag=br}} and acquire {{player|molodoy|flag=kz}} from '''[[AMKAL ESPORTS]]''' as his replacement. <ref>{{cite web|url=https://x.com/FURIA/status/1910710637333791084|title=A #FURIACS anuncia que o @chelok1ng deixará a lineup titular e será movido para o banco de reservas da equipe|trans_title=#FURIACS announces that @chelok1ng will leave the starting lineup and be moved to the team's bench|language={{Flag|br}} Portuguese|date=2025-04-11|author=[[FURIA]]}}</ref><ref>{{cite web|url=https://x.com/FURIA/status/1910769948894572972|title=Welcome to #FURIACS, Danil @tvoy_molodoy Golubenko!|date=2025-04-11|author=[[FURIA]]}}</ref>
+|n2=April 22nd - '''[[FURIA]]''' bench {{player|skullz|flag=br}} and add {{player|YEKINDAR|flag=lv}} as a stand-in until the end of the '''Austin Major'''. <ref>{{cite web|url=https://x.com/FURIA/status/1914710952706027654|title=O @skullzcs se despede da equipe titular da #FURIACS e será movido para banco de reservas|trans_title=@skullzcs says goodbye to the #FURIACS starting lineup and will be moved to the bench|language={{Flag|br}} Portuguese|date=2025-04-22|author=[[FURIA]]}}</ref><ref>{{cite web|url=https://x.com/FURIA/status/1914726018440458417|title=Bem-vindo à #FURIACS, @yek1ndar !|trans_title=Welcome to #FURIACS, @yek1ndar !|language={{Flag|br}} Portuguese|date=2025-04-22|author=[[FURIA]]}}</ref> 
+}}
+}}
+{{TeamCard
+|team=MIBR
+|p1=exit
+|p2=brnz4n
+|p3=insani
+|p4=saffee
+|p5=Lucaozy
+|c=jnt
+|s1=brn$|s1flag=br|s1dnp=true
+|qualifier={{VRS|am}}
+}}
+{{TeamCard
+|team=M80
+|p1=Swisher
+|p2=reck
+|p3=slaxz-
+|p4=s1n
+|p5=Lake
+|c=dephh
+|qualifier={{VRS|am}}
+}}
+{{TeamCard columns end}}
+
+===Stage 1 Qualifiers===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Complexity
+|p1=JT
+|p2=Grim
+|p3=hallzerk|p3dnp=true
+|p4=Cxzi
+|p5=nicx
+|c=adreN |clink=adreN (American player)
+|s1=junior |s1result=true
+|qualifier=[[/North America|North American Qualifier]]
+|inotes={{NoteBig
+|n1=May 7th - '''[[Complexity]]''' add {{player|adreN|link=adreN (American player)|flag=us}} as coach for the event. <ref>{{cite web|url=https://x.com/ComplexityCS/status/1920198045360099449|date=2025-05-07|title=We'll be registering @1juniorcs as our sub & @adreN_Hoag as interim head coach for the Austin Major|author=[[Complexity]]}}</ref>
+|n2=June 2nd - {{Player|junior|flag=us}} will stand in for {{Player|hallzerk|flag=no}} due to visa issues. <ref>{{cite web|url=https://www.hltv.org/n/41824|title=junior confirmed as stand in for hallzerk at BLAST.tv Austin Major|date=2025-06-02|author=[[King Dempz]]|publisher=[[HLTV]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=HEROIC
+|p1=SunPayus
+|p2=LNZ
+|p3=yxngstxr
+|p4=xfl0ud
+|p5=tN1R
+|c=sAw
+|s1=nilo|s1dnp=true
+|qualifier=[[/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=B8
+|p1=npl
+|p2=esenthial
+|p3=headtr1ck
+|p4=alex666
+|p5=kensizor
+|c=Maddened
+|qualifier=[[/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=BetBoom Team
+|p1=s1ren
+|p2=zorte
+|p3=Magnojez
+|p4=Ax1Le
+|p5=Boombl4
+|c=RAiLWAY
+|qualifier=[[/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=TYLOO
+|p1=Attacker
+|p2=JamYoung
+|p3=Moseyuh
+|p4=Mercury
+|p5=Jee
+|c=zhokiNg
+|s1=k4Mi|s1dnp=true
+|qualifier=[[/China|Chinese Qualifier]]
+}}
+{{TeamCard
+|team=Lynn Vision Gaming
+|p1=westmelon
+|p2=z4kr
+|p3=EmiliaQAQ
+|p4=Starry
+|p5=C4LLM3SU3
+|c=Gum
+|qualifier=[[/China|Chinese Qualifier]]
+}}
+{{TeamCard
+|team=Wildcard
+|p1=stanislaw
+|p2=JBa
+|p3=Sonic|p3link=Sonic (South African player)
+|p4=susp
+|p5=phzy
+|c=vinS
+|s1=PwnAlone|s1dnp=true
+|qualifier=[[/North America|North American Qualifier]]
+}}
+{{TeamCard
+|team=FlyQuest
+|p1=INS
+|p2=Liazz
+|p3=Vexite
+|p4=regali
+|p5=nettik
+|c=erkaSt
+|qualifier=[[/Oceania and Southeast Asia|Oceanic & SEA Qualifier]]
+}}
+{{TeamCard
+|team=OG
+|p1=F1KU
+|p2=Chr1zN
+|p3=Buzz
+|p4=spooke
+|p5=nicoodoz
+|c=Lambert
+|s1=killazoo|s1dnp=true
+|qualifier=[[/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=Chinggis Warriors
+|p1=controlez
+|p2=ariucle
+|p3=ROUX
+|p4=efire
+|p5=cool4st
+|c=carnage
+|qualifier=[[/Mongolia and West Asia|MN & West Asian Qualifier]]
+}}
+{{TeamCard
+|team=Imperial Esports
+|p1=VINI 
+|p2=noway
+|p3=decenty	
+|p4=try
+|p5=chayJESUS
+|c=zakk
+|qualifier=[[/South America|South American Qualifier]]
+}}
+{{TeamCard
+|team=Nemiga Gaming
+|p1=1eeR
+|p2=khaN
+|p3=riskyb0b
+|p4=Xant3r
+|p5=zweih
+|c=boX
+|qualifier=[[/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=NRG
+|p1=oSee
+|p2=HexT
+|p3=nitr0
+|p4=Jeorge
+|p5=br0
+|c=daps
+|qualifier=[[/North America|North American Qualifier]]
+}}
+{{TeamCard
+|team=Legacy
+|p1=latto
+|p2=dumau
+|p3=saadzin
+|p4=n1ssim
+|p5=lux
+|c=chucky
+|qualifier=[[/South America|South American Qualifier]]
+|inotes={{NoteBig
+|n1=May 22nd - '''[[BESTIA]]''' are unable to attend the event due to visa issues; they are replaced by '''[[Legacy]]'''. <ref name="legacy replace bestia">{{cite web|url=https://blast.tv/cs/news/bestia-to-be-replaced-by-legacy-at-the-austin-major|title=BLAST.tv Austin Major update: BESTIA to be replaced by Legacy|date=2025-05-21|publisher=[[BLAST]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=Metizport
+|p1=adamb
+|p2=Plopski
+|p3=L00m1
+|p4=isak
+|p5=hampus
+|c=abdi
+|s1=maxster|s1dnp=true
+|qualifier=[[/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=Fluxo
+|p1=zevy
+|p2=arT
+|p3=kye
+|p4=piriajr
+|p5=mlhzin
+|c=bobz
+|qualifier=[[/South America|South American Qualifier]]
+|inotes={{NoteBig
+|n1=May 9th - {{player|tacitus|flag=br}} will miss the event due to visa issues; he is replaced as coach by {{player|bobz|flag=br}}. <ref>{{cite web|url=https://www.dust2.com.br/noticias/61171/fluxo-vai-desfalcado-ao-blasttv-austin-major|title=Fluxo vai desfalcado ao BLAST.tv Austin Major
+|trans_title=Fluxo goes to BLAST.tv Austin Major without a player|language={{flag|br}} Portuguese|date=2025-05-09|author=[[vhporto]]|publisher=[[Dust2 Brasil]]}}</ref>
+}}
+}}
+{{TeamCard columns end}}
+{{FormerParticipants
+|{{TeamCard columns start|cols=4}}
+{{TeamCard|nostorage=true
+|team=BESTIA
+|p1=Noktse
+|p2=luchov
+|p3=tomaszin
+|p4=cass1n
+|p5=timo
+|c=pino
+|s1=NikoM|s1dnp=true
+|qualifier=[[/South America|South American Qualifier]]
+|inotes={{NoteBig
+|n1=May 22nd - '''[[BESTIA]]''' are unable to attend the event due to visa issues; they are replaced by '''[[Legacy]]'''. <ref name="legacy replace bestia"/>
+}}
+}}
+{{TeamCard columns end}}
+}}
+
+==Results==
+==={{Stage|Stage 1}}===
+{{#section:BLAST/Major/2025/Austin/Stage 1|Results}}
+&nbsp;''[[BLAST/Major/2025/Austin/Stage 1|Click here for detailed results of '''Stage 1''' matches]]''
+<br/>
+
+==={{Stage|Stage 2}}===
+{{#section:BLAST/Major/2025/Austin/Stage 2|Results}}
+&nbsp;''[[BLAST/Major/2025/Austin/Stage 2|Click here for detailed results of '''Stage 2''' matches]]''
+<br/>
+
+==={{Stage|Stage 3}}===
+{{#section:BLAST/Major/2025/Austin/Stage 3|Results}}
+&nbsp;''[[BLAST/Major/2025/Austin/Stage 3|Click here for detailed results of '''Stage 3''' matches]]''
+<br/>
+
+==={{Stage|Playoffs}}===
+{{ShowBracket|SDdbinOPFp}}
+<br/>
+
+=={{Stage|Showmatch}}==
+===Participants===
+{{show match|date=2025-06-22|prizepoolusd=0|name=BLAST.tv Austin Major 2025: Showmatch|tickername=Austin Major Showmatch|valvetier=None}}
+{{TeamCard columns start|cols=2}}{{#vardefine:tournament_teamplayers_extra|0}}
+{{TeamCard
+|team=Team USA
+|image=Team USA BLAST 2025 allmode.png
+|p1=Skadoodle
+|p2=n0thing
+|p3=Grim|p3team=col
+|p4=EliGE|p4team=faze
+|p5=Gooseman|p5flag=ca
+|c=
+}}
+{{TeamCard
+|team=Stream Team
+|image=Stream Team BLAST allmode.png
+|p1=ohnePixel|p1flag=de
+|p2=dona|p2flag=de
+|p3=gAuLeS
+|p4=shadowkek|p4flag=ru
+|p5=Evelone192|p5flag=ua
+|c=
+}}
+{{TeamCard columns end}}
+
+{{box|start|padding=2em}}
+
+===Broadcast Talent===
+{{broadcasterCard|position=Commentator
+|b1=
+|b2=
+}}
+{{box|break|padding=2em}}
+
+===Format===
+* '''Showmatch:''' ''June 22nd, 2025''
+** Single-Elimination match
+** Match is a {{Abbr/Bo1}} series
+{{box|end}}
+
+{{box|start|padding=2em}}
+
+===Results===
+{{SingleMatch|id=o6X67jE2be
+|M1={{Match
+	|opponent1={{TeamOpponent|team usa blast}}|opponent2={{TeamOpponent|stream team}}
+	|date=June 22, 2025 - 12:30 {{Abbr/CDT}} |finished=true
+	|twitch=BLAST Premier |youtube=BLAST Premier
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=5|t1ct=6|t2t=6|t2ct=7
+		|stats=202009|vod=https://youtu.be/meijWUaxNYg?t=3420}}
+	|hltv=2383347
+}}
+}}
+{{box|break}}
+
+===Prize Pool===
+{{prize pool start|noprize=y|tournament name=BLAST.tv Austin Major 2025: Showmatch|lpdb_prefix=showmatch}}
+{{prize pool slot|place=w |stream team |lastvs1=team usa blast |lastscore1=13 |lastvsscore1=11}}
+{{prize pool slot|place=l |team usa blast |lastvs1=stream team |lastscore1=11 |lastvsscore1=13}}
+{{prize pool end}}
+{{box|end}}
+
+==Additional Content==
+<div>
+===Streams===
+<section begin="streams"/>{{box|start|padding=2em}}
+<section begin="streams-primary"/>{{Streams|title=Primary
+|lang1=usuk |twitch1=blastpremier |youtube1=BLASTPremier |ytmultiple1=true |stream1=https://blast.tv/live/a |kick1=blastpremier
+|lang2=ru |twitch2=betboom_cs_a |youtube2=@BetBoomEsports |ytmultiple2=true
+|lang3=fr |stream3=https://blast.tv/fr/live |youtube3=@BLAST.tvMajorFR
+|lang4=cn |huya4=660729 |bilibili4=35 |douyu4=6979222
+|lang5=ua |twitch5=cs2_maincast |youtube5=@CS2_Maincast |ytmultiple5=true
+|lang6=dk |twitch6=retake
+|lang7=fi |twitch7=pelaajatcom |youtube7=@Pelaajatcom |kick7=pelaajatcom
+|lang8=es |twitch8=PituHerranz |youtube8=PituHerranz
+|lang9=se |twitch9=esportstudion
+|lang10=pl |twitch10=izakooo |youtube10=izakLIVE |ytmultiple10=true
+|lang11=hu |twitch11=benccce
+|lang12=rs |twitch12=tvarenaesport|youtube12=TVARENAESPORT
+|lang13=si |twitch13=tvarenaesport_si|youtube13=@tvarenaesportslovenia8552
+|lang14=bg |twitch14=esportsbulgaria
+|lang15=ro|youtube15=@jaxi|2youtube15=@werty
+|lang16=pt|twitch16=RTPArenaCS
+}}<section end="streams-primary"/>
+{{box|break}}
+{{Streams|title=Secondary
+|lang1=usuk |twitch1=blast |youtube1=BLASTPremier |ytmultiple1=true |stream1=https://blast.tv/live/b
+|lang2=ru |twitch2=betboom_cs_b |youtube2=@BetBoomEsports |ytmultiple2=true
+|lang3=cn |huya3=23414220 |bilibili3=34 |douyu3=6979222
+|lang4=ua |twitch4=cs2_maincast2 |youtube4=@CS2_Maincast |ytmultiple4=true
+|lang5=pl |youtube5=izakLIVE |ytmultiple5=true
+}}
+{{box|end}}<section end="streams"/>
+
+===Articles===
+*{{TeamIcon|wildcard}}/{{TeamIcon|metizport}}{{ExternalMediaLink
+|date=2025-06-01
+|link=https://www.hltv.org/n/41812
+|title=As the Austin Major nears, two twin brothers prepare to cross paths
+|by=MIRAA
+|of=HLTV
+|type=miscellaneous
+}}
+*{{TeamIcon|vit}}{{ExternalMediaLink
+|date=2025-06-11
+|link=https://www.hltv.org/n/41918
+|title=What Vitality can learn from fallen Major favorites
+|by=King_Dempz
+|of=HLTV
+|type=miscellaneous
+}}
+*{{TeamIcon|faze}}/{{TeamIcon|spirit}}/{{TeamIcon|vit}}{{ExternalMediaLink
+|date=2025-06-19
+|link=https://www.hltv.org/n/42004
+|title=s1mple, donk, and ZywOo talk battle of the best ahead of Austin Major playoffs | HLTV.org
+|by=Nohte
+|by2=LucasAM
+|of=HLTV
+|type=miscellaneous
+}}
+
+===Previews===
+* {{ExternalMediaLink
+|date=2025-05-29
+|link=https://www.hltv.org/n/41799
+|title=BLAST Austin Major teams, format, schedule, prizes, talent, fantasy
+|by=MIRAA
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2025-05-31
+|link=https://www.hltv.org/n/41794
+|title=Meet the BLAST.tv Austin Major rookies
+|by=Sumljiv_Model
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2025-06-01
+|link=https://www.hltv.org/n/41809
+|title=Visualized: Every team at BLAST.tv Austin Major Stage 1
+|by=NER0
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2025-06-12
+|link=https://www.hltv.org/n/41937
+|title=Visualized: Every team at BLAST.tv Austin Major Stage 3
+|by=NER0
+|of=HLTV
+|type=preview
+}}
+
+===Conclusions===
+* {{ExternalMediaLink
+|date=2025-06-22
+|link=https://www.hltv.org/n/42037
+|title=ZywOo earns seventh-straight MVP at the Austin Major
+|by=NER0
+|of=HLTV
+|type=conclusion
+}}
+* {{ExternalMediaLink
+|date=2025-06-27
+|link=https://www.hltv.org/n/42058
+|title=The EVPs and All Stars of BLAST.tv Austin Major
+|by=NER0
+|of=HLTV
+|type=conclusion
+}}
+
+===Interviews===
+====Stage 1====
+=====HLTV=====
+* {{teamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-02
+|link=https://www.hltv.org/n/41819
+|title=lux: "Becoming IGL was the best decision of my life and the way I can achieve more in my career"
+|by=NER0
+|of=HLTV
+|player=lux
+|type=interview
+}}
+* {{teamIcon|nrg}} {{ExternalMediaLink
+|date=2025-06-02
+|link=https://www.hltv.org/n/41821
+|title=nitr0: "Teams see our results and are like, 'Oh, these guys are not good,' but we are a solid tier-two team right now"
+|by=Sumljiv_Model
+|of=HLTV
+|player=nitr0
+|type=interview
+}}
+* {{teamIcon|fluxo}} {{ExternalMediaLink
+|date=2025-06-02
+|link=https://www.hltv.org/n/41822
+|title=arT jokes about young core: "They are like players in diapers, they need to be guided"
+|by=NER0
+|of=HLTV
+|player=arT
+|type=interview
+}}
+* {{teamIcon|og}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://www.hltv.org/n/41823
+|title=nicoodoz on his hybrid style: "The big difference in OG is that it's been accepted here"
+|by=NER0
+|of=HLTV
+|player=nicoodoz
+|type=interview
+}}
+* {{teamIcon|b8}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://www.hltv.org/n/41825
+|title=headtr1ck on npl: "I feel that he became a better leader, and he's also playing better individually"
+|by=Sumljiv_Model
+|of=HLTV
+|player=headtr1ck
+|type=interview
+}}
+* {{teamIcon|col}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://www.hltv.org/n/41828
+|title=junior: "I'm putting in a lot of hours, and hopefully the results show"
+|by=Sumljiv_Model
+|of=HLTV
+|player=junior
+|type=interview
+}}
+* {{teamIcon|lvg}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://www.hltv.org/n/41835
+|title=GUM on SU3: "We have tried a lot of talented local players but sometimes they're afraid to perform"
+|by=NER0
+|of=HLTV
+|player=Gum
+|type=interview
+}}
+* {{teamIcon|wildcard}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://www.hltv.org/n/41841
+|title=JBa: "The most important part is that I'm growing as a person rather than as a player"
+|by=NER0
+|of=HLTV
+|player=JBa
+|type=interview
+}}
+* {{teamIcon|fq}} {{ExternalMediaLink
+|date=2025-06-04
+|link=https://www.hltv.org/n/41842
+|title=INS: "It's nice to not face a Spirit or Vitality first game, but these teams are no slouches"
+|by=NER0
+|of=HLTV
+|player=Sumljiv_Model
+|type=interview
+}}
+* {{teamIcon|nrg}} {{ExternalMediaLink
+|date=2025-06-04
+|link=https://www.hltv.org/n/41850
+|title=HexT: "COL were playing a little bit differently, but clearly I farmed"
+|by=Sumljiv_Model
+|of=HLTV
+|player=HexT
+|type=interview
+}}
+* {{teamIcon|nemiga}} {{ExternalMediaLink
+|date=2025-06-04
+|link=https://www.hltv.org/n/41849
+|title=1eer: "riskyb0b is a legend, you have to know this"
+|by=NER0
+|of=HLTV
+|player=1eeR
+|type=interview
+}}
+* {{teamIcon|b8}} {{ExternalMediaLink
+|date=2025-06-04
+|link=https://www.hltv.org/n/41854
+|title=npl: "Stage 1 has a lot of weak teams, so I don't think going 3-0 is a surprise"
+|by=Sumljiv_Model
+|of=HLTV
+|player=npl
+|type=interview
+}}
+* {{teamIcon|heroic}} {{ExternalMediaLink
+|date=2025-06-05
+|link=https://www.hltv.org/n/41853
+|title=SunPayus: "I just want to be next to sAw until he kicks me from his team"
+|by=NER0
+|of=HLTV
+|player=SunPayus
+|type=interview
+}}
+* {{teamIcon|col}} {{ExternalMediaLink
+|date=2025-06-05
+|link=https://www.hltv.org/n/41862
+|title=Grim: "All of us should feel bad and reflect on this during the break"
+|by=Sumljiv_Model
+|of=HLTV
+|player=Grim
+|type=interview
+}}
+* {{teamIcon|og}} {{ExternalMediaLink
+|date=2025-06-06
+|link=https://www.hltv.org/n/41864
+|title=Chr1zn: "It's nice to win here, but I'd be lying if I said I didn't look at the VRS points every time"
+|by=Sumljiv_Model
+|of=HLTV
+|player=Chr1zn
+|type=interview
+}}
+* {{teamIcon|betboom}} {{ExternalMediaLink
+|date=2025-06-06
+|link=https://www.hltv.org/n/41868
+|title=Boombl4: "When we play versus tier-one teams Ax1Le will show his experience"
+|by=NER0
+|of=HLTV
+|player=Boombl4
+|type=interview
+}}
+* {{teamIcon|lvg}} {{ExternalMediaLink
+|date=2025-06-06
+|link=https://www.hltv.org/n/41874
+|title=C4LLM3SU3: "We hope TYLOO get into Stage 2 so we can prove that Asian CS isn't crap"
+|by=Sumljiv_Model
+|of=HLTV
+|player=C4LLM3SU3
+|type=interview
+}}
+* {{teamIcon|wildcard}} {{ExternalMediaLink
+|date=2025-06-06
+|link=https://www.hltv.org/n/41878
+|title=Sonic on Peeping rumors: "You don't know if you can trust the people around you who say you can trust them"
+|by=NER0
+|of=HLTV
+|player=Sonic
+|playerlink=Sonic (South African player)
+|type=interview
+}}
+<!--
+* {{teamIcon|}} {{ExternalMediaLink
+|date=2025-06-XX
+|link=
+|title=
+|by=
+|of=HLTV
+|player=
+|type=interview
+}}
+-->
+
+=====BLAST=====
+* {{teamIcon|nrg}} {{ExternalMediaLink
+|date=2025-05-26
+|link=https://blast.tv/cs/news/nitr0-in-na-its-probably-the-worst-its-ever-been
+|title=nitr0: "In NA it's probably the worst it's ever been"
+|of=BLAST
+|player=nitr0
+|type=interview
+}}
+* {{teamIcon|wildcard}} {{ExternalMediaLink
+|date=2025-05-28
+|link=https://blast.tv/cs/news/stanislaw-on-facing-metizport
+|title=stanislaw on facing Metizport: "susp's twin brother is on the team, so we're going to take them down for him"
+|of=BLAST
+|player=stanislaw
+|type=interview
+}}
+* {{teamIcon|og}} {{ExternalMediaLink
+|date=2025-05-29
+|link=https://blast.tv/cs/news/chr1zn-its-nice-that-nicoodoz-can-rifle-and-not-be-a-burden
+|title=Chr1zN: "It's really nice that nicoodoz can rifle and not be a burden"
+|of=BLAST
+|player=Chr1zN
+|type=interview
+}}
+* {{teamIcon|imp}} {{ExternalMediaLink
+|date=2025-05-29
+|link=https://blast.tv/cs/news/zakk-and-vini-furia-and-sk-are-like-gryffindoor-and-slytherin
+|title=zakk and VINI: "FURIA and the old FalleN teams are like Gryffindoor and Slytherin"
+|of=BLAST
+|player=zakk
+|player2=VINI
+|type=interview
+}}
+* {{teamIcon|metizport}} {{ExternalMediaLink
+|date=2025-05-30
+|link=http://blast.tv/cs/news/hampus-you-could-put-three-top-swedish-teams-together
+|title=hampus: "You could put three top Swedish teams together"
+|of=BLAST
+|player=hampus
+|type=interview
+}}
+* {{teamIcon|b8}} {{ExternalMediaLink
+|date=2025-05-30
+|link=https://blast.tv/cs/news/npl-maybe-well-have-major-aura-and-make-it-to-playoffs
+|title=npl: "Maybe we'll have the Major aura and make it all the way to playoffs"
+|of=BLAST
+|player=npl
+|type=interview
+}}
+* {{teamIcon|col}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://blast.tv/cs/news/nicx-im-playing-tier-one-games-but-i-dont-know-if-im-tier-one
+|title=nicx: "I'm playing tier one games but I don't know if I'm a tier one player yet"
+|of=BLAST
+|player=nicx
+|type=interview
+}}
+* {{teamIcon|betboom}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://blast.tv/cs/news/boombl4-it-will-be-a-great-story
+|title=Boombl4: "It will be a great story for us here"
+|of=BLAST
+|player=Boombl4
+|type=interview
+}}
+* {{teamIcon|metizport}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://blast.tv/cs/news/isak-it-was-more-outside-of-the-game-issues-than-inside-of-the-game
+|title=isak: "It was more outside of the game issues than inside of the game"
+|of=BLAST
+|player=isak
+|type=interview
+}}
+* {{teamIcon|heroic}} {{ExternalMediaLink
+|date=2025-06-04
+|link=https://blast.tv/cs/news/xfloud-i-felt-like-i-would-cook
+|title=xfl0ud on his Major performances: "I felt like I would cook a little bit"
+|of=BLAST
+|player=xfl0ud
+|type=interview
+}}
+* {{teamIcon|og}} {{ExternalMediaLink
+|date=2025-06-06
+|link=https://blast.tv/cs/news/f1ku-playoffs-may-be-possible
+|title=F1KU: "If we get into the flow then playoffs may be possible"
+|of=BLAST
+|player=F1KU
+|type=interview
+}}
+<!--
+* {{teamIcon|}} {{ExternalMediaLink
+|date=2025-06-XX
+|link=
+|title=
+|of=BLAST
+|player=
+|type=interview
+}}
+-->
+
+=====Dust2.us=====
+* {{teamIcon|wildcard}} {{ExternalMediaLink
+|date=2025-06-02
+|link=https://www.dust2.us/news/62009/susp-on-starting-in-stage-1-its-easier-to-come-into-the-major-if-you-start-off-playing-against-these-tier-2-3-teams
+|title=susp on starting in Stage 1: "It's easier to come into the Major if you start off playing against these tier 2/3 teams"
+|by=Mnmzzz
+|of=Dust2.us
+|player=susp
+|type=interview
+}}
+* {{teamIcon|col}} {{ExternalMediaLink
+|date=2025-06-02
+|link=https://www.dust2.us/news/62013/cxzi-on-facing-og-in-major-debut-to-be-honest-i-havent-watched-them
+|title=Cxzi on facing OG in Major debut: "To be honest, I haven't watched them"
+|by=Mnmzzz
+|of=Dust2.us
+|player=cxzi
+|type=interview
+}}
+* {{teamIcon|metizport}} {{ExternalMediaLink
+|date=2025-06-02
+|link=https://www.dust2.us/news/62017/adamb-on-facing-his-brother-susp-it-matters-so-much-for-us-both
+|title=adamb on facing his brother susp: "It matters so much for us both"
+|by=Mnmzzz
+|of=Dust2.us
+|player=adamb
+|type=interview
+}}
+* {{teamIcon|nrg}} {{ExternalMediaLink
+|date=2025-06-02
+|link=https://www.dust2.us/news/62022/nitr0-i-see-a-lot-of-people-doubting-us-and-that-fuels-me-even-more
+|title=nitr0: "I see a lot of people doubting us and that fuels me even more"
+|by=Mnmzzz
+|of=Dust2.us
+|player=nitr0
+|type=interview
+}}
+* {{teamIcon|lvg}} {{ExternalMediaLink
+|date=2025-06-02
+|link=https://www.dust2.us/news/62016/c4llm3su3-we-dont-want-to-let-our-followers-down-so-theres-some-pressure
+|title=C4LLM3SU3: "We don't want to let our followers down, so there's some pressure"
+|by=Mnmzzz
+|of=Dust2.us
+|player=C4LLM3SU3
+|type=interview
+}}
+* {{teamIcon|col}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://www.dust2.us/news/62048/jt-our-team-struggled-to-get-into-the-game-at-the-beginning-and-nicoodoz-took-full-advantage-of-that
+|title=JT: "Our team struggled to get into the game at the beginning and nicoodoz took full advantage of that"
+|by=Mnmzzz
+|of=Dust2.us
+|player=JT
+|type=interview
+}}
+* {{teamIcon|nrg}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://www.dust2.us/news/62071/osee-if-we-falter-in-just-one-aspect-these-top-level-teams-will-punish-you-every-time
+|title=oSee: "If we falter in just one aspect, these top level teams will punish you every time"
+|by=Mnmzzz
+|of=Dust2.us
+|player=oSee
+|type=interview
+}}
+* {{teamIcon|wildcard}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://www.dust2.us/news/62066/sonic-its-honestly-surprising-that-metizport-chose-inferno-but-were-prepared-for-anything
+|title=Sonic: "It's honestly surprising that Metizport chose Inferno, but, we're prepared for anything"
+|by=Mnmzzz
+|of=Dust2.us
+|player=Sonic
+|type=interview
+}}
+* {{teamIcon|col}} {{ExternalMediaLink
+|date=2025-06-04
+|link=https://www.dust2.us/news/62100/grim-were-struggling-right-now-with-a-lack-of-composure-in-some-rounds
+|title=Grim: "We're struggling right now with a lack of composure in some rounds"
+|by=Mnmzzz
+|of=Dust2.us
+|player=Grim
+|type=interview
+}}
+* {{teamIcon|wildcard}} {{ExternalMediaLink
+|date=2025-06-04
+|link=https://www.dust2.us/news/62083/stanislaw-credits-vins-for-jba-deagle-4k-maybe-he-had-a-feeling-jba-could-make-some-magic-happen
+|title=stanislaw credits vinS for JBa Deagle 4K: "Maybe he had a feeling JBa could make some magic happen"
+|by=Mnmzzz
+|of=Dust2.us
+|player=stanislaw
+|type=interview
+}}
+* {{teamIcon|nrg}} {{ExternalMediaLink
+|date=2025-06-04
+|link=https://www.dust2.us/news/62133/hext-we-scrim-complexity-a-lot-and-the-majority-of-the-time-we-are-winning
+|title=HexT: "We scrim Complexity a lot and the majority of the time we are winning"
+|by=Mnmzzz
+|of=Dust2.us
+|player=HexT
+|type=interview
+}}
+* {{teamIcon|wildcard}} {{ExternalMediaLink
+|date=2025-06-04
+|link=https://www.dust2.us/news/62139/vins-b8-were-totally-ape-style-they-were-better
+|title=vinS: "B8 were totally ape style, they were better"
+|by=Mnmzzz
+|of=Dust2.us
+|player=vinS
+|type=interview
+}}
+* {{teamIcon|col}} {{ExternalMediaLink
+|date=2025-06-05
+|link=https://www.dust2.us/news/62170/jt-if-you-cant-get-out-of-stage-1-of-the-32-team-major-you-just-basically-dont-deserve-to-be-there
+|title=JT: "If you can't get out of Stage 1 of the 32-team Major, you just basically don't deserve to be there"
+|by=Mnmzzz
+|of=Dust2.us
+|player=JT
+|type=interview
+}}
+* {{teamIcon|heroic}} {{ExternalMediaLink
+|date=2025-06-05
+|link=https://www.dust2.us/news/62177/yxngstxr-wants-to-play-faze-in-stage-2-since-s1mple-said-we-are-bots-i-need-to-talk-shit-back
+|title=yxngstxr wants to play FaZe in Stage 2: "Since s1mple said we are bots, I need to talk shit back"
+|by=Mnmzzz
+|of=Dust2.us
+|player=yxngstxr
+|type=interview
+}}
+* {{teamIcon|nrg}} {{ExternalMediaLink
+|date=2025-06-05
+|link=https://www.dust2.us/news/62188/jeorge-to-put-it-simply-we-played-awful
+|title=Jeorge: "To put it simply, we played awful"
+|by=Mnmzzz
+|of=Dust2.us
+|player=Jeorge
+|type=interview
+}}
+* {{teamIcon|wildcard}} {{ExternalMediaLink
+|date=2025-06-06
+|link=https://www.dust2.us/news/62197/jba-everybody-is-beatable-in-this-stage-especially-the-teams-that-we-can-play-tomorrow
+|title=JBa: "Everybody is beatable in this stage, especially the teams that we can play tomorrow"
+|by=Mnmzzz
+|of=Dust2.us
+|player=JBa
+|type=interview
+}}
+* {{teamIcon|nrg}} {{ExternalMediaLink
+|date=2025-06-06
+|link=https://www.dust2.us/news/62228/nitr0-our-map-pool-wasnt-deep-enough-and-we-didnt-improve-enough-to-make-stage-two
+|title=nitr0: "Our map pool wasn't deep enough and we didn't improve enough to make Stage Two"
+|by=Mnmzzz
+|of=Dust2.us
+|player=nitr0
+|type=interview
+}}
+* {{teamIcon|wildcard}} {{ExternalMediaLink
+|date=2025-06-06
+|link=https://www.dust2.us/news/62235/phzy-it-just-feels-like-it-all-fell-apart
+|title=phzy: "It just feels like it all fell apart"
+|by=Mnmzzz
+|of=Dust2.us
+|player=phzy
+|type=interview
+}}
+* {{teamIcon|col}} {{ExternalMediaLink
+|date=2025-06-23
+|link=https://www.dust2.us/news/62963/grim-i-think-hallzerks-a-top-20-player-this-year
+|title=Grim: "I think hallzerk's a top 20 player this year"
+|by=Mnmzzz
+|of=Dust2.us
+|player=Grim
+|type=interview
+}}
+<!--
+* {{teamIcon|}} {{ExternalMediaLink
+|date=2025-06-XX
+|link=
+|title=
+|by=
+|of=Dust2.us
+|player=
+|type=interview
+}}
+-->
+
+=====Dust2.dk=====
+* {{teamIcon|nrg}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://www.dust2.dk/nyheder/62043/br0-nyder-skatteprocenten-og-vejret-i-usa
+|title=br0 nyder skatteprocenten og vejret i USA
+|language=dk
+|trans_title=br0 enjoys the tax rate and the weather in the USA
+|by=unclejakes
+|of=Dust2.dk
+|player=br0
+|type=interview
+}}
+* {{teamIcon|og}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://www.dust2.dk/nyheder/62037/chr1zn-droemmer-om-arenaen-man-maa-gerne-sigte-hoejt
+|title=Chr1zN drømmer om arenaen: "Man må gerne sigte højt"
+|language=dk
+|trans_title=Chr1zN dreams of the arena: "You should aim high"
+|by=unclejakes
+|of=Dust2.dk
+|player=Chr1zN
+|type=interview
+}}
+* {{teamIcon|fq}} {{ExternalMediaLink
+|date=2025-06-04
+|link=https://www.dust2.dk/nyheder/62108/regali-var-taet-paa-at-miste-troen-lad-mig-finde-eksamenspapirene-fra-gymnasiet-frem
+|title=regali var tæt på at miste troen: "Lad mig finde eksamenspapirene fra gymnasiet frem"
+|trans_title=regali was close to losing faith: "Let me find the exam papers from high school"
+|by=unclejakes
+|of=Dust2.dk
+|player=regali
+|type=interview
+}}
+* {{teamIcon|og}} {{ExternalMediaLink
+|date=2025-06-05
+|link=https://www.dust2.dk/nyheder/62184/buzz-interview-nicoodoz-var-et-fucking-monster
+|title=Buzz-interview: "nicoodoz var et fucking monster"
+|language=dk
+|trans_title=Buzz interview: "nicodoz was a fucking monster"
+|by=unclejakes
+|of=Dust2.dk
+|player=Buzz
+|type=interview
+}}
+<!--
+* {{teamIcon|}} {{ExternalMediaLink
+|date=2025-06-XX
+|link=
+|title=
+|by=
+|of=Dust2.dk
+|player=
+|type=interview
+}}
+-->
+
+=====Dust2.com.br=====
+* {{TeamIcon|imp}} {{ExternalMediaLink
+|date=2025-06-02
+|link=https://www.dust2.com.br/noticias/62007/vini-nao-ve-nenhum-bicho-papao-no-stage-1-do-major
+|title=VINI não vê "nenhum bicho papão" no Stage 1 do Major
+|language=ptbr
+|trans_title=VINI sees "no bogeyman" in Stage 1 of the Major
+|by=Roque Marques
+|of=Dust2.com.br
+|player=VINI
+|type=interview
+}}
+* {{TeamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-02
+|link=https://www.dust2.com.br/noticias/62021/polemica-nao-trouxe-pressao-para-legacy-no-major-diz-lux
+|title=Polêmica não trouxe pressão para Legacy no Major, diz lux
+|language=ptbr
+|trans_title=Controversy did not bring pressure to Legacy at the Major, says lux
+|by=Roque Marques
+|of=Dust2.com.br
+|player=lux
+|type=interview
+}}
+* {{TeamIcon|fluxo}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://www.dust2.com.br/noticias/62035/em-nova-realidade-art-celebra-volta-ao-major-nao-e-um-campeonato-qualquer
+|title=Em "nova realidade", arT celebra volta ao Major: "Não é um campeonato qualquer"
+|language=ptbr
+|trans_title=In a "new reality", arT celebrates his return to the Major: "It's not just any championship"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=arT
+|type=interview
+}}
+* {{TeamIcon|imp}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://www.dust2.com.br/noticias/62053/zakk-diz-que-ansiedade-atrapalhou-imperial-na-estreia
+|title=zakk diz que ansiedade atrapalhou Imperial na estreia
+|language=ptbr
+|trans_title=zakk says anxiety got in the way of Imperial's debut
+|by=Roque Marques
+|of=Dust2.com.br
+|player=zakk
+|type=interview
+}}
+* {{TeamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://www.dust2.com.br/noticias/62060/latto-apos-derrota-para-lynn-vision-o-jogo-e-de-bala-e-nao-estavamos-muito-bem
+|title=latto após derrota para Lynn Vision: "O jogo é de bala e não estávamos muito bem"
+|language=ptbr
+|trans_title=latto after defeat to Lynn Vision: "The game was a bullet and we weren't very good"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=latto
+|type=interview
+}}
+* {{TeamIcon|fluxo}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://www.dust2.com.br/noticias/62073/piriajr-destaca-adversario-em-derrota-o-cara-nos-amassou
+|title=piriajr destaca adversário em derrota: "O cara nos amassou"
+|language=ptbr
+|trans_title=piriajr highlights opponent in defeat: "The guy crushed us"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=piriajr
+|type=interview
+}}
+* {{TeamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://www.dust2.com.br/noticias/62089/saadzin-quer-legacy-mais-solta-e-mais-calma-para-sequencia-do-major
+|title=saadzin quer Legacy "mais solta e mais calma" para sequência do Major
+|language=ptbr
+|trans_title=saadzin wants Legacy to be "looser and calmer" for Major sequel
+|by=Roque Marques
+|of=Dust2.com.br
+|player=saadzin
+|type=interview
+}}
+* {{TeamIcon|fluxo}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://www.dust2.com.br/noticias/62092/kye-pede-mais-calma-para-fluxo-no-major
+|title=kye pede mais calma para Fluxo no Major
+|language=ptbr
+|trans_title=kye asks Fluxo to be calmer at the Major
+|by=Roque Marques
+|of=Dust2.com.br
+|player=kye
+|type=interview
+}}
+* {{TeamIcon|imp}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://www.dust2.com.br/noticias/62094/noway-se-surpreende-com-0-2-nos-nao-jogamos-assim-nao-somos-esse-time
+|title=noway se surpreende com 0-2: "Nós não jogamos assim, não somos esse time"
+|language=ptbr
+|trans_title=noway surprised by 0-2: "We don't play like that, we're not that team"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=noway
+|type=interview
+}}
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2025-06-04
+|link=https://www.dust2.com.br/noticias/62107/campeao-em-2018-stewie2k-tem-sentimento-agridoce-com-major-nos-eua
+|title=Campeão em 2018, Stewie2K tem "sentimento agridoce" com Major nos EUA
+|trans_title=2018 Champion Stewie2K Has "Bittersweet Feeling" About US Major
+|by=vhporto
+|of=Dust2.com.br
+|player=Stewie2K
+|type=interview
+}}
+* {{TeamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-04
+|link=https://www.dust2.com.br/noticias/62120/tomara-que-a-pressao-de-ser-eliminado-ajude-o-nosso-time-diz-lux
+|title="Tomara que a pressão de ser eliminado ajude o nosso time", diz lux
+|language=ptbr
+|trans_title="Hopefully the pressure of being eliminated will help our team," says lux
+|by=Roque Marques
+|of=Dust2.com.br
+|player=lux
+|type=interview
+}}
+* {{TeamIcon|imp}} {{ExternalMediaLink
+|date=2025-06-04
+|link=https://www.dust2.com.br/noticias/62148/try-comemora-1-vitoria-no-major-feliz-pela-minha-familia-e-pela-argentina
+|title=try comemora 1ª vitória no Major: "Feliz pela minha família e pela Argentina"
+|language=ptbr
+|trans_title=try celebrates 1st Major victory: "Happy for my family and for Argentina"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=try
+|type=interview
+}}
+* {{TeamIcon|fluxo}} {{ExternalMediaLink
+|date=2025-06-04
+|link=https://www.dust2.com.br/noticias/62150/mlhzin-tem-experiencia-boa-no-major-mas-admite-sair-0-3-era-algo-que-nao-cogitavamos
+|title=mlhzin tem "experiência boa" no Major , mas admite: "Sair 0-3 era algo que não cogitávamos"
+|language=ptbr
+|trans_title=mlhzin has "good experience" in the Major, but admits: "Leaving 0-3 was something we didn't consider"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=mlhzin
+|type=interview
+}}
+* {{TeamIcon|imp}} {{ExternalMediaLink
+|date=2025-06-05
+|link=https://www.dust2.com.br/noticias/62178/chay-avalia-imperial-se-falarmos-que-estamos-satisfeitos-estariamos-mentindo
+|title=chay avalia Imperial: "Se falarmos que estamos satisfeitos, estaríamos mentindo"
+|language=ptbr
+|trans_title=chay evaluates Imperial: "If we say we are satisfied, we would be lying"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=chay
+|type=interview
+}}
+* {{TeamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-05
+|link=https://www.dust2.com.br/noticias/62193/legacy-vai-com-sangue-no-olho-para-vaga-diz-dumau
+|title=Legacy vai com "sangue no olho" para vaga, diz dumau
+|language=ptbr
+|trans_title=Legacy goes with "blood in the eye" for the spot, says dumau
+|by=Roque Marques
+|of=Dust2.com.br
+|player=dumau
+|type=interview
+}}
+* {{TeamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-06
+|link=https://www.dust2.com.br/noticias/62244/n1ssim-sobre-momento-da-legacy-no-major-nao-sei-qual-e-o-limite
+|title=n1ssim sobre momento da Legacy no Major: "Não sei qual é o limite"
+|language=ptbr
+|trans_title=n1ssim on Legacy's moment at the Major: "I don't know what the limit is"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=n1ssim
+|type=interview
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2025-06-XX
+|link=
+|title=
+|language=
+|trans_title=
+|by=
+|of=Dust2.com.br
+|player=
+|type=interview
+}}
+-->
+
+=====bo3.gg=====
+* {{teamIcon|heroic}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://bo3.gg/news/exclusive-sunpayus-chinggis-warriors-can-surprise-a-lot-of-teams
+|title=SunPayus: “Chinggis Warriors can surprise a lot of teams”
+|by=Yare
+|of=bo3.gg
+|player=SunPayus
+|type=interview
+}}
+* {{teamIcon|b8}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://bo3.gg/news/exclusive-alex666-we-always-play-until-the-end-and-remain-calm
+|title=alex666: “We always play to the end and stay calm”
+|by=Yare
+|of=bo3.gg
+|player=alex666
+|type=interview
+}}
+* {{teamIcon|b8}} {{ExternalMediaLink
+|date=2025-06-05
+|link=https://bo3.gg/news/exclusive-kensizor-we-came-to-the-major-just-to-play-to-show-the-maximum-and-make-the-playoffs
+|title=kensizor: "We came to the Major to just play, give our best, and make it to the playoffs"
+|by=Yare
+|of=bo3.gg
+|player=kensizor
+|type=interview
+}}
+* {{teamIcon|heroic}} {{ExternalMediaLink
+|date=2025-06-05
+|link=https://bo3.gg/news/exclusive-lnz-on-major-stage-2-it-would-be-super-hyped-to-play-faze-in-the-first-game
+|title=LNZ on Major Stage 2: "It would be super hyped to play FaZe in the first game"
+|by=Yare
+|of=bo3.gg
+|player=LNZ
+|type=interview
+}}
+
+====Stage 2====
+=====HLTV=====
+* {{teamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-06
+|link=https://www.hltv.org/n/41876
+|title=s1mple: "karrigan reminds me of Zeus in 2018"
+|by=NER0
+|of=HLTV
+|player=s1mple
+|type=interview
+}}
+* {{teamIcon|falcons}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://www.hltv.org/n/41875
+|title=m0NESY: "What am I thinking now? Just to start the Major already"
+|by=NER0
+|of=HLTV
+|player=m0NESY
+|type=interview
+}}
+* {{teamIcon|vp}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://www.hltv.org/n/41879
+|title=FL4MUS: "It's the shittiest season I've ever played, but I hope I will show I can play the game"
+|by=NER0
+|of=HLTV
+|player=FL4MUS
+|type=interview
+}}
+* {{teamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://www.hltv.org/n/41871
+|title=nqz: "People aren't looking at us like a big threat at the Major. That's how we like to play"
+|by=NER0
+|of=HLTV
+|player=nqz
+|type=interview
+}}
+* {{teamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://www.hltv.org/n/41888
+|title=saadzin: "When I came to the team dumau was the first guy to give me the confidence"
+|by=NER0
+|of=HLTV
+|player=saadzin
+|type=interview
+}}
+* {{teamIcon|lvg}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://www.hltv.org/n/41891
+|title=z4kr on beating Falcons: "Their names were on our path of learning CS"
+|by=NER0
+|of=HLTV
+|player=z4kr
+|type=interview
+}}
+* {{teamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://www.hltv.org/n/41889
+|title=biguzera: "If we talk about it right now, of course we would choose to get dgt sooner"
+|by=Sumljiv_Model
+|of=HLTV
+|player=biguzera
+|type=interview
+}}
+* {{teamIcon|furia}} {{ExternalMediaLink
+|date=2025-06-08
+|link=https://www.hltv.org/n/41894
+|title=yuurih: "When I see molodoy playing, it's almost like m0NESY, some players like that"
+|by=NER0
+|of=HLTV
+|player=yuurih
+|type=interview
+}}
+* {{teamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-08
+|link=https://www.hltv.org/n/41897
+|title=lux jokes: "Stage 1 was too difficult, Stage 2 was easy"
+|by=Sumljiv_Model
+|of=HLTV
+|player=lux
+|type=interview
+}}
+* {{teamIcon|vp}} {{ExternalMediaLink
+|date=2025-06-08
+|link=https://www.hltv.org/n/41898
+|title=electroNic: "My progress as an in-game leader is colossal, ever since I became one"
+|by=NER0
+|of=HLTV
+|player=electroNic
+|type=interview
+}}
+* {{teamIcon|falcons}} {{ExternalMediaLink
+|date=2025-06-09
+|link=https://www.hltv.org/n/41911
+|title=NiKo: "It's just so unacceptable to drop the ball in such a crucial moment from a team like ours"
+|by=Sumljiv_Model
+|of=HLTV
+|player=NiKo
+|type=interview
+}}
+* {{teamIcon|nemiga}} {{ExternalMediaLink
+|date=2025-06-10
+|link=https://www.hltv.org/n/41905
+|title=zweih: "I saw FL4MUS leaving Nemiga and went, 'whatever, I will message boX'"
+|by=NER0
+|of=HLTV
+|player=zweih
+|type=interview
+}}
+* {{teamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-10
+|link=https://www.hltv.org/n/41907
+|title=snow: "I hope I can stay with this emotion my entire life. I like to be happy playing"
+|by=NER0
+|of=HLTV
+|player=snow
+|type=interview
+}}
+* {{teamIcon|3dmax}} {{ExternalMediaLink
+|date=2025-06-10
+|link=https://www.hltv.org/n/41914
+|title=Maka: "Watching the Falcons game put me in a little bit of stress"
+|by=Sumljiv_Model
+|of=HLTV
+|player=Maka
+|type=interview
+}}
+* {{teamIcon|nemiga}} {{ExternalMediaLink
+|date=2025-06-10
+|link=https://www.hltv.org/n/41921
+|title=khaN: "zweih is a full monster blyat, carrying the game. He's motivating me with his calmness"
+|by=NER0
+|of=HLTV
+|player=khaN
+|type=interview
+}}
+* {{teamIcon|lvg}} {{ExternalMediaLink
+|date=2025-06-11
+|link=https://www.hltv.org/n/41923
+|title=GUM: "Every time <nowiki>[</nowiki>I think I'm gonna give up<nowiki>]</nowiki>, something tells me, 'you need to just work that little bit harder'"
+|by=NER0
+|of=HLTV
+|player=Gum
+|type=interview
+}}
+* {{teamIcon|heroic}} {{ExternalMediaLink
+|date=2025-06-11
+|link=https://www.hltv.org/n/41920
+|title=sAw on leaving HEROIC: "The positive is that I feel the team has been left in a good place"
+|by=Sumljiv_Model
+|of=HLTV
+|player=sAw
+|type=interview
+}}
+<!--
+* {{teamIcon|}} {{ExternalMediaLink
+|date=2025-06-XX
+|link=
+|title=
+|by=
+|of=HLTV
+|player=
+|type=interview
+}}
+-->
+
+=====BLAST=====
+* {{teamIcon|m80}} {{ExternalMediaLink
+|date=2025-06-03
+|link=https://blast.tv/cs/news/s1n-playing-wtih-five-germans-would-be-cool
+|title=s1n: "Playing with five German nationals is something that would be cool"
+|of=BLAST
+|player=s1n
+|type=interview
+}}
+* {{teamIcon|vp}} {{ExternalMediaLink
+|date=2025-06-04
+|link=https://blast.tv/cs/news/electronic-the-main-problem-is-that-we-have-a-lot-of-aggro-players
+|title=electroNic: "That's the main problem for our team, we have a lot of aggro players"
+|of=BLAST
+|player=electroNic
+|type=interview
+}}
+* {{teamIcon|falcons}} {{ExternalMediaLink
+|date=2025-06-04
+|link=https://blast.tv/cs/news/niko-better-chance-to-take-vitality-in-a-bo3
+|title=NiKo: "We have a better chance to take Vitality in a BO3"
+|of=BLAST
+|player=NiKo
+|type=interview
+}}
+* {{teamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-05
+|link=http://blast.tv/cs/news/biguzera-i-feel-that-the-young-players-arent-improving-in-brazil
+|title=biguzera: "I just feel that the young players aren't improving in Brazil"
+|of=BLAST
+|player=biguzera
+|type=interview
+}}
+* {{teamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-05
+|link=https://blast.tv/cs/news/frozen-you-want-to-prove-to-s1mple
+|title=frozen: You want to prove to s1mple that you're worth his time"
+|of=BLAST
+|player=frozen
+|type=interview
+}}
+* {{teamIcon|furia}} {{ExternalMediaLink
+|date=2025-06-06
+|link=https://blast.tv/cs/news/yekindar-maybe-im-naive
+|title=YEKINDAR: "Maybe I'm naive, but I truly believe we can win the Major"
+|of=BLAST
+|player=YEKINDAR
+|type=interview
+}}
+* {{teamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://blast.tv/cs/news/s1mple-on-doubters-i-dont-need-to-say-anything
+|title=s1mple on his doubters: "I don't need to say anything I'll just show them in the server"
+|of=BLAST
+|player=s1mple
+|type=interview
+}}
+* {{teamIcon|falcons}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://blast.tv/cs/news/zonic-winning-a-cs2-major-is-one-of-my-final-tasks
+|title=zonic: "Winning a CS2 Major is one of my final tasks"
+|of=BLAST
+|player=zonic
+|type=interview
+}}
+* {{teamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://blast.tv/cs/news/elige-when-were-playing-like-this-we-can-beat-anyone
+|title=EliGE: "When we're playing like this we can beat anyone"
+|of=BLAST
+|player=EliGE
+|type=interview
+}}
+* {{teamIcon|heroic}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://blast.tv/cs/news/lnz-everyone-wants-to-make-it-further
+|title=LNZ: "Everyone wants to make it further even if they're going to be here next season or not"
+|of=BLAST
+|player=LNZ
+|type=interview
+}}
+* {{teamIcon|lvg}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://blast.tv/cs/news/c4llm3su3-on-win-over-falcons
+|title=C4LLM3SU3 on win over Falcons: "Our coach did a lot of preparation and 90% of it was correct"
+|of=BLAST
+|player=C4LLM3SU3
+|type=interview
+}}
+* {{teamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-08
+|link=https://blast.tv/cs/news/dumau-i-dont-care-about-best-in-brazil
+|title=dumau: "I don't care about being the best in Brazil, I want to be the best in the world"
+|of=BLAST
+|player=dumau
+|type=interview
+}}
+* {{teamIcon|og}} {{ExternalMediaLink
+|date=2025-06-08
+|link=https://blast.tv/cs/news/buzz-we-didnt-even-expect-to-be-at-the-major
+|title=Buzz: "We didn't even expect to be at the Major"
+|of=BLAST
+|player=Buzz
+|type=interview
+}}
+* {{teamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-11
+|link=https://blast.tv/cs/news/neo-third-times-the-charm
+|title=NEO on potentially winning the Major: "Third time's the charm"
+|of=BLAST
+|player=NEO
+|type=interview
+}}
+<!--
+* {{teamIcon|}} {{ExternalMediaLink
+|date=2025-06-XX
+|link=
+|title=
+|by=
+|of=BLAST
+|player=
+|type=interview
+}}
+-->
+
+=====Dust2.us=====
+* {{teamIcon|m80}} {{ExternalMediaLink
+|date=2025-06-06
+|link=https://www.dust2.us/news/62222/swisher-on-qualifying-via-vrs-theres-no-sudden-surge-of-emotion-like-when-you-win-the-qualifier
+|title=Swisher on qualifying via VRS: "There's no sudden surge of emotion like when you win the qualifier"
+|by=Mnmzzz
+|of=Dust2.us
+|player=Swisher
+|type=interview
+}}
+* {{teamIcon|furia}} {{ExternalMediaLink
+|date=2025-06-06
+|link=https://www.dust2.us/news/62234/fallen-i-treat-yekindar-as-someone-whos-going-to-stay-with-us-for-longer
+|title=FalleN: "I treat YEKINDAR as someone who's going to stay with us for longer"
+|by=Mnmzzz
+|of=Dust2.us
+|player=FalleN
+|type=interview
+}}
+* {{teamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://www.dust2.us/news/62253/elige-on-s1mple-csgo-s1mple-was-a-god-and-i-think-hes-very-close-to-that
+|title=EliGE on s1mple: "CS:GO s1mple was a god and I think he's very close to that"
+|by=Mnmzzz
+|of=Dust2.us
+|player=ELiGE
+|type=interview
+}}
+* {{teamIcon|falcons}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://www.dust2.us/news/62259/niko-on-the-vrs-invite-system-its-definitely-not-optimal
+|title=NiKo on the VRS invite system: "It's definitely not optimal"
+|by=Mnmzzz
+|of=Dust2.us
+|player=NiKo
+|type=interview
+}}
+* {{teamIcon|b8}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://www.dust2.us/news/62278/headtr1ck-it-feels-great-that-were-kind-of-the-ukrainian-national-team-here
+|title=headtr1ck: "It feels great that we're kind of the Ukrainian national team here"
+|by=Mnmzzz
+|of=Dust2.us
+|player=headtr1ck
+|type=interview
+}}
+* {{teamIcon|m80}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://www.dust2.us/news/62296/dephh-its-on-individuals-stepping-up-in-their-moments-when-they-need-to
+|title=dephh: "It's on individuals stepping up in their moments when they need to"
+|by=Mnmzzz
+|of=Dust2.us
+|player=dephh
+|type=interview
+}}
+* {{teamIcon|m80}} {{ExternalMediaLink
+|date=2025-06-08
+|link=https://www.dust2.us/news/62325/lake-on-why-he-didnt-play-well-vs-tyloo-it-was-more-like-i-was-playing-csgo
+|title=Lake on why he didn't play well vs. TYLOO: "It was more like I was playing CS:GO"
+|by=Mnmzzz
+|of=Dust2.us
+|player=Lake
+|type=interview
+}}
+* {{teamIcon|lvg}} {{ExternalMediaLink
+|date=2025-06-08
+|link=https://www.dust2.us/news/62322/c4llm3su3-after-smashing-falcons-chinese-teams-are-super-underestimated
+|title=C4LLM3SU3 after smashing Falcons: "Chinese teams are super underestimated"
+|by=Mnmzzz
+|of=Dust2.us
+|player=C4LLM3SU3
+|type=interview
+}}
+* {{teamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-08
+|link=https://www.dust2.us/news/62326/dumau-plays-down-controversy-with-bestia-people-misunderstood-what-i-said
+|title=dumau plays down controversy with BESTIA: "People misunderstood what I said"
+|by=Mnmzzz
+|of=Dust2.us
+|player=dumau
+|type=interview
+}}
+* {{teamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-08
+|link=https://www.dust2.us/news/62346/lux-on-legacys-victory-over-faze-ive-never-beat-a-team-of-this-caliber
+|title=lux on Legacy's victory over FaZe: "I've never beat a team of this caliber"
+|by=Mnmzzz
+|of=Dust2.us
+|player=lux
+|type=interview
+}}
+* {{teamIcon|falcons}} {{ExternalMediaLink
+|date=2025-06-09
+|link=https://www.dust2.us/news/62369/kyxsan-on-falcons-early-struggles-at-the-major-we-didnt-come-with-our-heads-ready
+|title=kyxsan on Falcons' early struggles at the Major: "We didn't come with our heads ready"
+|by=Mnmzzz
+|of=Dust2.us
+|player=kyxsan
+|type=interview
+}}
+* {{teamIcon|falcons}} {{ExternalMediaLink
+|date=2025-06-09
+|link=https://www.dust2.us/news/62397/niko-we-need-an-undeserved-break-after-such-an-underperformance-here
+|title=NiKo: "We need an undeserved break after such an underperformance here"
+|by=Mnmzzz
+|of=Dust2.us
+|player=NiKo
+|type=interview
+}}
+* {{teamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-10
+|link=https://www.dust2.us/news/62392/biguzera-i-want-to-go-to-playoffs-and-go-for-more
+|title=biguzera: "I want to go to playoffs and go for more"
+|by=Mnmzzz
+|of=Dust2.us
+|player=biguzera
+|type=interview
+}}
+* {{teamIcon|m80}} {{ExternalMediaLink
+|date=2025-06-10
+|link=https://www.dust2.us/news/62422/s1n-on-m80s-major-performance-you-could-argue-this-is-our-true-level
+|title=s1n on M80's Major performance: "You could argue this is our true level"
+|by=Mnmzzz
+|of=Dust2.us
+|player=s1n
+|type=interview
+}}
+* {{teamIcon|heroic}} {{ExternalMediaLink
+|date=2025-06-10
+|link=https://www.dust2.us/news/62435/saw-ahead-of-reported-move-to-g2-i-think-heroic-will-be-able-to-have-a-bright-future
+|title=sAw ahead of reported move to G2: "I think HEROIC will be able to have a bright future"
+|by=Mnmzzz
+|of=Dust2.us
+|player=sAw
+|type=interview
+}}
+* {{teamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-10
+|link=https://www.dust2.us/news/62454/elige-we-have-it-in-us-to-win-this-major
+|title=EliGE: "We have it in us to win this Major"
+|by=Mnmzzz
+|of=Dust2.us
+|player=EliGE
+|type=interview
+}}
+* {{teamIcon|lvg}} {{ExternalMediaLink
+|date=2025-06-11
+|link=https://www.dust2.us/news/62478/c4llm3su3-were-trying-to-break-tyloos-record-in-2018
+|title=C4LLM3SU3: "We're trying to break TYLOO's record in 2018"
+|by=Mnmzzz
+|of=Dust2.us
+|player=C4LLM3SU3
+|type=interview
+}}
+* {{teamIcon|3dmax}} {{ExternalMediaLink
+|date=2025-06-11
+|link=https://www.dust2.us/news/62479/ex3rcice-on-3dmaxs-recovery-after-iem-dallas-we-put-in-way-more-effort-than-we-had-been-before
+|title=Ex3rcice on 3DMAX's recovery after IEM Dallas: "We put in way more effort than we had been before"
+|by=Mnmzzz
+|of=Dust2.us
+|player=Ex3rcice
+|type=interview
+}}
+<!--
+* {{teamIcon|}} {{ExternalMediaLink
+|date=2025-06-XX
+|link=
+|title=
+|by=
+|of=Dust2.us
+|player=
+|type=interview
+}}
+-->
+
+=====Dust2.dk=====
+* {{teamIcon|falcons}} {{ExternalMediaLink
+|date=2025-06-09
+|link=https://www.dust2.dk/nyheder/62269/stort-teses-interview
+|title=Stort TeSeS-interview
+|language=dk
+|trans_title=Big TeSeS interview
+|by=DOMINA7HOR
+|of=Dust2.dk
+|player=TeSeS
+|type=interview
+}}
+
+=====Dust2.com.br=====
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-06
+|link=https://www.dust2.com.br/noticias/62227/dgt-comenta-comeco-na-pain-e-avisa-nao-estamos-no-major-so-para-assistir
+|title=dgt comenta começo na paiN e avisa: "Não estamos no Major só para assistir"
+|language=ptbr
+|trans_title=dgt comments on the start of paiN and warns: "We're not at the Major just to watch"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=dgt
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2025-06-06
+|link=https://www.dust2.com.br/noticias/62238/molodoy-brinca-com-molodovers-e-exalta-fallen-uma-lenda-ao-meu-lado
+|title=molodoy brinca com "molodovers" e exalta FalleN: "Uma lenda ao meu lado"
+|trans_title=molodoy jokes about "molodovers" and praises FalleN: "A legend by my side"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=molodoy
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://www.dust2.com.br/noticias/62257/brnz4n-estreia-em-majors-e-lembra-sticker-sem-jogar-nao-foi-tao-gratificante
+|title=brnz4n estreia em Majors e lembra sticker sem jogar: "Não foi tão gratificante"
+|language=ptbr
+|trans_title=brnz4n debuts in Majors and remembers sticker without playing: "It wasn't so rewarding"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=brnz4n
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://www.dust2.com.br/noticias/62288/kscerato-criamos-confianca-nesse-bootcamp
+|title=KSCERATO: "Criamos confiança nesse bootcamp"
+|language=ptbr
+|trans_title=KSCERATO: “We built trust at this bootcamp”
+|by=Roque Marques
+|of=Dust2.com.br
+|player=KSCERATO
+|type=interview
+}}
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://www.dust2.com.br/noticias/62292/snow-projeta-classico-contra-furia
+|title=Snow projeta clássico contra FURIA
+|language=ptbr
+|trans_title=Snow looks ahead to the derby against FURIA
+|by=Roque Marques
+|of=Dust2.com.br
+|player=Snow
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://www.dust2.com.br/noticias/62295/nossa-confianca-nao-pode-abaixar-por-causa-de-uma-derrota-diz-exit
+|title="Nossa confiança não pode abaixar por causa de uma derrota", diz exit
+|language=ptbr
+|trans_title="Our confidence cannot be lowered because of a defeat," says exit
+|by=Roque Marques
+|of=Dust2.com.br
+|player=exit
+|type=interview
+}}
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://www.dust2.com.br/noticias/62302/a-maioria-das-pessoas-esqueceu-quem-realmente-e-a-pain-diz-biguzera
+|title="A maioria das pessoas esqueceu quem realmente é a paiN", diz biguzera
+|language=ptbr
+|trans_title="Most people have forgotten who paiN really is," says biguzera
+|by=Roque Marques
+|of=Dust2.com.br
+|player=biguzera
+|type=interview
+}}
+* {{TeamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://www.dust2.com.br/noticias/62308/treinador-ve-crescimento-emocional-na-legacy
+|title=Treinador vê "crescimento emocional" na Legacy
+|language=ptbr
+|trans_title=Coach sees "emotional growth" at Legacy
+|by=Roque Marques
+|of=Dust2.com.br
+|player=chucky
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://www.dust2.com.br/noticias/62313/jnt-aponta-erros-do-mibr-no-major-o-problema-fomos-nos-nao-os-adversarios
+|title=jnt aponta erros do MIBR no Major: "O problema fomos nós, não os adversários"
+|language=ptbr
+|trans_title=jnt points out MIBR's mistakes at the Major: "The problem was us, not our opponents"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=jnt
+|type=interview
+}}
+* {{TeamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-08
+|link=https://www.dust2.com.br/noticias/62343/latto-explica-energia-da-legacy-todos-estao-apaixonados-pelo-jogo
+|title=latto explica energia da Legacy: "Todos estão apaixonados pelo jogo"
+|language=ptbr
+|trans_title=latto explains Legacy's energy: "Everyone is in love with the game"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=latto
+|type=interview
+}}
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-08
+|link=https://www.dust2.com.br/noticias/62353/nqz-espera-partida-divertida-contra-a-lynn-vision-freneticos
+|title=nqz espera "partida divertida" contra a Lynn Vision: "Frenéticos"
+|language=ptbr
+|trans_title=nqz expects "fun match" against Lynn Vision: "Excited"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=nqz
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2025-06-08
+|link=https://www.dust2.com.br/noticias/62354/lucaozy-estou-tentando-me-reencontrar-nao-acho-que-estou-jogando-bem
+|title=Lucaozy: "Estou tentando me reencontrar, não acho que estou jogando bem"
+|language=ptbr
+|trans_title=Lucaozy: "I'm trying to find myself again, I don't think I'm playing well"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=Lucaozy
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2025-06-09
+|link=https://www.dust2.com.br/noticias/62366/yekindar-fala-sobre-mentalidade-da-furia-magica-do-major-e-chance-de-permanencia
+|title=YEKINDAR fala sobre mentalidade da FURIA, mágica do Major e chance de permanência
+|trans_title=YEKINDAR talks about FURIA's mentality, the magic of the Major and the chances of staying
+|by=Roque Marques
+|of=Dust2.com.br
+|player=YEKINDAR
+|type=interview
+}}
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-09
+|link=https://www.dust2.com.br/noticias/62383/dav1deus-sou-bom-de-mira-e-nao-estava-conseguindo-fazer-minha-funcao
+|title=dav1deuS: "Sou bom de mira e não estava conseguindo fazer minha função"
+|language=ptbr
+|trans_title=dav1deuS: "I'm a good aimer but I wasn't able to do my job"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=dav1deuS
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2025-06-09
+|link=https://www.dust2.com.br/noticias/62398/fallen-sobre-trocas-minha-motivacao-veio-do-fato-de-que-quero-ser-campeao
+|title=FalleN sobre trocas: "Minha motivação veio do fato de que quero ser campeão"
+|language=ptbr
+|trans_title=FalleN on the switch: "My motivation came from the fact that I want to be a champion"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=FalleN
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2025-06-10
+|link=https://www.dust2.com.br/noticias/62400/saffee-pede-confianca-e-calma-para-mibr-em-dia-decisivo
+|title=saffee pede confiança e calma para MIBR em dia decisivo
+|language=ptbr
+|trans_title=saffee asks for confidence and calm for MIBR on a decisive day
+|by=Roque Marques
+|of=Dust2.com.br
+|player=saffee
+|type=interview
+}}
+* {{TeamIcon|lvg}} {{ExternalMediaLink
+|date=2025-06-10
+|link=https://www.dust2.com.br/noticias/62446/emiliaqaq-explica-motivo-de-comemoracoes-e-comenta-apoio-do-brasil
+|title=EmiliaQAQ explica motivo de comemorações e comenta apoio do Brasil
+|trans_title=EmiliaQAQ explains the reason for the celebrations and comments on Brazil's support
+|by=Roque Marques
+|of=Dust2.com.br
+|player=EmiliaQAQ
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2025-06-10
+|link=https://www.dust2.com.br/noticias/62457/insani-sobre-semestre-do-mibr-ficamos-naquela-angustia-de-nao-elevar-o-nivel
+|title=insani sobre semestre do MIBR: "Ficamos naquela angústia de não elevar o nível"
+|language=ptbr
+|trans_title=insani on MIBR's semester: "We were left with that anguish of not raising the level"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=insani
+|type=interview
+}}
+<!--
+* {{teamIcon|}} {{ExternalMediaLink
+|date=2025-06-XX
+|link=
+|title=
+|by=
+|of=Dust2.com.br
+|player=
+|type=interview
+}}
+-->
+
+=====bo3.gg=====
+* {{teamIcon|b8}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://bo3.gg/news/exclusive-esenthial-on-the-victory-over-falcons-we-just-outplayed-them
+|title=esenthial on Victory Over Falcons: "We Just Outplayed Them"
+|by=whyimalive
+|of=bo3.gg
+|player=esenthial
+|type=interview
+}}
+* {{teamIcon|heroic}} {{ExternalMediaLink
+|date=2025-06-09
+|link=https://bo3.gg/news/exclusive-xfl0ud-after-won-tyloo-they-are-the-best-team-in-the-tournament-in-terms-of-shooting
+|title=xfl0ud after won TYLOO: "They are the best team in the tournament in terms of shooting"
+|by=Yare
+|of=bo3.gg
+|player=xfl0ud
+|type=interview
+}}
+
+=====Hotspawn=====
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-06
+|link=https://www.hotspawn.com/counter-strike/news/frozen-blast-austin-major-2025-interview
+|title=frozen on FaZe’s Austin Major chances: “With the players we have, anyone can pop off at any time”
+|by=Daniel Morris
+|of=Hotspawn
+|player=frozen
+|type=interview
+}}
+
+=====Pley.gg=====
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://youtu.be/0G03ER4uPEc
+|title=LNZ after FaZe bashing: "They owned us"
+|by=Falba
+|of=Pley.gg
+|player=LNZ
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://youtu.be/XN3egjuwI_A
+|title=karrigan after going 2-0: "I am happy that we are playing in this stage"
+|by=Falba
+|of=Pley.gg
+|player=karrigan
+|type=interview
+}}
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-07
+|link=https://youtu.be/Vr4o8OFo05k
+|title=snow on beating Fallen: "He is my inspiration"
+|by=Falba
+|of=Pley.gg
+|player=snow
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2025-06-08
+|link=https://youtu.be/oceZsWnIyBk
+|title=FalleN on Falcons going 0-2: "I'm not surprised"
+|by=Falba
+|of=Pley.gg
+|player=FalleN
+|type=interview
+}}
+* {{TeamIcon|lvg}} {{ExternalMediaLink
+|date=2025-06-08
+|link=https://youtu.be/XJ7I4U-F5TM
+|title=EmiliaQAQ after beating TYLOO: "I'm not so happy, I hope every Chinese team can go forward"
+|by=Falba
+|of=Pley.gg
+|player=EmiliaQAQ
+|type=interview
+}}
+* {{TeamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-09
+|link=https://youtu.be/-jALDo2eL0M
+|title=“They’re humans too”: dumau on upsetting s1mple and FaZe
+|by=Falba
+|of=Pley.gg
+|player=dumau
+|type=interview
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2025-06-09
+|link=https://youtu.be/_rKm9tM9Q_4
+|title=fame: “We’re not a stable team”
+|by=Falba
+|of=Pley.gg
+|player=fame
+|type=interview
+}}
+* {{TeamIcon|nemiga}} {{ExternalMediaLink
+|date=2025-06-09
+|link=https://youtu.be/SzUXXkibi_8
+|title=1eer: "Trash-talking gives me and the team more power”
+|by=Falba
+|of=Pley.gg
+|player=1eer
+|type=interview
+}}
+* {{TeamIcon|m80}} {{ExternalMediaLink
+|date=2025-06-09
+|link=https://youtu.be/Duse1cxyGTk
+|title=M80 captain after exit: “We got clapped”
+|by=Falba
+|of=Pley.gg
+|player=s1n
+|type=interview
+}}
+* {{TeamIcon|falcons}} {{ExternalMediaLink
+|date=2025-06-09
+|link=https://youtu.be/AnyPKMiKMyA
+|title=TeSeS after Major exit: “Things outside the server maybe affected us”
+|by=Falba
+|of=Pley.gg
+|player=TeSeS
+|type=interview
+}}
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2025-06-10
+|link=https://youtu.be/26PCfQqKSOM
+|title=yxngstxr⁠ on SunPayus and sAw leaving: “It’s sad, but no hard feelings”
+|by=Falba
+|of=Pley.gg
+|player=yxngstxr
+|type=interview
+}}
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2025-06-10
+|link=https://youtu.be/FwXJBL5nhus
+|title=SunPayus: We were not there mentally
+|by=Falba
+|of=Pley.gg
+|player=SunPayus
+|type=interview
+}}
+* {{TeamIcon|nemiga}} {{ExternalMediaLink
+|date=2025-06-10
+|link=https://youtu.be/0xxdnIEhD-U
+|title=Joyous khaN after HEROIC-win: It's priceless
+|by=Falba
+|of=Pley.gg
+|player=khaN
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-10
+|link=https://youtu.be/0CN4Ajd-Mdw
+|title=rain on s1mple: Everyone thinks he is toxic, but he just wants to win
+|by=Falba
+|of=Pley.gg
+|player=rain
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2025-06-10
+|link=https://youtu.be/3oInAHwSDZs
+|title=insani: "We can’t be scared of anyone if we want to be a top-tier team"
+|by=Falba
+|of=Pley.gg
+|player=insani
+|type=interview
+}}
+
+====Stage 3====
+=====HLTV=====
+* {{teamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-11
+|link=https://www.hltv.org/n/41932
+|title=apEX: "We're coming to the Major as one of the biggest favorites, or the biggest favorites ever, that's not easy"
+|by=LucasAM
+|of=HLTV
+|player=apEX
+|type=interview
+}}
+* {{teamIcon|tl}} {{ExternalMediaLink
+|date=2025-06-11
+|link=https://www.hltv.org/n/41933
+|title=ultimate: "I was overthinking too much, this caused my individual performance <nowiki>[</nowiki>to drop<nowiki>]</nowiki>"
+|by=Nohte
+|of=HLTV
+|player=ultimate
+|type=interview
+}}
+* {{teamIcon|g2}} {{ExternalMediaLink
+|date=2025-06-12
+|link=https://www.hltv.org/n/41936
+|title=malbsMd: "I feel like I'm starting to enjoy the game again"
+|by=LucasAM
+|of=HLTV
+|player=malbsMd
+|type=interview
+}}
+* {{teamIcon|mouz}} {{ExternalMediaLink
+|date=2025-06-12
+|link=https://www.hltv.org/n/41935
+|title=torzsi: "Practice before the Major was not the greatest"
+|by=Nohte
+|of=HLTV
+|player=torzsi
+|type=interview
+}}
+* {{teamIcon|navi}} {{ExternalMediaLink
+|date=2025-06-12
+|link=https://www.hltv.org/n/41939
+|title=B1ad3: "I want to have the belief we can beat Vitality one out of ten times; it's fine because then I know we have a chance"
+|by=LucasAM
+|of=HLTV
+|player=B1ad3
+|type=interview
+}}
+* {{teamIcon|spirit}} {{ExternalMediaLink
+|date=2025-06-12
+|link=https://www.hltv.org/n/41938
+|title=sh1ro: "Only the game will show if we have improved or not, because you can't play this game without mistakes"
+|by=Nohte
+|of=HLTV
+|player=sh1ro
+|type=interview
+}}
+* {{teamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-12
+|link=https://www.hltv.org/n/41944
+|title=lux: "apEX told us in Dallas not to pick Inferno against them, and we were like, 'We will pick it again, man, be careful'"
+|by=Nohte
+|of=HLTV
+|player=lux
+|type=interview
+}}
+* {{teamIcon|furia}} {{ExternalMediaLink
+|date=2025-06-12
+|link=https://www.hltv.org/n/41946
+|title=YEKINDAR: "We showed character, we showed resilience, we showed a great game"
+|by=LucasAM
+|of=HLTV
+|player=YEKINDAR
+|type=interview
+}}
+* {{teamIcon|g2}} {{ExternalMediaLink
+|date=2025-06-13
+|link=https://www.hltv.org/n/41953
+|title=huNter-: "It's a crazy feeling that six months ago we were favorites to win Shanghai, now we're not even close"
+|by=Nohte
+|of=HLTV
+|player=huNter-
+|type=interview
+}}
+* {{teamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-13
+|link=https://www.hltv.org/n/41951
+|title=flameZ: "We felt like we had to celebrate that winstreak even though we lost"
+|by=LucasAM
+|of=HLTV
+|player=flameZ
+|type=interview
+}}
+* {{teamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-13
+|link=https://www.hltv.org/n/41952
+|title=rain on playing with s1mple: "It's still going to be 'FaZe style.' There are going to be a lot of mistakes, but he has to get used to it"
+|by=Nohte
+|of=HLTV
+|player=rain
+|type=interview
+}}
+* {{teamIcon|furia}} {{ExternalMediaLink
+|date=2025-06-13
+|link=https://www.hltv.org/n/41961
+|title=KSCERATO: "We finally did it. It was a really tough journey since the Rio Major"
+|by=Nohte
+|of=HLTV
+|player=KSCERATO
+|type=interview
+}}
+* {{teamIcon|mouz}} {{ExternalMediaLink
+|date=2025-06-13
+|link=https://www.hltv.org/n/41965
+|title=Jimpphat: "I want to play the CS we are known for, and show these not-so-good teams that we are actually here to destroy them"
+|by=Nohte
+|of=HLTV
+|player=Jimpphat
+|type=interview
+}}
+* {{teamIcon|tl}} {{ExternalMediaLink
+|date=2025-06-13
+|link=https://www.hltv.org/n/41964
+|title=NertZ: "To not be in front of the home crowd is heartbreaking"
+|by=LucasAM
+|of=HLTV
+|player=NertZ
+|type=interview
+}}
+* {{teamIcon|3dmax}} {{ExternalMediaLink
+|date=2025-06-14
+|link=https://www.hltv.org/n/41970
+|title=Maka: "We should have improved between <nowiki>[</nowiki>Majors<nowiki>]</nowiki>, and I don't think we improved a lot"
+|by=Nohte
+|of=HLTV
+|player=Maka
+|type=interview
+}}
+* {{teamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-14
+|link=https://www.hltv.org/n/41973
+|title=EliGE: "The aura of the team is incredible, everyone is going crazy. This Major has been so fun"
+|by=Nohte
+|of=HLTV
+|player=ELiGE
+|type=interview
+}}
+* {{teamIcon|lvg}} {{ExternalMediaLink
+|date=2025-06-15
+|link=https://www.hltv.org/n/41969
+|title=C4LLM3SU3: "I definitely expect us to do better and better"
+|by=LucasAM
+|of=HLTV
+|player=C4llM3SU3
+|type=interview
+}}
+* {{teamIcon|aurora}} {{ExternalMediaLink
+|date=2025-06-15
+|link=https://www.hltv.org/n/41975
+|title=MAJ3R: "Every tournament this year we had made playoffs, so the minimum here was playoffs"
+|by=LucasAM
+|of=HLTV
+|player=MAJ3R
+|type=interview
+}}
+* {{teamIcon|navi}} {{ExternalMediaLink
+|date=2025-06-15
+|link=https://www.hltv.org/n/41978
+|title=iM: "We worked a lot on our communication and how we speak whenever some shit happens"
+|by=Nohte
+|of=HLTV
+|player=iM
+|type=interview
+}}
+* {{teamIcon|mouz}} {{ExternalMediaLink
+|date=2025-06-15
+|link=https://www.hltv.org/n/41980
+|title=Brollan: "There was just a lack of ideas from everyone"
+|by=LucasAM
+|of=HLTV
+|player=Brollan
+|type=interview
+}}
+* {{teamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-16
+|link=https://www.hltv.org/n/41981
+|title=dumau: "Losing today was not really a loss because we could see we could go much further"
+|by=Nohte
+|of=HLTV
+|player=dumau
+|type=interview
+}}
+* {{teamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-16
+|link=https://www.hltv.org/n/41985
+|title=biguzera on making Major playoffs: "I'm just wondering if it's a dream or not"
+|by=Nohte
+|of=HLTV
+|player=biguzera
+|type=interview
+}}
+<!--
+* {{teamIcon|}} {{ExternalMediaLink
+|date=2025-06-XX
+|link=
+|title=
+|by=
+|of=HLTV
+|player=
+|type=interview
+}}
+-->
+
+=====BLAST=====
+* {{teamIcon|tl}} {{ExternalMediaLink
+|date=2025-05-26
+|link=https://blast.tv/cs/news/naf-after-the-major-decisions-will-be-made
+|title=NAF: "After the Major decisions will be made within Liquid if they want to keep going with this lineup"
+|of=BLAST
+|player=NAF
+|type=interview
+}}
+* {{teamIcon|spirit}} {{ExternalMediaLink
+|date=2025-05-31
+|link=https://blast.tv/cs/news/donk-experts-can-say-what-they-want
+|title=donk: "Experts and talking heads can say everything they want but we don't give a shit about them"
+|of=BLAST
+|player=donk
+|type=interview
+}}
+* {{teamIcon|aurora}} {{ExternalMediaLink
+|date=2025-06-11
+|link=https://blast.tv/cs/news/woxic-people-get-frustrated-because-theres-crowds
+|title=woxic: "People can get frustrated because there's crowds and they might cheer for the other team"
+|of=BLAST
+|player=woxic
+|type=interview
+}}
+* {{teamIcon|navi}} {{ExternalMediaLink
+|date=2025-06-11
+|link=https://blast.tv/cs/news/jl-our-understanding-is-below-the-top-teams
+|title=jL: "Our understanding of the game is below the top teams"
+|of=BLAST
+|player=jL
+|type=interview
+}}
+* {{teamIcon|furia}} {{ExternalMediaLink
+|date=2025-06-13
+|link=https://blast.tv/cs/news/fallen-the-major-magic-is-always-there
+|title=FalleN: "The Major magic is always there"
+|of=BLAST
+|player=FalleN
+|type=interview
+}}
+* {{teamIcon|tl}} {{ExternalMediaLink
+|date=2025-06-13
+|link=https://blast.tv/cs/news/naf-i-dont-know-if-ill-be-on-the-team-after-this-event
+|title=NAF: "I honestly don't know if I'll be on the team after this event"
+|of=BLAST
+|player=NAF
+|type=interview
+}}
+* {{teamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-15
+|link=https://blast.tv/cs/news/neo-we-can-at-least-make-the-final
+|title=NEO: "We can at least make the final"
+|of=BLAST
+|player=NEO
+|type=interview
+}}
+* {{teamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-16
+|link=https://blast.tv/cs/news/snow-i-will-try-my-best-to-be-the-loudest-person-in-the-arena
+|title=snow: "I will try my best to be the loudest person in the arena"
+|of=BLAST
+|player=snow
+|type=interview
+}}
+<!--
+* {{teamIcon|}} {{ExternalMediaLink
+|date=2025-06-XX
+|link=
+|title=
+|by=
+|of=BLAST
+|player=
+|type=interview
+}}
+-->
+
+=====Dust2.us=====
+* {{teamIcon|g2}} {{ExternalMediaLink
+|date=2025-06-11
+|link=https://www.dust2.us/news/62482/malbsmd-we-just-need-to-enjoy-the-game-enjoy-the-major-and-try-to-be-ourselves
+|title=malbsMd: "We just need to enjoy the game, enjoy the Major, and try to be ourselves"
+|by=Mnmzzz
+|of=Dust2.us
+|player=malbsMd
+|type=interview
+}}
+* {{teamIcon|aurora}} {{ExternalMediaLink
+|date=2025-06-12
+|link=https://www.dust2.us/news/62522/maj3r-on-finding-playoff-form-matches-on-the-stage-and-matches-in-the-studio-are-completely-different
+|title=MAJ3R on finding playoff form: "Matches on the stage and matches in the studio are completely different"
+|by=Mnmzzz
+|of=Dust2.us
+|player=MAJ3R
+|type=interview
+}}
+* {{teamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-12
+|link=https://www.dust2.us/news/62520/dumau-after-thrashing-vitality-we-respect-them-but-at-the-end-of-the-day-we-are-all-humans
+|title=dumau after thrashing Vitality: "We respect them, but at the end of the day, we are all humans"
+|by=Mnmzzz
+|of=Dust2.us
+|player=dumau
+|type=interview
+}}
+* {{teamIcon|tl}} {{ExternalMediaLink
+|date=2025-06-13
+|link=https://www.dust2.us/news/62580/nertz-were-trying-to-figure-out-how-we-can-make-everyone-happy
+|title=NertZ: "We're trying to figure out how we can make everyone happy"
+|by=Mnmzzz
+|of=Dust2.us
+|player=NertZ
+|type=interview
+}}
+* {{teamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-13
+|link=https://www.dust2.us/news/62581/elige-were-just-getting-started
+|title=EliGE: "We're just getting started"
+|by=Mnmzzz
+|of=Dust2.us
+|player=EliGE
+|type=interview
+}}
+* {{teamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-13
+|link=https://www.dust2.us/news/62584/ropz-on-the-end-of-vitalitys-win-streak-to-be-honest-we-dont-care
+|title=ropz on the end of Vitality's win streak: "To be honest we don't care"
+|by=Mnmzzz
+|of=Dust2.us
+|player=ropz
+|type=interview
+}}
+* {{teamIcon|furia}} {{ExternalMediaLink
+|date=2025-06-13
+|link=https://www.dust2.us/news/62598/yekindar-i-feel-like-at-the-very-end-of-liquid-because-my-form-dropped-there-was-less-trust-in-me
+|title=YEKINDAR: "I feel like at the very end of Liquid because my form dropped there was less trust in me"
+|by=Mnmzzz
+|of=Dust2.us
+|player=YEKINDAR
+|type=interview
+}}
+* {{teamIcon|tl}} {{ExternalMediaLink
+|date=2025-06-13
+|link=https://www.dust2.us/news/62607/siuhy-maybe-we-rushed-a-few-things-maybe-we-skipped-a-few-steps-that-we-shouldnt-have-skipped
+|title=siuhy: "Maybe we rushed a few things, maybe we skipped a few steps that we shouldn't have skipped"
+|by=Mnmzzz
+|of=Dust2.us
+|player=siuhy
+|type=interview
+}}
+* {{teamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-14
+|link=https://www.dust2.us/news/62643/s1mple-im-so-thankful-to-faze-clan-and-all-the-players-that-they-gave-me-this-chance
+|title=s1mple: "I'm so thankful to FaZe Clan and all the players that they gave me this chance"
+|by=Mnmzzz
+|of=Dust2.us
+|player=s1mple
+|type=interview
+}}
+* {{teamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-14
+|link=https://www.dust2.us/news/62646/snow-this-is-my-dream-to-put-brazil-on-top-and-i-will-work-so-much-to-do-this
+|title=snow: "This is my dream to put Brazil on top and I will work so much to do this"
+|by=Mnmzzz
+|of=Dust2.us
+|player=snow
+|type=interview
+}}
+* {{teamIcon|mouz}} {{ExternalMediaLink
+|date=2025-06-15
+|link=https://www.dust2.us/news/62687/xertion-in-terms-of-the-actual-cs-its-been-pretty-awful-to-be-honest
+|title=xertioN: "In terms of the actual CS it's been pretty awful to be honest"
+|by=Mnmzzz
+|of=Dust2.us
+|player=xertioN
+|type=interview
+}}
+* {{teamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-17
+|link=https://www.dust2.us/news/62709/flamez-we-said-to-ourselves-it-doesnt-matter-how-we-make-playoffs
+|title=flameZ: "We said to ourselves it doesn't matter how we make playoffs"
+|by=Mnmzzz
+|of=Dust2.us
+|player=flameZ
+|type=interview
+}}
+* {{teamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-17
+|link=https://www.dust2.us/news/62738/nqz-im-really-hyped-up-to-play-against-furia
+|title=nqz: "I'm really hyped up to play against FURIA"
+|by=Mnmzzz
+|of=Dust2.us
+|player=nqz
+|type=interview
+}}
+<!--
+* {{teamIcon|}} {{ExternalMediaLink
+|date=2025-06-XX
+|link=
+|title=
+|by=
+|of=Dust2.us
+|player=
+|type=interview
+}}
+-->
+
+=====Dust2.com.br=====
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-11
+|link=https://www.dust2.com.br/noticias/62486/zywoo-nao-se-ve-no-auge-e-diz-nao-se-importar-com-invencibilidade-e-mvps
+|title=ZywOo não se vê no auge e diz não se importar com invencibilidade e MVPs
+|trans_title=ZywOo doesn't see himself at his peak and says he doesn't care about the undefeated streak and MVPs
+|by=Roque Marques
+|of=Dust2.com.br
+|player=ZywOo
+|type=interview
+}}
+* {{TeamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-12
+|link=https://www.dust2.com.br/noticias/62513/saadzin-explica-vitoria-e-duelo-com-zywoo-assisto-todas-as-demos-dele
+|title=saadzin explica vitória e duelo com ZywOo: "Assisto todas as demos dele"
+|language=ptbr
+|trans_title=saadzin explains the win and duels with ZywOo: "I watch all his demos"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=saadzin
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2025-06-12
+|link=https://www.dust2.com.br/noticias/62533/yuurih-comenta-quebra-de-tabu-contra-mongolz
+|title=yuurih comenta quebra de tabu contra MongolZ
+|language=ptbr
+|trans_title=yuurih comments on breaking taboo against MongolZ
+|by=Roque Marques
+|of=Dust2.com.br
+|player=yuurih
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2025-06-12
+|link=https://www.dust2.com.br/noticias/62547/sidde-comemora-2-0-mas-alerta-o-trabalho-nao-esta-nem-perto-de-estar-feito
+|title=sidde comemora 2-0, mas alerta: "O trabalho não está nem perto de estar feito"
+|language=ptbr
+|trans_title=sidde celebrates 2-0, but warns: "The job is not even close to being done"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=sidde
+|type=interview
+}}
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-12
+|link=https://www.dust2.com.br/noticias/62552/rikz-destaca-falta-de-proatividade-e-coletividade-a-pain-nunca-jogou-assim
+|title=rikz destaca falta de proatividade e coletividade: "A paiN nunca jogou assim"
+|language=ptbr
+|trans_title=rikz highlights lack of proactivity and collectivity: "paiN has never played like this"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=rikz
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-13
+|link=https://www.dust2.com.br/noticias/62586/karrigan-diz-que-faze-tinha-subestimado-legacy-e-explica-origem-da-ambulancia
+|title=karrigan diz que FaZe tinha subestimado Legacy e explica origem da ambulância
+|trans_title=karrigan says FaZe underestimated Legacy and explains ambulance origin
+|by=Roque Marques
+|of=Dust2.com.br
+|player=karrigan
+|type=interview
+}}
+* {{teamIcon|furia}} {{ExternalMediaLink
+|date=2025-06-13
+|link=https://www.dust2.com.br/noticias/62596/fallen-a-lua-de-mel-ja-passou-o-time-e-realmente-muito-bom
+|title=FalleN: "A lua de mel já passou, o time é realmente muito bom"
+|trans_title=FalleN: "The honeymoon is over, the team is really good"
+|language=ptbr
+|by=Roque Marques
+|of=Dust2.com.br
+|player=FalleN
+|type=interview
+}}
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-13
+|link=https://www.dust2.com.br/noticias/62604/snow-a-pain-do-1-dia-do-stage-3-nao-vai-mais-acontecer
+|title=Snow: "A paiN do 1º dia do Stage 3 não vai mais acontecer"
+|language=ptbr
+|trans_title=Snow: "paiN from the 1st day of Stage 3 will no longer happen"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=snow
+|type=interview
+}}
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-14
+|link=https://www.dust2.com.br/noticias/62641/com-liberdade-e-voz-nqz-comemora-desempenho-no-major
+|title=Com liberdade e voz, nqz comemora desempenho no Major
+|language=ptbr
+|trans_title=With freedom and voice, nqz celebrates performance at the Major
+|by=Roque Marques
+|of=Dust2.com.br
+|player=nqz
+|type=interview
+}}
+* {{teamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-14
+|link=https://www.dust2.com.br/noticias/62644/lux-diz-que-legacy-se-inspirou-em-federer-para-virada
+|title=lux diz que Legacy se inspirou em Federer para virada
+|language=ptbr
+|trans_title=lux says Legacy was inspired by Federer to turn the game around
+|by=Roque Marques
+|of=Dust2.com.br
+|player=lux
+|type=interview
+}}
+* {{teamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-15
+|link=https://www.dust2.com.br/noticias/62680/dumau-nao-podemos-abaixar-a-cabeca-e-sair-como-cachorrinhos
+|title=dumau: "Não podemos abaixar a cabeça e sair como cachorrinhos"
+|language=ptbr
+|trans_title=dumau: "We can't put our heads down and go out like puppies"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=dumau
+|type=interview
+}}
+* {{teamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-16
+|link=https://www.dust2.com.br/noticias/62693/razao-sacrificio-e-sal-grosso-biguzera-explica-trajetoria-da-pain-aos-playoffs
+|title=Razão, sacrifício e sal grosso: biguzera explica trajetória da paiN aos playoffs
+|language=ptbr
+|trans_title=Reason, sacrifice and rock salt: biguzera explains paiN's path to the playoffs
+|by=Roque Marques
+|of=Dust2.com.br
+|player=biguzera
+|type=interview
+}}
+<!--
+* {{teamIcon|}} {{ExternalMediaLink
+|date=2025-06-XX
+|link=
+|title=
+|by=
+|of=Dust2.com.br
+|player=
+|type=interview
+}}
+-->
+
+=====Pley.gg=====
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-11
+|link=https://youtu.be/FiLJQ5X7C4c
+|title=apEX: “I hope Valve changes the format for the next Major”
+|by=Falba
+|of=Pley.gg
+|player=apEX
+|type=interview
+}}
+* {{TeamIcon|spirit}} {{ExternalMediaLink
+|date=2025-06-11
+|link=https://youtu.be/Vr0svJAnZik
+|title=Magixx: “kyousuke will dominate ZywOo”
+|by=Falba
+|of=Pley.gg
+|player=magixx
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2025-06-11
+|link=https://youtu.be/GNZ0-dY5Y8w
+|title=NAF on his role in Liquid: “Maybe it’s getting to a point where it’s a bit exhausting”
+|by=Falba
+|of=Pley.gg
+|player=NAF
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2025-06-12
+|link=https://youtu.be/tZVutgvWIWo
+|title=“We’re back being the underdogs”: Aleksib one year after NAVI's Major title
+|by=Falba
+|of=Pley.gg
+|player=Aleksib
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2025-06-12
+|link=https://youtu.be/ocvhY4rB8xQ
+|title=huNter: “I’m sorry NiKo lost, but it’s great we won’t face them here”
+|by=Falba
+|of=Pley.gg
+|player=huNter-
+|type=interview
+}}
+* {{TeamIcon|aurora}} {{ExternalMediaLink
+|date=2025-06-12
+|link=https://youtu.be/ioRAgP6bOaQ
+|title=XANTARES: “Chinese teams have played insane CS”
+|by=Falba
+|of=Pley.gg
+|player=XANTARES
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2025-06-12
+|link=https://youtu.be/ph7daD6qThk
+|title=Brollan: “There’s a lot of energy in the team”
+|by=Falba
+|of=Pley.gg
+|player=Brollan
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2025-06-12
+|link=https://youtu.be/vTGnjbYit4Q
+|title=b1ad3: “It’s 100% an advantage starting in Stage 1”
+|by=Falba
+|of=Pley.gg
+|player=B1ad3
+|type=interview
+}}
+* {{TeamIcon|3dmax}} {{ExternalMediaLink
+|date=2025-06-13
+|link=https://youtu.be/ek7dvryOggM
+|title=bodyy is freezing in Austin: “Fuck the AC, we’re all getting sick”
+|by=Falba
+|of=Pley.gg
+|player=bodyy
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-13
+|link=https://youtu.be/iickshv7k4g
+|title=EliGE on s1mple: “We’re now seeing how many sick clips he can make"
+|by=Falba
+|of=Pley.gg
+|player=EliGE
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2025-06-13
+|link=https://youtu.be/7N11w64KGM0
+|title=yuurih: “YEKINDAR is the best thing that has happened to us”
+|by=Falba
+|of=Pley.gg
+|player=yuurih
+|type=interview
+}}
+* {{TeamIcon|mongolz}} {{ExternalMediaLink
+|date=2025-06-13
+|link=https://youtu.be/3nwKiDdGlkY
+|title=mzinho: “We’ve been practising in USA for two weeks, so we’re ready”
+|by=Falba
+|of=Pley.gg
+|player=mzinho
+|type=interview
+}}
+* {{teamIcon|furia}} {{ExternalMediaLink
+|date=2025-06-13
+|link=https://youtu.be/CKKU10Amb44
+|title=KSCERATO: “I expect the US fans to create a loud arena”
+|by=Falba
+|of=Pley.gg
+|player=KSCERATO
+|type=interview
+}}
+* {{teamIcon|mouz}} {{ExternalMediaLink
+|date=2025-06-14
+|link=https://youtu.be/VaXU35LWfQw
+|title=xertioN after Liquid-thriller: “It gave us a reality check going 0-2”
+|by=Falba
+|of=Pley.gg
+|player=xertioN
+|type=interview
+}}
+* {{teamIcon|legacy}} {{ExternalMediaLink
+|date=2025-06-14
+|link=https://youtu.be/3nZ3a-iat_Y
+|title=dumau on getting BESTIA’s spot: “We were almost on vacation”
+|by=Falba
+|of=Pley.gg
+|player=dumau
+|type=interview
+}}
+* {{teamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-14
+|link=https://youtu.be/16FnnrBLCuQ
+|title=EliGE after securing playoff: "We have a super good shot of winning the Major"
+|by=Falba
+|of=Pley.gg
+|player=ELiGE
+|type=interview
+}}
+* {{teamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-14
+|link=https://youtu.be/FNC_z52wxfA
+|title=nqz and paiN fight for playoffs: “Job’s not done yet”
+|by=Falba
+|of=Pley.gg
+|player=nqz
+|type=interview
+}}
+* {{teamIcon|aurora}} {{ExternalMediaLink
+|date=2025-06-14
+|link=https://youtu.be/ggpDmDidF2Q
+|title=Aurora IGL: We have to fix our map pool
+|by=Falba
+|of=Pley.gg
+|player=MAJ3R
+|type=interview
+}}
+* {{teamIcon|navi}} {{ExternalMediaLink
+|date=2025-06-15
+|link=https://youtu.be/IUhXNKqnZwo
+|title=iM on Inferno: "It's the same shit over and over again"
+|by=Falba
+|of=Pley.gg
+|player=iM
+|type=interview
+}}
+* {{teamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-15
+|link=https://youtu.be/lYzyuI6Eooc
+|title=mezii: “s1mple says he looks forward playing us; it’s the same for us”
+|by=Falba
+|of=Pley.gg
+|player=mezii
+|type=interview
+}}
+* {{teamIcon|mouz}} {{ExternalMediaLink
+|date=2025-06-15
+|link=https://youtu.be/3SdVKcByDzw
+|title=Spinx on making playoffs: “You can never count us out”
+|by=Falba
+|of=Pley.gg
+|player=Spinx
+|type=interview
+}}
+* {{teamIcon|g2}} {{ExternalMediaLink
+|date=2025-06-15
+|link=https://youtu.be/i80lr71g_bE
+|title=TaZ reacts to G2 departure and Major exit
+|by=Falba
+|of=Pley.gg
+|player=TaZ
+|type=interview
+}}
+* {{teamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-15
+|link=https://youtu.be/daJ6x8GjWqI
+|title=biguzera: We are proud to represent the whole of South America in the playoffs
+|by=Falba
+|of=Pley.gg
+|player=biguzera
+|type=interview
+}}
+* {{teamIcon|}} {{ExternalMediaLink
+|date=2025-06-17
+|link=https://youtu.be/OKW9fLB0ui8
+|title=dupreeh on Falcons changes: “Magisk has been in a hard situation”
+|by=Falba
+|of=Pley.gg
+|player=dupreeh
+|type=interview
+}}
+<!--
+* {{teamIcon|}} {{ExternalMediaLink
+|date=2025-06-XX
+|link=
+|title=
+|by=
+|of=Pley.gg
+|player=
+|type=interview
+}}
+-->
+
+=====Esports Insider=====
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2025-06-12
+|link=https://esportsinsider.com/2025/06/mouz-xertion-blast-austin-major-interview
+|title=“We are hungry for the trophy”: MOUZ xertioN discusses Austin Major ambitions
+|by=Tom Daniels
+|of=Esports Insider
+|player=xertioN
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2025-06-12
+|link=https://esportsinsider.com/2025/06/g2-esports-hades-blast-austin-major-interview
+|title=“Maybe we won’t throw the Major”: G2 Hades talks about Austin Major chances
+|by=Tom Daniels
+|of=Esports Insider
+|player=hades
+|type=interview
+}}
+
+====Playoffs====
+=====HLTV=====
+* {{teamIcon|mouz}} {{ExternalMediaLink
+|date=2025-06-19
+|link=https://www.hltv.org/n/42013
+|title=Jimpphat: "We are not the same group stage merchants that we used to be"
+|by=Nohte
+|of=HLTV
+|player=Jimpphat
+|type=interview
+}}
+* {{teamIcon|spirit}} {{ExternalMediaLink
+|date=2025-06-19
+|link=https://www.hltv.org/n/42012
+|title=chopper: "It was a tough season for us"
+|by=LucasAM
+|of=HLTV
+|player=chopper
+|type=interview
+}}
+* {{teamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-20
+|link=https://www.hltv.org/n/42015
+|title=nqz: "I would be lying if I said I don't <nowiki>[</nowiki>feel pressure<nowiki>]</nowiki>. It was so different for me to see all those people and be in a Major playoffs"
+|by=Nohte
+|of=HLTV
+|player=nqz
+|type=interview
+}}
+* {{teamIcon|navi}} {{ExternalMediaLink
+|date=2025-06-20
+|link=https://www.hltv.org/n/42019
+|title=B1ad3: "Even if we remove somebody, it won't be because he let us down"
+|by=LucasAM
+|of=HLTV
+|player=B1ad3
+|type=interview
+}}
+* {{teamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-20
+|link=https://www.hltv.org/n/42020
+|title=mezii: "MOUZ said in multiple interviews that they're ready to beat us, now it's time to show it"
+|by=Nohte
+|of=HLTV
+|player=mezii
+|type=interview
+}}
+* {{teamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-20
+|link=https://www.hltv.org/n/42023
+|title=frozen: "It was one of the best crowds I've played in front of; It kind of sucks to go out this way"
+|by=Nohte
+|of=HLTV
+|player=frozen
+|type=interview
+}}
+* {{teamIcon|mouz}} {{ExternalMediaLink
+|date=2025-06-21
+|link=https://www.hltv.org/n/42028
+|title=torzsi: "I feel like we're the second best team this season"
+|by=LucasAM
+|of=HLTV
+|player=torzsi
+|type=interview
+}}
+* {{teamIcon|mongolz}} {{ExternalMediaLink
+|date=2025-06-21
+|link=https://www.hltv.org/n/42031
+|title=Techno on facing Vitality in the final: "It's revenge time"
+|by=Nohte
+|of=HLTV
+|player=Techno4K
+|type=interview
+}}
+* {{teamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-21
+|link=https://www.hltv.org/n/42029
+|title=ropz on losing his last two Major finals: "I told the guys, 'If we lose, let's not do it in the final'"
+|by=Nohte
+|of=HLTV
+|player=ropz
+|type=interview
+}}
+* {{teamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-22
+|link=https://www.hltv.org/n/42038
+|title=ZywOo: "Even though we have seven trophies, we won't stop"
+|by=LucasAM
+|of=HLTV
+|player=ZywOo
+|type=interview
+}}
+* {{teamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-23
+|link=https://www.hltv.org/n/42032
+|title=dgt: "We'll find the positives, but it's just hard to see them right now"
+|by=LucasAM
+|of=HLTV
+|player=dgt
+|type=interview
+}}
+<!--
+* {{teamIcon|}} {{ExternalMediaLink
+|date=2025-06-XX
+|link=
+|title=
+|by=
+|of=HLTV
+|player=
+|type=interview
+}}
+-->
+
+=====BLAST=====
+* {{teamIcon|mouz}} {{ExternalMediaLink
+|date=2025-06-19
+|link=https://blast.tv/cs/news/brollan-we-feel-really-confident-against-spirit
+|title=Brollan: "We really feel confident against <nowiki>[</nowiki>Spirit<nowiki>]</nowiki>, especially donk"
+|of=BLAST
+|player=Brollan
+|type=interview
+}}
+* {{teamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-26
+|link=https://blast.tv/cs/news/mezii-zywoo-is-the-goat
+|title=mezii: "ZywOo is the GOAT"
+|of=BLAST
+|player=mezii
+|type=interview
+}}
+
+=====Dust2.us=====
+* {{teamIcon|furia}} {{ExternalMediaLink
+|date=2025-06-18
+|link=https://www.dust2.us/news/62769/yekindar-for-pain-its-a-great-opportunity-to-go-at-the-godfather-of-brazilian-cs
+|title=YEKINDAR: "For paiN, it's a great opportunity to go at the godfather of Brazilian CS"
+|by=Mnmzzz
+|of=Dust2.us
+|player=YEKINDAR
+|type=interview
+}}
+* {{teamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-18
+|link=http://dust2.us/news/62773/biguzera-i-really-feel-that-the-brazilian-team-that-beats-the-other-will-be-in-the-major-final
+|title=biguzera: "I really feel that the Brazilian team that beats the other will be in the Major final"
+|by=Mnmzzz
+|of=Dust2.us
+|player=biguzera
+|type=interview
+}}
+* {{teamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-18
+|link=https://www.dust2.us/news/62780/apex-dupreeh-and-i-are-tied-at-32-trophies-getting-to-33-at-a-major-would-be-wonderful
+|title=apEX: "dupreeh and I are tied at 32 trophies, getting to 33 at a Major would be wonderful"
+|by=Mnmzzz
+|of=Dust2.us
+|player=apEX
+|type=interview
+}}
+* {{teamIcon|spirit}} {{ExternalMediaLink
+|date=2025-06-18
+|link=https://www.dust2.us/news/62783/magixx-mouz-are-still-among-the-top-three-teams-in-the-world
+|title=magixx: "MOUZ are still among the top three teams in the world"
+|by=Mnmzzz
+|of=Dust2.us
+|player=magixx
+|type=interview
+}}
+* {{teamIcon|mouz}} {{ExternalMediaLink
+|date=2025-06-19
+|link=https://www.dust2.us/news/62778/torzsi-theres-no-special-preparation-versus-donk-or-sh1ro-we-just-treat-them-as-any-other-team
+|title=torzsi: "There's no special preparation versus donk or sh1ro. We just treat them as any other team"
+|by=Mnmzzz
+|of=Dust2.us
+|player=torzsi
+|type=interview
+}}
+* {{teamIcon|navi}} {{ExternalMediaLink
+|date=2025-06-19
+|link=https://www.dust2.us/news/62770/jl-vitality-are-not-an-unbeatable-team
+|title=jL: "Vitality are not an unbeatable team"
+|by=Mnmzzz
+|of=Dust2.us
+|player=jL
+|type=interview
+}}
+* {{teamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-19
+|link=https://www.dust2.us/news/62782/karrigan-i-think-the-players-were-really-open-minded-to-what-s1mple-brings-to-the-table
+|title=karrigan: "I think the players were really open-minded to what s1mple brings to the table"
+|by=Mnmzzz
+|of=Dust2.us
+|player=karrigan
+|type=interview
+}}
+* {{teamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-20
+|link=https://www.dust2.us/news/62837/snow-it-means-a-lot-for-me-to-beat-fallen-hes-my-idol
+|title=snow: "It means a lot for me to beat FalleN. He's my idol"
+|by=Mnmzzz
+|of=Dust2.us
+|player=snow
+|type=interview
+}}
+* {{teamIcon|mouz}} {{ExternalMediaLink
+|date=2025-06-20
+|link=https://www.dust2.us/news/62835/spinx-after-his-incredible-match-vs-spirit-whoever-we-face-i-can-shoot-well
+|title=Spinx after his incredible match vs. Spirit: "Whoever we face, I can shoot well"
+|by=Mnmzzz
+|of=Dust2.us
+|player=Spinx
+|type=interview
+}}
+* {{teamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-21
+|link=https://www.dust2.us/news/62887/xtqzzz-not-happy-to-be-in-the-finals-because-the-only-goal-for-us-is-to-win-the-major
+|title=XTQZZZ: "Not happy to be in the finals because the only goal for us is to win the Major"
+|by=Mnmzzz
+|of=Dust2.us
+|player=XTQZZZ
+|type=interview
+}}
+* {{teamIcon|mongolz}} {{ExternalMediaLink
+|date=2025-06-21
+|link=https://www.dust2.us/news/62891/mzinho-if-we-win-the-whole-major-mongolia-will-go-crazy
+|title=mzinho: "If we win the whole Major Mongolia will go crazy"
+|by=Mnmzzz
+|of=Dust2.us
+|player=mzinho
+|type=interview
+}}
+* {{teamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-22
+|link=https://www.dust2.us/news/62937/apex-i-never-dreamed-to-have-such-a-crazy-season-and-we-did-it
+|title=apEX: "I never dreamed to have such a crazy season and we did it"
+|by=Mnmzzz
+|of=Dust2.us
+|player=apEX
+|type=interview
+}}
+* {{teamIcon|}} {{ExternalMediaLink
+|date=2025-06-22
+|link=https://www.dust2.us/news/62938/skadoodle-of-course-id-come-back-and-play-counter-strikes-always-an-opportunity
+|title=Skadoodle: "Of course I'd come back and play; Counter-Strike's always an opportunity"
+|by=Mnmzzz
+|of=Dust2.us
+|player=Skadoodle
+|type=interview
+}}
+* {{teamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-23
+|link=https://www.dust2.us/news/62971/xtqzzz-its-seven-trophies-but-we-can-make-history-for-sure
+|title=XTQZZZ: "It's seven trophies, but we can make history for sure"
+|by=Mnmzzz
+|of=Dust2.us
+|player=XTQZZZ
+|type=interview
+}}
+* {{teamIcon|}} {{ExternalMediaLink
+|date=2025-06-23
+|link=https://www.dust2.us/news/62965/n0thing-owners-would-laugh-if-you-told-them-you-wanted-to-start-a-cs-team
+|title=n0thing: "Owners would laugh if you told them you wanted to start a CS team"
+|by=Mnmzzz
+|of=Dust2.us
+|player=n0thing
+|type=interview
+}}
+<!--
+* {{teamIcon|}} {{ExternalMediaLink
+|date=2025-06-XX
+|link=
+|title=
+|by=
+|of=Dust2.us
+|player=
+|type=interview
+}}
+-->
+
+=====Dust2.com.br=====
+* {{TeamIcon|spirit}} {{ExternalMediaLink
+|date=2025-06-18
+|link=https://www.dust2.com.br/noticias/62786/donk-para-alguns-tenho-carisma-o-suficiente-e-para-outros-nao-nao-me-importo
+|title=donk: "Para alguns tenho carisma o suficiente e para outros não, não me importo"
+|trans_title=donk: "For some I have enough charisma and for others I don't, I don't care"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=donk
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-19
+|link=https://www.dust2.com.br/noticias/62787/s1mple-sobre-faze-se-vencermos-eu-definitivamente-gostaria-de-ficar
+|title=s1mple sobre FaZe: "Se vencermos, eu definitivamente gostaria de ficar"
+|trans_title=s1mple on FaZe: "If we win, I'd definitely like to stay"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=s1mple
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2025-06-20
+|link=https://www.dust2.com.br/noticias/62814/mouz-queria-mostrar-que-ainda-e-top-tier-diz-spinx
+|title=MOUZ queria "mostrar que ainda é top tier", diz Spinx
+|trans_title=MOUZ wanted to "show that they are still top tier", says Spinx
+|by=Roque Marques
+|of=Dust2.com.br
+|player=Spinx
+|type=interview
+}}
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-20
+|link=https://www.dust2.com.br/noticias/62840/biguzera-nossa-cabeca-talento-motivacao-e-dedicacao-sao-de-quem-quer-e-pode-mais
+|title=biguzera: "Nossa cabeça, talento, motivação e dedicação são de quem quer e pode mais"
+|language=ptbr
+|trans_title=biguzera: "Our mind, talent, motivation and dedication are those of those who want and can do more"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=biguzera
+|type=interview
+}}
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-20
+|link=https://www.dust2.com.br/noticias/62856/flamez-comenta-vaias-do-publico-e-projeta-semi-contra-mouz
+|title=flameZ comenta vaias do público e projeta semi contra MOUZ
+|trans_title=flameZ comments on the audience's boos and plans the semifinal against MOUZ
+|by=Roque Marques
+|of=Dust2.com.br
+|player=flameZ
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-20
+|link=https://www.dust2.com.br/noticias/62862/elige-sinto-que-poderiamos-ir-ate-o-fim-nesse-major
+|title=EliGE: "Sinto que poderíamos ir até o fim nesse Major"
+|trans_title=EliGE: "I felt like we could go all the way in this Major"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=EliGE
+|type=interview
+}}
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-21
+|link=https://www.dust2.com.br/noticias/62888/mezii-brinca-sobre-possivel-final-vinganca-contra-um-time-brasileiro
+|title=mezii brinca sobre possível final: "Vingança contra um time brasileiro"
+|trans_title=mezii jokes about possible ending: "Revenge against a Brazilian team"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=mezii
+|type=interview
+}}
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-21
+|link=https://www.dust2.com.br/noticias/62897/snow-sobre-top-4-temos-que-querer-mais-nao-podemos-aceitar-esses-resultados
+|title=Snow sobre top 4: "Temos que querer mais, não podemos aceitar esses resultados"
+|trans_title=Snow on top 4: "We have to want more, we can't accept these results"
+|language=ptbr
+|by=Roque Marques
+|of=Dust2.com.br
+|player=snow
+|type=interview
+}}
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-22
+|link=https://www.dust2.com.br/noticias/62939/apex-eu-nunca-apostaria-que-o-apex-seria-o-jogador-com-mais-titulos
+|title=apEX: "Eu nunca apostaria que o apEX seria o jogador com mais títulos"
+|trans_title=apEX: "I would never bet that apEX would be the player with the most titles"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=apEX
+|type=interview
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2025-06-XX
+|link=
+|title=
+|trans_title=
+|by=Roque Marques
+|of=Dust2.com.br
+|player=
+|type=interview
+}}
+-->
+
+=====bo3.gg=====
+* {{teamIcon|navi}} {{ExternalMediaLink
+|date=2025-06-21
+|link=https://bo3.gg/news/exclusive-b1ad3-on-s1mple-he-surprised-everyone-and-showed-what-he-can-do-when-he-wants-to
+|title=B1ad3 on s1mple: "He surprised everyone and showed what he can do when he wants"
+|by=Pers1valle
+|of=bo3.gg
+|player=B1ad3
+|type=interview
+}}
+* {{teamIcon|mouz}} {{ExternalMediaLink
+|date=2025-06-22
+|link=https://bo3.gg/news/exclusive-torzsi-after-loss-to-vitality-we-need-to-figure-out-how-to-catch-up-to-them-in-the-next-season
+|title=torzsi after loss to Vitality: "We need to figure out how to catch up to them in the next season"
+|by=Yare
+|of=bo3.gg
+|player=torzsi
+|type=interview
+}}
+* {{teamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-22
+|link=https://bo3.gg/news/exclusive-xtqzzz-on-the-srowd-in-austin-were-used-to-it-so-it-doesnt-matter-we-want-to-win-this-major
+|title=XTQZZZ on the сrowd in Austin: "We’re used to it, so it doesn’t matter. We want to win this Major"
+|by=Yare
+|of=bo3.gg
+|player=XTQZZZ
+|type=interview
+}}
+* {{teamIcon|mongolz}} {{ExternalMediaLink
+|date=2025-06-22
+|link=https://bo3.gg/news/exclusive-techno4k-on-the-austin-major-the-results-were-improved-but-it-wasnt-enough
+|title=Techno4K on the Austin Major: "The results were improved, but it wasn’t enough"
+|by=Yare
+|of=bo3.gg
+|player=Techno4K
+|type=interview
+}}
+* {{teamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-22
+|link=https://bo3.gg/news/exclusive-flamez-on-apex-he-said-guys-its-fing-inferno-they-have-no-chance
+|title=flameZ on apEX: "He said, «Guys, it's f***ing Inferno — they have no chance»"
+|by=Yare
+|of=bo3.gg
+|player=flameZ
+|type=interview
+}}
+* {{teamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-22
+|link=https://bo3.gg/news/exclusive-xtqzzz-after-victory-at-austin-major-the-whole-crowd-was-against-us-fck-you-apex-but-we-made-it
+|title=XTQZZZ after victory at Austin Major: "The whole crowd was against us — «F*ck you, apEX!» — but we made it"
+|by=Yare
+|of=bo3.gg
+|player=XTQZZZ
+|type=interview
+}}
+
+=====Pley.gg=====
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-19
+|link=https://youtu.be/Qq_Vx0gyrEg
+|title=karrigan on signing s1mple permanently: "Sasha is not a cheap player!'"
+|by=Falba
+|of=Pley.gg
+|player=karrigan
+|type=interview
+}}
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-19
+|link=https://youtu.be/wkHTGBbLI-k
+|title=ZywOo: “Would be exceptional to meet s1mple in the final; a Messi vs Ronaldo on the server”
+|by=Falba
+|of=Pley.gg
+|player=ZywOo
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2025-06-19
+|link=https://youtu.be/lxMScvc2dOI
+|title=“Sometimes it gets heated”: YEKINDAR on relationship with molodoy
+|by=Falba
+|of=Pley.gg
+|player=YEKINDAR
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-19
+|link=https://youtu.be/DSPQv92W3ns
+|title=karrigan on Astralis: "Some decisions they’ve made in the past few years have been strange"
+|by=Falba
+|of=Pley.gg
+|player=karrigan
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2025-06-20
+|link=https://youtu.be/EVpMDjdcGqw
+|title=sycrone: “It’s an unfair advantage; I’ve told that to BLAST”
+|by=Falba
+|of=Pley.gg
+|player=sycrone
+|type=interview
+}}
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-20
+|link=https://youtu.be/d4HDo8PMxoA
+|title=biguzera on securing Major semifinal: "I can't feel my legs"
+|by=Falba
+|of=Pley.gg
+|player=biguzera
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2025-06-20
+|link=https://youtu.be/lW3XMfvgNTs
+|title=iM on NAVI future: We will see what happens
+|by=Falba
+|of=Pley.gg
+|player=iM
+|type=interview
+}}
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-20
+|link=https://youtu.be/GBEpRJahTiI
+|title=mezii on crowd boos: "Keep them coming!"
+|by=Falba
+|of=Pley.gg
+|player=mezii
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-20
+|link=https://youtu.be/jrH25dSiPio
+|title=EliGE on s1mple: He did everything he needed to
+|by=Falba
+|of=Pley.gg
+|player=EliGE
+|type=interview
+}}
+* {{TeamIcon|mongolz}} {{ExternalMediaLink
+|date=2025-06-21
+|link=https://youtu.be/7UHarUoXAZ8
+|title=mzinho on s1mple: "Usually he doesn't play like this"
+|by=Falba
+|of=Pley.gg
+|player=mzinho
+|type=interview
+}}
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-21
+|link=https://youtu.be/1Cfbx64bXgQ
+|title=ZywOo on apEX relationship: “We’re like an old couple”
+|by=Falba
+|of=Pley.gg
+|player=ZywOo
+|type=interview
+}}
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-21
+|link=https://youtu.be/k4Qqc9d6sEY
+|title=apEX: “Seven wins in a row against MOUZ, we’re dominating”
+|by=Falba
+|of=Pley.gg
+|player=apEX
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2025-06-21
+|link=https://youtu.be/qzH_DXtHVHw
+|title=Jimpphat on Vitality losses: “There’s no mental block, they’re just playing f*cking good”
+|by=Falba
+|of=Pley.gg
+|player=Jimpphat
+|type=interview
+}}
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-22
+|link=https://youtu.be/YewnkQQEd8o
+|title=ropz on MOUZ rivalry: "It’s a bit personal"
+|by=Falba
+|of=Pley.gg
+|player=ropz
+|type=interview
+}}
+* {{TeamIcon|mongolz}} {{ExternalMediaLink
+|date=2025-06-22
+|link=https://youtu.be/S1bdb2zoSxk
+|title=mzinho: “I was just a kid watching CS, now I’m in a Major final”
+|by=Falba
+|of=Pley.gg
+|player=mzinho
+|type=interview
+}}
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2025-06-22
+|link=https://youtu.be/2ZckCdBFI08
+|title=nqz: “It was terrible, The MongolZ completely demolished us”
+|by=Falba
+|of=Pley.gg
+|player=nqz
+|type=interview
+}}
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-23
+|link=https://youtu.be/rSu1d0xE_A4
+|title=apEX after Grand Final win: "Old people can still frag!"
+|by=Falba
+|of=Pley.gg
+|player=apEX
+|type=interview
+}}
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-23
+|link=https://youtu.be/feXnTWVWDMo
+|title=mezii: "As a UK player, winning the Major is incredible!"
+|by=Falba
+|of=Pley.gg
+|player=mezii
+|type=interview
+}}
+* {{TeamIcon|mongolz}} {{ExternalMediaLink
+|date=2025-06-23
+|link=https://youtu.be/3A-1u2a9BcY
+|title=Techno4k pinpoints: This is where we lost the Major
+|by=Falba
+|of=Pley.gg
+|player=Techno4K
+|type=interview
+}}
+* {{TeamIcon|col}} {{ExternalMediaLink
+|date=2025-06-23
+|link=https://youtu.be/pwzTREQ39MU
+|title=Grim on struggles in NA CS: “A lot of NA players have egos”
+|by=Falba
+|of=Pley.gg
+|player=Grim
+|type=interview
+}}
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2025-06-24
+|link=https://youtu.be/ZHz-FiCjsA0
+|title=Skadoodle: “There are a lot of talents in NA”
+|by=Falba
+|of=Pley.gg
+|player=Skadoodle
+|type=interview
+}}
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2025-06-25
+|link=https://www.youtube.com/watch?v=QesRpgh0-zY
+|title=dupreeh on Valve removing MRQs: “It's only for the worse; I miss the RMRs”
+|by=Falba
+|of=Pley.gg
+|player=dupreeh
+|type=interview
+}}
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2025-06-26
+|link=https://www.youtube.com/watch?v=_fVz89UsQbs
+|title=n0thing Builds His All-Time NA Dream Team & Talks Coaching Ambitions
+|by=Falba
+|of=Pley.gg
+|player=n0thing
+|type=interview
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2025-06-XX
+|link=
+|title=
+|by=
+|of=Pley.gg
+|player=
+|type=interview
+}}
+-->
+
+=====Esports Illustrated=====
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2025-06-19
+|link=https://www.si.com/esports/wwwsicom/esports/cs2/interview-elige-austin-major
+|title=Interview: EliGE Feels "Very Strongly" FaZe Can Win Austin Major
+|by=Gabby DeSena
+|of=Esports Illustrated
+|player=EliGE
+|type=interview
+}}
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2025-06-19
+|link=https://www.si.com/esports/cs2/team-vitality-ropz-austin-major-interview
+|title=Team Vitality's ropz Talks FaZe, the Win Streak, Being Back in NA
+|by=Gabby DeSena
+|of=Esports Illustrated
+|player=ropz
+|type=interview
+}}
+
+===Videos and Photos===
+====Galleries====
+* {{ExternalMediaLink
+|date=2025-06-02
+|link=https://www.hltv.org/gallery/12861
+|title=BLAST.tv Austin Major 2025 Stage 1 - Media Day
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2025-06-03
+|link=https://www.hltv.org/gallery/12862
+|title=BLAST.tv Austin Major 2025 Stage 1 - Day 1
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2025-06-04
+|link=https://www.hltv.org/gallery/12864
+|title=BLAST.tv Austin Major 2025 Stage 1 - Day 2
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2025-06-05
+|link=https://www.hltv.org/gallery/12865
+|title=BLAST.tv Austin Major 2025 Stage 1 - Day 3
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2025-06-06
+|link=https://www.hltv.org/gallery/12867
+|title=BLAST.tv Austin Major 2025 Stage 1 - Day 4
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2025-06-06
+|link=https://www.hltv.org/gallery/12866
+|title=BLAST.tv Austin Major 2025 Stage 2 - Media Day
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2025-06-07
+|link=https://www.hltv.org/gallery/12868
+|title=BLAST.tv Austin Major 2025 Stage 2 - Day 1
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2025-06-08
+|link=https://www.hltv.org/gallery/12869
+|title=BLAST.tv Austin Major 2025 Stage 2 - Day 2
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2025-06-09
+|link=https://www.hltv.org/gallery/12870
+|title=BLAST.tv Austin Major 2025 Stage 2 - Day 3
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2025-06-10
+|link=https://www.hltv.org/gallery/12871
+|title=BLAST.tv Austin Major 2025 Stage 2 - Day 4
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2025-06-11
+|link=https://www.hltv.org/gallery/12872
+|title=BLAST.tv Austin Major 2025 - Media Day
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2025-06-12
+|link=https://www.hltv.org/gallery/12873
+|title=BLAST.tv Austin Major 2025 - Day 1
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2025-06-13
+|link=https://www.hltv.org/gallery/12874
+|title=BLAST.tv Austin Major 2025 - Day 2
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2025-06-14
+|link=https://www.hltv.org/gallery/12875
+|title=BLAST.tv Austin Major 2025 - Day 3
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2025-06-15
+|link=https://www.hltv.org/gallery/12876
+|title=BLAST.tv Austin Major 2025 - Day 4
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2025-06-19
+|link=https://www.hltv.org/gallery/12878
+|title=BLAST.tv Austin Major 2025 - Day 5
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2025-06-20
+|link=https://www.hltv.org/gallery/12879
+|title=BLAST.tv Austin Major 2025 - Day 6
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2025-06-21
+|link=https://www.hltv.org/gallery/12880
+|title=BLAST.tv Austin Major 2025 - Day 7
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2025-06-22
+|link=https://www.hltv.org/gallery/12882
+|title=BLAST.tv Austin Major 2025 - Day 8
+|of=HLTV
+|type=gallery
+}}
+
+====Highlights====
+* {{ExternalMediaLink
+|date=2025-06-24
+|link=https://youtu.be/eP3a40Ct0us
+|title=Best of the BLAST.tv Austin Major - CS2 Fragmovie
+|by=Awptix
+|of=HLTV
+|type=highlight
+}}
+
+===Country Representation===
+{| class="sortable wikitable" style="text-align:left;"
+! #
+! Country/Region
+! #P
+! ΔPrev. Major
+!class="unsortable"|Players
+|-
+| 1
+| {{Flag|br}} [[:Category:Brazil|Brazil]]
+| 25
+| +6
+| [[biguzera]], [[nqz]], [[snow]], [[yuurih]], [[KSCERATO]], [[FalleN]], [[exit]], [[brnz4n]], [[insani]], [[saffee]], [[Lucaozy]], [[VINI]], [[noway]], [[decenty]], [[chayJESUS]], [[zevy]], [[arT]], [[kye]], [[piriajr]], [[mlhzin]], [[latto]], [[dumau]], [[saadzin]], [[n1ssim]], [[lux]]
+|-
+| 2
+| {{Flag|ru}} [[:Category:Russia|Russia]]
+| 17
+| +2
+| [[chopper]], [[magixx]], [[donk]], [[sh1ro]], [[m0NESY]], [[FL1T]], [[fame]], [[electroNic]], [[FL4MUS]], [[riskyb0b]], [[Xant3r]], [[zweih]], [[s1ren]], [[zorte]], [[Magnojez]], [[Ax1Le]], [[Boombl4]]
+|-
+| 3
+| {{Flag|us}} [[:Category:United States|USA]]
+| 12
+| +8
+| [[EliGE]], [[Swisher]], [[reck]], [[Lake]], [[Grim]], [[Cxzi]], [[nicx]], [[junior]], [[JBa]], [[oSee]], [[nitr0]], [[Jeorge]]
+|-
+| 4
+| {{Flag|se}} [[:Category:Sweden|Sweden]]
+| 11
+| +5
+| [[Brollan]], [[spooke]], [[LNZ]], [[yxngstxr]], [[adamb]], [[Plopski]], [[L00m1]], [[isak]], [[hampus]], [[susp]], [[phzy]]
+|-
+| 5
+| {{Flag|cn}} [[:Category:China|China]]
+| 10
+| +6
+| [[westmelon]], [[z4kr]], [[EmiliaQAQ]], [[Starry]], [[C4LLM3SU3]], [[JamYoung]], [[Moseyuh]], [[Mercury]], [[Jee]], [[Attacker]]
+|-
+| 5
+| {{Flag|mn}} [[:Category:Mongolia|Mongolia]]
+| 10
+| +5
+| [[bLitz]], [[Techno4K]], [[910]], [[mzinho]], [[Senzu]], [[controlez]], [[ariucle]], [[ROUX]], [[efire]], [[cool4st]]
+|-
+| 7
+| {{Flag|ua}} [[:Category:Ukraine|Ukraine]]
+| 9
+| +1
+| [[zont1x]], [[b1t]], [[w0nderful]], [[npl]], [[esenthial]], [[headtr1ck]], [[alex666]], [[kensizor]], [[s1mple]]
+|-
+| 8
+| {{Flag|dk}} [[:Category:Denmark|Denmark]]
+| 7
+| +2
+| [[Magisk]], [[TeSeS]], [[karrigan]], [[Chr1zN]], [[Buzz]], [[nicoodoz]], [[br0]]
+|-
+| 8
+| {{Flag|fr}} [[:Category:France|France]]
+| 7
+| -1
+| [[apEX]], [[ZywOo]], [[Lucky]], [[Ex3rcice]], [[Graviti]], [[Maka]], [[bodyy]]
+|-
+| 10
+| {{Flag|tr}} [[:Category:Turkey|Turkey]]
+| 6
+| +6
+| [[XANTARES]], [[MAJ3R]], [[Wicadia]], [[woxic]], [[jottAAA]], [[xfl0ud]]
+|-
+| 11
+| {{Flag|il}} [[:Category:Israel|Israel]]
+| 5
+| 0
+| [[flameZ]], [[xertioN]], [[Spinx]], [[HeavyGod]], [[NertZ]]
+|-
+| 11
+| {{Flag|pl}} [[:Category:Poland|Poland]]
+| 5
+| +2
+| [[Snax]], [[hades]], [[ultimate]], [[siuhy]], [[F1KU]]
+|- 
+| 13
+| {{Flag|ca}} [[:Category:Canada|Canada]]
+| 4
+| +1
+| [[NAF]], [[Twistzz]], [[stanislaw]], [[HexT]]
+|-
+| 14
+| {{Flag|au}} [[:Category:Australia|Australia]]
+| 3
+| -3
+| [[INS]], [[Liazz]], [[Vexite]]
+|-
+| 14
+| {{Flag|kz}} [[:Category:Kazakhstan|Kazakhstan]]
+| 3
+| +2
+| [[ICY]], [[molodoy]], [[khaN]]
+|-
+| 16
+| {{Flag|by}} [[:Category:Belarus|Belarus]]
+| 2
+| +2
+| [[tN1R]], [[1eeR]]
+|-
+| 16
+| {{nowrap|{{Flag|ba}} [[:Category:Bosnia and Herzegovina|Bosnia and Herzegovina]]}}
+| 2
+| 0
+| [[huNter-]], [[NiKo]]
+|-
+| 16
+| {{Flag|fi}} [[:Category:Finland|Finland]]
+| 2
+| 0
+| [[Jimpphat]], [[Aleksib]]
+|-
+| 16
+| {{Flag|de}} [[:Category:Germany|Germany]]
+| 2
+| -2
+| [[slaxz-]], [[s1n]]
+|-
+| 16
+| {{Flag|ro}} [[:Category:Romania|Romania]]
+| 2
+| 0
+| [[iM]], [[regali]]
+|- 
+| 16
+| {{Flag|za}} [[:Category:South Africa|South Africa]]
+| 2
+| 0
+| [[JT (South African player)|JT]], [[Sonic (South African player)|Sonic]]
+|-
+| 22
+| {{Flag|ar}} [[:Category:Argentina|Argentina]]
+| 1
+| 0
+| [[try]]
+|-
+| 22
+| {{Flag|cl}} [[:Category:Chile|Chile]]
+| 1
+| +1
+| [[dav1deuS]]
+|-
+| 22
+| {{Flag|ee}} [[:Category:Estonia|Estonia]]
+| 1
+| 0
+| [[ropz]]
+|-
+| 22
+| {{Flag|gt}} [[:Category:Guatemala|Guatemala]]
+| 1
+| 0
+| [[malbsMd]]
+|-
+| 22
+| {{Flag|hu}} [[:Category:Hungary|Hungary]]
+| 1
+| -1
+| [[torzsi]]
+|-
+| 22
+| {{Flag|lv}} [[:Category:Latvia|Latvia]]
+| 1
+| -1
+| [[YEKINDAR]]
+|-
+| 22
+| {{Flag|lt}} [[:Category:Lithuania|Lithuania]]
+| 1
+| 0
+| [[jL]]
+|-
+| 22
+| {{Flag|nz}} [[:Category:New Zealand|New Zealand]]
+| 1
+| +1
+| [[nettik]]
+|-
+| 22
+| {{Flag|mk}} [[:Category:North Macedonia|North Macedonia]]
+| 1
+| 0
+| [[kyxsan]]
+|-
+| 22
+| {{Flag|no}} [[:Category:Norway|Norway]]
+| 1
+| -1
+| [[rain]]
+|-
+| 22
+| {{Flag|sk}} [[:Category:Slovakia|Slovakia]]
+| 1
+| -1
+| [[frozen]]
+|-
+| 22
+| {{Flag|es}} [[:Category:Spain|Spain]]
+| 1
+| +1
+| [[SunPayus]]
+|-
+| 22
+| {{Flag|uk}} [[:Category:United Kingdom|United Kingdom]]
+| 1
+| 0
+| [[mezii]]
+|-
+| 22
+| {{Flag|uy}} [[:Category:Uruguay|Uruguay]]
+| 1
+| +1
+| [[dgt]]
+|-
+|}
+</div>
+
+==References==
+{{Reflist}}

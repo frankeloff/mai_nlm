@@ -1,0 +1,372 @@
+{{Liquipedia links/G2 Esports}}
+{{Tabs static
+|name1={{Team|g2e}}
+|name2={{Team|g2 ares}}
+|name3={{Team|g2 oya}}
+|name4={{Team|g2 esports.es}}
+|This=1
+}}
+{{Tabs static
+|name1=Overview|link1=G2 Esports
+|name2=Results|link2=G2 Esports/Results
+|name3=Matches|link3=G2 Esports/Matches
+}}
+{{Infobox team
+|name=G2 Esports
+|image=G2 Esports 2020 full lightmode.png
+|imagedark=G2 Esports 2020 full darkmode.png
+|location=Germany
+|location2=Europe
+|region=Europe
+|founders={{Flag|es}} [[leagueoflegends:ocelote|ocelote]]<br>{{Flag|de}} Jens Hilgers
+|ceo={{Flag|fr}} Alban Dechelotte
+|manager={{Flag|fi}} [[rainbowsix:Mayne|Mayne]]<br>{{Flag|rs}} [[peca]]<br>{{Flag|fr}} [[Raf]]
+|igl={{Flag|ba}} [[huNter-]]
+|coaches={{Flag|fi}} [[sAw]]<br>{{Flag|se}} [[sheddaN]]
+|analysts={{Flag|rs}} [[HOLMES]]
+|csgo=y
+|cs2=y
+|website=https://g2esports.com
+|instagram=g2esports
+|twitter=G2esports
+|twitter2=G2CSGO
+|twitch=team/g2esports
+|facebook=G2Esports
+|weibo=g2esports
+|youtube=channel/UC0dur1pTaDuN4Fwgln8BnNA
+|pubsteam=g2esports-official
+|faceit=0260685c-16ff-4770-85a4-b04842874ffe
+|created={{Org}}: 2013-11-??
+|created2={{CSGO}}: 2015-02-11
+}}
+
+
+'''G2 Esports''' (formerly known as '''Gamers2''') is a [[:Category:Germany|German]] professional esports organization, headquartered in [[wikipedia:Berlin|Berlin]], [[:Category:Germany|Germany]], and founded in November 2013 by Carlos "[[leagueoflegends:ocelote|ocelote]]" Rodriguez.
+
+==History==
+{{See also|G2 Esports/History|l1=History of G2 Esports}}
+
+===Timeline===
+{{Tabs dynamic
+|name1=2015
+|name2=2016
+|name3=2017
+|name4=2018
+|name5=2019
+|name6=2020
+|name7=2021
+|name8=2022
+|name9=2023
+|name10=2024
+|name11=2025
+|name12=2026
+|This=12
+
+|content1=
+*February 11th - '''Gamers2''' sign the [[ex-ESC Gaming]] roster consisting of [[innocent]], [[SZPERO]], [[mouz (player)|mouz]], [[rallen]], and [[MINISE]]. <ref name="Gamers2 sign ex-esc">{{cite web|url=https://www.hltv.org/n/14224|title=Gamers2 sign ex-ESC|date=2015-02-11|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*April 9th - [[MINISE]] is replaced by [[MICHU]]. <ref name="Gamers2 sign MICHU">{{cite web|url=https://www.hltv.org/n/14695|title=Gamers2 sign MICHU|date=2015-04-09|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*April 22nd - [[rallen]] is replaced by [[MINISE]]. <ref name="MINISE returns to Gamers2">{{cite web|url=https://www.hltv.org/n/14799|title=MINISE returns to Gamers2|date=2015-04-22|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*May 1st - [[dArk]] joins in as a coach. <ref name="dArk joins as coach">{{cite web|url=http://www.gamers2.com/gamers2-welcomes-dark-as-csgo-coach|title=Gamers2 welcome dArk as coach|publisher='''Gamers2'''}}</ref>
+*July 9th - [[Loord]] replaces [[dArk]] as coach. <ref name="Loord replaces dArk as coach">{{cite web|url=https://www.hltv.org/n/15413|title=Loord replaces dArk as coach|date=2015-07-09|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*August 3rd - '''Gamers2''' part ways with their CS:GO squad. <ref name="gamers2 release team">{{cite web|url=https://www.hltv.org/n/15610|title=Gamers2 release team|date=2015-08-03|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*September 11th - '''Gamers2''' sign the former [[Team Kinguin]] roster, consisting of [[ScreaM (Belgian player)|ScreaM]], [[rain]], [[Maikelele]], [[fox (Portuguese player)|fox]], and [[dennis]]. <ref name="Team Kinguin becomes G2.Kinguin">{{cite web|url=https://www.hltv.org/n/15907|title=Team Kinguin becomes Gamers2|date=2015-09-23|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*September 23rd - [[ScreaM (Belgian player)|ScreaM]] is acquired by [[Titan]]. <ref name="ScreaM joins Titan">{{cite web|url=https://www.hltv.org/n/16006|title=Titan sign ScreaM|date=2015-09-23|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*September 30th - [[jkaem]] joins '''Gamers2''' from [[Copenhagen Wolves]]. <ref name="jkaem joins g2">{{cite web|url=https://www.hltv.org/n/16048|title=jkaem joins G2|date=2015-09-30|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>
+*October 14th - '''Gamers2''' part ways with their coach [[LEGIJA]]. <ref name="legija kicked">{{cite web|url=http://esport.aftonbladet.se/csgo/confirmed-gamers2-coach-kicked-he-wasnt-really-very-useful/|title=Gamers2 coach kicked: ”He wasn’t really very useful”|date=2015-10-14|author=[[Simon Engstrand]]|publisher=[[esport.aftonbladet.se]]}}</ref>
+*October 15th - '''Gamers2''' rebrand to '''G2 Esports'''. <ref name="The revolution is here">{{cite web|url=http://www.g2esports.com/the-revolution-is-here/|title=The revolution is here|date=2015-10-15|publisher='''G2 Esports'''}}</ref>
+*November 12th - '''G2 Esports''' acquires [[aizy]] after the departure of [[dennis]] to [[Fnatic]], both for undisclosed transfer fees. <ref name="aizy in">{{cite web|url=https://www.hltv.org/n/16166|title=aizy signs to G2|date=2015-11-12|author=[[LucasAM]]|publisher=[[HLTV]]}}</ref><ref name="dennis to fnatic">{{cite web|url=https://www.hltv.org/n/16361|title=fnatic sign dennis; pronax out|date=2015-11-12|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+
+|content2=
+*January 20th - '''G2 Esports'''<nowiki>'</nowiki> roster is acquired by [[FaZe Clan]] for a reported amount of $700,000. <ref name="FaZe acquires G2 roster">{{cite web|url=http://www.g2esports.com/g2-csgo-team-acquired-by-faze/|date=2016-01-20|title=G2’s Counter-Strike team acquired by FaZe Clan|publisher='''G2 Esports'''}}</ref><ref name="FaZe 700k buyout">{{cite web|url=https://dotesports.com/counter-strike/news/faze-csgo-most-expensive-team-2821|date=2016-01-25|title=With $700,000 price tag, FaZe becomes the most expensive CS:GO team in history|author=[[Josh Raven]]|publisher=[[Dot Esports]]}}</ref>
+*February 1st - '''G2 Esports''' sign the former roster of [[Titan]]. <ref name="ex-Titan join G2">{{cite web|url=http://www.g2esports.com/g2kinguin-presents-new-csgo-team/|title=G2.Kinguin presents new CS:GO team|date=2016-02-02|publisher='''G2 Esports'''}}</ref>
+*April 9th - [[bodyy]] replaces [[Ex6TenZ]]. <ref name="bodyy replaces Ex6TenZ">{{cite web|url=https://www.hltv.org/n/17505|title=bodyy replaces Ex6TenZ in G2|date=2016-04-09|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>
+
+|content3=
+*February 3rd - '''G2 Esports''' announce a new roster, consisting of [[shox]] and [[bodyy]] from the previous roster, with [[NBK-]], [[apEX]], and [[kennyS]] from [[Team EnVyUs]]. [[SmithZz]] steps down to coach, with [[enkay J]], moving from [[EnVyUs]] to join as head analyst. [[RpK]] and [[ScreaM (Belgian player)|ScreaM]] leave the team. <ref name="Revolution">{{cite web|url=http://www.g2esports.com/revolution/|title=G2 Esports Announces New French CSGO Roster|date=2017-02-03|publisher='''G2 Esports'''}}</ref>
+
+|content4=
+*March 9th - '''G2 Esports''' announce the addition of [[mixwell]], who will be replacing [[shox]] on trial starting after his run in [[World_Electronic_Sports_Games/2017|WESG 2017]]. [[SmithZz]] also steps down as coach, after expressing his desire to return to playing, resulting in manager [[NiaK]] taking over. Both [[SmithZz]] and [[shox]] move to the bench. <ref name="mixwell replaces shox; SmithZz steps down as coach">{{cite web|url=http://www.g2esports.com/g2-csgo-shox-nbk/|title=CS:GO team update - NBK- to try out as in-game leader|date=2017-03-09|publisher='''G2 Esports'''}}</ref>
+*May 28th - '''G2 Esports''' announce that [[mixwell]] is allowed to explore other options. <ref name="mixwell benched">{{cite web|url=https://www.hltv.org/n/23750|title=mixwell allowed to explore options as G2 ponder new lineup|date=2018-05-28|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>
+*June 4th - [[shox]] and [[SmithZz]] return to the active roster, [[Ex6TenZ]] joins as a stand-in, [[NBK-]] and [[apEX]] are benched. <ref name="G2 ECS S5 Finals roster">{{cite web|url=http://www.g2esports.com/g2-csgo-ecs-season5-finals/|title=G2 Announces the CS:GO Lineup for ECS Season 5 Finals|date=2018-06-04|publisher='''G2 Esports'''}}</ref>
+*June 25th - [[enkay J]] steps down to look for new opportunities. <ref name="enkayJ leaves">{{cite web|url=https://twitter.com/enkay_J/status/1011248116299980800|date=2018-06-25|title=My time with G2 is coming to an end – looking for new opportunities|author=[[enkay J]]}}</ref>
+*September 25th - The contract of [[enkay J]] expires. <ref name="enkayJ contract expired">{{cite web|url=https://twitter.com/enkay_J/status/1044620202485395456|date=2018-09-25|title=I am a Free Agent now and looking for a new home|author=[[enkay J]]}}</ref>
+*October 8th - [[NBK-]] and [[apEX]] are acquired by [[Team Vitality]]. <ref name="NBK- and apEX out of g2">{{cite web|url=http://www.g2esports.com/farewell-nbk-apex/|title=Thank You and Farewell NBK- and apEX|date=2018-10-08|publisher='''G2 Esports'''}}</ref><ref name="Vitality sign NBK and apEX">{{cite web|url=https://twitter.com/Team_Vitality/status/1049336696578428928|title=Welcome Counter-Strike: Global Offensive|date=2018-10-08|publisher=[[Team Vitality]]}}</ref>
+*November 26th - '''G2 Esports''' replace [[SmithZz]] and [[Ex6TenZ]] with [[Lucky_(French_player)|Lucky]] and [[JaCkz]] from [[3DMAX]], [[maLeK]] joins as a full-time coach and [[shox]] becomes the in-game leader. <ref name="+Lucky +JaCkz">{{cite web|url=https://www.g2esports.com/reshuffle-csgo-roster-structure-update/|title=#reshuffle – CS:GO Roster and Structure Update|date=2018-11-26|publisher='''G2 Esports'''}}</ref>
+
+|content5=
+*February 21st - '''G2 Esports''' release [[Ex6TenZ]]. <ref name="Ex6TenZ leaves">{{cite web|url=https://twitter.com/G2esports/status/1098584110577213440|title=Today we say farewell to @Ex6TenZZZ and wish him the best of luck on his new adventures|date=2019-02-21|publisher='''G2 Esports'''}}</ref>
+*March 7th - '''G2 Esports''' bench [[bodyy]] and bring in [[AMANEK]] to replace him. <ref name="+AMANEK">{{cite web|url=https://www.g2esports.com/welcome-amanek-csgo-roster-update/|title=Welcome AMANEK - CS:GO Roster Update|date=2019-03-07|publisher='''G2 Esports'''}}</ref>
+*June 19th - [[bodyy]]'s contract expires and he leaves '''G2 Esports'''. <ref name="bodyy free agent">{{cite web|url=http://tl.gd/n_1squ1pg|title=Farewell to G2 Esports|date=2019-08-19|author=[[bodyy]]}}</ref>
+*August 15th - [[Swani]] joins '''G2 Esports''' as an analyst. <ref name="Swani joins">{{cite web|url=https://twitter.com/SwaniiCS/status/1161955769752985601|title=Leaving Furia to start working with G2|date=2019-08-15|author=[[Swani]]}}</ref>
+*September 26th - '''G2 Esports''' part ways with [[shox]]. <ref name="shox leaves">{{cite web|url=https://www.g2esports.com/thank-you-legend/|title=Thank You, Legend|date=2019-09-26|publisher='''G2 Esports'''}}</ref>
+*September 30th - '''G2 Esports''' acquire [[nexa]] and [[huNter-]] from [[CR4ZY]]. [[Lucky (French player)|Lucky]] is benched. <ref name="+nexa +hNt">{{cite web|url=https://www.g2esports.com/g2-csgo-goes-global/|title=G2 CS:GO Goes Global|date=2019-09-30|author=[[Tina Sang]]|publisher='''G2 Esports'''}}</ref>
+*October 8th - [[Lucky (French player)|Lucky]] is acquired by [[Team Heretics]]. <ref name="lucky leaves">{{cite web|url=https://twitter.com/TeamHeretics/status/1181555108502478848|title=Welcome @LuckyCSGO_|author=[[Team Heretics]]}}</ref>
+
+|content6=
+*February 3rd - '''G2 Esports''' release [[SmithZz]] upon his retirement from ''[[Counter-Strike: Global Offensive]]''. <ref name="-SmithZz 2020">{{cite web|url=https://twitter.com/G2esports/status/1224332439344091138|title=3 years, countless tournaments, priceless memories|date=2020-02-03|author='''G2 Esports'''}}</ref>
+*February 13th - [[Evy]] joins '''G2 Esports''' as their assistant coach. <ref name="+Evy">{{cite web|url=https://twitter.com/G2esports/status/1227970770216706048|title=Welcome to Evy in our CS:GO staff|date=2020-02-13|author='''G2 Esports'''}}</ref><ref name="Evy joins @G2Evy">{{cite web|url=https://twitter.com/G2Evy/status/1227970688209899525|title=Je rejoins G2 Esports - I'm joining G2 Esports - Coach Assistant|date=2020-02-13|author=[[Evy]]}}</ref>
+*June 13th - '''G2 Esports''' part ways with [[Evy]]. <ref name="-Evy">{{cite web|url=https://twitter.com/EVYcsgo/status/1271820114694987777|title=My time with G2 is over|date=2020-06-13|author=[[Evy]]}}</ref>
+*October 28th - '''G2 Esports''' acquire [[NiKo]] from [[FaZe Clan]]. <ref name="+NiKo">{{cite web|url=https://g2esports.com/2020/10/28/biggest-csgo-signing-in-history-welcome-niko/|title=Biggest CS:GO Signing in History – Welcome NiKo|date=2020-10-28|publisher='''G2 Esports'''}}</ref>
+*December 7th - '''G2 Esports''' bench [[JACKZ]]. <ref name="JACKZ bench">{{cite web|url=https://g2esports.com/2020/12/07/csgo_update_12_2020/|title=CS:GO Roster Update – December 2020|date=2020-12-07|publisher='''G2 Esports'''}}</ref>
+
+|content7=
+*March 4th - '''G2 Esports''' bench [[kennyS]] and reinstate [[JACKZ]] to the active roster. <ref name="JACKZ back">{{cite web|url=https://twitter.com/G2esports/status/1367555355568439299|title=CS:GO Roster Update|date=2021-03-04|author='''G2 Esports'''}}</ref>
+*November 16th - '''G2 Esports''' part ways with [[maLeK]]; [[Swani]] steps in as interim coach. <ref name="-maLeK">{{cite web|url=https://twitter.com/G2esports/status/1460627621931327496|title=Today, we part ways with @G2maLeK_|date=2021-11-16|author='''G2 Esports'''}}</ref><ref name="Swani coach">{{cite web|url=https://twitter.com/G2Swani/status/1460632501479739403|title=I will be taking over the coaching role for the meantime|date=2021-11-16|author=[[Swani]]}}</ref>
+
+|content8=
+*January 1st - '''G2 Esports''' move [[Swani]] to an assistant coach position. <ref name="Swani asst coach">{{inside source|source=Swani}}</ref>
+*January 3rd - '''G2 Esports''' acquire [[m0NESY]] from [[Natus Vincere Junior]]. <ref name="+m0NESY">{{cite web|url=https://g2esports.com/blogs/news/welcome-g2-m0nesy|title=Welcome G2 m0NESY|date=2022-01-03|publisher='''G2 Esports'''}}</ref>
+*January 23rd - '''G2 Esports''' and [[OG]] exchange [[nexa]] and [[Aleksib]]. Additionally, '''G2 Esports''' bench [[AMANEK]] and sign [[XTQZZZ]] as their new head coach. <ref name="January 2022">{{cite web|url=https://g2esports.com/blogs/news/cs-go-roster-update-welcome-g2-aleksib-and-xtqzzz|title=CS:GO Roster Update: Welcome G2 Aleksib and XTQZZZ|date=2022-01-23|publisher='''G2 Esports'''}}</ref>
+*May 7th - [[huNter-]] and [[NiKo]] sign a multi-year contract extension with '''G2 Esports'''. <ref name="Cousins extend 2022">{{cite web|url=https://twitter.com/G2esports/status/1522954506706763776|date=2022-05-07|title=COUSINS RENEWED|author='''G2 Esports'''}}</ref>
+*June 29th - '''G2 Esports''' hire [[peca]] as their European esports manager. <ref name="+peca">{{cite web|url=https://twitter.com/pecagg/status/1542187296530829314|date=2022-06-29|title=Hey Twitter, it's time to announce my new home!|author=[[peca]]}}</ref>
+*July 22nd - [[AMANEK]] is acquired by [[Team LDLC]]. <ref name="-ama">{{cite web|url=https://twitter.com/LDLC_OL/status/1550496136502292481|title=Il est de retour|language={{Flag|fr}} French|trans_title=He is back|date=2022-07-22|author=[[Team LDLC]]}}</ref>
+*August 10th - [[JACKZ]] is acquired by [[HEET]]. <ref name="-JACKZ">{{cite web|url=https://heet.gg/news/88/heet-signs-jackz-to-their-csgo-roster|title=HEET Signs JACKZ to Their CSGO Roster|date=2022-08-10|publisher=[[HEET]]}}</ref>
+*August 16th - '''G2 Esports''' bench [[Aleksib]] and acquire [[jks]] and [[HooXi]] from [[Complexity Gaming]] and [[Copenhagen Flames]], respectively. <ref name="aug22">{{cite web|url=https://g2esports.com/blogs/news/cs-go-roster-update-welcome-g2-jks-and-hooxi|title=CS:GO Roster Update: Welcome G2 jks and HooXi|date=2022-08-16|publisher='''G2 Esports'''}}</ref>
+*September 8th - [[Aleksib]] is acquired by [[Ninjas in Pyjamas]]. <ref name="-Aleksib">{{cite web|url=https://twitter.com/G2esports/status/1567981163645394945|title=Top 3 IGL for sure|date=2022-09-08|author='''G2 Esports'''}}</ref>
+*October 29th - '''G2 Esports''' part ways with [[XTQZZZ]] while [[Swani]] takes over as interim coach. <ref name="-XTQZZZ">{{cite web|url=https://twitter.com/G2esports/status/1586300623422914560|title=Last week @XTQZZZ informed us of his decision to step down as head coach|date=2022-10-29|author='''G2 Esports'''}}</ref><ref name="swani coach 2022">{{cite web|url=https://twitter.com/G2esports/status/1586300627348488192|title=As a result, @G2Swani will be taking over as an interim head coach|date=2022-10-29|author='''G2 Esports'''}}</ref>
+*November 1st - '''G2 Esports''' part ways with [[NiaK]] while [[peca]] takes over as general manager of the ''Counter-Strike: Global Offensive'' division. <ref name="-NiaK">{{cite web|url=https://twitter.com/G2esports/status/1587399056510267393|title=Today we say farewell to our CS:GO manager @NiaK|date=2022-11-01|author='''G2 Esports'''}}</ref><ref name="peca GM">{{cite web|url=https://twitter.com/G2esports/status/1587403015287357447|title=Please give a warm welcome to @pecagg, who will take over as our new CS:GO General Manager|date=2022-11-01|author='''G2 Esports'''}}</ref>
+*November 15th - [[kennyS]] is acquired by [[Team Falcons]]. <ref name="-kenny">{{cite web|url=https://twitter.com/G2esports/status/1592472720888905728|title=Legend, superstar, icon|date=2022-11-15|author='''G2 Esports'''}}</ref><ref name="-kenny2">{{cite web|url=https://twitter.com/FalconsEsport/status/1592504370012487682|title=The AWP Criminal has Arrived!|date=2022-11-15|author=[[Team Falcons]]}}</ref>
+
+|content9=
+*January 20th - [[Swani]] assumes the coaching role on a permanent basis. <ref name="Swani head coach">{{cite web|url=https://www.hltv.org/news/35425/hunter-swani-will-stay-and-be-our-coach|title=⁠huNter-⁠: "Swani will stay and be our coach"|date=2023-01-20|author=[[Sumljiv_Model]]|publisher=[[HLTV]]}}</ref>
+*November 21st - '''G2 Esports''' bench [[jks]] and acquire [[nexa]] from [[OG]] as his replacement. <ref name="jks bench">{{cite web|url=https://twitter.com/G2CSGO/status/1727008989819580529|title=With nexa coming back to our active roster, jks will be moved to the bench until we can find him a new home|date=2023-11-21|author='''G2 Esports'''}}</ref><ref name="nexa back">{{cite web|url=https://twitter.com/G2CSGO/status/1727008985042309582|title=WELCOME BACK @nexaOG|date=2023-11-21|author='''G2 Esports'''}}</ref>
+*December 11th - '''G2 Esports''' sign [[TaZ]] as the team's new head coach. <ref name="+taz">{{cite web|url=https://twitter.com/G2CSGO/status/1734282413885243555|title=He knows how to win a Major|date=2023-12-11|author='''G2 Esports'''}}</ref>
+*December 16th - '''G2 Esports''' part ways with [[Swani]]. <ref name="-swani">{{cite web|url=https://twitter.com/G2CSGO/status/1736008338930819195|title=Thank you for everything, our GOAT head coach @G2Swani|date=2023-12-16|author='''G2 Esports'''}}</ref>
+
+|content10=
+*January 15th - '''G2 Esports''' sign [[sunlight]] as an analyst. <ref name="+sunlight">{{inside source|source=sunlight}}</ref>
+*February 26th - '''G2 Esports''' release [[jks]]. <ref name="-jks">{{cite web|url=https://twitter.com/G2CSGO/status/1762130425760153677|title=The King of Katowice|date=2024-02-26|author='''G2 Esports'''}}</ref>
+*June 17th - '''G2 Esports''' bench [[nexa]]. <ref name="nexa bench">{{cite web|url=https://x.com/G2CSGO/status/1802702798087234045|title=Thanks for the hottest clutches, good vibes, and our first IEM Dallas trophy, @G2Nexa|date=2024-06-17|author='''G2 Esports'''}}</ref>
+*June 28th - '''G2 Esports''' acquire [[malbsMd]] from [[M80]]. <ref name="+malbsmd>{{cite web|url=https://x.com/G2CSGO/status/1806719261219360873|title=Bro smurfed the exam|date=2024-06-28|author='''G2 Esports'''}}</ref>
+*July 1st - '''G2 Esports''' bench [[HooXi]]. <ref name="hooxi bench">{{cite web|url=https://x.com/G2CSGO/status/1807806484081672360|title=Multiple trophies, hundreds of memes, and loads of the most cracked content|date=2024-07-01|author='''G2 Esports'''}}</ref>
+*July 3rd - '''G2 Esports''' acquire [[Snax]] from [[GamerLegion]] while [[nexa]] is acquired by [[BLEED Esports]]. <ref name="+Snax">{{cite web|url=https://x.com/G2CSGO/status/1808532447396581546|title=HE'S SAVING G2 CS|date=2024-07-03|author='''G2 Esports'''}}</ref><ref name="-nexa">{{cite_web|url=https://x.com/ggBleed/status/1808535288475426876|title=The King Has Landed!|date=2024-07-03|author=[[BLEED Esports]]}}</ref>
+*July 6th - '''G2 Esports''' part ways with [[sunlight]]. <ref name="-sunlight">{{cite web|url=https://x.com/sunlightwf/status/1809536567347757394|title=Today marks the end of my 6-month journey at @G2CSGO, and I am grateful for the experiences and friendships I've gained along the way|date=2024-07-06|author=[[sunlight]]}}</ref>
+*July 9th - '''G2 Esports''' sign [[Aymeinstein]] as an assistant coach. <ref name="+aymein">{{cite web|url=https://x.com/aymeinstein/status/1810737172992897374|title=What? Aymen is evolving|date=2024-07-09|author=[[Aymeinstein]]}}</ref>
+*December 31st - '''G2 Esports''' release [[HooXi]]. <ref name="-hooxi">{{cite web|url=https://x.com/HooXiCSGO/status/1872304514356953568|title=Free Agent on January 1st|date=2024-12-26|author=[[HooXi]]}}</ref>
+
+|content11=
+*January 3rd - [[NiKo]] is acquired by [[Team Falcons]]. <ref name="-NiKo">{{cite web|url=https://x.com/G2CSGO/status/1875180766004646072|title=The best rifler to ever touch the game|date=2025-01-03|author='''G2 Esports'''}}</ref>
+*January 11th - '''G2 Esports''' acquire [[HeavyGod]] from [[Cloud9]]. <ref name="+HeavyGod">{{cite web|url=https://x.com/G2CSGO/status/1878064277845586145|title=It's finally official, welcome @HeavyGodCS|date=2025-01-11|author='''G2 Esports'''}}</ref>
+*April 14th - [[m0NESY]] is acquired by [[Team Falcons]]. <ref name="-m0NESY">{{cite web|url=https://x.com/G2CSGO/status/1911774060775690718|title=From Baby GOAT to Young GOAT|date=2025-04-14|author='''G2 Esports'''}}</ref>
+*April 15th - '''G2 Esports''' acquire [[hades]] from [[Monte]] on loan until the end of June. <ref name="+hades loan">{{cite web|url=https://x.com/G2CSGO/status/1912159010846802426|title=Roster update: hades will be joining G2 until the end of June on loan from @Monte_Esports|date=2025-04-15|author='''G2 Esports'''}}</ref>
+*June 18th - '''G2 Esports''' part ways with [[hades]] upon the expiration of his loan and acquire [[SunPayus]] and [[sAw]] from [[HEROIC]], the latter as coach. <ref name="-hades">{{cite web|url=https://x.com/hadesCS2/status/1935349447044563164|title=With my loan in G2 expiring|date=2025-06-18|author=[[hades]]}}</ref><ref name="+sunsaw">{{cite web|url=https://x.com/heroicgg/status/1935351809885049034|title=Thank you, SunPayus & sAw|date=2025-06-18|author=[[HEROIC]]}}</ref>
+*June 19th - '''G2 Esports''' part ways with [[TaZ]]. <ref name="-taz">{{cite web|url=https://x.com/G2CSGO/status/1935688777101668648|title=One of the GOATs of the game|date=2025-06-19|author='''G2 Esports'''}}</ref>
+*July 11th - '''G2 Esports''' bench [[Snax]]. <ref name="Snax bench">{{cite web|url=https://x.com/G2CSGO/status/1943611313923453354|title=The Big Apple|date=2025-07-11|author='''G2 Esports'''}}</ref>
+*July 18th - '''G2 Esports''' acquire [[matys]] from [[Fnatic]] and sign [[sheddaN]] as an assistant coach. <ref name="+matys +sheddaN">{{cite web|url=https://x.com/g2csgo/status/1946208491397321060|title=G2 IS SO BACK|date=2025-07-18|author='''G2 Esports'''}}</ref>
+*August 26th - '''G2 Esports''' release [[Snax]]. <ref name="-snax">{{cite web|url=https://x.com/G2CSGO/status/1960281127148560591|title=Thank you for everything, Snax|date=2025-08-26|author='''G2 Esports'''}}</ref>
+*December 9th - '''G2 Esports''' part ways with [[Aymeinstein]]. <ref name="-Aymeinstein">{{cite web|url=https://x.com/G2CSGO/status/1998416230114635877|title=Today, we part ways with @aymeinstein|date=2025-12-09|author='''G2 Esports'''}}</ref>
+
+|content12=
+*January 7th - '''G2 Esports''' sign [[HOLMES]] as an analyst. <ref name="+HOLMES">{{cite web|url=https://x.com/G2CSGO/status/2008946899219358059|title=sherLOCKED in|date=2026-01-07|author='''G2 Esports'''}}</ref>
+*March 13th - '''G2 Esports''' and [[Team Liquid]] swap [[malbsMd]] and [[NertZ]]. <ref name="-malbsmd">{{cite web|url=https://x.com/G2CSGO/status/2032426575837184329|title=Our doctor is changing hospitals|date=2026-03-13|author='''G2 Esports'''}}</ref><ref name="+nertz">{{cite web|url=https://x.com/G2CSGO/status/2032441644868333716|title=Let's switch things up around here|date=2026-03-13|author='''G2 Esports'''}}</ref>
+*June 3rd - [[HeavyGod]] signs a multi-year contract extension with '''G2 Esports'''. <ref>{{cite web|url=https://x.com/G2CSGO/status/2062195366636797960|title=His reign continues|date=2026-06-03|author='''G2 Esports'''}}</ref>
+*June 25th - '''G2 Esports''' bench [[SunPayus]] and acquire [[r1nkle]] from [[Ninjas in Pyjamas]] as his replacement. <ref name="sunpayus bench">{{cite web|url=https://x.com/G2CSGO/status/2070145879382655284|title=Today, we're moving SunPayus to the bench|date=2026-06-25|author='''G2 Esports'''}}</ref><ref name="+r1nkle">{{cite web|url=https://x.com/G2CSGO/status/2070152564180459893|title=New AWPer approaching|date=2026-06-25|author='''G2 Esports'''}}</ref>
+*September 29th - [[SunPayus]] is acquired by an undisclosed organization, later revealed to be [[FUT Esports]]. <ref name="-sunpayus">{{cite web|url=https://x.com/G2CSGO/status/2104949586808741964|title=Thank you for your leadership in and out of the server, the sick shots, and the banger memories @SunPayuscs|date=2026-09-29|author='''G2 Esports'''}} </ref>
+}}
+
+==Player Roster==
+{{Tabs dynamic
+|name1={{GameNoLink/cs2}}&nbsp;CS2
+|name2={{GameNoLink/csgo}}&nbsp;CS:GO
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=ba|id=huNter-|igl=y|name=Nemanja Kovač|joindate=2019-09-30 <ref name="+nexa +hNt"/>}}
+|{{Person|flag=il|id=HeavyGod|name=Nikita Martynenko|joindate=2025-01-11 <ref name="+HeavyGod"/>}}
+|{{Person|flag=sk|id=matys|name=Matúš Šimko|joindate=2025-07-18 <ref name="+matys +sheddaN"/>}}
+|{{Person|flag=il|id=NertZ|name=Guy Iluz|joindate=2026-03-13 <ref name="+nertz"/>}}
+|{{Person|flag=ua|id=r1nkle|name=Artem Moroz|joindate=2026-06-25 <ref name="+r1nkle"/>}}
+|{{Person|flag=fi|id=sAw|role=Coach|name=Eetu Saha|joindate=2025-06-18 <ref name="+sunsaw"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=es|id=SunPayus|name=Álvaro García|joindate=2025-06-18 <ref name="+sunsaw"/>|inactivedate=2026-06-25 <ref name="sunpayus bench"/>|leavedate=2026-09-29 <ref name="-sunpayus"/>|newteam=fut esports}}
+|{{Person|flag=gt|id=malbsMd|name=Mario Samayoa|joindate=2024-06-28 <ref name="+malbsmd"/>|leavedate=2026-03-13 <ref name="-malbsmd"/>|newteam=tl}}
+|{{Person|flag=pl|id=Snax|igl=y|name=Janusz Pogorzelski|joindate=2024-07-03 <ref name="+Snax"/>|inactivedate=2025-07-11 <ref name="Snax bench"/>|leavedate=2025-08-26 <ref name="-snax"/>|newteam=gl}}
+|{{Person|flag=pl|id=TaZ|role=Coach|name=Wiktor Wojtas|joindate=2023-12-11 <ref name="+taz"/>|leavedate=2025-06-19 <ref name="-taz"/>|newteam=bc.game|newrole=Coach|newteamdate=2026-01-05}}
+|{{Person|flag=pl|id=hades|team=monte|role=Loan|name=Aleksander Miśkiewicz|joindate=2025-04-15 <ref name="+hades loan"/>|leavedate=2025-06-18 <ref name="-hades"/>|newteam=monte|newrole=Inactive}}
+|{{Person|flag=ru|id=m0NESY|name=Ilya Osipov|joindate=2022-01-03 <ref name="+m0NESY"/>|leavedate=2025-04-14 <ref name="-m0NESY"/>|newteam=falcons}}
+|{{Person|flag=ba|id=NiKo|name=Nikola Kovač|joindate=2020-10-28 <ref name="+NiKo"/>|leavedate=2025-01-03 <ref name="-NiKo"/>|newteam=falcons}}
+|{{Person|flag=dk|id=HooXi|igl=y|name=Rasmus Nielsen|joindate=2022-08-16 <ref name="aug22"/>|inactivedate=2024-07-01 <ref name="hooxi bench"/>|leavedate=2024-12-31 <ref name="-hooxi"/>|newteam=astralis}}
+|{{Person|flag=rs|id=nexa|name=Nemanja Isaković|joindate=2023-11-21 <ref name="nexa back"/>|inactivedate=2024-06-17 <ref name="nexa bench"/>|leavedate=2024-07-03 <ref name="-nexa"/>|newteam=bleed}}
+|{{Person|flag=au|id=jks|name=Justin Savage|joindate=2022-08-16 <ref name="aug22"/>|inactivedate=2023-11-21 <ref name="jks bench"/>|leavedate=2024-02-26 <ref name="-jks"/>|newteam=tl}}
+|{{Person|flag=de|id=Swani|role=Coach|name=Jan Müller|joindate=2023-01-20 <ref name="Swani head coach"/>|leavedate=2023-12-16 <ref name="-swani"/>|newteam=retired}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=lt|id=tAk|team=g2 ares|name=Vilius Keserauskas|for=huNter-|forname=Nemanja Kovač|forflag=ba|tournament={{LeagueIconSmall/iem}} [[Intel Extreme Masters/2026/Rio|IEM Rio 2026]] <ref>{{cite web|url=https://x.com/G2CSGO/status/2041924094346604734|title=Due to unforeseen circumstances, @takesh1cs will stand in for huNter during our IEM Rio run|date=2026-04-08|author='''G2 Esports'''}}</ref>}}
+{{Stand-in|flag=fi|id=sAw|name=Eetu Saha|for=huNter-|forname=Nemanja Kovač|forflag=ba|tournament={{LeagueIconSmall/iem}} [[Intel Extreme Masters/2025/Chengdu|IEM Chengdu 2025]] <small>''(vs. [[Team Vitality]])''</small> <ref>{{cite web|url=https://x.com/G2CSGO/status/1985964074497098000|title=Due to a medical emergency, sAw will stand in for huNter during our game against Vitality|date=2025-11-05|author='''G2 Esports'''}}</ref>}} 
+{{Stand-in|flag=pl|id=TaZ|name=Wiktor Wojtas|for=huNter-|forname=Nemanja Kovač|forflag=ba|tournament={{LeagueIconSmall/custom|PGL Astana 2025 icon allmode.png|link=PGL/2025/Astana}} [[PGL/2025/Astana|PGL Astana 2025]] <ref>{{cite web|url=https://x.com/G2CSGO/status/1920782752246309324|title=Due to the competition being too easy (VISA issues), huNter will not be travelling to PGL Astana until it's resolved|date=2025-05-09|author='''G2 Esports'''}}</ref>}} 
+{{Stand-in|flag=fr|id=Raf|name=Raphaël Klausmann|role=Coach|for=TaZ|forname=Wiktor Wojtas|forflag=pl|tournament={{LeagueIconSmall/blast premier}} [[BLAST/Premier/2024/Spring|BLAST Premier: Spring Final 2024]] <small>''(Day 1)''</small>}} 
+{{Stand-in|flag=pl|id=TaZ|name=Wiktor Wojtas|for=m0NESY|forname=Ilya Osipov|forflag=ru|tournament={{LeagueIconSmall/blast premier}} [[BLAST/Premier/2024/Spring|BLAST Premier: Spring Final 2024]] <small>''(Day 1)''</small> <ref>{{cite web|url=https://x.com/g2csgo/status/1800190113688993836|title=Due to wanting to recreate the success from Dallas (VISA issues) m0NESY will not be travelling to London for Blast and so we will be playing with a stand in|date=2024-06-10|author='''G2 Esports'''}}</ref><ref>{{cite web|url=https://x.com/g2csgo/status/1800190118852174146|title=IEM 1 and IEM 100 champion Taz will be stepping in as our stand in|date=2024-06-10|author='''G2 Esports'''}}</ref>}} 
+{{Stand-in|flag=us|id=Stewie2K|name=Jacky Yip|for=HooXi|forname=Rasmus Nielsen|forflag=dk|tournament={{LeagueIconSmall/iem}} [[Intel_Extreme_Masters/2024/Dallas|IEM Dallas 2024]] <ref name="stewie dallas">{{cite_web|url=https://twitter.com/Stewie/status/1791507663488172481|date=2024-05-17|title=Let’s have some goddam fun|author=[[Stewie2K]]}}</ref>}} 
+}}
+
+|content2=
+===Former===
+{{Tabs dynamic
+|name1={{FlagNoLink|FR}} {{FlagNoLink|EU}} 2016 – 2023
+|name2={{FlagNoLink|EU}} 2015 – 2016
+|name3={{FlagNoLink|PL}} 2015
+|This=1
+
+|content1=
+{{Squad|status=former|title=Former Players
+|{{Person|flag=de|id=Swani|role=Interim Coach|name=Jan Müller|joindate=2022-10-29 <ref name="swani coach 2022"/>|leavedate=2023-01-20 <ref name="Swani head coach"/>|newteam=g2|newrole=Coach}}
+|{{Person|flag=fr|id=kennyS|name=Kenny Schrub|joindate=2017-02-03 <ref name="Revolution"/>|inactivedate=2021-03-04 <ref name="JACKZ back"/>|leavedate=2022-11-15 <ref name="-kenny"/><ref name="-kenny2"/>|newteam=falcons}}
+|{{Person|flag=fr|id=XTQZZZ|role=Coach|name=Rémy Quoniam|joindate=2022-01-23 <ref name="January 2022"/>|leavedate=2022-10-29 <ref name="-XTQZZZ"/>|newteam=TSM|newrole=Coach}}
+|{{Person|flag=fi|id=Aleksib|igl=y|name=Aleksi Virolainen|joindate=2022-01-23 <ref name="January 2022"/>|inactivedate=2022-08-16 <ref name="aug22"/>|leavedate=2022-09-08 <ref name="-Aleksib"/>|newteam=nip}}
+|{{Person|flag=fr|id=JACKZ|name=Audric Jug|joindate={{abbr|2018-11-26|Player was inactive from 2020-12-07 to 2021-03-04}} <ref name="+Lucky +JaCkz"/><ref name="JACKZ bench"/><ref name="JACKZ back"/>|leavedate=2022-08-10 <ref name="-JACKZ"/>|newteam=HEET}}
+|{{Person|flag=fr|id=AMANEK|name=François Delaunay|joindate=2019-03-07 <ref name="+AMANEK"/>|inactivedate=2022-01-23 <ref name="January 2022"/>|leavedate=2022-07-22 <ref name="-ama"/>|newteam=LDLC}}
+|{{Person|flag=de|id=Swani|name=Jan Müller|role=Interim Coach|joindate=2021-11-16 <ref name="Swani coach"/>|leavedate=2022-01-01 <ref name="Swani asst coach"/>|newteam=g2|newrole=Assistant Coach}}
+|{{Person|flag=rs|id=nexa|igl=y|name=Nemanja Isaković|joindate=2019-09-30 <ref name="+nexa +hNt"/>|leavedate=2022-01-23 <ref name="January 2022"/>|newteam=og}}
+|{{Person|flag=fr|id=maLeK|role=Coach|name=Damien Marcel|joindate=2018-11-26 <ref name="+Lucky +JaCkz"/>|leavedate=2021-11-16 <ref name="-maLeK"/>|newteam=EG|newrole=Coach}}
+|{{Person|flag=fr|id=SmithZz|name=Edouard Dubourdeaux|joindate=2018-06-04 <ref name="G2 ECS S5 Finals roster"/>|inactivedate=2018-11-26 <ref name="+Lucky +JaCkz"/>|leavedate=2020-02-03 <ref name="-SmithZz 2020"/>|newteam=retired}}
+|{{Person|flag=fr|id=Lucky|link=Lucky (French player)|name=Lucas Chastang|joindate=2018-11-26 <ref name="+Lucky +JaCkz"/>|inactivedate=2019-09-30 <ref name="+nexa +hNt"/>|leavedate=2019-10-08 <ref name="lucky leaves"/>|newteam=Heretics}}
+|{{Person|flag=fr|id=shox|igl=y|name=Richard Papillon|joindate={{abbr|2016-02-01| Was inactive from 2018-03-09 to 2018-06-10}} <ref name="ex-Titan join G2"/><ref name="G2 ECS S5 Finals roster"/>|leavedate=2019-09-26 <ref name="shox leaves"/>|newteam=VIT}}
+|{{Person|flag=fr|id=bodyy|name=Alexandre Pianaro |joindate=2016-04-09 <ref name="bodyy replaces Ex6TenZ"/>|inactivedate=2019-03-07 <ref name="+AMANEK"/>|leavedate=2019-06-19 <ref name="bodyy free agent"/>|newteam=LDLC}}
+|{{Person|flag=be|id=Ex6TenZ|igl=y|name=Kevin Droolans|joindate=2018-06-??|inactivedate=2018-11-26 <ref name="+Lucky +JaCkz"/>|leavedate=2019-02-21 <ref name="Ex6TenZ leaves"/>|newteam=Uruguay3}}
+|{{Person|flag=fr|id=NiaK|role=Coach|name=Jérôme Sudries|joindate=2018-03-09 <ref name="mixwell replaces shox; SmithZz steps down as coach"/>|leavedate=2018-11-26 <ref name="+Lucky +JaCkz"/>|newteam=G2|newrole=Manager}}
+|{{Person|flag=fr|id=NBK-|igl=y|name=Nathan Schmitt|joindate=2017-02-03 <ref name="Revolution"/>|inactivedate=2018-06-04 <ref name="NBK- and apEX out of g2"/> |leavedate=2018-10-08 <ref name="Vitality sign NBK and apEX"/>|newteam=VIT}}
+|{{Person|flag=fr|id=apEX|name=Dan Madesclaire||joindate=2017-02-03 <ref name="Revolution"/>|inactivedate=2018-06-04 <ref name="NBK- and apEX out of g2"/> |leavedate=2018-10-08 <ref name="Vitality sign NBK and apEX"/>|newteam=VIT}}
+|{{Person|flag=be|id=Ex6TenZ|role=Stand-in|name=Kevin Droolans|joindate=2018-06-04 <ref name="G2 ECS S5 Finals roster"/>|leavedate=2018-06-??|newteam=G2}}
+|{{Person|flag=fr|id=SmithZz|role=Coach|name=Edouard Dubourdeaux|joindate=2017-02-03 <ref name="Revolution"/>|leavedate=2018-06-04 <ref name="G2 ECS S5 Finals roster"/>|newteam=G2}}
+|{{Person|flag=es|id=mixwell|role=Trial|name=Óscar Cañellas||joindate=2018-03-09 <ref name="mixwell replaces shox; SmithZz steps down as coach"/>|leavedate=2018-05-28 <ref name="mixwell benched"/>|newteam=Movistar}}
+|{{Person|flag=fr|id=SmithZz|name=Edouard Dubourdeaux|joindate=2016-02-01 <ref name="ex-Titan join G2"/>|leavedate=2017-02-03 <ref name="Revolution"/>|newteam=G2|newrole=Coach}}
+|{{Person|flag=fr|id=RpK|name=Cedric Guipouy|joindate=2016-02-01 <ref name="ex-Titan join G2"/>|leavedate=2017-02-03 <ref name="Revolution"/>|newteam=nV}}
+|{{Person|flag=be|id=ScreaM|link=ScreaM (Belgian player)|name=Adil Benrlitom|joindate=2016-02-01 <ref name="ex-Titan join G2"/>|leavedate=2017-02-03 <ref name="Revolution"/>|newteam=nV}}
+|{{Person|flag=be|id=Ex6TenZ|igl=y|name=Kevin Droolans|joindate=2016-02-01 <ref name="ex-Titan join G2"/>|leavedate=2016-04-09 <ref name="bodyy replaces Ex6TenZ"/>|newteam=LDLC}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=fr|id=AMANEK|team=G2 Esports 2019|name=François Delaunay|forflag=fi|for=Aleksib|forname=Aleksi Virolainen|tournament={{LeagueIconSmall/epl}} [[ESL/Pro_League/Season_15|ESL Pro League Season 15]] <small>''(Day 1-3)''</small> <ref>{{cite web|url=https://twitter.com/G2esports/status/1501165902007574528|title=Due to a positive COVID test, Aleksib will not be able to join the boys for ESL Pro League right away|date=2022-03-08|author='''G2 Esports'''}}</ref><ref>{{cite web|url=https://twitter.com/G2esports/status/1501165911377596419|title=As a result, our super sub @G2AMANEK will be joining the boys until Aleksib can travel|date=2022-03-08|author='''G2 Esports'''}}</ref>}}
+{{Stand-in|flag=fr|id=AMANEK|role=Coach|team=G2 Esports 2019|name=François Delaunay|forflag=fr|for=XTQZZZ|forname=Rémy Quoniam|tournament={{LeagueIconSmall/iem}} [[IEM Katowice 2022]] <small>''({{abbr|SF|Semifinals}} & {{abbr|GF|Grand Final}})''</small> <ref>{{cite web|url=https://twitter.com/G2esports/status/1497549541138182150|title=As of today, @G2AMANEK will take the stage behind the boys replacing @XTQZZZ|date=2022-02-26|author='''G2 Esports'''}}</ref>}}
+{{Stand-in|flag=fr|id=NiaK|role=Coach|team=G2 Esports 2019|name=Jérôme Sudries|forflag=fr|for=XTQZZZ|forname=Rémy Quoniam|tournament={{LeagueIconSmall/iem}} [[IEM Katowice 2022]] <small>''({{abbr|QF|Quarterfinals}})''</small> <ref>{{cite web|url=https://twitter.com/G2esports/status/1497149350736183296|title=Following a positive COVID test, @XTQZZZ will miss our game today due to isolation|date=2022-02-25|author='''G2 Esports'''}}</ref>}}
+{{Stand-in|flag=fr|id=kennyS|team=G2 Esports 2019|name=Kenny Schrub|forflag=rs|for=nexa|forname=Nemanja Isaković|tournament={{LeagueIconSmall/intel extreme masters 2020}} [[IEM Winter 2021]] <ref>{{cite web|url=https://twitter.com/G2esports/status/1463215202644680712|title=CS:GO Roster Update|date=2021-11-23|author='''G2 Esports'''}}</ref>}}
+{{Stand-in|flag=fr|id=kioShiMa|name=Fabien Fiey|tournament={{LeagueIconSmall/esl one 2019 new}} [[ESL/One/2019/New_York|ESL One: New York 2019]]}}
+{{Stand-in|flag=fr|id=maLeK|role=Coach|name=Damien Marcel|forflag=fr|for=NiaK|forname=Jérôme Sudries|tournament={{LeagueIconSmall/esl one 2016}} [[ESL/One/2018/New_York|ESL One: New York 2018]] <ref name="maLeK coach G2 at ESL NY">{{cite web|url=http://www.g2esports.com/malek-g2-esl-one-ny/|title=maLek joins as Coach for ESL One New York|date=2018-09-24|publisher='''G2 Esports'''}}</ref>}}
+{{Stand-in|flag=fr|id=Fuks|team=red instinct rising stars orig|name=Simon Florysiak|forflag=fr|for=RpK|forname=Cédric Guipouy|tournament={{LeagueIconSmall/eleague}} [[ELEAGUE/Season 1|ELEAGUE Season 1]] <small>''({{abbr|LC|Last Chance}})''</small>}}
+}}
+
+|content2=
+{{Squad|status=former
+|{{Person|flag=se|id=Maikelele|igl=y|name=Mikail Bill|joindate=2015-09-11 <ref name="Team Kinguin becomes G2.Kinguin"/>|leavedate=2016-01-20 <ref name="FaZe acquires G2 roster"/>|newteam=FaZe}}
+|{{Person|flag=no|id=rain|name=Håvard Nygaard|joindate=2015-09-11 <ref name="Team Kinguin becomes G2.Kinguin"/>|leavedate=2016-01-20 <ref name="FaZe acquires G2 roster"/>|newteam=FaZe}}
+|{{Person|flag=pt|id=fox|link=fox (Portuguese player)|name=Ricardo Pacheco|joindate=2015-09-11 <ref name="Team Kinguin becomes G2.Kinguin"/>|leavedate=2016-01-20 <ref name="FaZe acquires G2 roster"/>|newteam=FaZe}}
+|{{Person|flag=no|id=jkaem|name=Joakim Myrbostad|joindate=2015-09-30 <ref name="jkaem joins g2"/>|leavedate=2016-01-20 <ref name="FaZe acquires G2 roster"/>|newteam=FaZe}}
+|{{Person|flag=dk|id=aizy|name=Philip Aistrup|joindate=2015-11-12 <ref name="aizy in"/>|leavedate=2016-01-20 <ref name="FaZe acquires G2 roster"/>|newteam=FaZe}}
+}}
+
+{{Squad|status=former|title=Former Players
+|{{Person|flag=se|id=dennis|igl=y|name=Dennis Edman|joindate=2015-09-11 <ref name="Team Kinguin becomes G2.Kinguin"/>|leavedate=2015-11-12 <ref name="dennis to fnatic"/>|newteam=FNC}}
+|{{Person|flag=de|id=LEGIJA|role=Coach|name=Nikola Ninic|joindate=2015-09-11 <ref name="Team Kinguin becomes G2.Kinguin"/>|leavedate=2015-10-14 <ref name="legija kicked"/>|newteam=ex-Method }}
+|{{Person|flag=be|id=ScreaM|link=ScreaM (Belgian player)|name=Adil Benrlitom|joindate=2015-09-11 <ref name="Team Kinguin becomes G2.Kinguin"/>|leavedate=2015-09-23 <ref name="ScreaM joins Titan"/>|newteam=Titan}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=no|id=RUBINO|name=Ruben Villarroel|team=cphw|forflag=no|for=jkaem|forname=Joakim Myrbostad|tournament={{LeagueIconSmall/fragbite}} [[Fragbite_Masters/Season_5|Fragbite Masters Season 5]] <small>''(vs. [[Team LDLC.com White|LDLC White]])''</small>}}
+{{Stand-in|flag=pt|id=MUTiRiS|name=Christopher Fernandes|team=k1ck esports club orig|forflag=no|for=rain|forlink=rain|forname=Håvard Nygaard|tournament={{LeagueIconSmall/fragbite}} [[Fragbite_Masters/Season_5|Fragbite Masters Season 5]] <small>''(vs. [[SK Gaming|SK]])''</small>}}
+}}
+
+|content3=
+{{Squad|status=former
+|{{Person|flag=pl|id=innocent|igl=y|name=Paweł Mocek|joindate=2015-02-11 <ref name="Gamers2 sign ex-esc"/>|leavedate=2015-08-03 <ref name="gamers2 release team"/>|newteam=Dobry&Gaming}}
+|{{Person|flag=pl|id=SZPERO|name=Grzegorz Dziamałek|joindate=2015-02-11 <ref name="Gamers2 sign ex-esc"/>|leavedate=2015-08-03 <ref name="gamers2 release team"/>|newteam=Dobry&Gaming}}
+|{{Person|flag=pl|id=mouz|link=mouz (player)|name=Mikołaj Karolewski|joindate=2015-02-11 <ref name="Gamers2 sign ex-esc"/>|leavedate=2015-08-03 <ref name="gamers2 release team"/>|newteam=Lounge Gaming}} 
+|{{Person|flag=pl|id=MICHU|name=Michał Müller|joindate=2015-04-09 <ref name="Gamers2 sign MICHU"/>|leavedate=2015-08-03 <ref name="gamers2 release team"/>|newteam=Dobry&Gaming}}
+|{{Person|flag=pl|id=MINISE|name=Jacek Jeziak|joindate=2015-04-22 <ref name="MINISE returns to Gamers2"/>|leavedate=2015-08-03 <ref name="gamers2 release team"/>|newteam=Dobry&Gaming}}
+|{{Person|flag=pl|id=Loord|role=Coach|name=Mariusz Cybulski|joindate=2015-07-09 <ref name="Loord replaces dArk as coach"/>|leavedate=2015-08-03 <ref name="gamers2 release team"/>|newteam=Dobry&Gaming}}
+}}
+
+{{Squad|status=former|title=Former Players
+|{{Person|flag=pl|id=dArk|role=Coach|name=Sebastian Babiński|joindate=2015-05-01 <ref name="dArk joins as coach"/>|leavedate=2015-07-09 <ref name="Loord replaces dArk as coach"/>|newteam=Klanowa Nazwa Robocza}}
+|{{Person|flag=pl|id=rallen|name=Karol Rodowicz|joindate=2015-02-11 <ref name="Gamers2 sign ex-esc"/>|leavedate=2015-04-22 <ref name="MINISE returns to Gamers2"/>|newteam=ESC Gaming orig}}
+|{{Person|flag=pl|id=MINISE|name=Jacek Jeziak|joindate=2015-02-11 <ref name="Gamers2 sign ex-esc"/>|leavedate=2015-04-09 <ref name="Gamers2 sign MICHU"/>|newteam=G2}}
+}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=de|id=|name=Jens Hilgers|role=Co-Founder, Chairman|joindate=2013-11-??}}
+|{{Person|flag=fr|id=Stilgar|name=Alban Dechelotte|role={{abbr|CEO|Chief Executive Officer}}|joindate=2023-01-20 <ref name="dechelotte ceo">{{cite web|url=https://esportsadvocate.net/2023/01/alban-dechelotte-g2-ceo/|title=G2 Esports Names Alban Dechelotte Permanent CEO|date=2023-01-20|author=[[James Fudge]]|publisher=[[The Esports Advocate]]}}</ref>}}
+|{{Person|flag=de|id=|name=Sabrina Ratih|role={{abbr|COO|Chief Operating Officer}}|joindate=2023-01-20 <ref name="dechelotte ceo"/>}}
+|{{Person|flag=fr|id=|name=Philippe Adam|role={{abbr|CFO|Chief Financial Officer}}|joindate=2023-01-20 <ref name="dechelotte ceo"/>}}
+|{{Person|flag=fi|id=Mayne|manager=y|link=rainbowsix:Mayne|name=Julius Ylänne|role=Head of Esports|joindate=2022-07-06 <ref>{{cite web|url=https://twitter.com/G2Mayne/status/1544731534191738881|title=Two years ago I moved to Berlin, excited to start this new chapter in my life|author=[[rainbowsix:Mayne|Mayne]]|date=2022-07-06}}</ref>}}
+|{{Person|flag=rs|id=peca|manager=y|name=Petar Marković|role=CS General Manager|joindate=2022-11-01 <ref name="peca GM"/>}}
+|{{Person|flag=fr|id=Raf|manager=y|name=Raphaël Klausmann|role=Team Manager|joindate=2023-03-09 <ref>{{cite web|url=https://twitter.com/Ra4fk/status/1633845304486248448|title=It is with a heavy heart but also extreme excitment and happiness, that I hereby announce my transition from LoL to CSGO Team Manager of @G2esports|date=2023-03-09|author=[[Raf]]}}</ref>}}
+|{{Person|flag=hr|id=|manager=y|name=Luka Škrinjarić|role=Sports Psychologist|joindate=2023-08-05 <ref>{{cite web|url=https://twitter.com/luka_mentalista/status/1687810554704867328|title=Well, I guess that I had to give my 1% to the team before we officially signed the contract today|date=2023-08-05|author=[[Luka Škrinjarić]]}}</ref>}}
+|{{Person|flag=se|id=sheddaN|name=Mikael Mellström|role=Assistant Coach|joindate=2025-07-18 <ref name="+matys +sheddaN"/>}}
+|{{Person|flag=rs|id=HOLMES|name=Petar Dimitrijević|role=Analyst|joindate=2026-01-07 <ref name="+HOLMES"/>}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=fr|id=Aymeinstein|name=Aymein Bencheikh|role=Assistant Coach|joindate=2024-07-09 <ref name="+aymein"/>|leavedate=2025-12-09 <ref name="-Aymeinstein"/>|newteam=team falcons|newrole=Assistant Coach}}
+|{{Person|flag=kz|id=sunlight|name=Yerkebulan Zhadigerov|role=Analyst|joindate=2024-01-15 <ref name="+sunlight"/>|leavedate=2024-07-06 <ref name="-sunlight"/>|newteam=}}
+|{{Person|flag=us|id=|name=Edward Cleland|role=Performance Coach|joindate=2022-11-17 <ref>{{cite web|url=https://twitter.com/MindBodyEsports/status/1593275085330210825|title=Excited to be helping the gentlemen @G2esports CS pursue their goals|date=2022-11-17|author=[[Edward Cleland]]}}</ref>|leavedate=2023-07-07 <ref>{{cite web|url=https://twitter.com/MindBodyEsports/status/1677344024145932290|title=My time with G2 has come to an end|date=2023-07-07|author=[[Edward Cleland]]}}</ref>|newteam=nouns|newrole=Performance Coach}}
+|{{Person|flag=de|id=|name=Irina Shames|role={{abbr|CRO|Chief Revenue Officer}}|joindate=2022-06-23|leavedate=2023-02-??}}
+|{{Person|flag=fr|id=Stilgar|name=Alban Dechelotte|role={{abbr|COO|Chief Operating Officer}}|joindate=2021-04-??|leavedate=2023-01-20 <ref name="dechelotte ceo"/>|newteam=g2|newrole=CEO}}
+|{{Person|flag=rs|id=peca|name=Petar Marković|role=European Esports Manager|joindate=2022-06-29 <ref name="+peca"/>|leavedate=2022-11-01 <ref name="peca GM"/>|newteam=g2|newrole=CS:GO General Manager}}
+|{{Person|flag=fr|id=NiaK|name=Jérôme Sudries|role=Team Manager|joindate=2016-02-01 <ref name="ex-Titan join G2"/>|leavedate=2022-11-01 <ref name="-NiaK"/>|newteam=}}
+|{{Person|flag=de|id=Swani|name=Jan Müller|role=Assistant Coach|joindate=2022-01-01 <ref name="Swani asst coach"/>|leavedate=2022-10-29 <ref name="swani coach 2022"/>|newteam=g2|newrole=Interim Coach}}
+|{{Person|flag=es|id=ocelote|link=leagueoflegends:ocelote|name=Carlos Rodriguez|role=Co-Founder, {{abbr|CEO|Chief Executive Officer}}|joindate=2013-11-??|leavedate=2022-09-23 <ref>{{cite web|url=https://twitter.com/G2esports/status/1573427545726660609|title=It's been a tough week for us all following the events of last weekend|date=2022-09-23|author='''G2 Esports'''}}</ref>}}
+|{{Person|flag=de|id=|name=Peter Mucha|role={{abbr|COO|Chief Operating Officer}}|joindate=2018-06-11 <ref>{{cite web|url=https://www.sriexecutive.com/2018/06/11/g2-esports-appoints-peter-mucha-coo/|title=G2 Esports Appoints Former Adidas, Microsoft and Activision Executive Peter Mucha as Chief Operating Officer|date=2018-06-11|publisher=[[SRI Executive]]}}</ref> |leavedate=2022-06-??}}
+|{{Person|flag=de|id=Swani|name=Jan Müller|role=Data Analyst <ref>{{cite web|url=https://twitter.com/G2Swani/status/1227970912651300864|title=Same team, new position!|date=2020-02-13|author=[[Swani]]}}</ref>|joindate=2019-08-15 <ref name="Swani joins"/>|leavedate=2022-01-01 <ref name="Swani asst coach"/>|newteam=g2|newrole=Assistant Coach}}
+|{{Person|flag=de|id=|name=Danny Engels|role=Head of Esports|joindate=2017-11-??|leavedate=2021-06-30 <ref>{{cite web|url=https://twitter.com/d4n_nyy/status/1399327541354242048|title=Selfmade is the reason I am leaving G2|date=2021-05-31|author=[[Danny Engels]]}}</ref>|newteam=EG|newrole=Organization}}
+|{{Person|flag=fr|id=Evy|name=Paolo Berbudeau|role=Assistant Coach|joindate=2020-02-13 <ref name="+Evy"/><ref name="Evy joins @G2Evy"/>|leavedate=2020-06-13 <ref name="-Evy"/>|newteam=tgj esports|newrole=Coach}}
+|{{Person|flag=be|id=AntO_oNNN|name=Anton Van Gorp|joindate=2019-04-??|role=Analyst|leavedate=2019-07-??|newteam=Defusekids|newrole=Coach}}
+|{{Person|flag=de|id=enkay J|role=Analyst|name=Niclas Krumhorn|joindate={{abbr|2017-02-03|Was inactive from 2018-06-25 to 2018-09-25}} <ref name="Revolution"/><ref name="enkayJ leaves"/>|leavedate=2018-09-25 <ref name="enkayJ contract expired"/>|newteam=attax|newrole=Coach}}
+|{{Person|id=PRAWUs|flag=pl|name=Łukasz Ganczewski|role=Manager|joindate=2015-02-11<ref name="Gamers2 sign ex-esc"/>|leavedate=2015-04-06 <ref>{{cite web|url=https://respawn.pl/prawus-odchodzi-z-gamers2/|title=PRAWUs odchodzi z Gamers2|date=2015-04-06|author=[[Sergiusz Lelakowski]]}}</ref>|newteam=Izako Boars|newrole=Manager}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=G2 Esports}}
+|name2=Recent Matches|content2={{Team recent matches table|team=G2 Esports}}
+}}
+
+==Gallery==
+===Rosters===
+====''Counter-Strike 2''====
+<gallery mode="packed-hover" heights="200px">
+G2 Esports at Stake Ranked Episode 1.jpg|G2 Esports at [[Stake Ranked/Episode 1|Stake Ranked Episode 1]]<br><small>From left to right:</small><br>[[HeavyGod]] · [[SunPayus]] · [[huNter-]] · [[matys]] · [[NertZ]] · [[sAw]]
+G2 at BLAST Open Fall 2025.jpg|G2 Esports upon winning [[BLAST/Open/2025/Fall|BLAST Open Fall 2025]]<br><small>From left to right:</small><br>[[malbsMd]] · [[HeavyGod]] · [[huNter-]] · [[matys]] · [[SunPayus]] · [[sAw]]
+G2 at BLAST Premier World Final 2024.jpg|G2 Esports upon winning [[BLAST/Premier/2024/World Final|BLAST Premier: World Final 2024]]<br><small>From left to right:</small><br>[[malbsMd]] · [[huNter-]] · [[NiKo]] · [[TaZ]] · [[m0NESY]] · [[Snax]]
+G2 at Esports World Cup 2024.jpg|G2 Esports at [[Esports World Cup/2024|Esports World Cup 2024]]<br><small>From left to right:</small><br>[[malbsMd]] · [[Snax]] · [[NiKo]] · [[m0NESY]] · [[huNter-]]
+</gallery>
+
+====''Global Offensive''====
+<gallery mode="packed-hover" heights="200px">
+G2 at IEM Cologne 2023.jpg|G2 Esports upon winning [[Intel Extreme Masters/2023/Cologne|IEM Cologne 2023]]<br><small>From left to right:</small><br>[[Swani]] ∙ [[NiKo]] ∙ [[huNter-]] ∙ [[m0NESY]] ∙ [[HooXi]] ∙ [[jks]]
+G2 Esports August 2022.jpg|G2 Esports in August 2022<br><small>From left to right:</small><br>[[Swani]] ∙ [[m0NESY]] ∙ [[HooXi]] ∙ [[NiKo]] ∙ [[jks]] ∙ [[huNter-]] ∙ [[XTQZZZ]]
+G2 at Antwerp Major 2022 EU RMR.jpg|G2 Esports at [[PGL/2022/Antwerp/Europe B|PGL Major Antwerp 2022: European RMR B]]<br><small>From left to right:</small><br>[[huNter-]] ∙ [[JACKZ]] ∙ [[m0NESY]] ∙ [[Aleksib]] ∙ [[NiKo]] ∙ [[XTQZZZ]]
+G2 @ PGL Major Stockholm 2021.jpg|G2 Esports at [[PGL/2021/Stockholm|PGL Major Stockholm 2021]]<br><small>From left to right:</small><br>[[AmaNEk]] ∙ [[NiKo]] ∙ [[huNter-]] ∙ [[nexa]] ∙ [[JaCkz]] ∙ [[maLeK]]
+G2 @ CCF.jpg|G2 Esports upon winning [[Eden_Esports/Champions_Cup|Champions Cup Finals]]<br><small>From left to right:</small><br>[[kennyS]] ∙ [[maLeK]] ∙ [[huNter-]] ∙ [[JaCkz]] ∙ [[nexa]] ∙ [[AmaNEk]] ∙ [[NiaK]]
+G2 EPL S10 Finals.jpg|G2 Esports at [[ESL/Pro_League/Season_10/Finals|ESL Pro League Season 10: Finals]]<br><small>From left to right:</small><br>[[kennyS]] ∙ [[huNter-]] ∙ [[nexa]] ∙ [[JaCkz]] ∙ [[AmaNEk]]
+G2 ESL One NY 2019.jpg|G2 Esports at [[ESL/One/2019/New York|ESL One: New York 2019]]<br><small>From left to right:</small><br>[[kennyS]] ∙ [[AmaNEk]] ∙ [[kioShiMa]] ∙ [[JaCkz]] ∙ [[Lucky (French player)|Lucky]]
+G2 IEM Chicago 2019.jpg|G2 Esports at [[IEM Chicago 2019]]<br><small>From left to right:</small><br>[[kennyS]] ∙ [[AmaNEk]] ∙ [[shox]] ∙ [[JaCkz]] ∙ [[Lucky (French player)|Lucky]]
+G2 Esports IEM Katowice 2019.jpg|G2 Esports at [[IEM Katowice 2019|IEM Katowice Major 2019]]<br><small>From left to right:</small><br>[[Lucky (French player)|Lucky]] ∙ [[bodyy]] ∙ [[shox]] ∙ [[kennyS]] ∙ [[JaCkz]]
+G2 Esports ESL One NY 2018.jpg|G2 Esports at [[ESL/One/2018/New_York|ESL One: New York 2018]]<br><small>From left to right:</small><br>[[bodyy]] ∙ [[SmithZz]] ∙ [[Ex6TenZ]] ∙ [[shox]] ∙ [[kennyS]]
+G2 @ IEM Sydney 2018.jpg|G2 Esports at [[IEM Sydney 2018]]<br><small>From left to right:</small><br>[[mixwell]] ∙ [[bodyy]] ∙ [[NBK-]] ∙ [[kennyS]] ∙ [[apEX]]
+G2Boston.jpg|G2 Esports at [[ELEAGUE/2018/Major|ELEAGUE Major: Boston 2018]]<br><small>From left to right:</small><br>[[bodyy]] ∙ [[apEX ]] ∙ [[shox]] ∙ [[NBK-]] ∙  [[kennyS]]
+G2 at Dreamhack Austin 2017.jpg|G2 Esports at [[DreamHack/2017/Austin|DreamHack Open Austin 2017]]<br><small>From left to right:</small><br>[[bodyy]] ∙ [[apEX ]] ∙ [[shox]] ∙ [[NBK ]] ∙ [[kennyS]]
+G2ELEAGUE_SEASON1.jpeg|G2 Esports during the last-chance qualifier at [[ELEAGUE/Season_1|ELEAGUE Season 1]]<br><small>From left to right:</small><br>[[Fuks]] ∙ [[ScreaM (Belgian player)|ScreaM]] ∙ [[shox]] ∙ [[SmithZz]] ∙ [[bodyy]]
+G2 Esports at DreamHack Masters Malmö 2016.jpg|G2 Esports at [[DreamHack/2016/Malmö|DreamHack Masters Malmö 2016]]<br><small>From left to right:</small><br>[[ScreaM (Belgian player)|ScreaM]] ∙ [[shox]] ∙ [[SmithZz]] ∙ [[bodyy]] ∙ [[RpK]]
+G2 @ ESL Expo Barcelona.jpg|G2 Esports at [[ESL/Expo_Barcelona|ESL Expo Barcelona]]<br><small>From left to right:</small><br>[[SmithZz]] ∙ [[shox]] ∙ [[ScreaM (Belgian player)|ScreaM]] ∙ [[RpK]] ∙ [[Ex6TenZ]]
+G2 Esports at DH Cluj 2015.jpg|G2 Esports at [[DreamHack/2015/Cluj-Napoca|DreamHack Open Cluj-Napoca 2015]]<br><small>From left to right:</small><br>[[rain]] ∙ [[Maikelele]] ∙ [[fox (Portuguese player)|fox]] ∙ [[dennis]] ∙ [[jkaem]]
+</gallery>
+
+===Logos===
+<gallery mode="packed" heights="200px">
+Gamers2.png|Original ''[[Counter-Strike: Global Offensive|Global Offensive]]'' logo<br>(Feb 2015 - Oct 2015)
+G2 Esports.png|Second (lighter) logo<br>(Oct 2015 - Jan 2018)
+G2 Esports darker.png|Third (darker) logo<br>(Jan 2018 - Jan 2019)
+</gallery>
+
+==References==
+{{Reflist}}
+<br>
+{{Team roster}}

@@ -1,0 +1,1746 @@
+{{DISPLAYTITLE:StarLadder Berlin Major 2019}}
+{{Majors Navbox}}<br/>
+{{StarLadder Major 2019 Tabs|1}}
+{{Infobox league
+|name=StarLadder Berlin Major 2019
+|image=StarLadder Berlin Major 2019.png
+|icon=StarLadder Berlin Major 2019 icon.png
+|organizer=StarLadder
+|series=
+|shortname=Berlin Major 2019
+|shortname2=Berlin Major
+|type=Offline
+|prizepoolusd=1,000,000
+|liquipediatier=S-Tier
+|publishertier=Major
+|country=Germany
+|city=Berlin
+|venue=[https://www.mercedes-benz-arena-berlin.de/en/ Mercedes-Benz Arena]
+|venuedesc=The New Champions Stage
+|venue2=[https://www.verti-music-hall.de/en/ Verti Music Hall]
+|venue2desc=The New Challengers Stage)<br>(The New Legends Stage
+|sdate=2019-08-23
+|edate=2019-09-08
+|web=http://csgomajor.starladder.com/
+|sponsor=[https://secretlab.co/ Secretlab]<br>[https://gg.bet/ GG.BET]<br>[https://zowie.benq.eu/ ZOWIE]<br>[https://www.strafe.com/ Strafe Esports]<br>[https://www8.hp.com/us/en/gaming/omen.html OMEN by HP]<br>[https://www.hihonor.com/ HONOR]<br>[https://lion.ua/ Nestlé Lion]
+|rulebook=https://liquipedia.net/commons/images/6/65/StarLadder_Major_2019_Rulebook.pdf
+|twitter=StarladderCSGO
+|facebook=StarLadderCSGO
+|instagram=starladdercsgo
+|vk=cssltv
+|youtube=StarLadderCSGO
+|twitch=starladder_cs_en
+|game=csgo
+|map1=Dust II
+|map2=Inferno
+|map3=Mirage
+|map4=Nuke
+|map5=Overpass
+|map6=Train
+|map7=Vertigo
+|team_number=24
+|previous=Intel Extreme Masters/Season XIII/World Championship{{!}}IEM Katowice 2019
+|next=ESL/One/2020/Rio{{!}}<s>ESL One Rio 2020</s>
+|next2=PGL/2021/Stockholm{{!}}PGL Stockholm 2021
+}}
+
+<p style="max-width:1050px; padding-top:15px">The '''StarLadder Berlin Major 2019''' is the 15th Valve-sponsored [[Majors|Counter-Strike: Global Offensive Major Championship]] and the second Major of 2019. The tournament features a $1,000,000 {{Abbr/USD}} prize pool and 24 teams as with previous Majors. The Berlin Major is notably [[StarLadder]]'s first time being the host of a Valve tournament in the ''Counter-Strike'' space, with them having hosted multiple events in [[:dota2:Dota Pro Circuit/2018-19|2018-19 Dota 2 Pro Circuit]] earlier in the year.</p>
+
+==About==
+===Broadcast Talent===
+{{Tabs dynamic|name1=English Broadcast|name2=Russian Broadcast|name3=Chinese Broadcast|name4=European Broadcast|This=1}}
+{{Tabs dynamic/tab|1}}
+{{box|start|padding=1em}}
+{{BroadcasterCard
+|position=Desk Host|lang=English
+|b1=stunna
+|b2=Sadokist
+}}
+{{BroadcasterCard
+|position=Interviewer|lang=English
+|b1=Smix
+|b2=James Banks
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Analyst|lang=English
+|b1=Thorin
+|b2=SPUNJ
+|b3=seang@res
+|b4=Pimp
+|b5=
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Commentator|lang=English
+|b1=HenryG
+|b2=Machine
+|b3=Anders
+|b4=moses
+|b5=James Bardolph
+|b6=ddk
+|b7=JustHarry
+|b8=Hugo Byron
+}}
+{{box|break}}
+{{BroadcasterCard
+|position=Observer
+|b1=Sliggy
+|b2=ANKOR
+|b3=PsychoAlexeiz |b3name=Aleksey Bryl |b3flag=ua |b3link=PsychoAlexeiz
+|b4=Iefomit |b4name=Tymofii Pavlenko |b4flag=ua |b4link=lefomit
+|b5=MentoS |b5name=Vladislav Vansovich  |b5flag=ua |b5link=pubg:MentoS
+|b6=Stxrm |b6name=Antonio Lodin |b6flag=ua |b6link=pubg:Stxrm
+|b7=focuzz |b7name=Egor Sineokiy |b7flag=ua
+|b8=Sima |b8name=Maksym Soloviov |b8flag=ua
+|b9=SHAD3RR |b9name=Arsenii Zakharov |b9flag=ua
+}}
+{{box|end}}
+<p style="margin-left:5px; margin-top:5px; margin-bottom:0"><small>'''Note:''' The broadcast talent occasionally rotated roles during the New Challengers & Legends stages.</small></p>
+
+{{Tabs dynamic/tab|2}}
+{{box|start|padding=2em}}
+{{BroadcasterCard
+|position=Desk Host|lang=Russian
+|b1=Tonya
+|b2=CaspeRRR |b2flag=ua |b2name=Roman Lepokhin
+}}
+{{BroadcasterCard
+|position=Analyst|lang=Russian
+|b1=xaoc
+|b2=petr1k
+|b3=ceh9
+|b4=hooch
+|b5=def
+|b6=bondik
+}}
+{{box|break|padding=2em}}
+{{BroadcasterCard
+|position=Commentator|lang=Russian
+|b1=SL4M
+|b2=KvaN
+|b3=HomeR
+|b4=Tafa
+|b5=okpOxa
+|b6=LENINIW
+|b7=ink-mate |b7flag=ua |b7name=Sergey Shevchenko
+}}
+{{box|end}}
+
+{{Tabs dynamic/tab|3}}
+<!---IMBATV offline coverage team--->
+{{box|start|padding=2em}}
+{{BroadcasterCard
+|position=Commentator/Analyst|lang=Chinese
+|b1=Searph
+|b2=Peach
+|b3=mito
+|b4=Missivy
+|b5=Freesty1e
+}}
+{{box|break|padding=2em}}
+{{BroadcasterCard
+|position=Interviewer|lang=Chinese
+|b1=Mashall
+}}
+{{BroadcasterCard
+|position=Observer|lang=Chinese
+|b1=EVAN
+}}
+{{box|end}}
+
+{{Tabs dynamic/tab|4}}
+{{box|start|padding=2em}}
+{{BroadcasterCard
+|title='''Serbian Commentators:'''
+|position=Commentator|lang=Serbian
+|b1=Ljuba
+|b2=Rema |b2flag=rs |b2name=Marko Stojmenović
+|b3=Sa1na
+|b4=Leško
+|b5=Mićko |b5flag=rs |b5name=Nikola Milićević
+}}
+{{box|end}}
+{{Tabs dynamic/end}}
+
+===Format===
+<span class="mobile-hide">[[File:Swiss System Graphic.png|thumbnail|335px|A graphical explanation of the Swiss System format]]</span>
+* '''The New Challengers Stage:''' ''August 23rd - 26th, 2019''
+** 16 Team Swiss System Format
+*** The initial match-ups are seeded using {{Abbr|[https://www.hltv.org/ranking/teams/2019/august/12 HLTV's World Rankings]|With outliers manually removed}} from March 4th to August 12th
+*** Following rounds are seeded using a ''{{Abbr|"[https://berlin.wa.vg/ Live ELO Rating]"|ELO changes calulated after every match}}'' system with the initial seeding as the baseline
+*** Elimination and Advancement matches are {{Abbr/Bo3}}
+*** All other matches are {{Abbr/Bo1}}
+** Top 8 Teams proceed to ''The New Legends Stage''
+** Bottom 8 Teams are eliminated<!--
+
+--><br/><br/>
+* '''The New Legends Stage:''' ''August 28th - September 1st, 2019''
+** 16 Team Swiss System Format
+*** The initial match-ups are seeded using {{Abbr|[https://www.hltv.org/ranking/teams/2019/august/12 HLTV's World Rankings]|With outliers manually removed}} from March 4th to August 12th
+*** Following rounds are seeded using a ''{{Abbr|"[https://berlin.wa.vg/ Live ELO Rating]"|ELO changes calulated after every match}}'' system with the initial seeding as the baseline
+*** Elimination and Advancement matches are {{Abbr/Bo3}}
+*** All other matches are {{Abbr/Bo1}}
+** Top 8 Teams proceed to ''The New Champions Stage''
+** Bottom 8 Teams are eliminated<!--
+
+--><br/><br/>
+* '''The New Champions Stage:''' ''September 5th - 8th, 2019''
+** Single-Elimination bracket
+** Seeded using Swiss scores & ''{{Abbr|"Final ELO Ratings"|ELOs following the last swiss round}}'' of ''The New Legends Stage''
+** Quarterfinals & Semifinals are {{Abbr/Bo3}}
+** The Grand Final is {{Abbr/Bo3}}
+
+===Prize Pool===
+$1,000,000 {{Abbr/USD}} are spread among the teams as seen below:
+{{box|start|padding=2em}}
+{{prize pool start |cutafter=8 |points=seed}}
+{{prize pool slot|place=1|usdprize=500,000|points={{Abbr/Legend}}|astralis |lastvs1=avangar |lastscore1=2|lastvsscore1=0}}
+{{prize pool slot|place=2|usdprize=150,000|points={{Abbr/Legend}}|avangar |lastvs1=astralis |lastscore1=0|lastvsscore1=2}}
+{{prize pool slot|place=3-4|usdprize=70,000|points={{Abbr/Legend}}|date=
+|renegades |lastvs1=avangar|lastscore1=0|lastvsscore1=2
+|nrg |lastvs2=astralis|lastscore2=0|lastvsscore2=2
+}}
+{{prize pool slot|place=5-8|usdprize=35,000|points={{Abbr/Legend}}
+|ence |lastvs1=rng|lastscore1=0|lastvsscore1=2|date1=2019-09-05
+|vitality |lastvs2=avangar|lastscore2=1|lastvsscore2=2|date2=2019-09-05
+|natus vincere|lastvs3=nrg|lastscore3=0|lastvsscore3=2|date3=2019-09-06
+|team liquid |lastvs4=astralis |lastscore4=0|lastvsscore4=2|date4=2019-09-06
+}}
+{{prize pool slot|place=9-11|usdprize=8,750|points={{Abbr/Challenger}}|date=
+|mouz |lastvs1=tl|lastscore1=0|lastvsscore1=2
+|g2 |lastvs2=rng|lastscore2=1|lastvsscore2=2
+|cr4zy |lastvs3=navi|lastscore3=1|lastvsscore3=2
+}}
+{{prize pool slot|place=12-14|usdprize=8,750|points={{Abbr/Challenger}}|date=2019-08-31
+|mibr |lastvs1=navi|lastscore1=0|lastvsscore1=2
+|faze |lastvs2=rng|lastscore2=1|lastvsscore2=2
+|north |lastvs3=tl|lastscore3=0|lastvsscore3=2
+}}
+{{prize pool slot|place=15-16|usdprize=8,750|date=2019-08-30
+|nip |lastvs1=north|lastscore1=0|lastvsscore1=2
+|dreameaters |lastvs2=rng|lastscore2=0|lastvsscore2=2
+}}
+{{prize pool slot|place=17-19|usdprize=0|date=2019-08-26
+|forze |lastvs1=dreameaters|lastscore1=0|lastvsscore1=2
+|ghg |lastvs2=vitality|lastscore2=1|lastvsscore2=2
+|syman |lastvs3=avangar|lastscore3=1|lastvsscore3=2
+}}
+{{prize pool slot|place=20-22|usdprize=0|date=2019-08-25
+|furia |lastvs1=syman|lastscore1=0|lastvsscore1=2
+|hr |lastvs2=vitality|lastscore2=0|lastvsscore2=2
+|col |lastvs3=ghg|lastscore3=0|lastvsscore3=2
+}}
+{{prize pool slot|place=23-24|usdprize=0|date=2019-08-24
+|tyloo |lastvs1=col|lastscore1=0|lastvsscore1=2
+|intz |lastvs2=ghg|lastscore2=1|lastvsscore2=2
+}}
+{{Prize pool end}}
+{{box|break}}
+{| class="wikitable infobox-icon-small" style="text-align:center;"
+! colspan="3"|Tournament Circuit Points
+|-
+!Place
+! RMR Points
+|-
+|{{Placement|1}}||800 pts
+|-
+|{{Placement|2}}||600 pts
+|-
+|{{Placement|3-4}}||600 pts
+|-
+|{{Placement|5-8}}||600 pts
+|-
+|{{Placement|9-11}}||300 pts
+|-
+|{{Placement|12-14}}||300 pts
+|-
+|{{Placement|15-16}}||300 pts
+|}
+{{box|end}}
+
+==Participants==
+{{TeamCardToggleButton|playerinfo=true}}
+===The Current Legends===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Astralis
+|p1=device
+|p2=dupreeh
+|p3=Xyp9x
+|p4=gla1ve
+|p5=Magisk
+|c=zonic
+|qualifier=[[Intel Extreme Masters/Season XIII/World Championship|Katowice Major 2019]]
+}}
+{{TeamCard
+|team=ENCE
+|p1=allu
+|p2=Aleksib
+|p3=sergej
+|p4=Aerial
+|p5=xseveN
+|c=Twista
+|qualifier=[[Intel Extreme Masters/Season XIII/World Championship|Katowice Major 2019]]
+}}
+{{TeamCard
+|team=Natus Vincere
+|notes=2
+|p1=flamie
+|p2=s1mple
+|p3=Zeus |p3link=Zeus (Ukrainian player)
+|p4=electronic
+|p5=Boombl4
+|c=kane
+|qualifier=[[Intel Extreme Masters/Season XIII/World Championship|Katowice Major 2019]]
+}}
+{{TeamCard
+|team=MIBR
+|notes=5, 6, 7
+|p1=FalleN
+|p2=fer
+|p3=TACO
+|p4=LUCAS1
+|p5=zews
+|c=
+|qualifier=[[Intel Extreme Masters/Season XIII/World Championship|Katowice Major 2019]]
+}}
+{{TeamCard
+|team=FaZe Clan
+|notes=1
+|p1=rain
+|p2=NiKo
+|p3=GuardiaN
+|p4=olofmeister
+|p5=NEO
+|c=YNk
+|qualifier=[[Intel Extreme Masters/Season XIII/World Championship|Katowice Major 2019]]
+}}
+{{TeamCard
+|team=Team Liquid
+|p1=nitr0
+|p2=EliGE
+|p3=Twistzz
+|p4=NAF
+|p5=Stewie2K
+|c=adreN |clink=AdreN (American player)
+|qualifier=[[Intel Extreme Masters/Season XIII/World Championship|Katowice Major 2019]]
+}}
+{{TeamCard
+|team=Renegades
+|p1=AZR
+|p2=jks
+|p3=jkaem
+|p4=Liazz
+|p5=Gratisfaction
+|c=kassad
+|qualifier=[[Intel Extreme Masters/Season XIII/World Championship|Katowice Major 2019]]
+}}
+{{TeamCard
+|team=Ninjas in Pyjamas
+|notes=3, 4
+|p1=f0rest
+|p2=GeT_RiGhT
+|p3=REZ
+|p4=Lekr0
+|p5=Golden |p5team=c9
+|c=pita
+|qualifier=[[Intel Extreme Masters/Season XIII/World Championship|Katowice Major 2019]]
+}}
+{{TeamCard columns end}}
+{{Roster changes start|title=For notes on the {{abbr|"Current Legends"|The top 8 teams from the last Major}} Click here.|section=Legends}}
+{{NoteBig
+|n1=May 13th - '''[[FaZe Clan]]''' replace {{player|AdreN|link=AdreN (Kazakh player)|flag=kz}} with {{player|NEO|flag=pl}}, who is added on trial. <ref>{{cite web|url=https://twitter.com/FaZeUpdate/status/1127928983780241410|title=#FaZeCSGO: Today we welcome Filip “Neo” Kubski|date=2019-05-13|publisher=[[FaZe Clan]]}}</ref>
+|n2=May 29th - '''[[Natus Vincere]]''' replace {{player|Edward|flag=ua}} with {{player|Boombl4|flag=ru}}. <ref>{{cite web|url=https://navi.gg/en/read/text/3932-changes-in-navicsgo-roster|title=Changes in NAVI.CSGO roster|date=2019-05-29|author=[[RusseD]]|publisher=[[Natus Vincere]]}}</ref>
+|n3=June 19th - '''[[Ninjas in Pyjamas]]''' bench {{player|dennis|flag=se}}. <ref name="NiP Plopski, dennis to bench">{{cite web|url=https://nip.gl/csgo/nip-welcomes-new-blood-to-the-csgo-roster//|title=NiP welcomes new blood to the CS:GO roster|date=2019-06-19|author=[[Kameeleon]]|publisher=[[Ninjas in Pyjamas]]}}</ref>
+|n4=June 25th - '''[[Ninjas in Pyjamas]]''' will use {{player|Golden|flag=se}} as a stand-in for {{player|Plopski|flag=se}} as the latter is unable to compete due to qualifying for the Europe Minor with '''[[Team Ancient]]'''. <ref name="Golden standin">{{cite web|url=https://twitter.com/nipgaming/status/1143520702785609728|title=As @PlopskiCSGO is unable to attend the upcoming Berlin Major with us due to Valve rules, Cloud9 has agreed to lend us @goldenmajk as a temporary stand-in to complete the line-up in Berlin|date=2019-06-25|author=[[Ninjas in Pyjamas]]}}</ref>
+|n5=June 25th - '''[[MIBR]]''' loans {{player|felps|flag=br}} to '''[[Luminosity Gaming]]''' in exchange for {{player|LUCAS1|flag=br}}.  <ref>{{cite web|url=https://twitter.com/mibr/status/1143629074113318912|title=QUE OTA|date=2019-06-25|author=[[MIBR]]}}</ref><ref name="LUCAS1 and felps exchange">{{cite web|url=https://twitter.com/Luminosity/status/1143730937668296704|title=CSGO ROSTER UPDATE: felps will join our starting roster (on loan) and LUCAS1 will join MIBR(on loan)|date=2019-06-25|author=[[Luminosity]]}}</ref>
+|n6=July 12th - '''[[MIBR]]''' bench {{player|coldzera|flag=br}} at his request. <ref name="coldzera benched">{{cite web|url=https://www.twitlonger.com/show/n_1squplb|date=2019-07-12|title=STATEMENT REGARDING MIBR AND PLANS FOR THE FUTURE|author=[[zews]]}}</ref>
+|n7=July 17th - '''[[StarLadder]]''' remove the section from the rulebook preventing any roster changes or substitutions except under the emergency transfer section. This allows {{player|zews|flag=br}} to play for '''[[MIBR]]''' without an emergency required on the part of {{player|coldzera|flag=br}}. <ref>{{cite web|url=https://www.hltv.org/n/27393|title=StarLadder adjusts roster rules ahead of Berlin Major|date=2019-07-18|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+}}
+{{roster changes end}}
+
+===The Returning Challengers===
+{{TeamCard columns start|cols=3}}
+{{TeamCard
+|team=Team Vitality
+|p1=NBK-
+|p2=apEX
+|p3=RpK
+|p4=ZywOo
+|p5=ALEX |p5link=ALEX (British player)
+|c=XTQZZZ
+|qualifier=[[Intel Extreme Masters/Season XIII/World Championship|Katowice Major 2019]]
+}}
+{{TeamCard
+|team=AVANGAR
+|notes=5, 12, 17, 18
+|p1=buster
+|p2=qikert
+|p3=Jame
+|p4=SANJI
+|p5=AdreN |p5link=AdreN (Kazakh player)
+|c=dastan
+|qualifier=[[Intel Extreme Masters/Season XIII/World Championship|Katowice Major 2019]]
+}}
+{{TeamCard
+|team=HellRaisers
+|notes=3, 4, 9, 11, 13, 19, 20
+|p1=ANGE1
+|p2=ISSAA
+|p3=oskar
+|p4=loWel
+|p5=nukkye
+|c=
+|qualifier=[[Intel Extreme Masters/Season XIII/World Championship|Katowice Major 2019]]
+}}
+{{TeamCard
+|team=G2 Esports
+|notes=2
+|p1=shox
+|p2=kennyS
+|p3=Lucky |p3link=Lucky (French player)
+|p4=JACKZ
+|p5=AMANEK
+|c=maLeK
+|qualifier=[[Intel Extreme Masters/Season XIII/World Championship|Katowice Major 2019]]
+}}
+{{TeamCard
+|team=Complexity Gaming
+|notes=7, 14, 15
+|p1=dephh
+|p2=ShahZaM
+|p3=Rickeh
+|p4=SicK
+|p5=oBo
+|c=keita
+|qualifier=[[Intel Extreme Masters/Season XIII/World Championship|Katowice Major 2019]]
+}}
+{{TeamCard columns end}}
+{{FormerParticipants|title=Forfeited Slot
+|{{TeamCard columns start|cols=1}}
+{{TeamCard|nostorage=true
+|team=Forfeited Slot
+|link=Forfeited Slot (Cloud9)
+|image=Intel Extreme Masters 2019 allmode.png
+|notes=16
+|p1=autimatic
+|p2=RUSH
+|p3=flusha
+|p4=kioShiMa
+|p5=Zellsis
+|c=
+|qualifier=[[Intel Extreme Masters/Season XIII/World Championship|Katowice Major 2019]]
+}}
+{{TeamCard columns end}}
+}}
+<br>
+{{Roster changes start|title=For notes on the {{abbr|"Returning Challengers"|The bottom 8 teams from the last Major & The top 2 teams from each Minor Championship}} Click here.|section=Challengers}}
+{{NoteBig|nobox=true
+|n1=March 2nd - {{player|Golden|flag=se}} returns to the active roster of '''[[Cloud9]]''' while {{player|flusha|flag=se}} departs. <ref name="Golden returns">{{cite web|url=https://www.cloud9.gg/blogs/news/csgo-update-march|title=Cloud9 Announces Return of Golden, Departure of Flusha|date=2019-03-03|author=John Nomis|publisher=[[Cloud9]]}}</ref>
+|n2=March 7th - {{Player|AmaNEk|flag=fr}} replaces {{Player|bodyy|flag=fr}} on '''[[G2 Esports]]'''. <ref name="AMANEK replaces bodyy">{{cite web|url=https://www.g2esports.com/welcome-amanek-csgo-roster-update/|title=Welcome AMANEK - CS:GO Roster Update|date=2019-03-07|publisher=[[G2 Esports]]}}</ref>
+|n3=March 14th - {{player|woxic|flag=tr}} leaves '''[[HellRaisers]]''' to join '''[[mousesports]]'''. <ref name="mouz woxic">{{cite web|url=http://mousesports.com/stories/mouz-csgo-2019|title=Announcing the 2019 CS:GO roster|date=2019-03-14|publisher=[[mousesports]]}}</ref>
+|n4=March 17th - {{player|oskar|flag=cz}} and {{player|lmbt|flag=ua}} are signed by '''[[HellRaisers]]''', {{player|DeadFox|flag=hu}} is benched, and {{Player|ami|flag=ua}} is released. <ref name="oskar lamabot join">{{cite web|url=https://hellraisers.pro/news-en/oskar-lmbt-are-back-in-hellraisers/|title=oskar & lmbt are back in HellRaisers|date=2019-03-17|publisher=[[HellRaisers]]}}</ref>
+|n5=March 18th - {{player|KrizzeN|flag=kz}} steps down from '''[[AVANGAR]]''' due to health issues. {{player|SANJI|flag=uz}} joins the team as a stand-in. <ref name="KrizzeN health">{{cite web|url=https://twitter.com/avangarkz/status/1107622613835227136|title=AVANGAR CS:GO roster update|date=2019-03-18|author=[[AVANGAR]]}}</ref>
+|n6=March 22nd - {{player|Rambo|flag=us}} replaces {{player|valens|flag=us}} as '''[[Cloud9]]''''s head coach. <ref name="Rambo joins">{{cite web|url=https://www.dust2.us/News/2868-rambo-silently-assumes-head-coach-role-on-cloud9|title=Rambo silently assumes head coach role on Cloud9|date=2019-03-22|author=[[Mnmzzz]]|publihser=[[Dust2.us]]}}</ref>
+|n7=March 22nd - {{player|SicK|flag=us}} is signed by '''[[compLexity Gaming]]'''. <ref name="coL SicK">{{cite web|url=http://www.complexitygaming.com/articles/news/press/4947/changes-to-col.cs|title=Welcome Hunter "SicK" Mims to coL.cs|date=2019-03-22|author=[[aMies]]|publisher=[[compLexity Gaming]]}}</ref>
+|n8=March 23rd - {{player|vice|flag=us}} joins '''[[Cloud9]]''' on trial. <ref name="vice trial">{{cite web|url=https://twitter.com/Cloud9/status/1109546466866024448|title=Please join us in welcoming Daniel @vice_cs Kim to #C9CSGO on trial as our fifth|date=2019-03-23|author=[[Cloud9]]}}</ref>
+|n9=March 28th - {{player|loWel|flag=es}} joins '''[[HellRaisers]]''' on trial. <ref name="lowel trial">{{cite web|url=https://www.hltv.org/n/26415|title=HellRaisers try out loWel|date=2019-03-28|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+|n10=March 31st - {{player|kioShiMa|flag=fr}} is released from '''[[Cloud9]]'''. As a result, '''[[Cloud9]]''' no longer retain three players who competed at [[Intel_Extreme_Masters/Season_XIII/World_Championship|IEM Katowice]]. To retain the spot, {{player|flusha|flag=se}}, {{player|kioShiMa|flag=fr}}, or {{player|Zellsis|flag=us}} will need to return to the roster for the event. <ref name="kio leaves">{{cite web|url=https://www.cloud9.gg/blogs/news/thank-you-kioshima|author=John Nomis|date=2019-03-31|publisher=[[Cloud9]]|title=Thank You, kioShiMa}}</ref><ref name="rulebook>{{cite web|url=https://liquipedia.net/commons/images/6/65/StarLadder_Major_2019_Rulebook.pdf|date=2019-04-26|title=StarLadder Major 2019 Official Rulebook and Regulations|publisher=[[StarLadder]]}}</ref>
+|n11=April 5th - {{player|loWel|flag=es}} completes his trial and joins '''[[HellRaisers]]''' full-time. <ref name="lowel full">{{cite web|url=https://hellraisers.pro/news-en/fifth_player_found/|title=Fifth Player Found: HellRaisers Welcome loWel|date=2019-04-05|publisher=[[HellRaisers]]}}</ref>
+|n12=April 12th - {{player|SANJI|flag=uz}} joins '''[[AVANGAR]]''' full-time, as {{player|KrizzeN|flag=kz}}'s rehabilitation requires additional time. <ref name="sanji joins">{{cite web|url=https://twitter.com/avangarkz/status/1116672344603410432|title=Today we’d like to welcome SANJI as our #CSGO roster starting 5th|date=2019-04-12|author=[[AVANGAR]]}}</ref>
+|n13=April 15th - {{player|Hobbit|flag=kz}} is benched by '''[[HellRaisers]]'''. As a result, '''[[HellRaisers]]''' no longer retain three players who competed at [[Intel_Extreme_Masters/Season_XIII/World_Championship|IEM Katowice]]. To retain the spot, {{player|DeadFox|flag=hu}}, {{player|woxic|flag=tr}}, or {{player|Hobbit|flag=kz}} will need to return to the roster for the event.  <ref name="nukkye joins hr">{{cite web|url=https://hellraisers.pro/news-en/nukkye-becomes-fifth-player-hobbit-transfer-listed/|title=nukkye Becomes Fifth Player, Hobbit Transfer Listed|date=2019-04-15|publisher=[[HellRaisers]]}}</ref><ref name="rulebook"></ref>
+|n14=June 3rd - {{player|oBo|flag=us}} replaces {{player|stanislaw|flag=ca}} on '''[[Complexity Gaming]]'''. <ref>{{cite web|url=https://complexity.gg/changes-to-colcs-stanislaw-stepping-down-dephh-stepping-up-and-obo-stepping-in/|title=Changes to #COLCS: Stanislaw Stepping Down, Dephh Stepping Up and oBo Stepping In|date=2019-06-03|publisher=[[Complexity Gaming]]|author=Andrew Miesner}}</ref>
+|n15=June 14th - {{player|keita|flag=uk}} officially joins '''[[Complexity Gaming]]'''<nowiki></nowiki> as a coach. <ref name="Keita joins">{{inside source|date=2019-06-14|lp-date=2019-08-23|source=Sean Do|source-role=Videographer|lp=source=mnmzzz}}</ref>
+|n16=June 17th - Due to '''[[Cloud9]]''' and '''[[Lazarus Esports]]''' participating in the [[Minor_Championship/2019/Berlin/Americas/North_America|North American Closed Qualifier]], Cloud9's Returning Challengers spot has been voided, and will be filled through the [[/Minor Qualifier|3<sup>rd</sup> Place Play-In]]. <ref>{{cite web|url=https://twitter.com/EL_pANdaRL/status/1140597326937055232|title=right|author=[[pANda]]|date=2019-06-17}}</ref>
+|n17=June 24th - {{player|fitch|flag=kz}} is benched by '''[[AVANGAR]]'''. <ref>{{cite web|url=https://twitter.com/avangarkz/status/1143162343242776577|title=CS:GO ROSTER UPDATE|date=2019-06-24|author=[[AVANGAR]]}}</ref>
+|n18=June 25th - {{player|AdreN|link=AdreN (Kazakh player)|flag=kz}} is signed by '''[[AVANGAR]]'''. <ref name="Adren joins">{{cite web|url=https://twitter.com/avangarkz/status/1143504297633751045|title=Пятый игрок уже здесь! Добро пожаловать, AdreN|trans_title=Our fifth player is already here! Welcome, AdreN|language={{Flag|ru}} Russian|date=2019-06-25|author=[[AVANGAR]]}}</ref>
+|n19=July 17th - '''[[StarLadder]]''' remove the section from the rulebook preventing any roster changes or substitutions except under the emergency transfer section. This allows '''[[HellRaisers]]''' to use their full lineup, assuming their fifth player was registered as coach. <ref>{{cite web|url=https://www.hltv.org/n/27393|title=StarLadder adjusts roster rules ahead of Berlin Major|date=2019-07-18|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+|n20=July 20th - '''[[HellRaisers]]''' announce that they will be using their current roster. Having replaced {{player|DeadFox|flag=hu}} with {{player|nukkye|flag=lt}} from reserve, they will not have their coach present at the Major. <ref>{{cite web|url=https://hellraisers.pro/news-en/hellraisers-starladder-berlin-major-2019-roster-2/|title=HellRaisers StarLadder Berlin Major 2019 Roster|date=2019-07-20|publisher=[[HellRaisers]]}}</ref>
+}}
+{{roster changes end}}
+
+===The Minor Challengers===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=mousesports
+|p1=chrisJ
+|p2=ropz
+|p3=karrigan
+|p4=woxic
+|p5=frozen
+|c=Rejin
+|qualifier=[[Minor Championship/2019/Berlin/Europe|Europe Minor #1]]
+}}
+{{TeamCard
+|team=NRG Esports
+|p1=Brehze
+|p2=CeRq
+|p3=Ethan
+|p4=tarik
+|p5=stanislaw
+|c=ImAPet
+|qualifier=[[Minor Championship/2019/Berlin/Americas|Americas Minor #1]]
+}}
+{{TeamCard
+|team=forZe
+|p1=facecrack
+|p2=Jerry
+|p3=almazer
+|p4=xsepower
+|p5=FL1T
+|qualifier=[[Minor Championship/2019/Berlin/CIS|CIS Minor #1]]
+}}
+{{TeamCard
+|team=Grayhound Gaming
+|p1=erkaSt
+|p2=dexter
+|p3=DickStacy
+|p4=malta
+|p5=Sico
+|c=NeiL_M
+|qualifier=[[Minor Championship/2019/Berlin/Asia|Asia Minor #1]]
+}}
+{{TeamCard
+|team=CR4ZY
+|p1=LETN1
+|p2=huNter-
+|p3=nexa
+|p4=EspiranTo
+|p5=ottoNd
+|c=emi
+|qualifier=[[Minor Championship/2019/Berlin/Europe|Europe Minor #2]]
+}}
+{{TeamCard
+|team=FURIA Esports
+|p1=yuurih
+|p2=arT
+|p3=VINI
+|p4=KSCERATO
+|p5=ableJ
+|c=guerri
+|qualifier=[[Minor Championship/2019/Berlin/Americas|Americas Minor #2]]
+}}
+{{TeamCard
+|team=Syman Gaming
+|p1=neaLaN
+|p2=t0rick
+|p3=Perfecto
+|p4=Ramz1kBO$$
+|p5=Keoz
+|c=Solaar
+|qualifier=[[Minor Championship/2019/Berlin/CIS|CIS Minor #2]]
+}}
+{{TeamCard
+|team=TYLOO
+|p1=somebody
+|p2=BnTeT
+|p3=Summer
+|p4=Attacker
+|p5=Freeman
+|c=
+|qualifier=[[Minor Championship/2019/Berlin/Asia|Asia Minor #2]]
+}}
+{{TeamCard
+|team=North
+|p1=aizy
+|p2=valde
+|p3=Kjaerbye
+|p4=gade
+|p5=JUGi
+|c=mithR
+|qualifier=[[/Minor Qualifier|Minors' 3rd Place Play-In]]
+}}
+{{TeamCard
+|team=DreamEaters
+|p1=speed4k
+|p2=kinqie
+|p3=Krad
+|p4=Forester
+|p5=svyat
+|c=zoneR
+|qualifier=[[/Minor Qualifier|Minors' 3rd Place Play-In]]
+}}
+{{TeamCard
+|team=INTZ eSports
+|p1=kNgV-
+|p2=chelo
+|p3=xand
+|p4=DeStiNy
+|p5=yel
+|c=Apoka
+|qualifier=[[/Minor Qualifier|Minors' 3rd Place Play-In]]
+}}
+{{TeamCard columns end}}
+
+==Results==
+===New Challengers Stage===
+{{LPDB storage|false}}{{#section:StarLadder/2019/Major/Challengers Stage|Results}}
+&nbsp;''[[StarLadder/2019/Major/Challengers Stage|Click here for detailed results of '''The New Challengers Stage''' matches]]''
+
+===New Legends Stage===
+{{#section:StarLadder/2019/Major/Legends Stage|Results}}
+&nbsp;''[[StarLadder/2019/Major/Legends Stage|Click here for detailed results of '''The New Legends Stage''' matches]]''
+
+===New Champions Stage===
+{{ShowBracket|id=4WW368LJ55}}
+
+==Additional Content==
+<div>
+===Streams===
+<!--
+	
+    ONLY OFFICIALLY LICENSED BY STARLADDER STREAMS ARE ALLOWED HERE
+
+--><section begin="streams"/>{{box|start|padding=2em}}
+<section begin="streams-primary"/>{{Streams|title=Primary
+|lang1=usuk |twitch1=starladder_cs_en |youtube1=StarLadderCSGO |ytmultiple1=true |facebook1=StarLadderCSGO |steamtv1=csgo
+|lang2=ru |twitch2=starladder5 |youtube2=StarLadderCSGO |ytmultiple2=true
+|lang3=de |twitch3=99damage
+|lang4=fr |twitch4=1PVcs
+|lang5=br |twitch5=starladder_cs_pt
+|lang6=cn |douyu6=topic/CSGOMajor
+|lang7=es |twitch7=pituherranz
+|lang8=pt |twitch8=rtparenacsgo
+|lang9=pl |twitch9=izakooo
+|lang10=fi |twitch10=tes_csgo
+|lang11=rs |youtube11=fortunaesports
+|lang12=hu |twitch12=metabro
+}}<section end="streams-primary"/>
+{{box|break}}
+{{Streams|title=Secondary
+|lang1=usuk |twitch1=starladder_cs_en2 |youtube1=StarLadderCSGO |ytmultiple1=true |facebook1=StarLadderCSGO |steamtv1=csgo
+|lang2=ru |twitch2=starladder10 |youtube2=StarLadderCSGO |ytmultiple2=true
+|lang3=de |twitch3=99damage2
+|lang4=fr |twitch4=1PVcs2
+|lang5=br |twitch5=gaules |facebook5=BernardoBiDa
+|lang6=cn |douyu6=topic/CSGOMajor?rid=5228138
+}}
+{{box|end}}<section end="streams"/>
+
+===Articles===
+* {{TeamIcon|syman}} {{ExternalMediaLink
+|date=2019-08-08
+|link=https://www.hltv.org/n/27524
+|title=StarLadder Major rookie: Syman
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=Preview
+}}
+* {{TeamIcon|intz}} {{ExternalMediaLink
+|date=2019-08-16
+|link=https://www.hltv.org/n/27563
+|title=StarLadder Major rookie: INTZ
+|by=MIRAA
+|of=HLTV
+|type=Preview
+}}
+* {{TeamIcon|forze}} {{ExternalMediaLink
+|date=2019-08-18
+|link=https://www.hltv.org/n/27570
+|title=StarLadder Major rookie: forZe
+|by=Aleksei_L
+|of=HLTV
+|type=Preview
+}}
+* {{TeamIcon|dreameaters}} {{ExternalMediaLink
+|date=2019-08-20
+|link=https://www.hltv.org/n/27592
+|title=StarLadder Major rookie: DreamEaters
+|by=Aleksei_L
+|of=HLTV
+|type=Preview
+}}
+* {{TeamIcon|cr4zy}} {{ExternalMediaLink
+|date=2019-08-21
+|link=https://www.hltv.org/n/27601
+|title=StarLadder Major rookie: CR4ZY
+|by=Professeur
+|of=HLTV
+|type=Preview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2019-08-27
+|link=https://www.hltv.org/n/27674
+|title=Making the right choices: The story of EliGE's rise to the top
+|by=LucasAM
+|of=HLTV
+|type=Preview
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=
+|link=
+|title=
+|by=
+|of=HLTV
+|type=
+}}
+-->
+
+===Previews===
+* {{ExternalMediaLink
+|date=2019-08-22
+|link=https://www.hltv.org/n/27600
+|title=StarLadder Major New Challengers stage viewer's guide
+|by=Aleksei_L
+|of=HLTV
+|type=Preview
+}}
+* {{ExternalMediaLink
+|date=2019-08-22
+|link=https://www.hltv.org/n/27609
+|title=Five key storylines of StarLadder Major New Challengers stage
+|by=Professeur
+|of=HLTV
+|type=Preview
+}}
+* {{ExternalMediaLink
+|date=2019-08-27
+|link=https://www.hltv.org/n/27667
+|title=StarLadder Major New Legends Stage viewer's guide
+|by=Aleksei_L
+|of=HLTV
+|type=Preview
+}}
+* {{ExternalMediaLink
+|date=2019-09-04
+|link=https://www.hltv.org/n/27762
+|title=StarLadder Major New Champions Stage viewer's guide
+|by=VoltiX
+|of=HLTV
+|type=Preview
+}}
+<!--
+* {{ExternalMediaLink
+|date=
+|link=
+|title=
+|by=
+|of=HLTV
+|type=
+}}
+-->
+
+===Conclusions===
+* {{ExternalMediaLink
+|date=2019-09-08
+|link=https://www.hltv.org/n/27806
+|title=device wins StarLadder Major MVP award
+|by=MIRAA
+|of=HLTV
+|type=Conclusion
+}}
+* {{ExternalMediaLink
+|date=2019-09-21
+|link=https://www.hltv.org/n/27925
+|title=StarLadder Major: the EVPs
+|by=MIRAA
+|of=HLTV
+|type=Conclusion
+}}
+
+===Interviews===
+=====New Challengers Stage=====
+* {{TeamIcon|nrg}} {{ExternalMediaLink
+|date=2019-08-18
+|link=https://www.hltv.org/n/27567
+|title=ImAPet: ""Our ranking won't have any effect on pressure""
+|by=Valkenn
+|of=HLTV
+|player=ImAPet
+|type=Interview
+}}
+* {{TeamIcon|col}} {{ExternalMediaLink
+|date=2019-08-22
+|link=https://www.hltv.org/n/27582
+|title=ShahZaM: "So far this bootcamp has been the most productive one I’ve had with compLexity"
+|by=Valkenn
+|of=HLTV
+|player=ShahZaM
+|type=Interview
+}}
+* {{TeamIcon|hr}} {{ExternalMediaLink
+|date=2019-08-23
+|link=https://www.hltv.org/n/27612
+|title=loWel: "If we can mirror what we did in practice during our matches we’re going to surprise a lot of people"
+|by=LucasAM
+|of=HLTV
+|player=loWel
+|type=Interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2019-08-23
+|link=https://www.hltv.org/n/27621
+|title=arT: "The feeling in the team is unanimous, everyone wants to go to the next stage
+|by=Professeur
+|of=HLTV
+|player=arT
+|type=Interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2019-08-23
+|link=https://www.hltv.org/n/27623
+|title=Rejin: "Sometimes we set our expectations higher than what is healthy"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Rejin
+|type=Interview
+}}
+* {{TeamIcon|cr4zy}} {{ExternalMediaLink
+|date=2019-08-23
+|link=https://www.hltv.org/n/27625
+|title=EspiranTo: "I don't seem to fit into the team perfectly <nowiki>[</nowiki>...<nowiki>]</nowiki>, but since we are doing good, I'm happy"
+|by=Professeur
+|of=HLTV
+|player=EspiranTo
+|type=Interview
+}}
+* {{TeamIcon|vitality}} {{ExternalMediaLink
+|date=2019-08-23
+|link=https://www.hltv.org/n/27628
+|title=NBK on Syman loss: "We played like pussies"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=NBK-
+|type=Interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2019-08-24
+|link=https://www.hltv.org/n/27629
+|title=shox: "I came to this major really fresh and with a certain eagerness I had not felt for a long time"
+|by=Professeur
+|of=HLTV
+|player=shox
+|type=Interview
+}}
+* {{TeamIcon|avangar}} {{ExternalMediaLink
+|date=2019-08-24
+|link=https://www.hltv.org/n/27636
+|title=AdreN: "When the big tournaments come, the CIS teams are never scared"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=AdreN (Kazakh player)
+|type=Interview
+}}
+* {{TeamIcon|dreameaters}} {{ExternalMediaLink
+|date=2019-08-24
+|link=https://www.hltv.org/n/27638
+|title=svyat: "We have a good map pool, we will feel comfortable in BO3s"
+|by=Professeur
+|of=HLTV
+|player=svyat
+|type=Interview
+}}
+* {{TeamIcon|col}} {{ExternalMediaLink
+|date=2019-08-24
+|link=https://esportskingdom.gg/counter-strike/2019-08-sick-interview-berlin19
+|title=SicK: "I think &#91;Vertigo&#93; is just a really comfortable map for us"
+|by=Grady Hooker
+|of=Esports Kingdom
+|player=SicK
+|type=Interview
+}}
+* {{TeamIcon|col}} {{ExternalMediaLink
+|date=2019-08-24
+|link=https://www.hltv.org/n/27640
+|title=dephh: "I honestly haven't noticed any pressure with oBo, he enjoys the stage"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=dephh
+|type=Interview
+}}
+* {{TeamIcon|forze}} {{ExternalMediaLink
+|date=2019-08-24
+|link=https://www.hltv.org/n/27641
+|title=Jerry: "We didn't bootcamp; we didn't create something new, we just tried to upgrade what we had"
+|by=Professeur
+|of=HLTV
+|player=Jerry
+|type=Interview
+}}
+* {{TeamIcon|ghg}} {{ExternalMediaLink
+|date=2019-08-25
+|link=https://www.hltv.org/n/27645
+|title=erkaSt: "We looked for an option to get a working VISA, but esport wasn't an option in Australia
+|by=Professeur
+|of=HLTV
+|player=erkaSt
+|type=Interview
+}}
+* {{TeamIcon|syman}} {{ExternalMediaLink
+|date=2019-08-25
+|link=https://www.hltv.org/n/27649
+|title=Keoz: "We just expected the aggression, we knew what Furia were going to do"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Keoz
+|type=Interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2019-08-25
+|link=https://www.hltv.org/n/27651
+|title=kennyS: "If someone wants to get better on Vertigo, they should definitely watch mousesports"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=kennyS
+|type=Interview
+}}
+* {{TeamIcon|nrg}} {{ExternalMediaLink
+|date=2019-08-25
+|link=https://esportskingdom.gg/counter-strike/2019-08-tarik-interview-berlin19
+|title=tarik: "Shit happens and we got it done either way"
+|by=Grady Hooker
+|of=Esports Kingdom
+|player=tarik
+|type=Interview
+}}
+* {{TeamIcon|nrg}} {{ExternalMediaLink
+|date=2019-08-25
+|link=https://www.hltv.org/n/27652
+|title=stanislaw: "A big part of our bootcamp was making sure we are prepared on every single map"
+|by=Professeur
+|of=HLTV
+|player=stanislaw
+|type=Interview
+}}
+* {{TeamIcon|cr4zy}} {{ExternalMediaLink
+|date=2019-08-25
+|link=https://www.hltv.org/n/27655
+|title=huNter-: "Today I will sleep well"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=huNter-
+|type=Interview
+}}
+* {{TeamIcon|avangar}} {{ExternalMediaLink
+|date=2019-08-26
+|link=https://www.hltv.org/n/27661
+|title=qikert: "We are swapping all the time, but Jame is calling 60-70% and I'm calling 30-40%"
+|by=Professeur
+|of=HLTV
+|player=qikert
+|type=Interview
+}}
+* {{TeamIcon|dreameaters}} {{ExternalMediaLink
+|date=2019-08-26
+|link=https://www.hltv.org/n/27663
+|title=Krad: "It's like we're dreaming; we can't believe this happened"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Krad
+|type=Interview
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2019-08-
+|link=
+|title=
+|by=
+|of=HLTV
+|player=
+|type=
+}}
+-->
+
+=====New Legends Stage=====
+* {{TeamIcon|ence}} {{ExternalMediaLink
+|date=2019-08-28
+|link=https://www.hltv.org/n/27681
+|title=Twista: "The atmosphere in the team is almost like nothing is happening"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Twista
+|type=Interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2019-08-28
+|link=https://www.hltv.org/n/27684
+|title=Magisk: "I started playing again a week before we were supposed to; I've been putting in a lot of hours individually"
+|by=Professeur
+|of=HLTV
+|player=Magisk
+|type=Interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2019-08-28
+|link=https://www.hltv.org/n/27686
+|title=Stewie2K: "We had so much pressure on us during the grand slam that nowadays the pressure doesn't really exist"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Stewie2K
+|type=Interview
+}}
+* {{TeamIcon|vitality}} {{ExternalMediaLink
+|date=2019-08-28
+|link=https://www.hltv.org/n/27688
+|title=apEX: "I used to be the second caller, now there are too many voices in the team sometimes"
+|by=Professeur
+|of=HLTV
+|player=apEX
+|type=Interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2019-08-28
+|link=https://www.hltv.org/n/27691
+|title=GuardiaN: "We all have at least 120 hours in the past two weeks, that's something we haven't had in a long time"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=GuardiaN
+|type=Interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2019-08-29
+|link=https://www.hltv.org/n/27699
+|title=flamie: "We still have some nervousness we usually don't have in practice"
+|by=Professeur
+|of=HLTV
+|player=flamie
+|type=Interview
+}}
+* {{TeamIcon|cr4zy}} {{ExternalMediaLink
+|date=2019-08-29
+|link=https://www.hltv.org/n/27703
+|title=nexa: "I was never in it to be a star player, I wanted to be someone the team can count on"
+|by=Professeur
+|of=HLTV
+|player=nexa
+|type=Interview
+}}
+* {{TeamIcon|cr4zy}} {{ExternalMediaLink
+|date=2019-08-30
+|link=https://www.hltv.org/n/27717
+|title=huNter-: "It is a bit of a bad feeling, I don't like when NiKo loses"
+|by=Professeur
+|of=HLTV
+|player=huNter-
+|type=Interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2019-08-30
+|link=https://www.hltv.org/n/27720
+|title=woxic: "We got our revenge <nowiki>[</nowiki>on Na`Vi<nowiki>]</nowiki> and this game was more important than the one in Cologne"
+|by=Professeur
+|of=HLTV
+|player=woxic
+|type=Interview
+}}
+* {{TeamIcon|nrg}} {{ExternalMediaLink
+|date=2019-08-30
+|link=https://www.hltv.org/n/27726
+|title=ImAPet: "You kind of lose that fear of the number one team if you just keep playing them in scrims"
+|by=Professeur
+|of=HLTV
+|player=ImAPet
+|type=Interview
+}}
+* {{TeamIcon|rng}} {{ExternalMediaLink
+|date=2019-08-31
+|link=https://www.hltv.org/n/27725
+|title=Liazz: "After our 0-2 game against AVANGAR, it was really dark"
+|by=Professeur
+|of=HLTV
+|player=Liazz
+|type=Interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2019-08-31
+|link=https://esportskingdom.gg/counter-strike/2019-08-boombl4-interview-berlin19
+|title=Boombl4: "It is a new chapter for me, a new role, new friends, new team"
+|by=Grady Hooker
+|of=Esports Kingdom
+|player=Boombl4
+|type=Interview
+}}
+* {{TeamIcon|avangar}} {{ExternalMediaLink
+|date=2019-08-31
+|link=https://www.hltv.org/n/27730
+|title=dastan: "The pressure will be on our opponents in the playoffs"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=dastan
+|type=Interview
+}}
+* {{TeamIcon|vitality}} {{ExternalMediaLink
+|date=2019-08-31
+|link=https://www.hltv.org/n/27732
+|title=ALEX: "Coming into the Major I had come up with a completely new system, but it didn't work out"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=ALEX (British player)
+|type=Interview
+}}
+* {{TeamIcon|rng}} {{ExternalMediaLink
+|date=2019-08-31
+|link=https://esportskingdom.gg/counter-strike/2019-08-gratisfaction-interview-berlin19
+|title=Gratisfaction: "We're just not going out without a fight"
+|by=Grady Hooker
+|of=Esports Kingdom
+|player=Gratisfaction
+|type=Interview
+}}
+* {{TeamIcon|rng}} {{ExternalMediaLink
+|date=2019-08-31
+|link=https://www.hltv.org/n/27734
+|title=kassad: "Tomorrow we will play one of the biggest games of this year for us"
+|by=Professeur
+|of=HLTV
+|player=kassad
+|type=Interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2019-09-01
+|link=https://www.hltv.org/n/27737
+|title=NAF: "I think the break knocked us down a lot"
+|by=Professeur
+|of=HLTV
+|player=NAF
+|type=Interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2019-09-01
+|link=https://www.hltv.org/n/27741
+|title=gla1ve: "We've always had some issues with overtimes"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=gla1ve
+|type=Interview
+}}
+* {{TeamIcon|rng}} {{ExternalMediaLink
+|date=2019-09-01
+|link=https://www.hltv.org/n/27744
+|title=jks: "compared to the last Major it's a lot more open, we have a better chance of making a deeper run"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=jks
+|type=Interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2019-09-02
+|link=https://www.hltv.org/n/27747
+|title=EliGE: "<nowiki>[</nowiki>The Astralis game<nowiki>]</nowiki> is going to be down to who can fix their mistakes"
+|by=Professeur
+|of=HLTV
+|player=EliGE
+|type=Interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2019-09-02
+|link=https://www.hltv.org/n/27750
+|title=Boombl4: "NRG is a good opponent for us, we feel confident"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Boombl4
+|type=Interview
+}}
+* {{TeamIcon|cr4zy}} {{ExternalMediaLink
+|date=2019-09-03
+|link=https://www.hltv.org/n/27752
+|title=CR4ZY CEO: "We accumulated around €20,000 of debt towards former players; this is my public apology to them"
+|by=Professeur
+|of=HLTV
+|type=Interview
+}}
+* {{TeamIcon|vitality}} {{ExternalMediaLink
+|date=2019-09-05
+|link=https://esportskingdom.gg/counter-strike/2019-09-nbk-interview-berlin19
+|title=NBK-: "We need to keep ourselves out of our comfort zone"
+|by=Grady Hooker
+|of=Esports Kingdom
+|player=NBK-
+|type=Interview
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2019-09-01
+|link=
+|title=
+|by=
+|of=HLTV
+|player=
+|type=
+}}
+-->
+
+=====New Champions Stage=====
+* {{TeamIcon|rng}} {{ExternalMediaLink
+|date=2019-09-05
+|link=https://esportskingdom.gg/counter-strike/2019-09-liazz-interview-berlin19
+|title=Liazz: "I was getting ready for Dust2"
+|by=Grady Hooker
+|of=Esports Kingdom
+|player=Liazz
+|type=Interview
+}}
+* {{TeamIcon|rng}} {{ExternalMediaLink
+|date=2019-09-05
+|link=https://www.hltv.org/n/27779
+|title=AZR: "We had a rough couple of months and now we are in the semi-finals and it feels absolutely amazing"
+|by=Professeur
+|of=HLTV
+|player=AZR
+|type=Interview
+}}
+* {{TeamIcon|avangar}} {{ExternalMediaLink
+|date=2019-09-06
+|link=https://www.hltv.org/n/27781
+|title=AdreN: "When we entered the arena for the first time, I saw the stage and said: 'This looks similar to Krakow'"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=AdreN (Kazakh player)
+|type=Interview
+}}
+* {{TeamIcon|nrg}} {{ExternalMediaLink
+|date=2019-09-06
+|link=https://www.hltv.org/n/27788
+|title=tarik: "I don't really care who we play because I know we are going to win the Major no matter what"
+|by=Professeur
+|of=HLTV
+|player=tarik
+|type=Interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2019-09-07
+|link=https://www.hltv.org/n/27794
+|title=zonic: "We have to forget about how we played <nowiki>[</nowiki>NRG<nowiki>]</nowiki> in the group stage"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=zonic
+|type=Interview
+}}
+* {{TeamIcon|avangar}} {{ExternalMediaLink
+|date=2019-09-07
+|link=https://www.hltv.org/n/27799
+|title=qikert: "I'm so happy that I didn't join Na`Vi when they invited me; I believed in my friends and made the right choice"
+|by=Professeur
+|of=HLTV
+|player=qikert
+|type=Interview
+}}
+*{{TeamIcon|RNG}}{{ExternalMediaLink
+|date=2019-09-07
+|link=https://youtu.be/uc8EZDCH-PU
+|title=Interview with Gratisfaction
+|by=PLAYzone
+|player=Gratisfaction
+|type=interview
+}}
+*{{TeamIcon|AVANGAR}}{{ExternalMediaLink
+|date=2019-09-07
+|link=https://youtu.be/81OrOygQPCw
+|title=Interview with adreN
+|by=PLAYzone
+|player=AdreN (Kazakh player)
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2019-09-08
+|link=https://www.hltv.org/n/27807
+|title=device: "My motivation is to knock Liquid off No.1, we have to beat them a few more times to consider ourselves the best team"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=device
+|type=Interview
+}}
+*{{TeamIcon|Astralis}}{{ExternalMediaLink
+|date=2019-09-08
+|link=https://youtu.be/HLgssaqn56k
+|title=Interview with gla1ve
+|by=PLAYzone
+|player=gla1ve
+|type=interview
+}}
+*{{TeamIcon|Astralis}}{{ExternalMediaLink
+|date=2019-09-08
+|link=https://www.playzone.cz/cs/clanky/starladder-major-xyp9x
+|title=Xyp9x po výhře: Úvod byl docela vyrovnaný. Takto hladkou jízdu jsme samozřejmě neočekávali
+|trans_title=Xyp9x after the win: The start was fairly equal. We obviously didn't expect such a smooth ride
+|language=cz
+|by=huhy
+|of=PLAYzone
+|player=Xyp9x
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2019-09-13
+|link=https://esportskingdom.gg/counter-strike/2019-09-device-interview-berlin19
+|title=device: "What a horrible birthday if we had lost today"
+|by=Grady Hooker
+|of=Esports Kingdom
+|player=device
+|type=Interview
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2019-09-XX
+|link=
+|title=
+|by=
+|of=HLTV
+|player=
+|type=
+}}
+-->
+
+===Videos and Photos===
+====Galleries====
+* {{ExternalMediaLink
+|date=2019-08-23
+|link=https://www.hltv.org/gallery/11890/starladder-major-2019-main-qualifier-day-1
+|title=StarLadder Major 2019 Main Qualifier - Day 1
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2019-08-24
+|link=https://www.hltv.org/gallery/11891/starladder-major-2019-main-qualifier-day-2
+|title=StarLadder Major 2019 Main Qualifier - Day 2
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2019-08-25
+|link=https://www.hltv.org/gallery/11892/starladder-major-2019-main-qualifier-day-3
+|title=StarLadder Major 2019 Main Qualifier - Day 3
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2019-08-26
+|link=https://www.hltv.org/gallery/11893/starladder-major-2019-main-qualifier-day-4
+|title=StarLadder Major 2019 Main Qualifier - Day 4
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2019-08-27
+|link=https://www.hltv.org/n/27677
+|title=Best photos from StarLadder Major New Challengers stage
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2019-08-28
+|link=https://www.hltv.org/gallery/11897/starladder-major-2019-day-1
+|title=StarLadder Major Berlin 2019 - Day 1
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2019-08-29
+|link=https://www.hltv.org/gallery/11898/starladder-major-2019-day-2
+|title=StarLadder Major Berlin 2019 - Day 2
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2019-08-30
+|link=https://www.hltv.org/gallery/11901/starladder-major-2019-day-3
+|title=StarLadder Major Berlin 2019 - Day 3
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2019-08-31
+|link=https://www.hltv.org/gallery/11902/starladder-major-2019-day-4
+|title=StarLadder Major Berlin 2019 - Day 4
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2019-09-01
+|link=https://www.hltv.org/gallery/11903/starladder-major-2019-day-5
+|title=StarLadder Major Berlin 2019 - Day 5
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2019-09-05
+|link=https://www.hltv.org/gallery/11904/starladder-major-2019-day-6
+|title=StarLadder Major Berlin 2019 - Day 6
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2019-09-06
+|link=https://www.hltv.org/gallery/11905/starladder-major-2019-day-7
+|title=StarLadder Major Berlin 2019 - Day 7
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2019-09-07
+|link=https://www.hltv.org/gallery/11906/starladder-major-2019-day-8
+|title=StarLadder Major Berlin 2019 - Day 8
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2019-09-08
+|link=https://www.hltv.org/gallery/11907/starladder-major-2019-day-9
+|title=StarLadder Major Berlin 2019 - Day 9
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2019-09-11
+|link=https://www.hltv.org/n/27834
+|title=Best photos from StarLadder Major New Champions Stage
+|by=brcho
+|of=HLTV
+|type=Gallery
+}}
+<!--
+* {{ExternalMediaLink
+|date=20XX-XX-XX
+|link=
+|title= - Day X
+|by=HLTV
+|type=
+}}
+-->
+
+====Highlights====
+* {{TeamIcon|hr}} {{ExternalMediaLink
+|date=2019-08-24
+|link=https://www.youtube.com/watch?v=Ovjq1_ki2WE
+|title=loWel vs. Complexity
+|by=Nickos
+|of=HLTV
+|player=loWel
+|type=Highlight
+}}
+* {{TeamIcon|vitality}} {{ExternalMediaLink
+|date=2019-08-26
+|link=https://www.youtube.com/watch?v=u7r_NlBn7GU
+|title=ZywOo vs. Grayhound
+|by=Nickos
+|of=HLTV
+|player=ZywOo
+|type=Highlight
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2019-08-29
+|link=https://www.youtube.com/watch?v=D6KwEnFODrg
+|title=chrisJ vs. North
+|by=Nickos
+|of=HLTV
+|player=chrisJ
+|type=Highlight
+}}
+* {{TeamIcon|cr4zy}} {{ExternalMediaLink
+|date=2019-08-30
+|link=https://www.youtube.com/watch?v=Fm0HQVjdLFk
+|title=EspiranTo vs. NiP
+|by=filq
+|of=HLTV
+|player=EspiranTo
+|type=Highlight
+}}
+* {{TeamIcon|rng}} {{ExternalMediaLink
+|date=2019-08-31
+|link=https://www.youtube.com/watch?v=SE72FPIzZ5g
+|title=Liazz vs. FaZe
+|by=Nickos
+|of=HLTV
+|player=Liazz
+|type=Highlight
+}}
+* {{TeamIcon|cr4zy}} {{ExternalMediaLink
+|date=2019-09-01
+|link=https://www.youtube.com/watch?v=iSC9xuATU6M
+|title=ottoNd vs. Astralis
+|by=Nickos
+|of=HLTV
+|player=ottoNd
+|type=Highlight
+}}
+* {{TeamIcon|avangar}} {{ExternalMediaLink
+|date=2019-09-05
+|link=https://www.youtube.com/watch?v=nikqXhUgk4U
+|title=Jame vs. Vitality
+|by=djuhana
+|of=HLTV
+|player=Jame
+|type=Highlight
+}}
+* {{TeamIcon|vitality}} {{ExternalMediaLink
+|date=2019-09-06
+|link=https://www.youtube.com/watch?v=ALZDjcmFU3s
+|title=ZywOo vs. AVANGAR
+|by=Nickos
+|of=HLTV
+|player=ZywOo
+|type=Highlight
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2019-09-08
+|link=https://www.youtube.com/watch?v=RVOjfAL23-A
+|title=device vs. NRG
+|by=djuhana
+|of=HLTV
+|player=device
+|type=Highlight
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2019-09-18
+|link=https://www.youtube.com/watch?v=pvDxFc628gI
+|title=device - HLTV MVP by betway of StarLadder Major Berlin 2019
+|by=filq
+|of=HLTV
+|player=device
+|type=Highlight
+}}
+* {{TeamIcon|starladder}} {{ExternalMediaLink
+|date=2019-09-18
+|link=https://www.youtube.com/watch?v=aKvqMFs2544
+|title=StarLadder Major Berlin 2019 highlights
+|by=Nickos
+|of=HLTV
+|type=Highlight
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2019-09-XX
+|link=
+|title=
+|by=
+|of=HLTV.org
+|type=
+}}
+-->
+
+===Country Representation===
+{| class="sortable wikitable" style="text-align:left;"
+!class="unsortable"|#
+! Country/Region
+! #P
+! ΔPrev. Major
+!class="unsortable"| [[Majors/players|Players]]
+|-
+| 1
+| {{Flag|br}} [[:Category:Brazil|Brazil]]
+| 15
+| +5
+| [[FalleN]], [[fer]], [[TACO]], [[LUCAS1]], [[zews]], [[yuurih]], [[arT]], [[VINI]], [[KSCERATO]], [[ableJ]], [[kNgV-]], [[chelo]], [[xand]], [[DeStiNy]], [[yel]]
+|-
+| 1
+| {{Flag|ru}} [[:Category:Russia|Russia]]
+| 15
+| +2
+| [[flamie]], [[electronic]], [[Boombl4]], [[Jame]], [[facecrack]], [[Jerry]], [[almazer]], [[xsepower]], [[FL1T]], [[Perfecto]], [[speed4k]], [[kinqie]], [[Krad]], [[Forester]], [[svyat]]
+|-
+| 3
+| {{Flag|dk}} [[:Category:Denmark|Denmark]]
+| 11
+| +6
+| [[device]], [[dupreeh]], [[Xyp9x]], [[gla1ve]], [[Magisk]], [[karrigan]], [[aizy]], [[valde]], [[Kjaerbye]], [[gade]], [[JUGi]]
+|-
+| 4
+| {{Flag|fr}} [[:Category:France|France]]
+| 9
+| -1
+| [[NBK-]], [[apEX]], [[RpK]], [[ZywOo]], [[shox]], [[kennyS]], [[Lucky (French player)|Lucky]], [[JaCkz]], [[AmaNEk]]
+|-
+| 4
+| {{Flag|us}} [[:Category:USA|USA]]
+| 9
+| -2
+| [[nitr0]], [[EliGE]], [[Stewie2K]], [[ShahZaM]], [[SicK]], [[oBo]], [[Brehze]], [[Ethan]], [[tarik]]
+|-
+| 6
+| {{Flag|au}} [[:Category:Australia|Australia]]
+| 7
+| 0
+| [[AZR]], [[jks]], [[Liazz]], [[Rickeh]], [[dexter]], [[DickStacy]], [[malta]]
+|-
+| 7
+| {{Flag|fi}} [[:Category:Finland|Finland]]
+| 6
+| +1
+| [[allu]], [[Aleksib]], [[sergej]], [[Aerial]], [[xseveN]], [[ottoNd]]
+|-
+| 7
+| {{Flag|se}} [[:Category:Sweden|Sweden]]
+| 6
+| -6
+| [[olofmeister]], [[f0rest]], [[GeT_RiGhT]], [[REZ]], [[Lekr0]], [[Golden]]
+|-
+| 9
+| {{Flag|kz}} [[:Category:Kazakhstan|Kazakhstan]]
+| 5
+| -1
+| [[buster]], [[qikert]], [[AdreN (Kazakh player)|AdreN]], [[neaLaN]], [[Ramz1kBO$$]]
+|-
+| 10
+| {{Flag|ca}} [[:Category:Canada|Canada]]
+| 3
+| -1
+| [[Twistzz]], [[NAF]], [[stanislaw]]
+|-
+| 10
+| {{Flag|cn}} [[:Category:China|China]]
+| 3
+| -3
+| [[somebody]], [[Summer]], [[Attacker]]
+|-
+| 10
+| {{Flag|ua}} [[:Category:Ukraine|Ukraine]]
+| 3
+| -5
+| [[s1mple]], [[Zeus (Ukrainian player)|Zeus]], [[ANGE1]]
+|-
+| 13
+| {{Flag|ba}} [[:Category:Bosnia and Herzegovina|Bosnia and Herzegovina]]
+| 2
+| +1
+| [[NiKo]], [[huNter-]]
+|-
+| 13
+| {{Flag|lt}} [[:Category:Lithuania|Lithuania]]
+| 2
+| +1
+| [[nukkye]], [[EspiranTo]]
+|-
+| 13
+| {{Flag|nz}} [[:Category:New Zealand|New Zealand]]
+| 2
+| 0
+| [[Gratisfaction]], [[Sico]]
+|-
+| 13
+| {{Flag|no}} [[:Category:Norway|Norway]]
+| 2
+| 0
+| [[rain]], [[jkaem]]
+|-
+| 13
+| {{Flag|rs}} [[:Category:Serbia|Serbia]]
+| 2
+| +2
+| [[LETN1]], [[nexa]]
+|-
+| 13
+| {{Flag|sk}} [[:Category:Slovakia|Slovakia]]
+| 2
+| +1
+| [[GuardiaN]], [[frozen]]
+|-
+| 13
+| {{Flag|uk}} [[:Category:United Kingdom|United Kingdom]]
+| 2
+| 0
+| [[ALEX (British player)|ALEX]], [[dephh]]
+|-
+| 20
+| {{Flag|az}} [[:Category:Azerbaijan|Azerbaijan]]
+| 1
+| +1
+| [[t0rick]]
+|-
+| 20
+| {{Flag|be}} [[:Category:Belgium|Belgium]]
+| 1
+| +1
+| [[Keoz]]
+|-
+| 20
+| {{Flag|bg}} [[:Category:Bulgaria|Bulgaria]]
+| 1
+| 0
+| [[CeRq]]
+|-
+| 20
+| {{Flag|cz}} [[:Category:Czech Republic|Czech Republic]]
+| 1
+| +1
+| [[oskar]]
+|-
+| 20
+| {{Flag|ee}} [[:Category:Estonia|Estonia]]
+| 1
+| +1
+| [[ropz]]
+|-
+| 20
+| {{Flag|hk}} [[:Category:Hong Kong|Hong Kong]]
+| 1
+| 0
+| [[Freeman]]
+|-
+| 20
+| {{Flag|id}} [[:Category:Indonesia|Indonesia]]
+| 1
+| -1
+| [[BnTeT]]
+|-
+| 20
+| {{Flag|jo}} [[:Category:Jordan|Jordan]]
+| 1
+| 0
+| [[ISSAA]]
+|-
+| 20
+| {{Flag|mn}} [[:Category:Mongolia|Mongolia]]
+| 1
+| 0
+| [[erkaSt]]
+|-
+| 20
+| {{Flag|nl}} [[:Category:Netherlands|Netherlands]]
+| 1
+| +1
+| [[chrisJ]]
+|-
+| 20
+| {{Flag|pl}} [[:Category:Poland|Poland]]
+| 1
+| +1
+| [[NEO]]
+|-
+| 20
+| {{Flag|es}} [[:Category:Spain|Spain]]
+| 1
+| +1
+| [[loWel]]
+|-
+| 20
+| {{Flag|tr}} [[:Category:Turkey|Turkey]]
+| 1
+| -1
+| [[woxic]]
+|-
+| 20
+| {{Flag|uz}} [[:Category:Uzbekistan|Uzbekistan]]
+| 1
+| +1
+| [[SANJI]]
+|-
+|}
+
+==References==
+{{Reflist}}
+<br>
+{{StarLadder Navbox}}

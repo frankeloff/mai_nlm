@@ -1,0 +1,2568 @@
+{{DISPLAYTITLE:Perfect World Shanghai Major 2024}}
+{{Majors Navbox}}<br/>
+{{Perfect World Major 2024 Tabs|1}}
+{{Infobox league
+|name=Perfect World Shanghai&nbsp;Major&nbsp;2024
+|tickername=PW Shanghai Major 2024
+|image=Perfect World Shanghai Major 2024 lightmode.png
+|imagedark=Perfect World Shanghai Major 2024 darkmode.png
+|icon=Perfect World Shanghai Major 2024 icon lightmode.png
+|icondarkmode=Perfect World Shanghai Major 2024 icon darkmode.png
+|organizer=Perfect World
+|series=
+|type=Offline
+|prizepoolusd=1,250,000
+|liquipediatier=S-Tier
+|publishertier=Major
+|country=China
+|city=Shanghai
+|venue1=Shanghai World Expo Exhibition & Convention Center
+|venue1link=https://sweecc.dlg-expo.com/
+|venue1desc=Opening & Elimination Stages
+|venue2=Shanghai Oriental Sports Center
+|venue2link=https://www.sbp.de/en/project/sosc-shanghai-oriental-sports-center/
+|venue2desc=Playoff Stage
+|sdate=2024-11-30
+|edate=2024-12-15
+|web=https://shmajor2024.pwesports.cn/
+|sponsor=
+|rulebook=https://github.com/ValveSoftware/counter-strike/blob/main/major-supplemental-rulebook.md
+|twitter=CS_PerfectWorld
+|weibo=5980136393
+|facebook=pgl
+|kick=PGL
+|youtube=PGL
+|twitch=pgl
+|game=cs2
+|map1=Ancient
+|map2=Anubis
+|map3=Dust II
+|map4=Inferno
+|map5=Mirage
+|map6=Nuke
+|map7=Vertigo
+|team_number=24
+|previous=PGL/2024/Copenhagen{{!}}PGL Copenhagen 2024
+|next=BLAST/Major/2025/Austin{{!}}BLAST Austin 2025
+}}
+
+==About==
+===Broadcast Talent===
+{{Tabs dynamic|name1=English Broadcast|name2=Chinese Broadcasts|name3=Asian Broadcasts|name4=Russian Broadcast|name5=Ukrainian Broadcast|name6=European Broadcasts|name7=South American Broadcasts}}
+{{Tabs_dynamic/tab|1}}
+{{box|start|padding=1em}}
+{{BroadcasterCard
+|position=Desk Host|lang=English
+|b1=Richard Lewis
+|b2=Tech Girl
+}}
+{{BroadcasterCard
+|position=Interviewer|lang=English
+|b1=James Banks
+|b2=Pala
+|b3=Dove
+|b4=Mashall|b4name=Ma Shaowei |b4flag=cn
+}}
+{{BroadcasterCard
+|position=Analyst|lang=English
+|b1=YNk
+|b2=Bleh
+|b3=Mauisnake
+|b4=dusT
+|b5=
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Commentator|lang=English
+|b1=SPUNJ
+|b2=Machine
+|b3=moses
+|b4=Dinko
+|b5=Hugo Byron
+|b6=JustHarry
+|b7=Scrawny
+|b8=launders
+}}
+{{box|break}}
+{{BroadcasterCard
+|position=Observer
+|b1=shev
+|b2=Loxar
+|b3=JNZ
+|b4=jeyrazz
+|b5=Esio
+|b6=zarx
+|b7=UnknownFME
+|b8=Milo
+}}
+{{box|end}}
+
+{{Tabs dynamic/tab|2}}
+{{box|start|padding=1em}}
+{{broadcasterCard
+|position=Analyst|lang=Chinese
+|b1=117
+|b2=Peach
+|b3=R1BORN
+|b4=Jacob
+|b5=YangZai
+|b6=666
+|b7=God Seven
+|b8=老鬼
+|b9=两块|b9flag=cn
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|position=Commentator|lang=Chinese
+|b1=xixi
+|b2=MachineWJQ
+|b3=captainMo
+|b4=qz
+|b5=alex
+|b6=aiwa
+|b7=QUQU
+|b8=sakula
+|b9=Freesty1e
+|b10=xf
+|b11=FF
+|b12=ed101
+|b13=ZhangBuCai|b13flag=cn
+}}
+{{box|end}}
+
+{{Tabs dynamic/tab|3}}
+{{box|start|padding=1em}}
+{{broadcasterCard
+|title='''Mongolian Commentators:'''
+|position=Commentator|lang=Mongolian
+|b1=
+|b2=
+|b3=
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|title='''Vietnamese Commentators:'''
+|position=Commentator|lang=Vietnamese
+|b1=
+|b2=
+|b3=
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|title='''Filipino Commentators:'''
+|position=Commentator|lang=Filipino
+|b1=
+|b2=
+|b3=
+}}
+{{box|end}}
+
+{{Tabs dynamic/tab|4}}
+{{box|start|padding=2em}}
+{{broadcasterCard
+|position=Host|lang=Russian
+|b1=Toll
+|b2=Zloba
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|position=Analyst|lang=Russian
+|b1=AdreN|b1link=AdreN (Kazakh player)
+|b2=almazer
+|b3=mAger
+|b4=mou
+|b5=mouseTT
+|b6=keeN
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|position=Commentator|lang=Russian
+|b1=BAC9CKOPOCTb
+|b2=ColdStar|b2name=Nikita Morozov|b2flag=ru
+|b3=CyberFocus
+|b4=F_1N
+|b5=GromoZeka
+|b6=Hooch
+|b7=Sheyl
+|b8=Xoma
+}}
+{{box|end}}
+
+{{Tabs dynamic/tab|5}}
+{{box|start|padding=1em}}
+{{broadcasterCard
+|position=Host|lang=Ukrainian
+|b1=Shoker
+|b2=KvaN 
+|b3=Olsior
+|b4=Solodana|b4name=Anastasiia Solodenko|b4flag=ua
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|position=Analyst|lang=Ukrainian
+|b1=muR|b1flag=ua|b1name=Serhii Hres
+|b2=Sergiz
+|b3=ASkalone|b3flag=ua |b3name=Andriy Sukhetskyi
+|b4=Serhman|b4name=Serhii Davydiuk|b4flag=ua
+|b5=Thunder
+|b6=Shiny|b6flag=ua|b6name=Artem Boiarchuk
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|position=Commentator|lang=Ukrainian
+|b1=HomeR
+|b2=ASkalone|b2flag=ua |b2name=Andriy Sukhetskyi
+|b3=Yukio
+|b4=Bamb1ni|b4flag=ua|b4name=Dmitriy Kuzmenko
+|b5=UA_Mert|b5name=Viacheslav Rodous|b5flag=ua
+|b6=zbr4|b6name=Maksym Tereshchenko|b6flag=ua
+|b7=ceh9 
+|b8=Leniniw
+}}
+{{box|end}}
+
+{{Tabs dynamic/tab|6}}
+{{box|start|padding=1em}}
+{{broadcasterCard
+|title='''Spanish Commentators:'''
+|position=Commentator|lang=Spanish
+|b1=Pitu Herranz
+|b2=x9nium
+|b3=
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|title='''Portuguese Commentators:'''
+|position=Commentator|lang=Portuguese
+|b1=
+|b2=
+|b3=
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|title='''French Commentators:'''
+|position=Commentator|lang=French
+|b1=
+|b2=
+|b3=
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|title='''Danish Commentators:'''
+|position=Commentator|lang=Danish
+|b1=
+|b2=
+|b3=
+}}
+{{box|break|padding=2em}}
+{{broadcasterCard
+|title='''Swedish Commentators:'''
+|position=Commentator|lang=Swedish
+|b1=
+|b2=
+|b3=
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|title='''Polish Commentators:'''
+|position=Commentator|lang=Polish
+|b1=izak
+|b2=Hermes
+|b3=Mad1
+|b4=KubiK
+|b5=Morgen
+|b6=Swelder
+|b7=Duman
+|b8=Szeregowy
+|b9=Troglodyta
+|b10=Urf
+|b11=CHERRY5
+|b12=ThoreQ
+|b13=Grashog
+|b14=Loord
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|title='''Finnish Commentators:'''
+|position=Commentator|lang=Finnish
+|b1=
+|b2=
+|b3=
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|title='''Serbian Commentators:'''
+|position=Commentator|lang=Serbian
+|b1=Ljuba
+|b2=Rema|b2name=Marko Stojmenović|b2flag=rs
+|b3=Redulj
+}}
+{{box|break|padding=2em}}
+{{broadcasterCard
+|title='''Czech Commentators:'''
+|position=Commentator|lang=Czech
+|b1=
+|b2=
+|b3=
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|title='''Romanian Commentators:'''
+|position=Commentator|lang=Romanian
+|b1=
+|b2=
+|b3=
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|title='''Hungarian Commentators:'''
+|position=Commentator|lang=Hungarian
+|b1=Benccce
+|b2=SPRAY
+|b3=Hemi
+|b4=Mach0
+|b5=Bengac
+|b6=Balázs
+|b7=bodito
+|b8=Sc0rch
+|b9=Márk|b9flag=hu|b9name=Márk Bánszky
+|b10=Rix
+|b11=Tasty|b11flag=hu|b11name=Márk Szabó
+|b12=fleav
+|b13=SZLOBESZKOV
+|b14=Zsokker
+|b15=insect|b15name=Martin Fehér
+}}
+{{box|end}}
+
+{{Tabs dynamic/tab|7}}
+{{box|start|padding=2em}}
+{{broadcasterCard
+|title='''Brazilian Commentators:'''
+|position=Commentator|lang=Brazilian Portuguese
+|b1=
+|b2=
+|b3=
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|title='''Argentine Commentators:'''
+|position=Commentator|lang=Argentine Spanish
+|b1=Julián Jaro
+|b2=Thaís|b2flag=ar|b2name=Nadia Thaís
+|b3=Fr4son
+|b4=1obockZ'
+|b5=Tio Inka|b5flag=pe|b5name=Paul de la Cruz
+|b6=infocsarg
+|b7=Lyssan
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|title='''Peruvian Commentators:'''
+|position=Commentator|lang=Peruvian Spanish
+|b1=
+|b2=
+|b3=
+}}
+{{box|end}}
+{{Tabs dynamic/end}}
+
+===Format===
+<!--<span class="mobile-hide">[[File:Swiss System Graphic.png|thumbnail|335px|A graphical explanation of the Swiss System format]]</span>-->
+* '''Opening Stage:''' ''November 30<sup>th</sup> - December 3<sup>rd</sup>, 2024''
+** 16 Team Swiss System Format
+*** Elimination and Advancement matches are {{Abbr/Bo3}}
+*** All other matches are {{Abbr/Bo1}}
+** Top 8 Teams proceed to the ''Elimination Stage''
+** Bottom 8 Teams are eliminated
+
+* '''Elimination Stage:''' ''December 5<sup>th</sup> - 8<sup>th</sup>, 2024''
+** 16 Team Swiss System Format
+*** Elimination and Advancement matches are {{Abbr/Bo3}}
+*** All other matches are {{Abbr/Bo1}}
+** Top 8 Teams proceed to the ''Playoff Stage''
+** Bottom 8 Teams are eliminated
+
+* '''Playoff Stage:''' ''December 12<sup>th</sup> - 15<sup>th</sup>, 2024''
+** Single-Elimination bracket
+** All matches are {{Abbr/Bo3}}
+
+===Prize Pool===
+{{TeamPrizePool|prizesummary=true|cutafter=8
+|tournament1=#Opening Stage
+|tournament2=#Elimination Stage
+|tournament3=Perfect_World/Major/2024/Shanghai/Playoff_Stage
+<!--|qualifies1=Intel Extreme Masters/2025/Katowice-->
+|{{Slot|place=1|usdprize=500,000|qualified1=true}}
+|{{Slot|place=2|usdprize=170,000}}
+|{{Slot|place=3-4|usdprize=80,000}}
+|{{Slot|place=5-8|usdprize=45,000}}
+|{{Slot|place=9-11|usdprize=20,000}}
+|{{Slot|place=12-14|usdprize=20,000}}
+|{{Slot|place=15-16|usdprize=20,000}}
+|{{Slot|place=17-19|usdprize=10,000}}
+|{{Slot|place=20-22|usdprize=10,000}}
+|{{Slot|place=23-24|usdprize=10,000}}
+}}
+
+==Participants==
+{{TeamCardToggleButton|playerinfo=true|p_extra=2|note='''Note:''' Following the conclusion of the RMR tournaments, qualified teams are seeded based on Valve's [https://github.com/ValveSoftware/counter-strike_regional_standings/tree/main Regional Standings] within their region's pre-defined seeds.}}
+===Elimination Stage Invites===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=G2 Esports
+|p1=huNter-
+|p2=NiKo
+|p3=m0NESY
+|p4=malbsMd
+|p5=Snax
+|c=TaZ
+|qualifier=[[/Europe_B|European RMR B]]
+}}
+{{TeamCard
+|team=Natus Vincere
+|p1=b1t
+|p2=Aleksib
+|p3=jL
+|p4=iM
+|p5=w0nderful
+|c=B1ad3
+|qualifier=[[/Europe_A|European RMR A]]
+}}
+{{TeamCard
+|team=Team Vitality
+|p1=apEX
+|p2=ZywOo
+|p3=Spinx
+|p4=flameZ
+|p5=mezii
+|c=XTQZZZ
+|qualifier=[[/Europe_A|European RMR A]]
+}}
+{{TeamCard
+|team=Team Spirit
+|p1=chopper
+|p2=magixx
+|p3=zont1x
+|p4=donk
+|p5=sh1ro
+|c=hally
+|qualifier=[[/Europe_B|European RMR B]]
+}}
+{{TeamCard
+|team=MOUZ
+|p1=torzsi
+|p2=xertioN
+|p3=siuhy
+|p4=Jimpphat
+|p5=Brollan
+|c=sycrone
+|qualifier=[[/Europe_A|European RMR A]]
+}}
+{{TeamCard
+|team=FaZe Clan
+|p1=rain
+|p2=broky
+|p3=karrigan
+|p4=ropz
+|p5=frozen
+|c=NEO
+|qualifier=[[/Europe_A|European RMR A]]
+}}
+{{TeamCard
+|team=HEROIC
+|p1=TeSeS
+|p2=sjuush
+|p3=NertZ
+|p4=kyxsan
+|p5=degster
+|c=sAw
+|qualifier=[[/Europe_B|European RMR B]]
+}}
+{{TeamCard
+|team=3DMAX
+|p1=Lucky |p1link=Lucky (French player)
+|p2=Djoko
+|p3=Ex3rcice
+|p4=Maka
+|p5=Graviti
+|c=wasiNk
+|qualifier=[[/Europe_B|European RMR B]]
+}}
+{{TeamCard columns end}}
+
+===Opening Stage Invites===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=FURIA Esports
+|p1=yuurih
+|p2=KSCERATO
+|p3=FalleN
+|p4=chelo
+|p5=skullz
+|c=sidde
+|qualifier=[[/Americas|American RMR]]
+}}
+{{TeamCard
+|team=Virtus.pro
+|p1=Jame
+|p2=FL1T
+|p3=fame
+|p4=n0rb3r7
+|p5=electroNic
+|c=PASHANOJ
+|qualifier=[[/Europe_B|European RMR B]]
+}}
+{{TeamCard
+|team=Team Liquid
+|p1=NAF
+|p2=YEKINDAR
+|p3=Twistzz
+|p4=ultimate
+|p5=jks
+|c=mithR
+|qualifier=[[/Americas|American RMR]]
+}}
+{{TeamCard
+|team=Complexity Gaming
+|p1=JT
+|p2=floppy
+|p3=Grim
+|p4=hallzerk
+|p5=EliGE
+|c=T.c
+|qualifier=[[/Americas|American RMR]]
+}}
+{{TeamCard
+|team=BIG
+|p1=tabseN
+|p2=Krimbo
+|p3=syrsoN
+|p4=JDC
+|p5=rigoN
+|c=kakafu
+|qualifier=[[/Europe_B|European RMR B]]
+}}
+{{TeamCard
+|team=Fnatic
+|p1=KRIMZ
+|p2=afro |p2dnp=true
+|p3=bodyy
+|p4=matys
+|p5=blameF
+|c=keita
+|s1=nawwk |s1result=true
+|qualifier=[[/Europe_A|European RMR A]]
+}}
+{{TeamCard
+|team=The MongolZ
+|p1=bLitz
+|p2=Techno4K
+|p3=910
+|p4=mzinho
+|p5=Senzu
+|c=maaRaa
+|qualifier=[[/Asia-Pacific|Asia-Pacific RMR]]
+}}
+{{TeamCard
+|team=paiN Gaming
+|p1=biguzera
+|p2=lux
+|p3=kauez
+|p4=nqz
+|p5=snow
+|c=rikz
+|qualifier=[[/Americas|American RMR]]
+}}
+{{TeamCard
+|team=GamerLegion
+|p1=volt
+|p2=sl3nd
+|p3=aNdu |p3dnp=true
+|p4=FL4MUS
+|p5=ztr
+|c=ashhh
+|s1=Tauson |s1result=true
+|qualifier=[[/Europe_A|European RMR A]]
+}}
+{{TeamCard
+|team=MIBR
+|p1=exit
+|p2=brnz4n |p2dnp=true
+|p3=insani
+|p4=drop
+|p5=saffee
+|c=nak
+|s1=Lucaozy |s1result=true
+|qualifier=[[/Americas|American RMR]]
+}}
+{{TeamCard
+|team=Cloud9
+|p1=Ax1Le
+|p2=Boombl4
+|p3=Perfecto |p3dnp=true
+|p4=HeavyGod
+|p5=ICY
+|c=groove
+|s1=interz |s1result=true
+|qualifier=[[/Europe_A|European RMR A]]
+}}
+{{TeamCard
+|team=FlyQuest
+|p1=INS
+|p2=aliStair
+|p3=Liazz
+|p4=Vexite
+|p5=dexter
+|c=erkaSt
+|qualifier=[[/Asia-Pacific|Asia-Pacific RMR]]
+}}
+{{TeamCard
+|team=Passion UA
+|p1=jambo
+|p2=jackasmo
+|p3=zeRRoFIX
+|p4=s-chilla
+|p5=fear
+|c=kane
+|qualifier=[[/Europe_B|European RMR B]]
+}}
+{{TeamCard
+|team=Wildcard
+|p1=stanislaw
+|p2=JBa
+|p3=Sonic |p3link=Sonic (South African player)
+|p4=susp
+|p5=phzy
+|c=vinS
+|qualifier=[[/Americas|American RMR]]
+}}
+{{TeamCard
+|team=Rare Atom
+|p1=somebody
+|p2=Summer
+|p3=L1haNg
+|p4=ChildKing
+|p5=kaze
+|c=z8z
+|qualifier=[[/Asia-Pacific|Asia-Pacific RMR]]
+}}
+{{TeamCard
+|team=Imperial Esports
+|p1=VINI
+|p2=felps
+|p3=noway
+|p4=decenty
+|p5=try
+|c=zakk
+|qualifier=[[/Americas|American RMR]]
+}}
+{{TeamCard columns end}}
+
+==Results==
+==={{Stage|Opening Stage}}===
+{{#section:Perfect World/Major/2024/Shanghai/Opening Stage|Results}}
+&nbsp;''[[Perfect World/Major/2024/Shanghai/Opening Stage|Click here for detailed results of the '''Opening Stage''' matches]]''
+<br/>
+
+==={{Stage|Elimination Stage}}===
+{{#section:Perfect World/Major/2024/Shanghai/Elimination Stage|Results}}
+&nbsp;''[[Perfect World/Major/2024/Shanghai/Elimination Stage|Click here for detailed results of the '''Elimination Stage''' matches]]''
+<br/>
+
+==={{Stage|Playoff Stage}}===
+{{ShowBracket|id=RSTxQ88PoQ}}
+
+=={{Stage|Showmatch}}==
+===Participants===
+{{show match|date=2024-12-15|prizepoolusd=0|name=Perfect World Shanghai Major 2024: Showmatch|tickername=Shanghai Major Showmatch}}
+{{TeamCard columns start|cols=2}}{{#vardefine:tournament_teamplayers_extra|0}}
+{{TeamCard
+|team=Team HAI
+|p1=Yatoro|p1link=dota2:Yatoro|p1flag=ua |p1team=team spirit (dota2)
+|p2=Zeus |p2team=SkyFury |p2link=Zeus (Ukrainian player)
+|p3=pashaBiceps
+|p4=JACKZ
+|p5=s1mple |p5team=Natus Vincere
+|c=
+}}
+{{TeamCard
+|team=Team BYE
+|link=Team BYE (Showmatch team)
+|p1=Zhou Guanyu|p1link=formula1:Zhou Guanyu|p1flag=cn
+|p2=Summer |p2team=Rare Atom
+|p3=somebody |p3team=Rare Atom
+|p4=ChildKing |p4team=Rare Atom
+|p5=MachineWJQ
+|c=
+}}
+{{TeamCard columns end}}
+
+{{box|start|padding=2em}}
+
+===Broadcast Talent===
+{{broadcasterCard|position=Commentator
+|b1=launders
+|b2=Scrawny
+}}
+{{box|break|padding=2em}}
+
+===Format===
+* '''Showmatch:''' ''December 15th, 2024''
+** Single-Elimination match
+** Match is a {{Abbr/Bo1}} series
+** All rounds are played
+{{box|end}}
+
+{{box|start|padding=2em}}
+
+===Results===
+{{SingleMatch|id=toii78nVA5
+|M1={{Match
+	|opponent1={{TeamOpponent|team hai}}|opponent2={{TeamOpponent|team bye (showmatch team)}}
+	|date=December 15, 2024 - 15:00 {{Abbr/CST}}|finished=true
+	|twitch=PGL|youtube=PGL|kick=PGL
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=5|t1ct=4|t2t=8|t2ct=7
+		|stats=|vod=https://www.youtube.com/live/Vv7eXxl--LA?t=3418}}
+	|hltv=2377736
+}}
+}}
+{{box|break}}
+
+===Prize Pool===
+{{prize pool start|noprize=y|tournament name=Perfect World Shanghai Major 2024: Showmatch|lpdb_prefix=showmatch}}
+{{prize pool slot|place=w |team bye (showmatch team) |lastvs1=team hai |lastscore1=15 |lastvsscore1=9 }}
+{{prize pool slot|place=l |team hai |lastvs1=team bye (showmatch team) |lastscore1=9 |lastvsscore1=15 }}
+{{prize pool end}}
+{{box|end}}
+
+==Additional Content==
+<div>
+===Streams===
+<section begin="streams"/>{{box|start|padding=2em}}
+<section begin="streams-primary"/>{{Streams|title=Primary
+|lang1=usuk |twitch1=pgl|youtube1=PGL|ytmultiple1=true|kick1=PGL|facebook1=PGL
+|lang2=ru |twitch2=betboom_cs_a |youtube2=@fissure_cs2 |ytmultiple2=true
+|lang3=cn |twitch3=pwrdesports1 |douyu3=6829849 |huya3=825801 |bilibili3=21495945
+|lang4=fr |twitch4=mgg_fr
+|lang5=es |twitch5=PituHerranz |2twitch5=x9nium |youtube5=PituHerranz |2youtube5=x9nium
+|lang6=pt |twitch6=rtparenacsgo
+|lang7=pl |twitch7=izakooo |youtube7=izakLIVE |ytmultiple7=true |kick7=izak
+|lang8=se |twitch8=esportstudion
+|lang9=dk |twitch9=retake
+|lang10=fi |twitch10=pelaajatcom |2twitch10=ElisaViihdeSport |youtube10=@Pelaajatcom |2youtube10=@elisaesports |kick10=pelaajatcom
+|lang11=ua |twitch11=cs2_maincast |youtube11=@CS2_Maincast |ytmultiple11=true
+|lang12=rs |youtube12=fortunaesports
+|lang13=ro |youtube13=jaxitv|2youtube13=Werty
+|lang14=hu |twitch14=benccce
+|lang15=tr |twitch15=rootthegamer
+|lang16=br |twitch16=gaules |youtube16=Gaules |ytmultiple16=true
+|lang17=mx |twitch17=Znorux
+|lang18=ar |twitch18=forg1 |youtube18=@forg1one
+|lang19=pe |twitch19=esbcs |youtube19=@ESBCS
+|lang20=vn |stream20=https://play.onlive.vn/onlivecs2
+|lang21=mn |youtube21=@CasterMaaRaa
+|lang22=ph |youtube22=FocusFireStudio |facebook22=focusfiregaming
+}}<section end="streams-primary"/>
+{{box|break}}
+{{Streams|title=Secondary
+|lang1=usuk |twitch1=pgl_cs2|youtube1=PGL|ytmultiple1=true|kick1=PGLCS2
+|lang2=ru |twitch2=betboom_cs_b |youtube2=@fissure_cs2 |ytmultiple2=true
+|lang3=cn |twitch3=pwrdesports2 |douyu3=6830632 |huya3=825802 |bilibili3=21495949
+|lang4=pl |youtube4=izakLIVE |ytmultiple4=true
+|lang5=ua |twitch5=cs2_maincast2 |youtube5=@CS2_Maincast |ytmultiple5=true
+|lang6=br |twitch6=gaulestv |youtube6=Gaules |ytmultiple6=true
+}}
+{{box|end}}<section end="streams"/>
+
+===Previews===
+* {{ExternalMediaLink
+|date=2024-11-28
+|link=https://www.hltv.org/news/40405/perfect-world-shanghai-major-teams-format-schedule-talent-prizes-fantasy
+|title=Perfect World Shanghai Major teams, format, schedule, talent, prizes, fantasy
+|by=LucasAM
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2024-11-30
+|link=https://www.hltv.org/news/40411/meet-perfect-world-shanghais-major-rookies
+|title=Meet Perfect World Shanghai's Major rookies
+|by=King Dempz
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2024-11-30
+|link=https://www.hltv.org/news/40410/visualized-all-24-teams-at-the-shanghai-major
+|title=Visualized: All 24 teams at the Shanghai Major
+|by=NER0
+|of=HLTV
+|type=preview
+}}
+<!--
+* {{ExternalMediaLink
+|date=2024-12-XX
+|link=
+|title=
+|by=
+|of=HLTV
+|type=preview
+}}
+-->
+
+===Conclusions===
+* {{ExternalMediaLink
+|date=2024-12-15
+|link=https://www.hltv.org/news/40566/donk-becomes-youngest-and-highest-rated-major-mvp-in-shanghai
+|title=donk becomes youngest and highest-rated Major MVP in Shanghai
+|by=LucasAM
+|of=HLTV
+|type=conclusion
+}}
+* {{ExternalMediaLink
+|date=2024-12-18
+|link=https://www.hltv.org/news/40561/the-evps-and-best-five-of-pw-shanghai-major
+|title=The EVPs and Best Five of PW Shanghai Major
+|by=NER0
+|of=HLTV
+|type=conclusion
+}}
+<!--
+* {{ExternalMediaLink
+|date=2024-12-XX
+|link=
+|title=
+|by=
+|of=HLTV
+|type=conclusion
+}}
+-->
+
+===Interviews===
+====Opening Stage====
+=====HLTV=====
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2024-11-29
+|link=https://www.hltv.org/n/40414
+|title=Boombl4: "HeavyGod is a really positive guy and I'm feeling this atmosphere, it's like a young me"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Boombl4
+|type=interview
+}}
+* {{TeamIcon|flyquest}} {{ExternalMediaLink
+|date=2024-11-30
+|link=https://www.hltv.org/n/40423/
+|title=aliStair: "It's been a long time since an Australian team made it to the next stage, we're hoping we can do everyone proud back home"
+|by=Nohte
+|of=HLTV
+|player=aliStair
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2024-12-01
+|link=https://www.hltv.org/n/40422
+|title=ICY 1.69-rated after day one: "Just a good day"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=ICY
+|type=interview
+}}
+* {{TeamIcon|col}} {{ExternalMediaLink
+|date=2024-12-01
+|link=https://www.hltv.org/n/40424
+|title=T.c: "Still feeling pretty good"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=T.c
+|type=interview
+}}
+* {{TeamIcon|gl}} {{ExternalMediaLink
+|date=2024-12-01
+|link=https://www.hltv.org/n/40426
+|title=ztr: "I believe we can go pretty f**king far"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=ztr
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2024-12-01
+|link=https://www.hltv.org/n/40428
+|title=NAF: "No matter what, we're still winning the games we need to win"
+|by=Nohte
+|of=HLTV
+|player=NAF
+|type=interview
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2024-12-01
+|link=https://www.hltv.org/n/40432
+|title=tabseN: "It was a slap in the face to get <nowiki>[</nowiki>our spot<nowiki>]</nowiki> pulled back, but it was just motivation for us"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=tabseN
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2024-12-01
+|link=https://www.hltv.org/n/40434/
+|title=FalleN: "We have to play more calm; a lot of things have to get better"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=FalleN
+|type=interview
+}}
+* {{TeamIcon|imp}} {{ExternalMediaLink
+|date=2024-12-01
+|link=https://www.hltv.org/n/40441
+|title=try: "This result is just unacceptable"
+|by=Nohte
+|of=HLTV
+|player=try
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2024-12-02
+|link=https://www.hltv.org/n/40438
+|title=mithR: "I'm happy that the harsh tone that I have in between maps seems to pay off"
+|by=Nohte
+|of=HLTV
+|player=mithR
+|type=interview
+}}
+* {{TeamIcon|mongolz}} {{ExternalMediaLink
+|date=2024-12-02
+|link=https://www.hltv.org/n/40443
+|title=Techno: "The first goal is playoffs, but we can maybe even win this Major"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Techno4k
+|type=interview
+}}
+* {{TeamIcon|gl}} {{ExternalMediaLink
+|date=2024-12-02
+|link=https://www.hltv.org/n/40456
+|title=FL4MUS on 'Baby Shark' round: "I think I got plus karma for it"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=FL4MUS
+|type=interview
+}}
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2024-12-03
+|link=https://www.hltv.org/n/40452
+|title=nqz: "There's more pressure than ever, but we have a good chance to make playoffs"
+|by=Nohte
+|of=HLTV
+|player=nqz
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2024-12-03
+|link=https://www.hltv.org/n/40457
+|title=groove: "My main goal was playoffs; we did the minimum"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=groove
+|type=interview
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2024-12-03
+|link=https://www.hltv.org/n/40463
+|title=rigoN: "Our rule is just 'no regrets,' I learned this with Bad News Eagles as well"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=rigoN
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2024-12-03
+|link=https://www.hltv.org/news/40465/insani-we-are-crossing-a-line-that-we-have-not-crossed-before
+|title=insani: "We are crossing a line that we have not crossed before"
+|by=Nohte
+|of=HLTV
+|player=insani
+|type=interview
+}}
+* {{TeamIcon|wildcard}} {{ExternalMediaLink
+|date=2024-12-04
+|link=https://www.hltv.org/news/40468/jba-playing-on-stage-was-more-nerve-wracking-i-could-hear-the-crowd-clear-as-day
+|title=JBa: "Playing on stage was more nerve-wracking. I could hear the crowd clear as day"
+|by=Nohte
+|of=HLTV
+|player=JBa
+|type=interview
+}}
+* {{TeamIcon|rare atom}} {{ExternalMediaLink
+|date=2024-12-04
+|link=https://www.hltv.org/news/40448/kaze-playing-in-front-of-the-home-crowd-is-the-best-feeling-we-have-ever-felt
+|title=kaze: "Playing in front of the home crowd is the best feeling we have ever felt"
+|by=Nohte
+|of=HLTV
+|player=kaze
+|type=interview
+}}
+* {{TeamIcon|col}} {{ExternalMediaLink
+|date=2024-12-04
+|link=https://www.hltv.org/news/40462/elige-im-going-to-do-whatever-it-takes-to-make-sure-im-in-a-position-to-win-in-2025
+|title=EliGE: "I'm going to do whatever it takes to make sure I'm in a position to win in 2025"
+|by=Nohte
+|of=HLTV
+|player=EliGE
+|type=interview
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2024-12-XX
+|link=
+|title=
+|by=
+|of=HLTV
+|player=
+|type=interview
+}}
+-->
+
+=====Dust2.dk=====
+* {{TeamIcon|gl}} {{ExternalMediaLink
+|date=2024-11-30
+|link=https://www.dust2.dk/nyheder/55693/ekstatisk-tauson-det-er-surrealistisk
+|title=Ekstatisk Tauson: "Det er surrealistisk"
+|language=dk
+|trans_title=Ecstatic Tauson: "It's surreal"
+|by=unclejakes
+|of=Dust2.dk
+|player=Tauson
+|type=interview
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2024-12-01
+|link=https://www.dust2.dk/nyheder/55710/blamef-fortaeller-om-haard-start-paa-majoren
+|title=blameF fortæller om hård start på majoren
+|language=dk
+|trans_title=blameF talks about a tough start to the major
+|by=unclejakes
+|of=Dust2.dk
+|player=blameF
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2024-12-01
+|link=https://www.dust2.dk/nyheder/55728/liquid-har-ikke-vist-sit-a-game-endnu-fortaeller-mithr
+|title=Liquid har ikke vist sit A-game endnu, fortæller mithR
+|language=dk
+|trans_title=Liquid hasn't shown their A-game yet, says mithR
+|by=unclejakes
+|of=Dust2.dk
+|player=mithR
+|type=interview
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2024-12-01
+|link=https://www.dust2.dk/nyheder/55726/blamef-det-vi-viser-er-super-pinligt
+|title=blameF: "Det, vi viser, er super pinligt"
+|language=dk
+|trans_title=blameF: "What we're showing is super embarrassing"
+|by=unclejakes
+|of=Dust2.dk
+|player=blameF
+|type=interview
+}}
+* {{TeamIcon|gl}} {{ExternalMediaLink
+|date=2024-12-02
+|link=https://www.dust2.dk/nyheder/55772/jeg-har-det-fucking-fedt-for-at-sige-det-lige-ud
+|title="Jeg har det fucking fedt for at sige det lige ud"
+|language=dk
+|trans_title="I feel fucking cool to put it bluntly"
+|by=unclejakes
+|of=Dust2.dk
+|player=Tauson
+|type=interview
+}}
+* {{TeamIcon|wildcard}} {{ExternalMediaLink
+|date=2024-12-03
+|link=https://www.dust2.dk/nyheder/55804/phzy-det-er-ikke-gaaet-op-for-mig-endnu
+|title=phzy: "Det er ikke gået op for mig endnu"
+|trans_title=phzy: "It hasn't dawned on me yet"
+|by=unclejakes
+|of=Dust2.dk
+|player=phzy
+|type=interview
+}}
+
+=====Dust2.com.br=====
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2024-11-26
+|link=https://www.dust2.com.br/noticias/55513/snow-largou-a-escola-nerdiou-e-agora-vai-jogar-um-major
+|title=Snow largou a escola, nerdiou e agora vai jogar um Major
+|language=ptbr
+|trans_title=Snow dropped out of school, nerded out and now he's going to play a Major
+|by=Roque Marques
+|of=Dust2.com.br
+|player=snow
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2024-11-27
+|link=https://www.dust2.com.br/noticias/55579/nak-explica-mudancas-e-quer-confianca-do-mibr-e-cliche-mas-vamos-acreditar
+|title=nak explica mudanças e quer confiança do MIBR: "É clichê, mas vamos acreditar"
+|language=ptbr
+|trans_title=nak explains changes and wants confidence from MIBR: "It's cliché, but let's believe it"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=nak
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2024-11-29
+|link=https://www.dust2.com.br/noticias/55613/a-furia-de-sidde-treinador-defende-torcida-corneta-elogia-fallen-e-ve-evolucao-no-map-pool
+|title=A FURIA de sidde: treinador defende torcida corneta, elogia FalleN e vê evolução no map pool
+|language=ptbr
+|trans_title=The FURIA of sidde: coach defends the fan base, praises FalleN and sees evolution in the map pool
+|by=Roque Marques
+|of=Dust2.com.br
+|player=sidde
+|type=interview
+}}
+* {{TeamIcon|imp}} {{ExternalMediaLink
+|date=2024-11-29
+|link=https://www.dust2.com.br/noticias/55641/decenty-reencontra-rivais-de-academy-e-chega-ao-major-com-cabeca-no-lugar
+|title=decenty reencontra rivais de academy e chega ao Major com cabeça no lugar
+|language=ptbr
+|trans_title=decenty meets academy rivals again and arrives at the Major with his head in the right place
+|by=Roque Marques
+|of=Dust2.com.br
+|player=decenty
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2024-11-30
+|link=https://www.dust2.com.br/noticias/55662/insani-comenta-estreia-no-major-muito-importante-para-nossa-confianca
+|title=insani comenta estreia no Major: "Muito importante para nossa confiança"
+|language=ptbr
+|trans_title=insani comments on his debut at the Major: "Very important for our confidence"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=insani
+|type=interview
+}}
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2024-11-30
+|link=https://www.dust2.com.br/noticias/55677/biguzera-explica-sequencia-de-vitorias-contra-imperial
+|title=biguzera explica sequência de vitórias contra Imperial
+|language=ptbr
+|trans_title=biguzera explains winning streak against Imperial
+|by=Roque Marques
+|of=Dust2.com.br
+|player=biguzera
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2024-11-30
+|link=https://www.dust2.com.br/noticias/55696/skullz-estamos-com-essa-mania-de-engrenar-devagar-nos-campeonatos
+|title=skullz: "Estamos com essa mania de engrenar devagar nos campeonatos"
+|language=ptbr
+|trans_title=skullz: "We have this habit of slowly gearing up in the championships"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=skullz
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2024-12-01
+|link=https://www.dust2.com.br/noticias/55719/yuurih-celebra-virada-e-alerta-nao-da-para-comecar-o-jogo-lento-novamente
+|title=yuurih celebra virada e alerta: "Não dá para começar o jogo lento novamente"
+|language=ptbr
+|trans_title=yuurih celebrates comeback and warns: "We can't start the game slowly again"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=yuurih
+|type=interview
+}}
+* {{TeamIcon|imp}} {{ExternalMediaLink
+|date=2024-12-01
+|link=https://www.dust2.com.br/noticias/55735/felps-nao-adianta-so-ter-mira-temos-que-aprender-a-aplicar-dentro-do-server
+|title=felps: "Não adianta só ter mira, temos que aprender a aplicar dentro do server"
+|language=ptbr
+|trans_title=felps: "It's no use just having aim, we have to learn how to apply it within the server"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=felps
+|type=interview
+}}
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2024-12-01
+|link=https://www.dust2.com.br/noticias/55727/pain-tera-jogo-totalmente-diferente-para-avancar-no-major-diz-lux
+|title=paiN terá "jogo totalmente diferente" para avançar no Major, diz lux
+|language=ptbr
+|trans_title=paiN will have a "totally different game" to advance in the Major, says lux
+|by=Roque Marques
+|of=Dust2.com.br
+|player=lux
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2024-12-02
+|link=https://www.dust2.com.br/noticias/55757/fallen-comenta-fim-de-tabu-da-big-e-elogia-resiliencia-da-furia-em-classificacao
+|title=FalleN comenta fim de tabu da BIG e elogia resiliência da FURIA em classificação
+|language=ptbr
+|trans_title=FalleN comments on the end of BIG's taboo and praises FURIA's resilience in qualifying
+|by=Roque Marques
+|of=Dust2.com.br
+|player=FalleN
+|type=interview
+}}
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2024-12-02
+|link=https://www.dust2.com.br/noticias/55769/kauez-explica-boa-fase-na-china-e-agradece-ajuda-de-lideres-da-pain
+|title=kauez explica boa fase na China e agradece ajuda de líderes da paiN
+|language=ptbr
+|trans_title=kauez explains good phase in China and thanks help from paiN leaders
+|by=Roque Marques
+|of=Dust2.com.br
+|player=kauez
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2024-12-02
+|link=https://www.dust2.com.br/noticias/55774/drop-se-jogarmos-o-cs-que-nos-propomos-a-jogar-nos-treinos-ganharemos-essa-vaga-com-certeza
+|title=drop: "Se jogarmos o CS que nos propomos a jogar nos treinos, ganharemos essa vaga com certeza"
+|language=ptbr
+|trans_title=drop: "If we play the CS that we propose to play in training, we will win this spot for sure"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=drop
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2024-12-03
+|link=https://www.dust2.com.br/noticias/55797/mibr-tem-que-seguir-passo-a-passo-no-major-diz-saffee
+|title=MIBR tem que seguir "passo a passo" no Major, diz saffee
+|language=ptbr
+|trans_title=MIBR has to take it "step by step" at the Major, says saffee
+|by=Roque Marques
+|of=Dust2.com.br
+|player=saffee
+|type=interview
+}}
+
+=====Perfect World=====
+* {{TeamIcon|passion ua}} {{ExternalMediaLink
+|date=2024-12-01
+|link=https://youtu.be/qSka2-4YzzA
+|title=PUA fear: "We focus just on our game, and aim to be better than yesterday."
+|by=James Banks
+|of=Perfect World
+|player=fear
+|type=interview
+}}
+* {{TeamIcon|rare atom}} {{ExternalMediaLink
+|date=2024-12-01
+|link=https://youtu.be/f_ZeeiQZNqI
+|title=RA ChildKing shares the story behind his ID and confirms he will continue playing Counter-Strike
+|by=James Banks
+|of=Perfect World
+|player=ChildKing
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2024-12-01
+|link=https://youtu.be/wFEPi8kFAxA
+|title=fnatic KRIMZ's interview after qualifying for his 17th Major
+|by=Pala
+|of=Perfect World
+|player=KRIMZ
+|type=interview
+}}
+* {{TeamIcon|imp}} {{ExternalMediaLink
+|date=2024-12-01
+|link=https://youtu.be/KRtnXuoIsww
+|title=Imperial VINI: "Just keep working and let's see where it goes."
+|by=Pala
+|of=Perfect World
+|player=VINI
+|type=interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2024-12-02
+|link=https://youtu.be/flcfrSg04Kw
+|title=C9 Boombl4: "<nowiki>[Staying fit]</nowiki> is helping me in every moment like in life and game."
+|by=James Banks
+|of=Perfect World
+|player=Boombl4
+|type=interview
+}}
+* {{TeamIcon|wildcard}} {{ExternalMediaLink
+|date=2024-12-02
+|link=https://youtu.be/gh-ZNP-Uolo
+|title=Wildcard stanislaw: "The light switch came back on, and I knew I wanted to keep going."
+|by=James Banks
+|of=Perfect World
+|player=stanislaw
+|type=interview
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2024-12-05
+|link=https://youtu.be/TAyAOaod4oo
+|title=VP Jame: "It's really tough to be a sniper and IGL at the same time."
+|by=James Banks
+|of=Perfect World
+|player=Jame
+|type=interview
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2024-12-05
+|link=https://youtu.be/cE8RwN27gCk
+|title=BIG JDC: "There is some pride to represent Germany, showing that German CS is still on the market."
+|by=Pala
+|of=Perfect World
+|player=JDC
+|type=interview
+}}
+* {{TeamIcon|col}} {{ExternalMediaLink
+|date=2024-12-05
+|link=https://youtu.be/flcfrSg04Kw
+|title="Pressure is the biggest blocker," says EliGE from ‪@ComplexityCS‬
+|by=James Banks
+|of=Perfect World
+|player=EliGE
+|type=interview
+}}
+* {{TeamIcon|flyquest}} {{ExternalMediaLink
+|date=2024-12-05
+|link=https://youtu.be/xOzJOYVyfv8
+|title=FlyQuest Dexter: "Being able to make Legends and getting another spot for APAC would be amazing."
+|by=James Banks
+|of=Perfect World
+|player=dexter
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2024-12-05
+|link=https://youtu.be/ydWZ4nWB1FQ
+|title=MIBR Drop: "I'm trying to make my path to be a good IGL and be a good leader for my team."
+|by=James Banks
+|of=Perfect World
+|player=drop
+|type=interview
+}}
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2024-12-05
+|link=https://youtu.be/Qdzout5Mwz4
+|title=paiN nqz: "When I saw snow crying it was one of the best feelings of this entire RMR."
+|by=James Banks
+|of=Perfect World
+|player=nqz
+|type=interview
+}}
+* {{TeamIcon|gl}} {{ExternalMediaLink
+|date=2024-12-06
+|link=https://youtu.be/kJ6n41mY_os
+|title=GamerLegion and ztr's Epic Journey: From 0-2 to 4-2 in RMR to Qualify to the Shanghai Major!
+|by=Pala
+|of=Perfect World
+|player=ztr
+|type=interview
+}}
+
+=====bo3.gg=====
+* {{TeamIcon|passion ua}} {{ExternalMediaLink
+|date=2024-12-01
+|link=https://bo3.gg/news/exclusive-kane-on-gamerlegion-were-a-lot-alike-two-young-ambitious-teams-that-few-people-believed-in-before-rmr
+|title=<nowiki>[</nowiki>EXCLUSIVE<nowiki>]</nowiki> Kane on GamerLegion: "We are somewhat similar – two young, ambitious teams that few believed in before the RMR"
+|by=whyimalive
+|of=bo3.gg
+|player=Kane
+|type=interview
+}}
+
+====Elimination Stage====
+=====HLTV=====
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2024-12-05
+|link=https://www.hltv.org/n/40483
+|title=B1ad3: "insani outplayed us fully on Banana"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=B1ad3
+|type=interview
+}}
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2024-12-05
+|link=https://www.hltv.org/n/40487
+|title=sAw: "The MongolZ have good firepower all around, and it can be hard to match"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=sAw
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2024-12-06
+|link=https://www.hltv.org/n/40486
+|title=m0NESY: "We showed some balls finally"
+|by=Nohte
+|of=HLTV
+|player=m0NESY
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2024-12-06
+|link=https://www.hltv.org/n/40493
+|title=Aleksib: "We just have to switch our mindset because right now, it is not there"
+|by=Nohte
+|of=HLTV
+|player=Aleksib
+|type=interview
+}}
+* {{TeamIcon|mongolz}} {{ExternalMediaLink
+|date=2024-12-06
+|link=https://www.hltv.org/n/40498
+|title=Techno on playing in front of the Asian crowd: "It's a big advantage for us"
+|by=Nohte
+|of=HLTV
+|player=Techno4k
+|type=interview
+}}
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2024-12-06
+|link=https://www.hltv.org/n/40494
+|title=mezii: "I don't want to waste time away from family to come here and not do what we're meant to do"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=mezii
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2024-12-07
+|link=https://www.hltv.org/n/40499
+|title=ropz on changes: "No one knows what's behind those doors, a lot is hanging around the Major"
+|by=Nohte
+|of=HLTV
+|player=ropz
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2024-12-07
+|link=https://www.hltv.org/n/40507
+|title=Snax: "I feel like we're just not comfortable for FaZe to play against"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Snax
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2024-12-08
+|link=https://www.hltv.org/n/40509
+|title=YEKINDAR: "It feels nice to not underperform as heavily as I did before"
+|by=Nohte
+|of=HLTV
+|player=YEKINDAR
+|type=interview
+}}
+* {{TeamIcon|3dmax}} {{ExternalMediaLink
+|date=2024-12-08
+|link=https://www.hltv.org/n/40505
+|title=Maka: "A lot of frustration; on stage I didn't manage to <nowiki>[</nowiki>wear both hats<nowiki>]</nowiki>, IGL and AWP"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Maka
+|type=interview
+}}
+* {{TeamIcon|spirit}} {{ExternalMediaLink
+|date=2024-12-07
+|link=https://www.hltv.org/n/40513
+|title=hally: "Many things are made in order to let donk realize his potential"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=hally
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2024-12-08
+|link=https://www.hltv.org/n/40518
+|title=jL: "I got into a rabbit hole of negative thinking after the first day and I couldn't come back"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=jL
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2024-12-08
+|link=https://www.hltv.org/n/40523
+|title=skullz on 1v4: "I don't know if, in the back of my mind, I had the donk highlight"
+|by=Nohte
+|by2=Sumljiv
+|of=HLTV
+|player=skullz
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2024-12-08
+|link=https://www.hltv.org/n/40524
+|title=rain: "We still have another gear coming into the playoffs"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=rain
+|type=interview
+}}
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2024-12-09
+|link=https://www.hltv.org/n/40520
+|title=NertZ: "Maden and dycha always bullied me, 'Where <nowiki>[</nowiki>Major<nowiki>]</nowiki> badge?' Now, I have a badge"
+|by=Nohte
+|of=HLTV
+|player=NertZ
+|type=interview
+}}
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2024-12-10
+|link=https://www.hltv.org/n/40526
+|title=snow: "To be honest, for my first Major, I felt very comfortable"
+|by=Nohte
+|of=HLTV
+|player=snow
+|type=interview
+}}
+* {{TeamIcon|gl}} {{ExternalMediaLink
+|date=2024-12-10
+|link=https://www.hltv.org/n/40531
+|title=ash: "I'm super proud of how we've done"
+|by=LucasAM
+|of=HLTV
+|player=ash
+|type=interview
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2024-12-XX
+|link=
+|title=
+|by=
+|of=HLTV
+|player=
+|type=interview
+}}
+-->
+
+=====Dust2.dk=====
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2024-12-05
+|link=https://www.dust2.dk/nyheder/55838/karrigan-mit-fokus-i-denne-turnering-er-at-vaere-staerk-mentalt
+|title=karrigan: "Mit fokus i denne turnering er at være stærk mentalt"
+|language=dk
+|trans_title=karrigan: "My focus in this tournament is to be mentally strong"
+|by=mad0
+|of=Dust2.dk
+|player=karrigan
+|type=interview
+}}
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2024-12-05
+|link=https://www.dust2.dk/nyheder/55750/sjuush-om-danskermangel-i-shanghai-det-er-aergerligt-og-maerkeligt
+|title=sjuush om danskermangel i Shanghai: Det er ærgerligt og mærkeligt
+|language=dk
+|trans_title=sjuush about Dane shortage in Shanghai: It's a shame and strange
+|by=unclejakes
+|of=Dust2.dk
+|player=sjuush
+|type=interview
+}}
+* {{TeamIcon|gl}} {{ExternalMediaLink
+|date=2024-12-05
+|link=https://www.dust2.dk/nyheder/55874/tauson-vi-smider-den
+|title=Tauson: "Vi smider den"
+|language=dk
+|trans_title=Tauson: "We throw it away"
+|by=unclejakes
+|of=Dust2.dk
+|player=Tauson
+|type=interview
+}}
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2024-12-05
+|link=https://www.dust2.dk/nyheder/55889/jeg-er-blevet-meget-bedre-til-at-goere-det-jeg-foeler-i-momentet
+|title="Jeg er blevet meget bedre til at gøre det, jeg føler i momentet"
+|language=dk
+|trans_title="I've become much better at doing what I feel in the moment"
+|by=unclejakes
+|of=Dust2.dk
+|player=TeSeS
+|type=interview
+}}
+* {{TeamIcon|gl}} {{ExternalMediaLink
+|date=2024-12-06
+|link=https://www.dust2.dk/nyheder/55919/tauson-det-er-kun-begyndelsen
+|title=Tauson: "Det er kun begyndelsen"
+|language=dk
+|trans_title=Tauson: "This is just the beginning"
+|by=unclejakes
+|of=Dust2.dk
+|player=Tauson
+|type=interview
+}}
+* {{TeamIcon|gl}} {{ExternalMediaLink
+|date=2024-12-07
+|link=https://www.dust2.dk/nyheder/55953/fortroestningsfuld-tauson-om-majoren-det-er-det-fedeste-det-her
+|title=Fortrøstningsfuld Tauson om majoren: "Det er det fedeste det her"
+|language=dk
+|trans_title=Confident Tauson about the major: "This is the coolest thing"
+|by=unclejakes
+|of=Dust2.dk
+|player=Tauson
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2024-12-07
+|link=https://www.dust2.dk/nyheder/55954/mithr-bedste-saeson-i-min-karriere
+|title=mithR: "Bedste sæson i min karriere"
+|language=dk
+|trans_title=mithR: "Best season of my career"
+|by=unclejakes
+|of=Dust2.dk
+|player=mithR
+|type=interview
+}}
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2024-12-08
+|link=https://www.dust2.dk/nyheder/55961/sjuush-efter-intenst-opgoer-jeg-er-draenet
+|title=sjuush efter intenst opgør: "Jeg er drænet"
+|language=dk
+|trans_title=sjuush after intense confrontation: "I'm drained"
+|by=unclejakes
+|of=Dust2.dk
+|player=sjuush
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2024-12-08
+|link=https://www.dust2.dk/nyheder/55977/g2-er-det-staerkeste-hold-individuelt-ifoelge-sycrone
+|title=G2 er det stærkeste hold individuelt, ifølge sycrone
+|language=dk
+|trans_title=G2 is the strongest team individually, according to sycrone
+|by=unclejakes
+|of=Dust2.dk
+|player=sycrone
+|type=interview
+}}
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2024-12-08
+|link=https://www.dust2.dk/nyheder/55977/g2-er-det-staerkeste-hold-individuelt-ifoelge-sycrone
+|title=TeSeS: HEROICs mentalitet gjorde forskellen
+|language=dk
+|trans_title=TeSeS: HEROIC's mentality made the difference
+|by=unclejakes
+|of=Dust2.dk
+|player=TeSeS
+|type=interview
+}}
+
+=====Dust2.com.br=====
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2024-12-05
+|link=https://www.dust2.com.br/noticias/55860/chelo-diz-que-odio-motivou-furia-o-donk-cavou-a-derrota-deles-ontem
+|title=chelo diz que ódio motivou FURIA: "O donk cavou a derrota deles ontem"
+|language=ptbr
+|trans_title=chelo says hatred motivated FURIA: "donk dug his defeat yesterday"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=chelo
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2024-12-05
+|link=https://www.dust2.com.br/noticias/55867/exit-estamos-muito-confiantes-em-todos-os-mapas
+|title=exit: "Estamos muito confiantes em todos os mapas"
+|language=ptbr
+|trans_title=exit: "We are very confident on all maps"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=exit
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2024-12-05
+|link=https://www.dust2.com.br/noticias/55878/sidde-ve-saldo-positivo-com-gosto-bem-amargo-em-dia-da-furia
+|title=sidde vê "saldo positivo com gosto bem amargo" em dia da FURIA
+|language=ptbr
+|trans_title=sidde sees "positive balance with a very bitter taste" on FURIA day
+|by=Roque Marques
+|of=Dust2.com.br
+|player=sidde
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2024-12-05
+|link=https://www.dust2.com.br/noticias/55884/insani-sobre-atuacoes-no-major-estou-vivendo-o-meu-apice
+|title=insani sobre atuações no Major: "Estou vivendo o meu ápice"
+|language=ptbr
+|trans_title=insani on performances at the Major: "I'm living my peak"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=insani
+|type=interview
+}}
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2024-12-05
+|link=https://www.dust2.com.br/noticias/55891/as-vezes-voce-esta-num-dia-ruim-e-hoje-foi-o-nosso-diz-rikz-sobre-0-2-da-pain
+|title="Às vezes você está num dia ruim e hoje foi o nosso", diz rikz sobre 0-2 da paiN
+|language=ptbr
+|trans_title="Sometimes you have a bad day and today was ours," says rikz about paiN's 0-2
+|by=Roque Marques
+|of=Dust2.com.br
+|player=rikz
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2024-12-06
+|link=https://www.dust2.com.br/noticias/55912/skullz-confia-em-recuperacao-da-furia-estamos-com-a-mentalidade-certa-e-so-manter-a-cabeca-erguida
+|title=skullz confia em recuperação da FURIA: "Estamos com a mentalidade certa, é só manter a cabeça erguida"
+|language=ptbr
+|trans_title=skullz is confident in FURIA's recovery: "We have the right mindset, we just have to keep our heads up"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=skullz
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2024-12-06
+|link=https://www.dust2.com.br/noticias/55918/nak-analisa-derrota-para-vitality-e-quer-mibr-leve-para-sequencia-do-major
+|title=nak analisa derrota para Vitality e quer MIBR leve para sequência do Major
+|language=ptbr
+|trans_title=nak analyzes defeat to Vitality and wants MIBR to be light for the rest of the Major
+|by=Roque Marques
+|of=Dust2.com.br
+|player=nak
+|type=interview
+}}
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2024-12-06
+|link=https://www.dust2.com.br/noticias/55931/snow-projeta-confronto-com-fallen-jogar-contra-ele-num-palco-e-especial
+|title=snow projeta confronto com FalleN: "Jogar contra ele num palco é especial"
+|language=ptbr
+|trans_title=snow plans confrontation with FalleN: "Playing against him on stage is special"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=snow
+|type=interview
+}}
+* {{TeamIcon|pain}} {{ExternalMediaLink
+|date=2024-12-07
+|link=https://www.dust2.com.br/noticias/55962/biguzera-sao-erros-que-se-estivessemos-jogando-em-casa-com-uma-coquinha-nao-cometeriamos
+|title=biguzera: "São erros que se estivéssemos jogando em casa, com uma coquinha, não cometeríamos"
+|language=ptbr
+|trans_title=biguzera: "These are mistakes that if we were playing at home, with a little coke, we wouldn't make"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=biguzera
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2024-12-08
+|link=https://www.dust2.com.br/noticias/55978/exit-se-queremos-chegar-ao-topo-nao-podemos-ficar-felizes-so-de-estarmos-no-major
+|title=exit: "Se queremos chegar ao topo, não podemos ficar felizes só de estarmos no Major"
+|language=ptbr
+|trans_title=exit: "If we want to reach the top, we can't be happy just being in the Major"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=exit
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2024-12-08
+|link=https://www.dust2.com.br/noticias/55995/yuurih-contra-todos-os-times-bons-que-jogamos-nos-entregamos-o-jogo
+|title=yuurih: "Contra todos os times bons que jogamos nós entregamos o jogo"
+|language=ptbr
+|trans_title=yuurih: "Against every good team we played we gave the game away"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=yuurih
+|type=interview
+}}
+
+=====Perfect World=====
+* {{TeamIcon|3dmax}} {{ExternalMediaLink
+|date=2024-12-07
+|link=https://youtu.be/lpMKiOgHpg4
+|title=3DMAX Maka: "We go game by game, map by map and see where we can go."
+|by=Pala
+|of=Perfect World
+|player=Maka
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2024-12-07
+|link=https://youtu.be/2iVfr8GosLA
+|title=NAVI Aleksib: "<nowiki>[</nowiki>We will<nowiki>]</nowiki> try to squeeze the most out of ourselves and end the year with a bang."
+|by=James Banks
+|of=Perfect World
+|player=Aleksib
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2024-12-07
+|link=https://youtu.be/E0L872cyI-w
+|title=Furia Fallen: "Let's hope that we are going to be able to enjoy the stadium."
+|by=Pala
+|of=Perfect World
+|player=Fallen
+|type=interview
+}}
+* {{TeamIcon|mongolz}} {{ExternalMediaLink
+|date=2024-12-07
+|link=https://youtu.be/FRSVHUoKFj0
+|title=The MongolZ Techno4K: "Playing CS is both a passion and a career."
+|by=James Banks
+|of=Perfect World
+|player=Techno4K
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2024-12-08
+|link=https://youtu.be/_XLpYhjQ7dc
+|title=MOUZ siuhy: "Throughout this year <nowiki>[</nowiki>it's<nowiki>]</nowiki> like regeneration."
+|by=James Banks
+|of=Perfect World
+|player=siuhy
+|type=interview
+}}
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2024-12-08
+|link=https://youtu.be/sq_s5DbHHNc
+|title=Heroic TeSeS: "I really appreciate the teammates I have now, it's a team that's tied together."
+|by=Pala
+|of=Perfect World
+|player=TeSeS
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2024-12-08
+|link=https://youtu.be/lgqcT0xD-AA
+|title=FaZe karrigan: "I knew what my brother would want me to do—go here and give everything I have."
+|by=James Banks
+|of=Perfect World
+|player=karrigan
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2024-12-08
+|link=https://youtu.be/YmVkSw2CFsk
+|title=Liquid Twistzz: "I would say work ethic is definitely not an issue when it comes to this team."
+|by=James Banks
+|of=Perfect World
+|player=Twistzz
+|type=interview
+}}
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2024-12-09
+|link=https://youtu.be/XAO7rgmthk4
+|title=Vitality apEX: "If the players pop off etc, we can win. The thing is how we make it happen."
+|by=James Banks
+|of=Perfect World
+|player=apEX
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2024-12-09
+|link=https://youtu.be/CVrePGTNHvA
+|title=G2 m0NESY: "The whole team feels very good energy, just like everything is like a 'butter.'"
+|by=James Banks
+|of=Perfect World
+|player=m0NESY
+|type=interview
+}}
+* {{TeamIcon|spirit}} {{ExternalMediaLink
+|date=2024-12-09
+|link=https://youtu.be/OnxiMCgG3Os
+|title=Spirit Chopper Says This is the First Season He’s Competing in Tier 1 Tournaments as an IGL.
+|by=James Banks
+|of=Perfect World
+|player=chopper
+|type=interview
+}}
+
+====Playoff Stage====
+=====HLTV=====
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2024-12-12
+|link=https://www.hltv.org/n/40542
+|title=Brollan on Ancient start: "We wanted to play too perfect; afraid of taking duels"
+|by=Nohte
+|of=HLTV
+|player=Brollan
+|type=interview
+}}
+* {{TeamIcon|spirit}} {{ExternalMediaLink
+|date=2024-12-12
+|link=https://www.hltv.org/n/40544
+|title=zont1x: "Who knows how this would end in OT"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=zont1x
+|type=interview
+}}
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2024-12-13
+|link=https://www.hltv.org/n/40548
+|title=sAw: "Overall this season hasn't been so satisfying that you can accept just quarter-finals"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=sAw
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2024-12-13
+|link=https://www.hltv.org/n/40549
+|title=NiKo: "I wanted to go and hug malbsMd right after that clutch"
+|by=Nohte
+|of=HLTV
+|player=NiKo
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2024-12-13
+|link=https://www.hltv.org/n/40552
+|title=karrigan: "I want Vitality, G2, and Spirit, why not make it the hardest Major playoff run ever?"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=karrigan
+|type=interview
+}}
+* {{TeamIcon|spirit}} {{ExternalMediaLink
+|date=2024-12-14
+|link=https://www.hltv.org/n/40558
+|title=chopper: "For me, donk is the best, and the best never give up"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=chopper
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2024-12-14
+|link=https://www.hltv.org/n/40560
+|title=TaZ: "The Major meant everything; it felt like it took the soul out of everyone"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=TaZ
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2024-12-15
+|link=https://www.hltv.org/n/40557
+|title=Jimpphat: "I don't know if I will stay in MOUZ or not, but whatever happens, every choice is great for me
+|by=Nohte
+|of=HLTV
+|player=Jimpphat
+|type=interview
+}}
+* {{TeamIcon|spirit}} {{ExternalMediaLink
+|date=2024-12-15
+|link=https://www.hltv.org/n/40567
+|title=donk on POTY award: "It should be the one who shows stable results throughout the year; I failed at two events"
+|by=Nohte
+|of=HLTV
+|player=donk
+|type=interview
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2024-12-XX
+|link=
+|title=
+|by=
+|of=HLTV
+|player=
+|type=interview
+}}
+-->
+
+=====Dust2.dk=====
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2024-12-12
+|link=https://www.dust2.dk/nyheder/56084/siuhy-ikke-raad-til-at-lave-samme-fejl-i-semifinalen
+|title=siuhy: Ikke råd til at lave samme fejl i semifinalen
+|trans_title=siuhy: Can't afford to make the same mistake in the semifinals
+|by=unclejakes
+|of=Dust2.dk
+|player=siuhy
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2024-12-12
+|link=https://www.dust2.dk/nyheder/56092/mithr-et-stykke-vej-igen-for-at-slaa-top-6-hold
+|title=mithR: Et stykke vej igen for at slå top 6-hold
+|language=dk
+|trans_title=mithR: Still a long way to go to beat top 6 teams
+|by=unclejakes
+|of=Dust2.dk
+|player=mithR
+|type=interview
+}}
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2024-12-13
+|link=https://www.dust2.dk/nyheder/56119/teses-at-tabe-saadan-en-kamp-er-det-vaerste-du-kan-gaa-igennem
+|title=TeSeS: "At tabe sådan en kamp er det værste, du kan gå igennem"
+|language=dk
+|trans_title=TeSeS: "Losing a match like that is the worst thing you can go through"
+|by=unclejakes
+|of=Dust2.dk
+|player=TeSeS
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2024-12-14
+|link=https://www.dust2.dk/nyheder/56119/teses-at-tabe-saadan-en-kamp-er-det-vaerste-du-kan-gaa-igennem
+|title="Det skal gøre ondt, ellers har det ikke betydet noget"
+|language=dk
+|trans_title="It has to hurt, otherwise it didn't mean anything"
+|by=unclejakes
+|of=Dust2.dk
+|player=sycrone
+|type=interview
+}}
+* {{TeamIcon|spirit}} {{ExternalMediaLink
+|date=2024-12-15
+|link=https://www.dust2.dk/nyheder/56198/donk-sejren-var-vigtigere-for-mine-holdkammerater-end-for-mig
+|title=donk: Sejren var vigtigere for mine holdkammerater end for mig
+|trans_title=donk: The victory was more important for my teammates than for me
+|by=unclejakes
+|of=Dust2.dk
+|player=donk
+|type=interview
+}}
+
+=====Dust2.com.br=====
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2024-12-12
+|link=https://www.dust2.com.br/noticias/56085/xertion-vi-muitos-tweets-da-mongolz-nos-vencendo-facilmente-mas-provamos-que-esse-nao-e-o-caso
+|title=xertioN: "Vi muitos tweets da Mongolz nos vencendo facilmente, mas provamos que esse não é o caso"
+|trans_title=xertioN: "I saw a lot of tweets from Mongolz easily beating us, but we proved that's not the case"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=xertioN
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2024-12-13
+|link=https://www.dust2.com.br/noticias/56125/malbs-sobre-nivel-individual-da-g2-e-muito-bom-jogar-em-um-time-assim
+|title=malbs sobre nível individual da G2: "É muito bom jogar em um time assim"
+|language=ptbr
+|trans_title=malbs on G2's individual level: "It's really good to play on a team like this"
+|by=Roque Marques
+|of=Dust2.com.br
+|player=malbsMd
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2024-12-14
+|link=https://www.dust2.com.br/noticias/56158/jimpphat-lamenta-eliminacao-em-chave-facil-do-major-e-despista-sobre-futuro
+|title=Jimpphat lamenta eliminação em "chave fácil" do Major e despista sobre futuro
+|trans_title=Jimpphat regrets elimination in "easy bracket" of Major and avoids future
+|by=Roque Marques
+|of=Dust2.com.br
+|player=Jimpphat
+|type=interview
+}}
+
+=====Perfect World=====
+* {{TeamIcon|mongolz}} {{ExternalMediaLink
+|date=2024-12-12
+|link=https://youtu.be/YFZE5dWkHhc
+|title=The MongolZ is creating Asian miracles—can they take it one step further?
+|by=James Banks
+|of=Perfect World
+|player=bLitz
+|player2=mzinho
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2024-12-12
+|link=https://youtu.be/kXOCy5gOaHU
+|title=Can MOUZ take their classic MOUZ style Counter-Strike to the ultimate peak this time?
+|by=Pala
+|of=Perfect World
+|player=Brollan
+|player2=xertioN
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2024-12-12
+|link=https://youtu.be/9pH-p7SnlPY
+|title=Can Team Liquid defy everyone's doubts this time?
+|by=James Banks
+|of=Perfect World
+|player=Twistzz
+|player2=NAF
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2024-12-13
+|link=https://youtu.be/w3IFg15HuDo
+|title=G2 Snax admits that being too confident is a weakness.
+|by=James Banks
+|of=Perfect World
+|player=Twistzz
+|player2=NAF
+|type=interview
+}}
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2024-12-13
+|link=https://youtu.be/jb9lR5BhAXo
+|title=As the underdog in predictions, can Heroic defy expectations once again?
+|by=Pala
+|of=Perfect World
+|player=degster
+|player2=TeSeS
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2024-12-13
+|link=https://youtu.be/-afRMzOFNAw
+|title=FaZe karrigan: "Chinese fans cheer for good Counter-Strike."
+|by=Pala
+|of=Perfect World
+|player=rain
+|player2=karrigan
+|type=interview
+}}
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2024-12-13
+|link=https://youtu.be/U5PnW4IPIPA
+|title=Vitality apEX: If 24-year-old ZywOo gets his second Major, he will get above a lot of players.
+|by=James Banks
+|of=Perfect World
+|player=ZywOo
+|player2=apEX
+|type=interview
+}}
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2025-01-03
+|link=https://www.bilibili.com/video/BV1sm6BYdEt8
+|title=【赛后采访】周冠宇：来到上海Major现场，是一次非常让我兴奋和震撼的旅行
+|trans_title=<nowiki>[Post match interview]</nowiki> Zhou Guanyu: Coming to the Shanghai Major was a very exciting and shocking trip for me
+|language=cn
+|of=Perfect World
+|player=Zhou Guanyu
+|type=interview
+}}
+
+=====bo3.gg=====
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2024-12-12
+|link=https://bo3.gg/news/exclusive-brollan-on-the-match-against-spirit-in-the-shanghai-major-semifinals-we-played-them-many-times-and-we-won-the-majority-of-the-games
+|title=<nowiki>[</nowiki>Exclusive<nowiki>]</nowiki> Brollan on the match against Spirit in the Shanghai Major semifinals: "We played them many times and we won the majority of the games"
+|by=XPEH
+|of=bo3.gg
+|player=Brollan
+|type=interview
+}}
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2024-12-13
+|link=https://bo3.gg/news/exclusive-degster-hopes-crowd-will-cheer-for-him-one-day-major-elimination
+|title=<nowiki>[</nowiki>Exclusive<nowiki>]</nowiki> degster after Major elimination: “I hope at one moment in my career, the crowd is cheering for me.”
+|by=XPEH
+|of=bo3.gg
+|player=degster
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2024-12-13
+|link=https://bo3.gg/news/exclusive-broky-on-fazes-major-chances-weve-only-won-in-china-this-year
+|title=<nowiki>[</nowiki>Exclusive<nowiki>]</nowiki> Broky on FaZe’s Major chances: "We’ve only won in China this year"
+|by=XPEH
+|of=bo3.gg
+|player=Broky
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2024-12-14
+|link=https://bo3.gg/news/exclusive-taz-after-last-match-with-niko
+|title=<nowiki>[</nowiki>Exclusive<nowiki>]</nowiki> TaZ after last match with NiKo: “I hope that we managed to give back to him as well, that he became a better player or person”
+|by=XPEH
+|of=bo3.gg
+|player=TaZ
+|type=interview
+}}
+
+===Videos and Photos===
+====Galleries====
+* {{ExternalMediaLink
+|date=2024-11-30
+|link=https://www.hltv.org/gallery/12768/
+|title=Perfect World Shanghai Major 2024 Opening Stage - Day 1
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2024-12-01
+|link=https://www.hltv.org/gallery/12769/
+|title=Perfect World Shanghai Major 2024 Opening Stage - Day 2
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2024-12-02
+|link=https://www.hltv.org/gallery/12770/
+|title=Perfect World Shanghai Major 2024 Opening Stage - Day 3
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2024-12-03
+|link=https://www.hltv.org/gallery/12771/
+|title=Perfect World Shanghai Major 2024 Opening Stage - Day 4
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2024-12-05
+|link=https://www.hltv.org/gallery/12772/
+|title=Perfect World Shanghai Major 2024 - Day 1
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2024-12-06
+|link=https://www.hltv.org/gallery/12773/
+|title=Perfect World Shanghai Major 2024 - Day 2
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2024-12-07
+|link=https://www.hltv.org/gallery/12774/
+|title=Perfect World Shanghai Major 2024 - Day 3
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2024-12-08
+|link=https://www.hltv.org/gallery/12775/
+|title=Perfect World Shanghai Major 2024 - Day 4
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2024-12-12
+|link=https://www.hltv.org/gallery/12776
+|title=Perfect World Shanghai Major 2024 - Day 5
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2024-12-13
+|link=https://www.hltv.org/gallery/12777
+|title=Perfect World Shanghai Major 2024 - Day 6
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2024-12-14
+|link=https://www.hltv.org/gallery/12778
+|title=Perfect World Shanghai Major 2024 - Day 7
+|by=
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2024-12-15
+|link=https://www.hltv.org/gallery/12779
+|title=Perfect World Shanghai Major 2024 - Day 8
+|by=
+|of=HLTV
+|type=gallery
+}}
+<!--
+* {{ExternalMediaLink
+|date=2024-12-XX
+|link=
+|title=
+|by=
+|of=HLTV
+|type=gallery
+}}
+-->
+
+====Highlights====
+* {{ExternalMediaLink
+|date=2024-12-07
+|link=https://youtu.be/3s0ZmsSSDTY
+|title=2024 Shanghai Major Opening Stage Frag Movie
+|of=Perfect World
+|type=highlight
+}}
+* {{ExternalMediaLink
+|date=2024-12-11
+|link=https://youtu.be/I1YGeH6itmk
+|title=Perfect World Shanghai Major Elimination Stage Frag Movie
+|of=Perfect World
+|type=highlight
+}}
+* {{ExternalMediaLink
+|date=2025-01-01
+|link=https://www.bilibili.com/video/BV1Ww6pYGEam
+|title=【高能瞬间】2024上海Major决胜赛精彩集锦
+|trans_title=Perfect World Shanghai Major Playoff Stage Frag Movie
+|of=Perfect World
+|type=highlight
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2024-12-XX
+|link=
+|title=
+|by=
+|of=HLTV
+|player=
+|type=highlight
+}}
+-->
+
+====Player Spotlights====
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2024-12-XX
+|link=
+|title=
+|by=
+|of=
+|player=
+|type=playerspotlight
+}}
+-->
+
+===Country Representation===
+{| class="sortable wikitable" style="text-align:left;"
+!class="unsortable"|#
+! Country/Region
+! #P
+! ΔPrev. Major
+!class="unsortable"| [[Majors/players|Players]]
+|-
+| 1
+| {{Flag|br}} [[:Category:Brazil|Brazil]]
+| 19
+| -1
+| [[exit]], [[insane]], [[drop]], [[saffee]], [[Lucaozy]], [[biguzera]], [[lux]], [[kauez]], [[nqz]], [[snow]], [[VINI]], [[felps]], [[noway]], [[decenty]], [[yuurih]], [[KSCERATO]], [[FalleN]], [[chelo]], [[skullz]]
+|-
+| 2
+| {{Flag|ru}} [[:Category:Russia|Russia]]
+| 15
+| -3
+| [[Ax1Le]], [[Boombl4]], [[interz]], [[m0NESY]], [[Jame]], [[FL1T]], [[fame]], [[n0rb3r7]], [[degster]], [[electroNic]], [[FL4MUS]], [[chopper]], [[magixx]], [[donk]], [[sh1ro]]
+|-
+| 3
+|  {{Flag|fr}} [[:Category:France|France]]
+| 8
+| +6
+| [[apEX]], [[ZywOo]], [[Lucky (French player)|Lucky]], [[Djoko]], [[Ex3rcice]], [[Maka]], [[Graviti]], [[bodyy]]
+|-
+| 3
+| {{Flag|ua}} [[:Category:Ukraine|Ukraine]]
+| 8
+| +5
+| [[b1t]], [[w0nderful]], [[jambo]], [[jackasmo]], [[zeRRoFIX]], [[s-chilla]], [[fear]], [[zont1x]]
+|-
+| 5
+| {{Flag|au}} [[:Category:Australia|Australia]]
+| 6
+| +6
+| [[jks]], [[INS]], [[aliStair]], [[Liazz]], [[Vexite]], [[dexter]]
+|-
+| 5
+| {{Flag|se}} [[:Category:Sweden|Sweden]]
+| 6
+| +3
+| [[Brollan]], [[KRIMZ]], [[nawwk]], [[ztr]], [[susp]], [[phzy]]
+|-
+| 7
+| {{Flag|dk}} [[:Category:Denmark|Denmark]]
+| 5
+| -7
+| [[karrigan]], [[TeSeS]], [[sjuush]], [[blameF]], [[Tauson]]
+|-
+| 7
+| {{Flag|il}} [[:Category:Israel|Israel]]
+| 5
+| +1
+| [[Spinx]], [[flameZ]], [[xertioN]], [[HeavyGod]], [[NertZ]]
+|-
+| 7
+| {{Flag|mn}} [[:Category:Mongolia|Mongolia]]
+| 5
+| 0
+| [[bLitz]], [[Techno4K]], [[910]], [[mzinho]], [[Senzu]]
+|-
+| 10
+| {{Flag|cn}} [[:Category:China|China]]
+| 4
+| -1
+| [[somebody]], [[Summer]], [[L1haNg]], [[ChildKing]]
+|-
+| 10
+| {{Flag|us}} [[:Category:United States|USA]]
+| 4
+| +1
+| [[JBa]], [[floppy]], [[Grim]], [[EliGE]]
+|-
+| 10
+| {{Flag|de}} [[:Category:Germany|Germany]]
+| 4
+| +4
+| [[tabseN]], [[Krimbo]], [[syrsoN]], [[JDC]]
+|-
+| 13
+| {{Flag|ca}} [[:Category:Canada|Canada]]
+| 3
+| +3
+| [[stanislaw]], [[NAF]], [[Twistzz]]
+|-
+| 13
+| {{Flag|pl}} [[:Category:Poland|Poland]]
+| 3
+| -3
+| [[siuhy]], [[Snax]], [[ultimate]]
+|-
+| 15
+| {{Flag|ba}} [[:Category:Bosnia and Herzegovina|Bosnia and Herzegovina]]
+| 2
+| 0
+| [[huNter-]], [[NiKo]]
+|-
+| 15
+| {{Flag|fi}} [[:Category:Finland|Finland]]
+| 2
+| 0
+| [[Jimpphat]], [[Aleksib]]
+|-
+| 15
+| {{Flag|hu}} [[:Category:Hungary|Hungary]]
+| 2
+| +1
+| [[torzsi]], [[sl3nd]]
+|-
+| 15
+| {{Flag|lv}} [[:Category:Latvia|Latvia]]
+| 2
+| +1
+| [[broky]], [[YEKINDAR]]
+|-
+| 15
+| {{Flag|no}} [[:Category:Norway|Norway]]
+| 2
+| -2
+| [[rain]], [[hallzerk]]
+|- 
+| 15
+| {{Flag|ro}} [[:Category:Romania|Romania]]
+| 2
+| -1
+| [[iM]], [[volt]]
+|-
+| 15
+| {{Flag|sk}} [[:Category:Slovakia|Slovakia]]
+| 2
+| 0
+| [[frozen]], [[matys]]
+|- 
+| 15
+| {{Flag|za}} [[:Category:South Africa|South Africa]]
+| 2
+| +1
+| [[Sonic (South African player)|Sonic]], [[JT_(South_African_player)|JT]]
+|- 
+| 23
+| {{Flag|ar}} [[:Category:Argentina|Argentina]]
+| 1
+| +1
+| [[try]]
+|-
+| 23
+| {{Flag|ee}} [[:Category:Estonia|Estonia]]
+| 1
+| 0
+| [[ropz]]
+|-
+| 23
+| {{Flag|kz}} [[:Category:Kazakhstan|Kazakhstan]]
+| 1
+| -1
+| [[ICY]]
+|-
+| 23
+| {{Flag|lt}} [[:Category:Lithuania|Lithuania]]
+| 1
+| 0
+| [[jL]]
+|-
+| 23
+| {{Flag|my}} [[:Category:Malaysia|Malaysia]]
+| 1
+| +1
+| [[kaze]]
+|-
+| 23
+| {{Flag|mk}} [[:Category:North Macedonia|North Macedonia]]
+| 1
+| -1
+| [[kyxsan]]
+|-
+| 23
+| {{Flag|uk}} [[:Category:United Kingdom|United Kingdom]]
+| 1
+| 0
+| [[mezii]]
+|-
+| 23
+| {{Flag|ch}} [[:Category:Switzerland|Switzerland]]
+| 1
+| +1
+| [[rigoN]]
+|-
+| 23
+| {{Flag|gt}} [[:Category:Guatemala|Guatemala]]
+| 1
+| +1
+| [[malbsMd]]
+|-
+|}
+
+==References==
+{{Reflist}}
+<br>
+{{Perfect World Navbox}}

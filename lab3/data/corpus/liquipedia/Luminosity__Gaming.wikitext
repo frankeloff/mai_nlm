@@ -1,0 +1,217 @@
+{{Liquipedia links/Luminosity Gaming}}
+{{Tabs static
+|name1=Overview|link1=Luminosity Gaming
+|name2=Results|link2=Luminosity Gaming/Results
+|name3=Matches|link3=Luminosity Gaming/Matches
+}}
+{{Infobox team
+|name=Luminosity Gaming
+|image=Luminosity Gaming 2018 full lightmode.png
+|imagedark=Luminosity Gaming 2018 full darkmode.png
+|location=Canada
+|location2=Europe
+|region=eu
+|founders={{Flag|ca}} Steve Maida
+|ceo=
+|igl={{Flag|br}} [[lux]]
+|coaches={{Flag|at}} [[kakafu]]
+|csgo=y
+|cs2=y
+|website=https://luminosity-0b85b1.webflow.io/
+|instagram=lgloyal
+|twitter=Luminosity
+|facebook=LGLOYAL
+|youtube=channel/UCaTufjz-GIsLmc86CxhjSnw
+|created={{Org}}: 2015-02-01<br>{{CSGO}}: 2015-02-26<br>{{CS2}}: 2026-07-01
+|disbanded=
+}}
+
+
+'''Luminosity Gaming''' is a [[:Category:Canada|Canadian]] esports organization based in Toronto, Canada founded in February 2015 by Steve Maida. After operating independently from 2015 to 2019, on September 3rd, 2019 the organization was acquired by Enthusiast Gaming. <ref>{{cite web|url=https://www.enthusiastgaming.com/enthusiast-gaming-completes-merger-with-aquilini-gameco-wnd-luminosity-to-form-global-esports-and-gaming-leader/|title=Enthusiast Gaming Completes Merger With Aquilini GameCo and Luminosity to Form Global Esports and Gaming Leader - Enthusiast Gaming|date=2019-09-03|publisher=[[Enthusiast Gaming]]}}</ref> It was later reacquired by Steve Maida on January 16th, 2026, with the organziation entering ''[[Counter-Strike 2|Counter-Strike 2]]'' on July 1st, 2026. <ref>{{cite web|url=https://x.com/Luminosity/status/2012344501495271566|title=HE'S BAAAACK! |date=2026-01-16|author='''Luminosity Gaming'''}}</ref>
+
+==Timeline==
+{{tabs dynamic
+|name1=2015
+|name2=2016
+|name3=2017
+|name4=2018
+|name5=2019
+|name6=2026
+|This=6
+
+|content1=
+* February 27th - '''Luminosity Gaming''' sign [[Mythic]]. <ref name="Mythic join Luminosity Gaming">{{cite web|url=https://www.hltv.org/news/14346-mythic-join-luminosity-gaming|title=Mythic join Luminosity Gaming|date=2015-02-26|author=[[stich]]|publisher=[[HLTV]]}}</ref>
+* April 6th - '''Luminosity Gaming''' replace [[hades (Canadian player)|hades]] with [[arya]]. <ref name="arya replaces hades in Luminosity">{{cite web|url=https://www.hltv.org/n/14667|title=arya replaces hades in Luminosity|date=2015-04-06|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>
+* April 27th - '''Luminosity Gaming''' sign [[pyth]] while [[frozt]] is moved to a substitute role. <ref name="pyth joins Luminosity">{{cite web|url=https://www.hltv.org/n/14849|title=pyth joins Luminosity|date=2015-04-27|author=[[stich]]|publisher=[[HLTV]]}}</ref>
+* April 29th - '''Luminosity Gaming''' replace [[arya]] with [[ptr]]. <ref name="Luminosity add ptr">{{cite web|url=https://www.hltv.org/n/14864|title=Luminosity add ptr|date=2015-04-30|author=[[stich]]|publisher=[[HLTV]]}}</ref>
+* May 11th - '''Luminosity Gaming''' replace [[fl0m]] with [[NAF]]. <ref name="Luminosity sign NAF-FLY">{{cite web|url=https://www.hltv.org/n/14954|title=Luminosity sign NAF-FLY|date=2015-05-11|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+* July 9th - '''Luminosity Gaming''' replace [[NAF]] with [[Devilwalk]]. <ref name="Luminosity sign Devilwalk">{{cite web|archiveurl=https://web.archive.org/web/20150711172355/http://luminosity.gg/articles/news/gaming/16/devilwalk-signs-with-lg-csgo-team|archivedate=2015-07-11|url=http://luminosity.gg/articles/news/gaming/16/devilwalk-signs-with-lg-csgo-team|title=Devilwalk signs with LG CS:GO team|publisher='''Luminosity Gaming'''}}</ref>
+* July 28th - '''Luminosity Gaming''' part ways with their lineup and sign [[ex-Keyd Stars]] and [[nak]] as the team's coach. <ref name="Luminosity sign ex-Keyd Stars">{{cite web|url=https://www.hltv.org/news/15576/ex-keyd-stars-sign-to-luminosity|title=ex-Keyd Stars sign to Luminosity|date=2015-07-28|author=[[stich]]|publisher=[[HLTV]]}}</ref>
+* November 23rd - '''Luminosity Gaming''' replace [[boltz]], [[steel (Brazilian player)|steel]] and [[nak]] with [[fnx]], [[TACO]], and [[zews]]. <ref name="Luminosity change two">{{cite web|url=http://luminosity.gg/articles/news/general/26/lg-calls-on-fnx-taco-zews|archiveurl=https://web.archive.org/web/20151125150545/http://luminosity.gg/articles/news/general/26/lg-calls-on-fnx-taco-zews|archivedate=2015-11-25|title=LG calls on fnx, TACO, zews|date=2015-11-23|publisher='''Luminosity Gaming'''}}</ref>
+
+|content2=
+* April 3rd - '''Luminosity Gaming''' win the [[MLG/2016/Columbus|MLG Columbus Major]], defeating [[NAVI]] 2-0 in the grand final.
+* July 1st - '''Luminosity Gaming''' part ways with their lineup following the expiration of their contracts. <ref name="Luminosity Gaming roster joins SK Gaming">{{cite web|archiveurl=https://web.archive.org/web/20160627004015/http://luminosity.gg/articles/news/gaming/40/lg-sk-agree-to-settle-csgo-dispute|archivedate=2016-01-27|url=http://luminosity.gg/articles/news/gaming/40/lg-sk-agree-to-settle-csgo-dispute|title=LG & SK agree to settle CS:GO dispute|date=2016-06-24|publisher='''Luminosity Gaming'''}}</ref>
+* July 30th - '''Luminosity Gaming''' acquires [[WinOut.net]]'s lineup consisting of [[PKL]], [[yeL]], [[destiny]], [[nak]], [[BIT]], and [[Apoka]], the latter as the team's coach. <ref name="LG acquires WinOut CSGO team">{{cite web|archiveurl=https://web.archive.org/web/20160803190610/http://www.luminosity.gg/articles/news/gaming/42/lg-acquires-winout-csgo-team|archivedate=2016-08-03|url=http://www.luminosity.gg/articles/news/gaming/42/lg-acquires-winout-csgo-team|title=LG acquires WinOut CSGO team|date=2016-08-30|publisher='''Luminosity Gaming'''}}</ref>
+* September 8th - '''Luminosity Gaming''' part ways with [[BIT]] and [[nak]]. <ref name="bit and nak leave">{{cite web|url=https://twitter.com/LG_bit1/status/773905224545165313|date=2016-09-08|title=Time decidiu continuar sem eu e o nak|trans_title=Team decided to continue without me and nak|{{Flag|br}} Portuguese|author=[[bit]]}}</ref>
+* September 11th - '''Luminosity Gaming''' sign [[SHOOWTiME]] and [[shz]]. <ref name="LG:CSGO, adds SHOWTIME & SHZ!">{{cite web|archiveurl=https://web.archive.org/web/20160915120248/http://luminosity.gg/articles/news/gaming/57/lgcsgo-adds-showtime-shz|archivedate=2016-09-15|url=http://luminosity.gg/articles/news/gaming/57/lgcsgo-adds-showtime-shz|title=LG:CSGO, adds SHOWTIME & shz!|date=2016-09-11|publisher='''Luminosity Gaming'''}}</ref>
+
+|content3=
+* January 2nd - '''Luminosity Gaming''' replace [[Apoka]] with [[felippe1]]. <ref name="felippe replaces Apoka">{{cite web|archiveurl=https://web.archive.org/web/20170104070909/http://mycnb.uol.com.br/noticias/5108-felippe1-e-o-novo-treinador-de-counter-strike-do-luminosity|archivedate=2017-01-04|url=http://mycnb.uol.com.br/noticias/5108-felippe1-e-o-novo-treinador-de-counter-strike-do-luminosity|date=2017-01-02|title=Felippe1 é o novo treinador de Counter-Strike do Luminosity|trans_title=felippe1 is the new coach of Luminosity Counter-Strike|language={{Flag|br}} Portuguese|author=[[Gabriel Oliveira]]|publisher=[[MyCNB]]}}</ref>
+* July 13th - '''Luminosity Gaming''' part ways with [[destiny]], [[shz]], and [[felippe1]] while adding [[chelo]] and [[NEKIZ]]. <ref name="Three out, chelo and NEKIZ in">{{cite web|archiveurl=https://web.archive.org/web/20170716215027/http://luminosity.gg/articles/news/gaming/81/welcome-chelo-nekiz-to-lg-csgo|archivedate=2017-07-16|url=http://luminosity.gg/articles/news/gaming/81/welcome-chelo-nekiz-to-lg-csgo|date=2017-07-13|title=Welcome chelo & NEKIZ to LG CS:GO|publisher='''Luminosity Gaming'''}}</ref>
+* August 21st - [[Apoka]] rejoins '''Luminosity Gaming'''. <ref name="Apoka back to LG">{{cite web|url=https://www.facebook.com/aleapokaaa/posts/941939492625831|date=2017-08-21|title=Today I would like to officially announce that im back to Coach Luminosity's CSGO|author=[[Apoka]]}}</ref>
+
+|content4=
+* April 22nd - '''Luminosity Gaming''' replace [[chelo]] and [[Apoka]] with [[steel (Lucas Lopes)|steel]] and [[zakk]]. <ref name="two out, zakk and steel in">{{cite web|url=https://twitter.com/Luminosity/status/988123658638970880|date=2018-04-22|title=Welcome @steelegabr & coach @IMTzakk to #LGCSGO|publisher='''Luminosity Gaming'''}}</ref>
+* June 10th - '''Luminosity Gaming''' bench [[PKL]] and [[SHOOWTiME]] while signing [[HEN1]] and [[LUCAS1]]. <ref name="two out, two in">{{cite web|archiveurl=https://web.archive.org/web/20180614085313/http://luminosity.gg/articles/news/general/92/lg-csgo-adds-hen1-lucas1|archivedate=2018-01-14|url=http://luminosity.gg/articles/news/general/92/lg-csgo-adds-hen1-lucas1|date=2018-06-10|title=LG CSGO adds HEN1 & LUCAS1|publisher='''Luminosity Gaming'''}}</ref>
+* June 16th - '''Luminosity Gaming''' part ways with [[SHOOWTiME]]. <ref name="show leaves">{{cite web|url=https://twitter.com/LG_SHOOWTiME/status/1008092757582319616|date=2018-06-16|title=I’m officially free agent and looking for a new home|author=[[SHOOWTiME]]}}</ref>
+* June 26th - [[PKL]] is acquired by [[Virtue Gaming]]. <ref name="pkl joins virtue">{{cite web|url=https://twitter.com/VrT_Gaming/status/1011731812916318208|language={{Flag|br}} Portuguese|title=Chega de espera!|trans_title=No more waiting!|date=2018-06-26|author=[[Virtue Gaming]]}}</ref>
+* December 12th - '''Luminosity Gaming''' replace [[yeL]] with [[boltz]]. <ref name="boltz joins LG">{{cite web|url=https://twitter.com/Luminosity/status/1072870840088256517|title=Roster Update: Join us in welcoming @Boltz to #LGCSGO!|author='''Luminosity Gaming'''}}</ref>
+
+|content5=
+* June 25th - [[LUCAS1]] is loaned to [[MIBR]] while '''Luminosity Gaming''' acquire [[felps]] on loan from [[MIBR]]. <ref name="LUCAS1 leaves to MIBR">{{cite web|url=https://twitter.com/mibr/status/1143629074113318912|date=2019-06-25|title=Welcome to the MIBR family @LUCAS1!|author=[[MIBR]]}}</ref><ref name="felps loan">{{cite web|url=https://twitter.com/Luminosity/status/1143730937668296704|date=2019-06-25|title=@felperaa will join our starting roster (on loan) and @LUCAS1 will join @mibr (on loan)|author='''Luminosity Gaming'''}}</ref>
+* August 20th - '''Luminosity Gaming''' bench [[HEN1]]. <ref name="HEN1 benched">{{cite web|url=https://twitter.com/Luminosity/status/1163952688280641537|date=2019-08-20|title=CS:GO Roster Update: Effective immediately @HEN1 has been moved to a the bench and is a restricted free agent. Interested parties should contact us|author='''Luminosity Gaming'''}}</ref>
+* September 9th - '''Luminosity Gaming''' acquire [[skullz]] on loan from [[W7M Gaming]]. <ref name="skullz loan">{{cite web|url=https://www.hltv.org/n/27820|date=2019-09-09|title=Luminosity add skullz on loan|publisher=[[HLTV]]|author=[[Nohte]]}}</ref>
+* September 12th - '''Luminosity Gaming''' release their lineup. <ref name="lumino released">{{cite web|url=https://www.hltv.org/news/27854/official-luminosity-release-roster|date=2019-09-12|title=Official: Luminosity release roster|publisher=[[HLTV]]|author=[[Professeur]]}}</ref><ref name="lucas1 free transfer to MIBR">{{inside source}}</ref>
+
+|content6=
+* July 1st - '''Luminosity Gaming''' announce their entry into ''[[Counter-Strike 2]]'' by acquiring [[Rainwaker]] from [[Monte]] and signing [[afro]], [[AZUWU]], [[Bymas]], and [[lux]]. <ref name="cs2">{{cite web|url=https://luminosity-0b85b1.webflow.io/news/lg-returns-to-counter-strike|title=LG RETURNS TO COUNTER STRIKE!|date=2026-07-01|publisher='''Luminosity Gaming'''}}</ref>
+* August 24th - '''Luminosity Gaming''' bench [[Bymas]]. <ref name="Bymas bench">{{cite web|url=https://x.com/Luminosity/status/2091973468510150868|date=2026-08-24|title=ROSTER UPDATE|author='''Luminosity Gaming'''}}</ref>
+* August 25th - '''Luminosity Gaming''' acquire [[kakafu]] and [[yxngstxr]] from [[Monte]] and [[HEROIC]], respectively, the former as their new coach. <ref name="+kakafu">{{cite web|url=https://x.com/luminosity/status/2092238655800684953|date=2026-08-25|title=Finally official|author='''Luminosity Gaming'''}}</ref><ref name="+yxngstxr">{{cite web|url=https://x.com/Luminosity/status/2092270134605848680|date=2026-08-25|title=Welcome the official team yapper|author='''Luminosity Gaming'''}}</ref>
+* October 6th - '''Luminosity Gaming''' release [[Bymas]]. <ref name="-Bymas">{{cite web|url=https://x.com/bymascs/status/2107434935694836221|title=As of today, I’m a free agent and open to offers|date=2026-10-06|author=[[Bymas]]}}</ref>
+}}
+
+==Player Roster==
+{{Tabs dynamic
+|name1={{GameNoLink/cs2}}&nbsp;CS2
+|name2={{GameNoLink/csgo}}&nbsp;CS:GO
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=fr|id=afro|name=Aurélien Drapier|joindate=2026-07-01 <ref name="cs2"/>}}
+|{{Person|flag=uk|id=AZUWU|name=Oscar Bell|joindate=2026-07-01 <ref name="cs2"/>}}
+|{{Person|flag=bg|id=Rainwaker|name=Aleks Petrov|joindate=2026-07-01 <ref name="cs2"/>}}
+|{{Person|flag=br|id=lux|igl=y|name=Lucas Meneghini|joindate=2026-07-01 <ref name="cs2"/>}}
+|{{Person|flag=se|id=yxngstxr|name=Simon Boije|joindate=2026-08-25 <ref name="+yxngstxr"/>}}
+|{{Person|flag=at|id=kakafu|role=Coach|name=Alexander Szymanczyk|joindate=2026-08-25 <ref name="+kakafu"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=lt|id=Bymas|name=Aurimas Pipiras|joindate=2026-07-01 <ref name="cs2"/>|inactivedate=2026-08-24 <ref name="Bymas bench"/>|leavedate=2026-10-06 <ref name="-Bymas"/>|newteam=}}
+}}
+
+{{Stand-ins table|
+{{stand-in|flag=at|id=kakafu|team=monte|role=Coach|name=Alexander Szymanczyk|tournament={{LeagueIconSmall/esports world cup 2026}} [[Esports World Cup/2026|Esports World Cup 2026]]<br>{{LeagueIconSmall/custom|XSE Pro League icon allmode.png|link=XSE Pro League/2026}} [[XSE Pro League/2026|XSE Pro League 2026]]}}
+}}
+
+|content2=
+===Former===
+{{Squad|status=former
+|{{Person|id=NEKIZ|flag=br|name=Gabriel Schenato|joindate=2017-07-13 <ref name="Three out, chelo and NEKIZ in"/>|leavedate=2019-09-12 <ref name="lumino released"/>|newteam=ex-luminosity gaming}}
+|{{Person|id=steel|link=steel (Lucas Lopes)|igl=y|flag=br|name=Lucas Lopes|joindate=2018-04-22 <ref name="two out, zakk and steel in"/>|leavedate=2019-09-12 <ref name="lumino released"/>|newteam=ex-luminosity gaming}}
+|{{Person|id=boltz|flag=br|name=Ricardo Prass|joindate=2018-12-12 <ref name="boltz joins LG"/>|leavedate=2019-09-12 <ref name="lumino released"/>|newteam=ex-luminosity gaming}}
+|{{Person|id=felps|role=Loan|team=mibr|flag=br|name=João Vasconcellos|joindate=2019-06-25 <ref name="LUCAS1 leaves to MIBR"/><ref name="felps loan"/>|leavedate=2019-09-12 <ref name="lumino released"/>|newteam=ex-luminosity gaming}}
+|{{Person|id=skullz|role=Loan|team=w7m gaming|flag=br|name=Felipe Medeiros|joindate=2019-09-09 <ref name="skullz loan"/>|leavedate=2019-09-12 <ref name="lumino released"/>|newteam=ex-luminosity gaming}}
+|{{Person|id=zakk|role=Coach|flag=br|name=Rafael Fernandes|joindate=2018-04-22 <ref name="two out, zakk and steel in"/>|leavedate=2019-09-12 <ref name="lumino released"/>|newteam=ex-luminosity gaming|newrole=Coach}}
+}}
+
+{{Squad|status=former|title=Former Players|inactive-dates=y
+|{{Person|id=LUCAS1|role=On Loan|team=MIBR|flag=br|name=Lucas Teles|joindate=2018-06-10 <ref name="two out, two in"/>|inactivedate=2019-06-25 <ref name="LUCAS1 leaves to MIBR"/><ref name="felps loan"/>|leaveate=2019-09-12|leavedate=2019-09-12 <ref name="lumino released"/><ref name="lucas1 free transfer to MIBR"/>|newteam=MIBR}}
+|{{Person|id=HEN1|flag=br|name=Henrique Teles|joindate=2018-06-10 <ref name="two out, two in"/>|inactivedate=2019-08-20 <ref name="HEN1 benched"/>|leavedate=2019-09-12 <ref name="lumino released"/>|newteam=FURIA Esports}}
+|{{Person|id=LUCAS1|flag=br|name=Lucas Teles|joindate=2018-06-10 <ref name="two out, two in"/>|leavedate=2019-06-25 <ref name="LUCAS1 leaves to MIBR"/>|newteam=mibr}}
+|{{Person|id=yeL|flag=br|name=Gustavo Knittel|joindate=2016-07-30 <ref name="LG acquires WinOut CSGO team"/>|leavedate=2018-12-12 <ref name="boltz joins LG"/>|newteam=intz}}
+|{{Person|id=PKL|flag=br|name=Vinicios Coelho|joindate=2016-07-30 <ref name="LG acquires WinOut CSGO team"/>|inactivedate=2018-06-10 <ref name="two out, two in"/>|leavedate=2018-06-26 <ref name="pkl joins virtue"/>|newteam=virtue gaming}}
+|{{Person|id=SHOOWTiME|flag=br|name=Gustavo Gonçalves|joindate=2016-09-11 <ref name="LG:CSGO, adds SHOWTIME & SHZ!"/>|inactivedate=2018-06-10 <ref name="two out, two in"/>|leavedate=2018-06-16 <ref name="show leaves"/>|newteam=santos e-sports}}
+|{{Person|id=Apoka|role=Coach|flag=br|name=Alessandro Marcucci|joindate=2017-08-21 <ref name="Apoka back to LG"/>|leavedate=2018-04-22 <ref name="two out, zakk and steel in"/>|newteam=não tem como|newrole=Coach}}
+|{{Person|id=chelo|flag=br|name=Marcelo Cespedes|joindate=2017-07-13 <ref name="Three out, chelo and NEKIZ in"/>|leavedate=2018-04-22 <ref name="two out, zakk and steel in"/>|newteam=não tem como}}
+|{{Person|id=felippe1|role=Coach|flag=br|name=Felippe Martins|joindate=2017-01-02 <ref name="felippe replaces Apoka"/>|leavedate=2017-07-13 <ref name="Three out, chelo and NEKIZ in"/>|newteam=Imperial e-Sports|newrole=Owner}}
+|{{Person|id=shz|link=shz (Brazilian player)|flag=br|name=Bruno Martinelli|joindate=2016-09-11 <ref name="LG:CSGO, adds SHOWTIME & SHZ!"/>|leavedate=2017-07-13 <ref name="Three out, chelo and NEKIZ in"/>|newteam=ex-pain gaming}}
+|{{Person|id=destiny|flag=br|name=Lucas Bullo|joindate=2016-07-30 <ref name="LG acquires WinOut CSGO team"/>|leavedate=2017-07-13 <ref name="Three out, chelo and NEKIZ in"/>|newteam=ex-pain gaming}}
+|{{Person|id=Apoka|role=Coach|flag=br|name=Alessandro Marcucci|joindate=2016-07-30 <ref name="LG acquires WinOut CSGO team"/>|leavedate=2017-01-02 <ref name="felippe replaces Apoka"/>|newteam=merciless gaming|newrole=Coach}}
+|{{Person|id=BIT|flag=br|name=Bruno Lima|joindate=2016-07-30 <ref name="LG acquires WinOut CSGO team"/>|leavedate=2016-09-08 <ref name="bit and nak leave"/>|newteam=g3x}}
+|{{Person|id=nak|igl=y|flag=br|name=Renato Nakano|joindate=2016-07-30 <ref name="LG acquires WinOut CSGO team"/>|leavedate=2016-09-08 <ref name="bit and nak leave"/>|newteam=gamerhouse}}
+}}
+{{stand-ins table|
+{{stand-in|flag=br|id=Pancc|team=w7m gaming|name=Filipe Martins|for=boltz|forflag=br|forname=Ricardo Prass|tournament={{LeagueIconSmall/ibuypower}} [[IBUYPOWER/Masters/IV|iBUYPOWER Masters IV]] <ref name="Pancc standin at ibuypower 4">{{cite web|url=https://twitter.com/LG_zakk/status/1084789423789785089|title=Bom uma coisa a galera acertou|trans_title=Good thing the guys got it right|language={{Flag|br}} Portuguese|date=2019-01-14|author=[[zakk]]}}</ref>}}
+{{stand-in|flag=fr|id=Xp3|team=denial|name=David Garrido|for=yeL|forflag=br|forname=Gustavo Knittel|tournament={{LeagueIconSmall/eswc}} [[ESports_World_Convention/2016|Electronic Sports World Convention 2016]] <ref name="Xp3 stand-in for yeL">{{cite web|url=https://twitter.com/XP3cs/status/791732196394536960|title=Didn't have internet and the news is out ! but i will be replacing @LG_yeL at @eswc_en  this weekend !|date=2016-10-27|author=[[Xp3]]}}</ref>}}
+}}
+
+
+{{Squad|status=former
+|{{Person|id=FalleN|flag=br|igl=y|name=Gabriel Toledo|joindate=2015-07-28 <ref name="Luminosity sign ex-Keyd Stars"/>|leavedate=2016-07-01 <ref name="Luminosity Gaming roster joins SK Gaming"/>|newteam=SK Gaming}} 
+|{{Person|id=fer|flag=br|name=Fernando Alvarenga|joindate=2015-07-28 <ref name="Luminosity sign ex-Keyd Stars"/>|leavedate=2016-07-01 <ref name="Luminosity Gaming roster joins SK Gaming"/>|newteam=SK Gaming}} 
+|{{Person|id=coldzera|flag=br|name=Marcelo David|joindate=2015-07-28 <ref name="Luminosity sign ex-Keyd Stars"/>|leavedate=2016-07-01 <ref name="Luminosity Gaming roster joins SK Gaming"/>|newteam=SK Gaming}} 
+|{{Person|id=fnx|flag=br|name=Lincoln Lau|joindate=2015-11-23 <ref name="Luminosity change two"/>|leavedate=2016-07-01 <ref name="Luminosity Gaming roster joins SK Gaming"/>|newteam=SK Gaming}} 
+|{{Person|id=TACO|flag=br|name=Epitácio de Melo|joindate=2015-11-23 <ref name="Luminosity change two"/>|leavedate=2016-07-01 <ref name="Luminosity Gaming roster joins SK Gaming"/>|newteam=SK Gaming}} 
+|{{Person|id=zews|role=Coach|flag=br|name=Wilton Prado|joindate=2015-11-23 <ref name="Luminosity change two"/>|leavedate=2016-07-01 <ref name="Luminosity Gaming roster joins SK Gaming"/>|newteam=SK Gaming|newrole=Coach}} 
+}}
+{{Squad|status=former|title=Former Players
+|{{Person|id=steel|link=steel (Brazilian player)|flag=br|name=Lucas Lopes|joindate=2015-07-28 <ref name="Luminosity sign ex-Keyd Stars"/>|leavedate=2015-11-23 <ref name="Luminosity change two"/>|newteam=CNB}}
+|{{Person|id=boltz|flag=br|name=Ricardo Prass|joindate=2015-07-28 <ref name="Luminosity sign ex-Keyd Stars"/>|leavedate=2015-11-23 <ref name="Luminosity change two"/>|newteam=games academy}}
+|{{Person|id=nak|role=Coach|flag=br|name=Renato Nakano|joindate=2015-07-28 <ref name="Luminosity sign ex-Keyd Stars"/>|leavedate=2015-11-23 <ref name="Luminosity change two"/>|newteam=g3nerationX}}
+}}
+
+
+{{Squad|status=former
+|{{Person|id=LeX|link=LeX (American player)|flag=us|name=Alexander Deily|igl=y|joindate=2015-02-27 <ref name="Mythic join Luminosity Gaming"/>|leavedate=2015-07-28 <ref name="Luminosity sign ex-Keyd Stars"/>|newteam=mythic orig}}
+|{{Person|id=anger|flag=us|name=Todd Williams|joindate=2015-02-27 <ref name="Mythic join Luminosity Gaming"/>|leavedate=2015-07-28 <ref name="Luminosity sign ex-Keyd Stars"/>|newteam=mythic orig}}
+|{{Person|id=pyth|flag=se|name=Jacob Mourujärvi|joindate=2015-04-27 <ref name="pyth joins Luminosity"/>|leavedate=2015-07-28 <ref name="Luminosity sign ex-Keyd Stars"/>|newteam=mythic orig}}
+|{{Person|id=ptr|flag=us|name=Peter Gurney|joindate=2015-04-29 <ref name="Luminosity add ptr"/>|leavedate=2015-07-28 <ref name="Luminosity sign ex-Keyd Stars"/>|newteam=mythic orig}}
+|{{Person|id=Devilwalk|flag=se|name=Jonatan Lundberg|joindate=2015-07-09 <ref name="Luminosity sign Devilwalk"/>|leavedate=2015-07-28 <ref name="Luminosity sign ex-Keyd Stars"/>|newteam=mythic orig}}
+}}
+
+{{Squad|status=former|title=Former Players
+|{{Person|id=NAF|flag=ca|name=Keith Markovic|joindate=2015-05-11 <ref name="Luminosity sign NAF-FLY"/>|leavedate=2015-07-08 <ref name="Luminosity sign Devilwalk"/>|newteam=elevate }}
+|{{Person|id=fl0m|flag=us|name=Erik Flom|joindate=2015-02-27 <ref name="Mythic join Luminosity Gaming"/>|leavedate=2015-05-11 <ref name="Luminosity sign NAF-FLY"/>|newteam=noble}}
+|{{Person|id=arya|flag=us|name=Arya Hekmat|joindate=2015-04-06 <ref name="arya replaces hades in Luminosity"/>|leavedate=2015-04-29 <ref name="Luminosity add ptr"/>|newteam=synrgy}}
+|{{Person|id=frozt|flag=us|role=Substitute|name=Carey Kertenian|joindate=2015-04-28 <ref name="pyth joins Luminosity"/>|leavedate=2015-05-??|newteam=a51}}
+|{{Person|id=frozt|flag=us|name=Carey Kertenian|joindate=2015-02-27 <ref name="Mythic join Luminosity Gaming"/>|leavedate=2015-04-28 <ref name="pyth joins Luminosity"/>|newteam=luminosity gaming|newrole=Substitute}}
+|{{Person|id=hades|link=hades (Canadian player)|flag=ca|name=Warren Rettich|joindate=2015-02-27 <ref name="Mythic join Luminosity Gaming"/>|leavedate=2015-04-06 <ref name="arya replaces hades in Luminosity"/>|newteam=tempo storm}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=ca|id=Buyaka|name=Steve Maida|role=Founder, Owner|joindate=2015-02-01}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|id=dead|flag=br|name=Ricardo Sinigaglia|role=Manager|joindate=2015-07-28 <ref name="Luminosity sign ex-Keyd Stars"/>|leavedate=2016-07-01 <ref name="Luminosity Gaming roster joins SK Gaming"/>|newteam=tempo storm|newrole=Manager}}
+|{{Person|id=n0s4m|flag=us|name=Mason Dickens|role=Manager|joindate=2016-07-30 <ref name="LG acquires WinOut CSGO team"/>|leavedate=2016-01-28|newteam=merciless gaming|newrole=Manager}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=Luminosity Gaming}}
+|name2=Recent Matches|content2={{Team recent matches table|team=Luminosity Gaming}}
+}}
+
+==Gallery==
+===Rosters===
+====''Counter-Strike 2''====
+<gallery mode="packed-hover" heights="200px">
+Luminosity Gaming at Stake Ranked Episode 6.jpg|Luminosity Gaming upon winning [[Stake Ranked/Episode 6|Stake Ranked Episode 6]]<br><small>From left to right:</small><br>[[yxngstxr]] · [[lux]] · [[AZUWU]] · [[afro]] · [[Rainwaker]] · [[kakafu]]
+</gallery>
+
+====''Global Offensive''====
+<gallery mode="packed-hover" heights="200px">
+LG @ IEM Chicago 2018.jpg|Luminosity Gaming at [[Intel_Extreme_Masters/Season_XIII/Chicago|IEM Chicago 2018]]<br><small>From left to right:</small><br>[[NEKIZ]] ∙ [[steel (Lucas Lopes)|steel]] ∙ [[yeL]] ∙ [[HEN1]] ∙ [[LUCAS1]]
+Luminosity Gaming EPL S6 Finals.jpg|Luminosity Gaming at [[ESL/Pro_League/Season_6/Finals|ESL Pro League Season 6: Finals]]<br><small>From left to right:</small><br>[[chelo]] ∙ [[NEKIZ]] ∙ [[yeL]] ∙ [[PKL]] ∙ [[SHOOWTiME]]
+Luminosity at Dreamhack Austin 2017.jpg|Luminosity Gaming at [[DreamHack/2017/Austin|DreamHack Open Austin 2017]]<br><small>From left to right:</small><br>[[shz]] ∙ [[destiny]] ∙ [[SHOOWTiME]] ∙ [[yeL]] ∙ [[PKL]]
+Luminosity Gaming at DH Winter 2015.jpg|Luminosity Gaming at [[FACEIT/League/2015/Stage_3/Finals|FACEIT League 2015 Stage 3 Finals]]<br><small>From left to right:</small><br>[[FalleN]] ∙ [[TACO]] ∙ [[coldzera]] ∙ [[fnx]] ∙ [[fer]]
+Luminosity Gaming at DH Cluj 2015.jpg|Luminosity Gaming at [[DreamHack/2015/Cluj-Napoca|DreamHack Open Cluj-Napoca 2015]]<br><small>From left to right:</small><br>[[FalleN]] ∙ [[steel (Lucas Lopes)|steel]] ∙ [[coldzera]] ∙ [[boltz]] ∙ [[fer]]
+LGWinOut.jpg|Luminosity Gaming at [[WinOut.net/CS:GO Championship|WinOut.net CS:GO Championship]]<br><small>From left to right:</small><br>[[fer]] ∙ [[steel (Lucas Lopes)|steel]] ∙ [[coldzera]] ∙ [[boltz]] ∙ [[FalleN]]
+</gallery>
+
+===Logos===
+<gallery mode="packed" heights="200px">
+Luminosity Gaming infoboximage.png|Original logo prior to July 2018
+</gallery>
+
+==References==
+{{Reflist}}
+<br>
+{{Team roster}}

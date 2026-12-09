@@ -1,0 +1,528 @@
+{{Liquipedia links/Ninjas in Pyjamas}}
+{{Tabs static
+|name1={{Team|ninjas in pyjamas}}
+|name2={{Team|young ninjas}}
+|name3={{Team|NIP Impact}}
+|name4={{Team|nip svea}}
+|This=1
+}}
+{{Tabs static
+|name1=Overview|link1=Ninjas in Pyjamas
+|name2=Results|link2=Ninjas in Pyjamas/Results
+|name3=Matches|link3=Ninjas in Pyjamas/Matches
+}}
+{{Infobox team
+|name=Ninjas in Pyjamas
+|image=Ninjas in Pyjamas 2021 full lightmode.png
+|imagedark=Ninjas in Pyjamas 2021 full darkmode.png
+|location=Sweden
+|location2=Europe
+|region=Europe
+|founders={{Flag|se}} [[Potti]]<br>{{Flag|se}} [[Tootzi]]
+|ceo={{Flag|no}} Hicham Chahine
+|manager={{Flag|uk}} Anthony Graham
+|igl={{Flag|de}} [[Krimbo]]
+|coaches={{Flag|se}} [[Xizt]]<br>{{Flag|de}} [[DuDe]]
+|analysts=
+|cs1=y
+|csgo=y
+|cs2=y
+|website=https://nip.gl/
+|twitter=NIPCS
+|facebook=NipGaming
+|instagram=nipgaming
+|youtube=NiPGamingOfficial
+|weibo=NiPGaming
+|twitch=team/nip
+|faceit=7d59eedd-890d-4467-952e-6192005cc3cc
+|created={{Org}}: 2000-06-??<br>{{CS}}: 2000-06-??<br>{{CSGO}}: 2012-08-10
+}}
+
+
+'''Ninjas in Pyjamas''' (often abbreviated to '''NIP''' and '''NiP''') is a [[:Category:Sweden|Swedish]] esports organization founded in 2000. The team competed in ''[[Counter-Strike]]'' until their dissolution in 2002. The team returned a first time in 2005 before being dissolved in 2007. In 2012, the team returned again, this time with a now heavily renowned ''[[Counter-Strike: Global Offensive]]'' squad, which went on a record-breaking [[List_of_Longest_LAN_winning_streaks|87-0 map win streak]]. The longstanding duo of Christopher "[[GeT_RiGhT]]" Alesund and Patrik "[[f0rest]]" Lindberg, who were a core part of the initial team, departed from the organization after the end of the [[StarLadder/2019/Major|StarLadder Berlin Major]].
+
+<!--==History==
+{{See also|Ninjas in Pyjamas/History|l1=History of Ninjas in Pyjamas}}-->
+==Timeline==
+{{Tabs dynamic
+|name1=2000
+|name2=2001
+|name3=2002
+|name4=2005
+|name5=2006
+|name6=2007
+|name7=2012
+|name8=2014
+|name9=2015
+|name10=2016
+|name11=2017
+|name12=2018
+|name13=2019
+|name14=2020
+|name15=2021
+|name16=2022
+|name17=2023
+|name18=2024
+|name19=2025
+|name20=2026
+|This=20
+
+|content1=
+*June - '''Ninjas in Pyjamas''' is formed by [[Potti]] and [[Tootzi]].
+
+|content2=
+* September 24th - [[XeqtR]] leaves '''Ninjas in Pyjamas'''. <ref name="-XeqtR">{{cite web|url=https://web.archive.org/web/20020615222514/http://www.ukterrorist.com/news/?year=2001&month=9|date=2001-09-24|title=XeqtR leaves NiP|publisher=[[UKTerrorist]]}}</ref>
+*December 12th - '''Ninjas in Pyjamas''' win the [[2001 CPL Winter Championship]] after beating [[Xtreme 3]] 2-0 in the finals.
+
+|content3=
+* January 9th - [[XeqtR]] returns to '''Ninjas in Pyjamas'''. <ref name="+XeqtR2">{{cite web|url=https://web.archive.org/web/20020617194500/http://www.ukterrorist.com/news/?year=2002&month=1|date=2002-01-09|title=XeqtR rejoins NiP|publisher=[[UKTerrorist]]}}</ref>
+* February 21st - '''Ninjas in Pyjamas''' part ways with [[vesslan]]. <ref name="-vesslan">{{cite web|url=https://web.archive.org/web/20020613135323/http://www.ukterrorist.com/news/?year=2002&month=2|date=2002-02-21|title=Vesslan leaves NiP|publisher=[[UKTerrorist]]}}</ref>
+* April 12th - '''Ninjas in Pyjamas''' part ways with [[Hyb]]. <ref name="-Hyb">{{cite web|url=https://web.archive.org/web/20020422122710/http://www.ukterrorist.com/news/?year=2002&month=4|date=2002-04-15|title=Hyb parts from NiP|publisher=[[UKTerrorist]]}}</ref>
+* April 15th - '''Ninjas in Pyjamas''' add [[ScreaM (Swedish Player)|ScreaM]] and [[Dracula]]. <ref name="+ScreaM +Dracula">{{cite web|url=https://web.archive.org/web/20020422122710/http://www.ukterrorist.com/news/?year=2002&month=4|date=2002-04-15|title=ScreaM & Dracula Join World Champs NiP|publisher=[[UKTerrorist]]}}</ref>
+*June 14th - [[HeatoN]], [[Potti]] and [[XeqtR]] are signed by [[SK Gaming]]. '''Ninjas in Pyjamas''' close doors. <ref name="-nip 2002">{{cite web|url=https://web.archive.org/web/20020617195401/http://www.ukterrorist.com/news/?year=2002&month=6|date=2002-06-14|title=NiP Folds?|publisher=[[UKTerrorist]]}}</ref>
+
+|content4=
+*January 1st - '''Ninjas in Pyjamas''' reform as [[SK Gaming]]'s roster depart from the organization due to contractual disagreements. <ref name="NiP 2005">{{cite web|url=https://fragbite.se/cs/news/7227/skswe-kommer-tillbaka-som-ninjas-in-pyjamas|date=2005-01-01|title=SK.swe kommer tillbaka som Ninjas in Pyjamas|language={{Flag|se}} Swedish|trans_title=SK.swe returns as Ninjas in Pyjamas|author=[[Stentrollet]]|publisher=[[Fragbite]]}}</ref>
+*February 24th - '''Ninjas in Pyjamas''' add [[vilden]]. <ref name="+vilden">{{cite web|url=http://fragbite.se/cs/news/7638/vilden-gar-till-nip|date=2005-02-24|title=vilden går till NiP|language={{Flag|se}} Swedish|trans_title=vilden goes to NiP|author=[[velox]]|publisher=[[Fragbite]]}}</ref>
+*May 26th - '''Ninjas in Pyjamas''' part ways with [[vilden]], [[SpawN]], [[Hyper (Swedish player)|Hyper]], and [[ahl]]. <ref name="Four leave NiP">{{cite web|url=https://fragbite.se/cs/news/8327/massavhopp-fran-nip|date=2005-05-26|title=Massavhopp från NiP|language={{Flag|se}} Swedish|trans_title=Mass defection from NiP|author=[[velox]]|publisher=[[Fragbite]]}}</ref>
+*May 28th - '''Ninjas in Pyjamas''' add [[walle]]. <ref name="+walle">{{cite web|url=http://fragbite.se/cs/news/8351/nip-rekryterar-walle-som-ersatts-av-ilight-i-mtw|date=2005-05-28|title=NiP rekryterar walle som ersätts av iLight i mTw|language={{Flag|se}} Swedish|trans_title=NiP recruits walle who will be replaced by iLight in mTw |author=[[samot]]|publisher=[[Fragbite]]}}</ref>
+*June 15th - '''Ninjas in Pyjamas''' finalize their roster by adding [[zet]] and [[ins]]. <ref name="+zet +ins">{{cite web|url=http://fragbite.se/cs/news/8478/nip-presenterar-sitt-nya-lag|date=2005-06-15|title=NiP presenterar sitt nya lag|language={{Flag|se}} Swedish|trans_title=NiP presents its new team|author=[[velox]]|publisher=[[Fragbite]]}}</ref>
+
+|content5=
+*March 6th - '''Ninjas in Pyjamas''' add [[RobbaN]] as [[Potti]] goes inactive. <ref name="+RobbaN 2006">{{cite web|url=http://fragbite.se/cs/news/10233/robban-hoppar-in-for-inaktive-potti-i-nip|date=2006-03-06|title=RobbaN hoppar in för inaktive Potti i NiP|language={{Flag|se}} Swedish|trans_title=RobbaN jumps in for inactive Potti in NiP|author=[[Fajri]]|publisher=[[Fragbite]]}}</ref>
+*August 14th - '''Ninjas in Pyjamas''' add [[SpawN]] as a stand-in as [[HeatoN]] goes inactive. <ref name="+SpawN 2006">{{cite web|url=http://fragbite.se/cs/news/11137/robban-fullvardig-medlem-i-nip-spawn-spelar-ikvall|date=2006-08-14|title=RobbaN fullvärdig medlem i NiP – SpawN spelar ikväll|language={{Flag|se}} Swedish|trans_title=RobbaN full member of NiP - SpawN plays tonight|author=[[velox]]|publisher=[[Fragbite]]}}</ref>
+
+|content6=
+*January 8th - [[SpawN]] and [[RobbaN]] leave '''Ninjas in Pyjamas''' to join [[SK Gaming]]. <ref name="-SpawN -RobbaN">{{cite web|url=https://www.hltv.org/news/462-nip-without-robban-and-spawn|date=2007-01-08|title=NiP without RobbaN and SpawN|author=[[HANCU]]|publisher=[[HLTV]]}}</ref>
+*January 12th - [[zet]] leaves '''Ninjas in Pyjamas''' to join [[compLexity]]. <ref name="-zet">{{cite web|url=https://web.archive.org/web/20070121202657/http://www.gotfrag.com/cs/story/36162/|title=Rambo, zet join compLexity|date=2007-01-12|author=[[Mark Cheben]]|publisher=[[GotFrag]]}}</ref>
+*January 17th - [[ins]] leaves '''Ninjas in Pyjamas''' to join [[Fnatic]]. [[Bullen]], [[KF3]] and [[miniw]] join and [[HeatoN]] comes back from inactivity. <ref name="NiP 2007">{{cite web|url=https://www.hltv.org/news/496-nip-announce-new-lineup|date=2007-01-17|title=NiP announce new lineup|author=[[Gazza]]|publisher=[[HLTV]]}}</ref>
+*March 14th - '''Ninjas in Pyjamas''' add [[Tentpole]] and [[face]] as [[Bullen]] and [[KF3]] leave. <ref name="+face +Tentpole">{{cite web|url=https://www.hltv.org/news/632-face-and-tentpole-join-nip|date=2007-03-14|title=face and tentpole join NiP|author=[[atticus]]|publisher=[[HLTV]]}}</ref>
+*August 14th - [[miniw]] leaves and is replaced by [[GeT_RiGhT]]; [[HeatoN]] takes the role of coach. <ref name="+GTR">{{cite web|url=https://www.hltv.org/news/927-new-ninjas-in-nip|date=2007-08-14|title=New Ninjas in NiP|author=[[Nix0n]]|publisher=[[HLTV]]}}</ref>
+
+|content7=
+*August 10th - '''Ninjas in Pyjamas''' announce their comeback by signing a new ''[[Counter-Strike: Global Offensive|Global Offensive]]'' roster consisting of [[f0rest]], [[GeT_RiGhT]], [[friberg]], [[Fifflaren]] and [[Xizt]]. <ref name="NiP 2012">{{cite web|url=https://www.hltv.org/news/8917/nip-returns-for-csgo|date=2012-08-10|title=NiP returns for CS:GO|author=[[Nix0n]]|publisher=[[HLTV]]}}</ref>
+
+|content8=
+*August 13th - '''Ninjas in Pyjamas''' sign [[pita]] as a coach. <ref name="+pita 2014">{{cite web|url=https://www.hltv.org/news/12994-nip-add-pita-as-a-strategy-adviser|date=2014-08-13|title=NiP add pita as a strategy adviser|author=[[lurppis]]|publisher=[[HLTV]]}}</ref>
+*August 17th - '''Ninjas in Pyjamas''' win [[ESL/One/2014/Cologne|ESL One: Cologne 2014]] after beating [[Fnatic]] 2-1 in the finals. <ref name="NiP win ESL One Cologne 2014">{{cite web|url=https://www.hltv.org/news/13070-nip-win-esl-one-cologne-2014|date=2014-08-17|title=NiP win ESL One Cologne 2014|author=[[lurppis]]|publisher=[[HLTV]]}}</ref>
+*November 3rd - [[Fifflaren]] leaves '''Ninjas in Pyjamas'''. <ref name="-Fifflaren">{{cite web|url=https://www.hltv.org/news/13555-fifflaren-leaves-nip|date=2014-11-03|title=Fifflaren leaves NiP|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*November 4th - '''Ninjas in Pyjamas''' sign [[Maikelele]]. <ref name="+Maikelele">{{cite web|url=https://www.hltv.org/news/13560-maikelele-joins-nip|date=2014-11-04|title=Maikelele joins NiP|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+
+|content9=
+*February 24th - '''Ninjas in Pyjamas''' sign [[allu]]. <ref name="+allu">{{cite web|url=https://www.hltv.org/news/14331-official-nip-sign-allu|date=2015-02-24|title=Official: NiP sign allu|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*March 18th - [[Maikelele]] leaves '''Ninjas in Pyjamas''' and joins [[LGB eSports|LGB Esports]]. <ref name="-Maikelele">{{cite web|url=https://www.hltv.org/news/14518-maikelele-joins-lgb|date=2015-03-18|title=Maikelele joins LGB|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*April 27th - [[pita]] steps down from his coaching role within the team and is replaced by [[natu]]. <ref name="-pita +natu">{{cite web|url=https://www.hltv.org/news/14845-natu-joins-nip-as-coach|date=2015-04-27|title=natu joins NiP as coach|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*August 28th - [[natu]] announces that he has officially stepped down from '''Ninjas in Pyjamas''', following the disappointing results yielded at [[ESL/One/2015/Cologne|ESL Cologne 2015]]. <ref name="-natu">{{cite web|url=https://www.hltv.org/news/15814-nip-release-natu|date=2015-08-28|title=NiP release natu|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*December 7th - [[allu]] leaves '''Ninjas in Pyjamas'''. <ref name="-allu">{{cite web|url=https://www.hltv.org/news/16572-allu-announces-nip-departure|date=2015-12-07|title=allu announces NiP departure|author=[[Tgwri1s]]|publisher=[[HLTV]]}}</ref>
+*December 29th - '''Ninjas in Pyjamas''' sign [[pyth]]. <ref name="+pyth">{{cite web|url=http://www.nip.gl/articles/general/unknown/593/ninjas-in-pyjamas-presents-ninja-3|date=2015-12-29|title=Ninjas in Pyjamas presents: Ninja #3|publisher='''Ninjas in Pyjamas'''}}</ref>
+
+|content10=
+*January 1st - '''Ninjas in Pyjamas''' sign [[THREAT]] as a coach. <ref name="+THREAT 2016">{{cite web|url=http://nip.gl/articles/gaming/unknown/602/ninjas-in-pyjamas-presents-ninja-6|date=2016-01-01|title=Ninjas in Pyjamas presents: Ninja #6|author=[[PRIESt]]|publisher='''Ninjas in Pyjamas'''}}</ref>
+*August 17th - [[pyth]] becomes inactive due to a hand injury. <ref name="disco doplan stands in">{{cite web|url=https://www.hltv.org/news/18424-disco-doplan-to-stand-in-for-nip|date=2016-08-17|title=disco doplan to stand in for NiP|author=[[BengaCS]]|publisher=[[HLTV]]}}</ref>
+*August 30th - [[Maikelele]] joins the team as a stand-in. <ref name="maikel stands in">{{cite web|url=https://www.hltv.org/news/18554/maikelele-to-stand-in-for-nip|date=2016-08-30|title=Maikelele to stand in for NiP|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>
+*November 6th - '''Ninjas in Pyjamas''' part ways with [[Maikelele]] and announce [[pyth]]'s return to the starting lineup. <ref name="NiP announce pyth return">{{cite web|url=https://www.hltv.org/news/19159-nip-announce-pyth-return|date=2016-11-06|title=NiP announce pyth return|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+
+|content11=
+*March 13th - '''Ninjas in Pyjamas''' bench [[pyth]] and sign [[Draken_(William_Sundin)|draken]] from [[Epsilon eSports]]. <ref name="pyth bench; +draken">{{cite web|url=https://nip.gl/news/2017/annoucement-ninjas-in-pyjamas-csgo-roster-change|date=2017-03-13|title=Annoucement: Ninjas in Pyjamas CS:GO Roster Change|author=[[PRIESt]]|publisher='''Ninjas in Pyjamas'''}}</ref>
+*May 19th - [[pyth]]'s contract expires and he leaves the team. <ref name="-pyth">{{cite web|url=https://twitter.com/pythCS/status/865563670113378305|date=2017-05-19|title=As of today my contract with NiP has expired|author=[[pyth]]}}</ref>
+*June 12th - [[REZ]] is acquired from [[Epsilon eSports]], replacing [[friberg]]. <ref name="+REZ">{{cite web|url=https://nip.gl/news/2017/announcement-roster-change-ninjas-in-pyjamas-csgo|date=2017-06-12|title=Announcement: Changes to NiP CS:GO|author=[[Kameeleon]]|publisher='''Ninjas in Pyjamas'''}}</ref>
+*July 31st - '''Ninjas in Pyjamas''' release [[friberg]]. <ref name="-friberg">{{cite web|url=http://www.twitlonger.com/show/n_1sq2t5g|date=2017-07-31|title=The last couple of weeks I've been thinking a lot what I want to do, keep on playing or try something else.|author=[[friberg]]}}</ref>
+
+|content12=
+*February 1st - [[THREAT]] resigns as head coach, [[pita]] returns to '''Ninjas in Pyjamas''' to replace him. <ref name="-THREAT +pita">{{cite web|url=https://www.hltv.org/news/22672/threat-steps-down-from-nip-pita-joins|date=2018-02-01|title=THREAT steps down from NiP; pita joins|author=[[Professeur]]|publisher=[[HLTV]]}}</ref>
+*February 13th - '''Ninjas in Pyjamas''' bench [[Xizt]] and sign [[dennis]] as a replacement. <ref name="+dennis">{{cite web|url=https://nip.gl/article/announcement-roster-change-ninjas-in-pyjamas/|date=2018-02-13|title=Annoucement: Roster change Ninjas in Pyjamas|author=[[Matt Litherland]]|publisher='''Ninjas in Pyjamas'''}}</ref>
+*April 1st - [[Xizt]] is acquired by [[FaZe Clan]] as a stand-in. <ref name="-Xizt">{{cite web|url=https://twitter.com/FaZeClan/status/980470823034081286|date=2018-04-01|title=An announcement from FaZe CS:GO: #FaZeUp|publisher=[[FaZe Clan]]}}</ref>
+*June 5th - [[Lekr0]] replaces [[draken (William Sundin)|draken]], who moves to the bench. <ref name="+Lekr0">{{cite web|url=https://nip.gl/article/lekr0-arrives-to-ninjas-in-pyjamas/|date=2018-06-05|title=Lekr0 Arrives to Ninjas in Pyjamas!|author=[[Kameeleon]]|publisher='''Ninjas in Pyjamas'''}}</ref>
+*June 17th - [[draken (William Sundin)|draken]] joins [[Fnatic]]. <ref name="-draken">{{cite web|url=https://Fnatic.com/articles/csgo-welcome-draken-thank-you-golden|date=2018-06-17|title=CSGO - Welcome Draken; Thank you Golden|publisher=[[Fnatic]]}}</ref>
+
+|content13=
+*March 11th - [[dennis]] announces that he is taking a break from competitive play, [[Draken (William Sundin)|draken]] returns to complete the roster.  It is later revealed that [[draken (William Sundin)|draken]] had signed a year long contract with '''Ninjas in Pyjamas'''. <ref name="dennis inactive; +draken sub">{{cite web|url=https://nip.gl/csgo/ninjas-in-pyjamas-csgo-roster-update/|date=2019-03-11|title=Ninjas in Pyjamas Roster update|author=[[Kameeleon]]|publisher='''Ninjas in Pyjamas'''}}</ref>
+*April 10th - [[dennis]] returns to the active roster, [[draken_(William_Sundin)|draken]] goes inactive. <ref name="dennis active; draken sub bench">{{cite web|url=https://nip.gl/article/dennis-returns-to-the-active-roster/|title=Dennis Returns To The Active Roster|date=2019-04-10|author=[[Kameeleon]]|publisher='''Ninjas in Pyjamas'''}}</ref>
+*June 19th - '''Ninjas in Pyjamas''' sign [[Plopski]] and bench [[dennis]]. <ref name="+Plopski">{{cite web|url=https://nip.gl/csgo/nip-welcomes-new-blood-to-the-csgo-roster//|title=NiP welcomes new blood to the CS:GO roster|date=2019-06-19|author=[[Kameeleon]]|publisher='''Ninjas in Pyjamas'''}}</ref>
+*July 5th - [[dennis]] leaves '''Ninjas in Pyjamas''' and transfers to [[Team GamerLegion]]. <ref name="-dennis">{{cite web|url=https://twitter.com/TeamGamerLegion/status/1147173293729804289|title=Announcement regarding our CSGO Roster|date=2019-07-05|author=[[Team GamerLegion]]}}</ref>
+*July 15th - [[draken (William Sundin)|draken]]'s contract expires. <ref name="-draken sub">{{cite web|url=https://www.instagram.com/p/Bz8SVcsIMyI/|title=We are also looking for an organisation to represent in the future and my NiP contract just expired so we are all free agents aswell.|date=2019-07-15|author=[[draken (William Sundin)|draken]]}}</ref>
+*September 26th - '''Ninjas in Pyjamas''' part ways with [[GeT_RiGhT]]. <ref name="-GeT_RiGhT">{{cite web|url=https://shop.nip.gl/blogs/news/a-new-chapter-for-get_right-cs-go-roster-update|title=A new chapter for GeT_RiGhT: CSGO Roster Update|date=2019-09-26|publisher='''Ninjas in Pyjamas'''}}</ref>
+*September 27th - '''Ninjas in Pyjamas''' acquire [[twist]] from [[Fnatic]]. <ref name="+twist">{{cite web|url=https://shop.nip.gl/blogs/news/plot-twist-we-recruit-an-awp-er-cs-go-roster-update|title=Plot twist: we recruit an AWP:er - CS:GO Roster Update|date=2019-09-27|publisher='''Ninjas in Pyjamas'''}}</ref>
+*October 18th - [[THREAT]] joins '''Ninjas in Pyjamas''' as an assistant coach. <ref name="+THREAT 2019">{{cite web|url=https://nip.gl/blogs/news/welcome-back-threat|title=Welcome Back - THREAT|date=2019-10-18|publisher='''Ninjas in Pyjamas'''}}</ref>
+
+|content14=
+*January 6th - '''Ninjas in Pyjamas''' part ways with [[pita]] as [[THREAT]] transitions into being the head coach. <ref name="-pita; THREAT HC">{{cite web|url=https://nip.gl/blogs/news/a-coaching-staff-update-for-cs-go-team|title=A Coaching Staff Update for CS:GO Team|date=2020-01-06|publisher='''Ninjas in Pyjamas'''}}</ref>  
+*January 21st - [[f0rest]] leaves and transfers to [[Dignitas]]; [[nawwk]] joins in his place. <ref name="-f0rest +nawwk">{{cite web|url=https://nip.gl/blogs/news/goodbye-f0rest|title=CS:GO Roster Update: Goodbye f0rest|date=2020-01-21|publisher='''Ninjas in Pyjamas'''}}</ref><ref name="DIG 2020">{{cite web|url=http://dignitas.gg/articles/news/CSGO/14152/a-new-dynasty-welcome-dig-csgo|title=A New Dynasty {{!}} Welcome DIG CS:GO|date=2020-01-21|publisher=[[Dignitas]]|author=[[sapphiRe]]}}</ref>
+*February 4th - [[Plopski]] signs a three-year contract extension with '''Ninjas in Pyjamas''', keeping him tied to the organization until late 2023. <ref name="Plopski contract">{{cite web|url=https://nip.gl/blogs/news/plopski-3-more-years|date=2020-02-04|title=Plopski - 3 More Years|author=[[Lukas Berć]]|publisher='''Ninjas in Pyjamas'''}}</ref>
+*May 19th - '''Ninjas in Pyjamas''' acquire [[hampus]] from [[Team GamerLegion]] as [[Lekr0]] is moved to the bench. <ref name="+hampus">{{cite web|url=https://nip.gl/blogs/news/hampus-replaces-lekr0-on-the-active-cs-go-roster|title=Hampus replaces Lekr0 on the active CS:GO roster|date=2020-05-19|publisher='''Ninjas in Pyjamas'''}}</ref>
+*August 21st - [[Lekr0]] is acquired by [[North]]. <ref name="-Lekr0">{{cite web|url=https://www.north.gg/north-welcome-lekr0-on-scandinavian-journey|title=North takes a vital step on the Scandinavian journey – welcome Lekr0|date=2020-08-21|publisher=[[North]]}}</ref>
+*September 16th - [[nawwk]] is placed on medical leave. <ref name="nawwk inactive">{{cite web|url=https://nip.gl/blogs/news/player-health-always-comes-first-nawwk-on-medical-leave|title=PLAYER HEALTH ALWAYS COMES FIRST - NAWWK ON MEDICAL LEAVE|date=2020-09-16|publisher='''Ninjas in Pyjamas'''}}</ref>
+*October 10th - [[nawwk]] returns to the active roster after his medical leave comes to an end. <ref name="nawwk active">{{cite web|url=https://nip.gl/blogs/news/nawwk-s-back|title=NAWWK’S BACK!|date=2020-10-10|publisher='''Ninjas in Pyjamas'''}}</ref>
+*November 13th - [[THREAT]] signs a three-year contract extension with '''Ninjas in Pyjamas''', keeping him tied to the organization until late 2023. Additionally, [[mahone]] is signed as the team's analyst. <ref name="+mahone">{{cite web|url=https://nip.gl/blogs/news/we-will-be-a-threat-for-three-more-years|date=2020-11-13|title=We will be a THREAT for three more years|author=[[Kameeleon]]|publisher='''Ninjas in Pyjamas'''}}</ref>
+
+|content15=
+*February 2nd - '''Ninjas in Pyjamas''' bench [[twist]] and add [[ztr]] as a stand-in from [[Young Ninjas]]. Additionally, [[JAEGARN]] joins from [[Young Ninjas]] as an assistant coach. <ref name="NIP 2021">{{cite web|url=https://nip.gl/pages/cs-go-roster-update|title=CS:GO Roster Update|date=2021-02-02|publisher='''Ninjas in Pyjamas'''}}</ref>  
+*February 9th - '''Ninjas in Pyjamas''' release [[twist]] from his contract. <ref name="-twist">{{cite web|url=https://twitter.com/twist/status/1359186809264214019|title=Officially a free agent thanks @NIPGaming for everything|date=2021-02-09|author=[[twist]]}}</ref>  
+*April 23rd - '''Ninjas in Pyjamas'''  acquire [[dev1ce]] from [[Astralis]] as [[nawwk]] is placed on the transfer list. <ref name="+dev1ce">{{cite web|url=https://nip.gl/pages/dev|title=NIP dev1ce|date=2021-04-23|publisher='''Ninjas in Pyjamas'''}}</ref>
+*June 1st - '''Ninjas in Pyjamas''' move [[ztr]] back to [[Young Ninjas]] while [[LNZ]] joins as a stand-in. <ref name="-ztr +LNZ">{{cite web|url=https://nip.gl/pages/academy-project-is-working|title=Flashpoint success shows our academy project is working|date=2021-06-01|publisher='''Ninjas in Pyjamas'''}}</ref>
+*September 3rd - [[REZ]] signs a four-year contract extension with '''Ninjas in Pyjamas''', keeping him tied to the organization until 2025. <ref name="REZ contract 2021">{{cite web|url=https://twitter.com/NIP/status/1433798309039194118|date=2021-09-03|title=4 MORE YEARS OF @REZcsgo!|author='''Ninjas in Pyjamas'''}}</ref>
+*November 17th - '''Ninjas in Pyjamas''' acquire [[es3tag]] from [[Complexity Gaming]] while [[LNZ]] returns to [[Young Ninjas]]. <ref name="+es3">{{cite web|url=https://nip.gl/pages/welcome-es3tag|title=Welcome es3tag|date=2021-11-17|publisher='''Ninjas in Pyjamas'''}}</ref>
+*December 12th - [[THREAT]] transitions to a technical director role within '''Ninjas in Pyjamas'''. <ref name="THREAT TD">{{cite web|url=https://twitter.com/THREAT_CS/status/1466172819302141957|title=Some exciting news: IEMW is my last event as Head Coach as I'll move into a role as Technical Director of all our CS efforts|date=2021-12-01|author=[[THREAT]]}}</ref>
+*December 13th - '''Ninjas in Pyjamas''' add [[phzy]] from [[Young Ninjas]] as a stand-in as [[dev1ce]] goes on medical leave. <ref name="dev1ce medical">{{cite web|url=https://twitter.com/NIPCS/status/1470386501582209024|title=The #BLASTPremier World Final is going to be a glorious end to the 2021 season and we're proud to have made it|date=2021-12-13|author='''Ninjas in Pyjamas'''}}</ref><ref name="dev1ce medical 2">{{cite web|url=https://twitter.com/jonasgundersen/status/1484245341176307715|title=We are giving @dev1ce the time he needs to come back and keep building @NIP with us|date=2022-01-20|author=[[calc]]}}</ref>
+*December 16th - [[nawwk]] is acquired by [[Apeks]]. <ref name="-nawwk">{{cite web|url=https://twitter.com/apeksgg/status/1471525537155850242|title=One piece of the puzzle is in place!|date=2021-12-16|author=[[Apeks]]}}</ref>
+*December 31st - '''Ninjas in Pyjamas''' part ways with [[mahone]]. <ref name="-mahone">{{cite web|url=https://twitter.com/mahone_tv/status/1472269594769256449|title=As 2021 ends, I am stepping down from my role at @NIPCS|date=2021-12-18|author=[[mahone]]}}</ref>
+
+|content16=
+*January 14th - '''Ninjas in Pyjamas''' acquire [[djL]] from [[Apeks]] as their head coach. <ref name="+djL">{{cite web|url=https://nip.gl/pages/welcome-djl|title=Welcome djL|date=2022-01-14|publisher='''Ninjas in Pyjamas'''}}</ref>
+*March 15th - [[phzy]] returns to [[Young Ninjas]]. <ref name="-phzy">{{cite web|url=https://twitter.com/phzycs/status/1503764386690867205|title=Will play today with Young Ninjas at 17:30!|date=2022-03-15|author=[[phzy]]}}</ref>
+*March 22nd - '''Ninjas in Pyjamas''' acquire [[Brollan]] from [[Fnatic]]. <ref name="+Brollan">{{cite web|url=https://nip.gl/pages/right-place-right-time|title=Right place, right time|date=2022-03-22|publisher='''Ninjas in Pyjamas'''}}</ref>
+*September 8th - '''Ninjas in Pyjamas''' bench [[Plopski]] and acquire [[Aleksib]] from [[G2 Esports]]. <ref name="+Aleksib">{{cite web|url=https://twitter.com/NIPCS/status/1567981110424141825|title=OUR NEW TACTICAL GENIUS!|date=2022-09-08|author='''Ninjas in Pyjamas'''}}</ref><ref name="Sep 2022">{{cite web|url=https://twitter.com/NIPCS/status/1567981124873248771|title=Roster Update|date=2022-09-08|author='''Ninjas in Pyjamas'''}}</ref>
+*October 27th - [[dev1ce]] is acquired by [[Astralis]]. <ref name="-dev1ce">{{cite web|url=https://nip.gl/pages/thank-you-nicolai|title=Farewell dev1ce - Thank you, Nicolai |date=2022-10-27|author='''Ninjas in Pyjamas'''}}</ref>
+*December 21st - '''Ninjas in Pyjamas''' bench [[es3tag]]. <ref name="es3 bench">{{cite web|url=https://twitter.com/NIPCS/status/1605566003341103106|title=Roster Update ahead of 2023|date=2022-12-21|author='''Ninjas in Pyjamas'''}}</ref>
+*December 30th - '''Ninjas in Pyjamas''' part ways with [[THREAT]]. <ref name="-THREAT">{{cite web|url=https://twitter.com/NIP/status/1608797586764468224|title=We are grateful for all that you have done for NIP and will always be thankful for your time and commitment to the ninjas and we look forward to following your journey|date=2022-12-30|author='''Ninjas in Pyjamas'''}}</ref>
+
+|content17=
+*January 9th - '''Ninjas in Pyjamas''' acquire [[headtr1ck]] from [[Natus Vincere Junior]]. <ref name="+headtr1ck">{{cite web|url=https://nip.gl/pages/welcome-headtr1ck|title=Welcome headtr1ck|date=2023-01-09|publisher='''Ninjas in Pyjamas'''}}</ref>
+*January 13th - [[Plopski]] is acquired by [[GODSENT]]. <ref name="-Plopski">{{cite web|url=https://twitter.com/GODSENT/status/1613945008821833735|title=We are proud to announce the new GODSENT CSGO roster|date=2023-01-13|author=[[GODSENT]]}}</ref>
+*January 26th - '''Ninjas in Pyjamas''' place [[hampus]] on medical leave and sign [[k0nfig]] as his replacement. <ref name="hampus bench +k0nfig">{{cite web|url=https://twitter.com/NIPCS/status/1618670101204451328|title=Roster Update; Welcome to the dojo, @k0nfig|date=2023-01-26|author='''Ninjas in Pyjamas'''}}</ref>
+*April 18th - '''Ninjas in Pyjamas''' sign [[haste]] as an analyst. <ref name="+haste">{{cite web|url=https://twitter.com/NIPCS/status/1648272442396143616|title=Introducing one of the big brains behind our insane RMR plays|date=2023-04-18|author='''Ninjas in Pyjamas'''}}</ref>
+*June 14th - '''Ninjas in Pyjamas''' bench [[Aleksib]] and reinstate [[hampus]] back to the starting lineup. <ref name="Aleksib bench">{{cite web|url=https://twitter.com/NIPCS/status/1668996823699140609|title=This change also means Aleksib has been moved to the bench|date=2023-06-14|author='''Ninjas in Pyjamas'''}}</ref><ref name="hampus back">{{cite web|url=https://twitter.com/NIPCS/status/1668996772734160903|title=Guess who's back?|date=2023-06-14|author='''Ninjas in Pyjamas'''}}</ref>
+*June 30th - [[Aleksib]] is acquired by [[Natus Vincere]]. <ref name="-Aleksib">{{cite web|url=https://navi.gg/en/publications/european-csgo-roster|title=NAVI introduced European CS:GO roster|date=2023-06-30|publisher=[[Natus Vincere]]}}</ref>
+*September 28th - '''Ninjas in Pyjamas''' re-sign [[THREAT]] as the General Manager of their ''Counter-Strike'' division. <ref name="THREAT GM">{{cite web|url=https://nip.gl/pages/threat-is-back|title=THREAT IS BACK|date=2023-09-28|publisher='''Ninjas in Pyjamas'''}}</ref>
+*October 24th - '''Ninjas in Pyjamas''' bench [[hampus]] and reinstate [[es3tag]] to the starting lineup. <ref name="hampus es3tag">{{cite web|url=https://twitter.com/NIPCS/status/1716756542513451346|title=We are pleased to welcome a familiar face back to the dojo|date=2023-10-24|author='''Ninjas in Pyjamas'''}}</ref>
+*October 28th - '''Ninjas in Pyjamas''' bench [[Brollan]]. <ref name="Brollan bench">{{cite web|url=https://twitter.com/NIPCS/status/1718160702802645279|title=Our second roster move is finalized and with that we decided to bench @Brollan and give him the chance to look for other opportunities|date=2023-10-28|author='''Ninjas in Pyjamas'''}}</ref>
+*November 3rd - '''Ninjas in Pyjamas''' acquire [[alex (Spanish player)|alex]] from [[Movistar Riders]]. <ref name="+alex">{{cite web|url=https://nip.gl/pages/welcome-alex|title=WELCOME OUR NEW IGL, PUTTING THE ~ IN NIÑJA|date=2023-11-03|publisher='''Ninjas in Pyjamas'''}}</ref>
+*December 27th - [[hampus]] is acquired by [[BLEED Esports]]. <ref name="-hampus 2023">{{cite web|url=https://twitter.com/NIPCS/status/1740024770232721883|title=Farewell @hampuscsgo|date=2023-12-27|author='''Ninjas in Pyjamas'''}}</ref>
+
+|content18=
+*January 9th - '''Ninjas in Pyjamas''' loan [[Brollan]] to [[MOUZ]]. <ref name="brollan loan">{{cite web|url=https://twitter.com/NIPCS/status/1744781280963703066|title=Brollan joins MOUZ on loan|date=2024-01-09|author='''Ninjas in Pyjamas'''}}</ref>
+*February 8th - '''Ninjas in Pyjamas''' hire [[Seda]] as the team's manager. <ref name="seda">{{cite web|url=https://twitter.com/NIPCS/status/1755622515710587161|title=Please welcome @SedaSmartie as our new CS2 Team Manager|date=2024-02-08|author='''Ninjas in Pyjamas'''}}</ref>
+*February 19th - '''Ninjas in Pyjamas''' bench [[k0nfig]], [[es3tag]] and [[headtr1ck]] and part ways with [[djL]] and [[haste]]. <ref name="2024 changes">{{cite web|url=https://nip.gl/pages/a-letter-from-nip-management|title=A Letter From NIP Management|date=2024-02-19|publisher='''Ninjas in Pyjamas'''}}</ref>
+*March 8th - '''Ninjas in Pyjamas''' sign [[Xizt]] as coach. <ref name="Xizt Coach">{{cite web|url=https://nip.gl/pages/a-legend-comes-home|title=A legend comes home|date=2024-03-08|publisher='''Ninjas in Pyjamas'''}}</ref>
+*March 24th - '''Ninjas in Pyjamas''' promote [[maxster]] from [[Young Ninjas]]. <ref name="+maxster">{{cite web|url=https://nip.gl/pages/maxster-promotion|title=Maxster promoted to NIP main squad|date=2024-03-24|publisher='''Ninjas in Pyjamas'''}}</ref>
+*April 2nd - '''Ninjas in Pyjamas''' acquire [[r1nkle]] from [[B8]]. <ref name="+r1nkle">{{cite web|url=https://nip.gl/pages/welcome-r1nkle|title=4 down, 1 to go - welcome r1nkle|date=2024-04-02|publisher='''Ninjas in Pyjamas'''}}</ref>
+*April 5th - [[headtr1ck]] is acquired by [[B8]]. <ref name="-headtr1ck">{{cite web|url=https://twitter.com/B8esportsGG/status/1776246677478764986|title=@headtr1ckcs and Oleg «baz» have joined the B8 CS2 Squad|date=2024-04-05|author=[[B8]]}}</ref>
+*May 1st - '''Ninjas in Pyjamas''' sign [[slap]] as an assistant coach. <ref name="+slap">{{cite web|url=https://twitter.com/NIPCS/status/1785670805960974672|title=This guy slaps|date=2024-05-01|author='''Ninjas in Pyjamas'''}}</ref>
+*May 8th - '''Ninjas in Pyjamas''' acquire [[isak]] from [[GamerLegion]]. <ref name="+isak">{{cite web|url=https://nip.gl/pages/cs2-overhaul-final-update|title=CS2 Overhaul: Final Update|date=2024-05-08|publisher='''Ninjas in Pyjamas'''}}</ref>
+*June 11th - [[Brollan]] is acquired by [[MOUZ]] on a permanent basis. <ref name="-brollan">{{cite web|url=https://x.com/NIPCS/status/1800543518303121822|title=Thank you, Brollan!|date=2024-06-11|author='''Ninjas in Pyjamas'''}}</ref>
+*September 11th - '''Ninjas in Pyjamas''' bench [[alex (Spanish player)|alex]], move [[slap]] to an organizational role, and promote [[MisteM]] and [[sprayxd]] from the [[Young Ninjas|academy team]], with the latter joining as assistant coach. <ref name="September 2024">{{cite web|url=https://nip.gl/pages/cs2-roster-update|title=CS2 Roster Update|date=2024-09-11|publisher='''Ninjas in Pyjamas'''}}</ref>
+*October 17th - '''Ninjas in Pyjamas''' release [[es3tag]]. <ref name="-es3tag">{{cite web|url=https://x.com/NIPCS/status/1846929206480949515|title=Today we announce the end of our journey with @es3tag|date=2024-10-17|author='''Ninjas in Pyjamas'''}}</ref>
+*December 10th - '''Ninjas in Pyjamas''' bench [[maxster]]. <ref name="maxster bench>{{cite_web|url=https://x.com/NIPCS/status/1866499150730166298|title=Thanks, Super Max!|date=2024-12-10|author='''Ninjas in Pyjamas'''}}</ref>
+
+|content19=
+*January 9th - [[REZ]] is acquired by [[GamerLegion]]. <ref name="-REZ">{{cite web|url=https://nip.gl/pages/thank-you-rez|title=Thank you, REZ|date=2025-01-09|publisher='''Ninjas in Pyjamas'''}}</ref>
+*January 10th - [[isak]] is acquired by [[Metizport]]. <ref name="-isak>{{cite_web|url=https://x.com/NIPCS/status/1877671737078514093|title=Today we are announcing the departure of @isak_cs|date=2025-01-10|author='''Ninjas in Pyjamas'''}}</ref>
+*January 15th - '''Ninjas in Pyjamas''' bench [[MisteM]], sign [[arrozdoce]] and [[ewjerkz]], acquire [[sjuush]] and [[Snappi]] from [[HEROIC]] and [[Team Falcons]], respectively, and add [[JACKZ]] as a stand-in. <ref name="nip 2025>{{cite_web|url=https://nip.gl/pages/new-look-ninjas|title=New Look Ninjas|date=2025-01-15|publisher='''Ninjas in Pyjamas'''}}</ref>
+*February 3rd - '''Ninjas in Pyjamas''' release [[maxster]]. <ref name="-maxster">{{cite web|url=https://x.com/NIPCS/status/1886459641443315725|title=Today, we are announcing that @maxstercs and NIP have come to an agreement regarding the termination of his contract|date=2025-02-03|author='''Ninjas in Pyjamas'''}}</ref>
+*February 4th - '''Ninjas in Pyjamas''' release [[alex (Spanish player)|alex]]. <ref name="-alex">{{cite web|url=https://x.com/nipcs/status/1886822025416839510|title=Farewell Capitán|date=2025-02-04|author='''Ninjas in Pyjamas'''}}</ref>
+*February 25th - [[JACKZ]] leaves the team following his stand-in period. <ref name="-jackz">{{cite web|url=https://x.com/JACKZ_CSGO/status/1894360877060575484|title=My little adventure with NiP comes to an end here|date=2025-02-25|author=[[JACKZ]]}}</ref>
+*March 4th - '''Ninjas in Pyjamas''' release [[k0nfig]]. <ref name="-k0nfig">{{cite web|url=https://x.com/NIPCS/status/1896923586163527764|title=Today we part ways with the berzerker|date=2025-03-04|author='''Ninjas in Pyjamas'''}}</ref>
+*March 11th - '''Ninjas in Pyjamas''' demote [[MisteM]] to [[Young Ninjas]]. <ref name="-MisteM 2025">{{cite web|url=https://x.com/NIPCS/status/1899490769875980670|title=The future is NOW|date=2025-03-11|author='''Ninjas in Pyjamas'''}}</ref>
+*May 13th - [[r1nkle]] signs a contract extension with '''Ninjas in Pyjamas''', keeping him tied to the organization until 2028. <ref name="r1nkle 2028">{{cite web|url=https://nip.gl/pages/r1nkle-signs-contract-extension-with-nip|title=R1nkle Signs Contract Extension with NIP|date=2025-05-13|publisher='''Ninjas in Pyjamas'''}}</ref>
+*July 10th - '''Ninjas in Pyjamas''' bench [[arrozdoce]] and acquire [[xKacpersky]] on loan from [[ENCE]]. <ref name="arrozdoce bench xKacpersky loan">{{cite web|url=https://x.com/NIPCS/status/1943233790840582393|title=Today, we are announcing that arrozdoce is no longer a part of our active CS roster|date=2025-07-10|author='''Ninjas in Pyjamas'''}}</ref>
+*August 14th - [[arrozdoce]] is acquired by [[OG]]. <ref name="-arrozdoce">{{cite_web|url=https://x.com/OGesportsCS/status/1955910081096171651|title=He stood in, he won|date=2025-08-14|author=[[OG]]}}</ref>
+* October 17th - '''Ninjas in Pyjamas''' sign [[DuDe]] as an analyst. <ref name="dude">{{cite_web|url=https://x.com/NIPCS/status/1979188191211979245|title=Look at this DuDe|date=2025-10-17|author='''Ninjas in Pyjamas'''}}</ref>
+* December 11th - '''Ninjas in Pyjamas''' bench [[ewjerkz]]. <ref name="ewjerkz bench">{{cite_web|url=https://x.com/nipcs/status/1999132169835274284|title=Today, we’re announcing that ewjerkz has been moved to the bench of our active CS roster|date=2025-12-11|author='''Ninjas in Pyjamas'''}}</ref>
+
+|content20=
+* January 11th - '''Ninjas in Pyjamas''' sign [[cairne]]. <ref name="+cairne">{{cite web|url=https://x.com/NIPCS/status/2010351051149295783|title=You didn’t see that coming|date=2026-01-11|author='''Ninjas in Pyjamas'''}}</ref>
+* April 1st - '''Ninjas in Pyjamas''' acquire [[xKacpersky]] from [[ENCE]] on a permanent basis. <ref name="+xkacpersky">{{cite web|url=https://x.com/NIPCS/status/2039281617265717482|title=This is not a joke|date=2026-04-01|author='''Ninjas in Pyjamas'''}}</ref>
+* April 15th - '''Ninjas in Pyjamas''' bench [[r1nkle]], sign [[stavn]] as his replacement, part ways with [[sprayxd]], and promote [[DuDe]] to assistant coach. <ref name="r1nkle bench">{{cite web|url=https://x.com/NIPCS/status/2044345026444988436|title=From grinding VRS to qualifying to the major, r1nkle’s journey with us is one we won't forget|date=2026-04-15|author='''Ninjas in Pyjamas'''}}</ref><ref name="+stavn">{{cite web|url=https://x.com/NIPCS/status/2044355105604952559|title=After time away from the server, Stavn returns to take up the AWP for NIP|date=2026-04-15|author='''Ninjas in Pyjamas'''}}</ref><ref name="-sprayxd">{{cite web|url=https://x.com/NIPCS/status/2044453361156563039|title=In addition to player changes, we are bidding farewell Troels Robl (Performance Director) and sprayxd (Assistant Coach)|date=2026-04-15|author='''Ninjas in Pyjamas'''}}</ref><ref name="DuDe assistant">{{cite web|url=https://x.com/NIPCS/status/2044459967529324904|title=After his time as our analyst, DuDe is stepping up as Assistant Coach for the CS roster|date=2026-04-15|author='''Ninjas in Pyjamas'''}}</ref>
+* June 1st - '''Ninjas in Pyjamas''' part ways with [[THREAT]]. <ref name="-THREAT 2026">{{cite web|url=https://x.com/NIP/status/2061447987830644998|title=Today we're saying farewell to Björn 'THREAT' Pers, who has decided to move on to new challenges|date=2026-06-01|author='''Ninjas in Pyjamas'''}}</ref>
+* June 13th - '''Ninjas in Pyjamas''' bench [[cairne]]. <ref name="cairne bench">{{cite web|url=https://x.com/NIPCS/status/2065742483342995661|title=Today, we announce that @Cairne_cs has been moved to the bench and is allowed to explore new opportunities|date=2026-06-13|author='''Ninjas in Pyjamas'''}}</ref>
+* June 22nd - '''Ninjas in Pyjamas''' promote [[n0te]] from the [[Young Ninjas|academy team]] as a stand-in. <ref name="n0te stand-in">{{cite web|url=https://x.com/NIPCS/status/2069073099945877713|title=From Young Ninjas, the unstoppable clutch king is stepping up for the upcoming events|date=2026-06-22|author='''Ninjas in Pyjamas'''}}</ref>
+*June 25th - [[r1nkle]] is acquired by [[G2 Esports]]. <ref name="-r1nkle">{{cite web|url=https://x.com/NIPCS/status/2070153033766306200|title=Good luck on your next chapter @r1nkle1|date=2026-06-25|author='''Ninjas in Pyjamas'''}}</ref>
+*June 30th - '''Ninjas in Pyjamas''' release [[ewjerkz]]. <ref name="-ewjerkz">{{cite web|url=https://x.com/NIPCS/status/2071987674609541316|title=We've mutually decided to part ways with ewjerkz, who is now a free agent|date=2026-06-30|author='''Ninjas in Pyjamas'''}}</ref>
+*July 1st - [[cairne]] is acquired by [[Fnatic]]. <ref name="-cairne">{{cite web|url=https://x.com/NIPCS/status/2072321734326264033|title=Today marks the beginning of a new chapter for @cairne_cs|date=2026-07-01|author='''Ninjas in Pyjamas'''}}</ref>
+*August 31st - '''Ninjas in Pyjamas''' bench [[Snappi]]. <ref name="Snappi bench">{{cite web|url=https://x.com/NIPCS/status/2094372405892235408|title=UPDATE: Snappi and NIP have mutually agreed for Snappi to step down from the active roster and pass the torch to a new captain|date=2026-08-31|author='''Ninjas in Pyjamas'''}}</ref>
+*September 2nd - '''Ninjas in Pyjamas''' acquire [[Krimbo]] on loan from [[BIG]] until the end of the year. <ref name="Krimbo loan">{{cite web|url=https://x.com/NIPCS/status/2095119578619642287|title=We're delighted to welcome @KrimboCS to the team as our new IGL, on loan until the end of the year|date=2026-09-02|author='''Ninjas in Pyjamas'''}}</ref>
+*September 14th - '''Ninjas in Pyjamas''' bench [[n0te]] and acquire [[adamb]] from [[OG]] as his replacement. <ref name="n0te bench">{{cite web|url=https://x.com/NIPCS/status/2099532895677260285|title=With Adam stepping into the active lineup, @n0teCSGO has been moved to the bench|date=2026-09-14|author='''Ninjas in Pyjamas'''}}</ref><ref name="+adamb">{{cite web|url=https://x.com/NIPCS/status/2099528477284192351|title=Back in the black and yellow!|date=2026-09-14|author='''Ninjas in Pyjamas'''}}</ref>
+*October 1st - [[Snappi]] is acquired by [[HEROIC]]. <ref name="-snappi">{{cite web|url=https://heroic.gg/atc/snappi-returns-home-as-head-coach|title=Snappi returns home as Head Coach|date=2026-10-01|publisher=[[HEROIC]]}}</ref>
+}}
+
+==Player Roster==
+{{Tabs dynamic
+|name1={{GameNoLink/cs2}}&nbsp;CS2
+|name2={{GameNoLink/csgo}}&nbsp;CS:GO
+|name3={{GameNoLink/cs16}}&nbsp;CS
+|This=1
+
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=dk|id=sjuush|name=Rasmus Beck|joindate=2025-01-15 <ref name="nip 2025"/>}}
+|{{Person|flag=pl|id=xKacpersky|name=Kacper Gabara|joindate={{Abbr|2025-07-10|Was on loan from ENCE until 2026-04-01}} <ref name="arrozdoce bench xKacpersky loan"/><ref name="+xkacpersky"/>}}
+|{{Person|flag=dk|id=stavn|name=Martin Lund|joindate=2026-04-15 <ref name="+stavn"/>}}
+|{{Person|flag=de|id=Krimbo|team=big|igl=y|name=Karim Moussa|role=Loan|joindate=2026-09-02 <ref name="Krimbo loan"/>}}
+|{{Person|flag=se|id=adamb|name=Adam Ångström|joindate=2026-09-14 <ref name="+adamb"/>}}
+|{{Person|flag=se|id=Xizt|role=Coach|name=Richard Landström|joindate=2024-03-08 <ref name="Xizt Coach"/>}}
+}}
+
+===Inactive===
+{{Squad|status=inactive
+|{{Person|flag=be|id=n0te|name=Roman Hamze|joindate=2026-06-22 <ref name="n0te stand-in"/>|inactivedate=2026-09-14 <ref name="n0te bench"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=dk|id=Snappi|igl=y|name=Marco Pfeiffer|joindate=2025-01-15 <ref name="nip 2025"/>|inactivedate=2026-08-31 <ref name="Snappi bench"/>|leavedate=2026-10-01 <ref name="-snappi"/>|newteam=heroic|newrole=Coach}}
+|{{Person|flag=ua|id=cairne|name=Artem Mushynskyi|joindate=2026-01-11 <ref name="+cairne"/>|inactivedate=2026-06-13 <ref name="cairne bench"/>|leavedate=2026-07-01 <ref name="-cairne"/>|newteam=fnc}}
+|{{Person|flag=pt|id=ewjerkz|name=Michel Magalhães|joindate=2025-01-15 <ref name="nip 2025"/>|inactivedate=2025-12-11 <ref name="ewjerkz bench"/>|leavedate=2026-06-30 <ref name="-ewjerkz"/>|newteam=saw}}
+|{{Person|flag=ua|id=r1nkle|name=Artem Moroz|joindate=2024-04-02 <ref name="+r1nkle"/>|inactivedate=2026-04-15 <ref name="r1nkle bench"/>|leavedate=2026-06-25 <ref name="-r1nkle"/>|newteam=g2}}
+|{{Person|flag=pt|id=arrozdoce|name=Rafael Wing|joindate=2025-01-15 <ref name="nip 2025"/>|inactivedate=2025-07-10 <ref name="arrozdoce bench xKacpersky loan"/>|leavedate=2025-08-14 <ref name="-arrozdoce"/>|newteam=og}}
+|{{Person|flag=za|id=MisteM|name=Gareth Ries|igl=y|joindate=2024-09-11 <ref name="September 2024"/>|inactivedate=2025-01-15 <ref name="nip 2025"/>|leavedate=2025-03-11 <ref name="-MisteM 2025"/>|newteam=young ninjas}}
+|{{Person|flag=dk|id=k0nfig|name=Kristian Wienecke|joindate=2023-01-26 <ref name="hampus bench +k0nfig"/>|inactivedate=2024-02-19 <ref name="2024 changes"/>|leavedate=2025-03-04 <ref name="-k0nfig"/>|newteam=retired}}
+|{{Person|flag=fr|id=JACKZ|role=Stand-in|name=Audric Jug|joindate=2025-01-15 <ref name="nip 2025"/>|leavedate=2025-02-25 <ref name="-jackz"/>|newteam=fut esports}}
+|{{Person|flag=es|id=alex|igl=y|link=alex (Spanish player)|name=Alejandro Masanet|team=iberian soul|joindate=2023-11-03 <ref name="+alex"/>|inactivedate=2024-09-11 <ref name="September 2024"/>|leavedate=2025-02-04 <ref name="-alex"/>|newteam=iberian soul}}
+|{{Person|flag=se|id=maxster|name=Max Jansson|joindate=2024-03-24 <ref name="+maxster"/>|inactivedate=2024-12-10 <ref name="maxster bench"/>|leavedate=2025-02-03 <ref name="-maxster"/>|newteam=Eyeballers_(Counter-Strike_team)}}
+|{{Person|flag=se|id=isak|name=Isak Fahlén|joindate=2024-05-08 <ref name="+isak"/>|leavedate=2025-01-10 <ref name="-isak"/>|newteam=metizport}}
+|{{Person|flag=se|id=REZ|name=Fredrik Sterner|joindate=2017-06-12 <ref name="+REZ"/>|leavedate=2025-01-09 <ref name="-REZ"/>|newteam=gamerlegion}}
+|{{Person|flag=dk|id=es3tag|name=Patrick Hansen|joindate={{abbr|2021-11-17|Player was inactive from 2022-12-21 to 2023-10-24}} <ref name="+es3"/><ref name="es3 bench"/><ref name="hampus es3tag"/>|inactivedate=2024-02-19 <ref name="2024 changes"/>|leavedate=2024-10-17 <ref name="-es3tag"/>|newteam=}}
+|{{Person|flag=se|id=Brollan|team=mouz|role=Loan|name=Ludvig Brolin|joindate=2022-03-22 <ref name="+Brollan"/>|inactivedate=2023-10-28 <ref name="Brollan bench"/><ref name="brollan loan"/>|leavedate=2024-06-11 <ref name="-brollan"/>|newteam=mouz}}
+|{{Person|flag=ua|id=headtr1ck|name=Danyyl Valitov|joindate=2023-01-09 <ref name="+headtr1ck"/>|inactivedate=2024-02-19 <ref name="2024 changes"/>|leavedate=2024-04-05 <ref name="-headtr1ck"/>|newteam=b8}}
+|{{Person|flag=se|id=djL|role=Coach|name=Daniel Narancic|joindate=2022-01-14 <ref name="+djL"/>|leavedate=2024-02-19 <ref name="2024 changes"/>|newteam=talon|newrole=Coach}}
+|{{Person|flag=se|id=hampus|igl=y|name=Hampus Poser|joindate={{abbr|2020-05-19|Player was inactive from 2023-01-26 to 2023-06-14}} <ref name="+hampus"/><ref name="hampus bench +k0nfig"/><ref name="hampus back"/>|inactivedate=2023-10-24 <ref name="hampus es3tag"/>|leavedate=2023-12-27 <ref name="-hampus 2023"/>|newteam=bleed esports}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=il|id=sprayxd|role=Coach|team=nip|name=Daniel Kogan|for=Xizt|forname=Richard Landström|forflag=se|tournament={{LeagueIconSmall/custom|PGL Masters Bucharest 2025 icon allmode.png|link=PGL/2025/Masters}} [[PGL/2025/Masters|PGL Masters Bucharest 2025]] <ref>{{cite web|url=https://x.com/Xizt/status/1981663318415953921|title=We’re expecting our first baby soon|date=2025-10-24|author=[[Xizt]]}}</ref>}}
+{{Stand-in|flag=se|id=jocab|team=yn|name=Jacob Nerheden|for=maxster|forname=Max Jansson|forflag=se|tournament={{LeagueIconSmall/custom|Perfect World Shanghai Major 2024 European RMR icon allmode.png|link=Perfect World/Major/2024/Shanghai/Europe B}} [[Perfect World/Major/2024/Shanghai/Europe B|Perfect World Shanghai Major 2024: European RMR B]] <ref>{{cite web|url=https://x.com/Xizt/status/1854173598535028811|title=Hey guys!|date=2024-11-06|author=[[Xizt]]}}</ref><br>{{LeagueIconSmall/thunderpick}} [[Thunderpick/World_Championship/2024|Thunderpick World Championship 2024]]<br>{{LeagueIconSmall/elisa}} [[Elisa/Masters/2024|Elisa Masters Espoo 2024]] <ref>{{cite web|url=https://x.com/NIPCS/status/1845872266027950509|title=UPDATE: Due to an unforeseen health emergency, maxster will not be joining the team for #ElisaMasters Espoo 2024|date=2024-10-14|author='''Ninjas in Pyjamas'''}}</ref>}}
+{{Stand-in|flag=pl|id=xKacpersky|team=young ninjas|name=Kacper Gabara|for=REZ|forname=Fredrik Sterner|forflag=se|tournament={{LeagueIconSmall/esl pro league}} [[ESL/Pro_League/Season_19|ESL Pro League Season 19]] <ref name="esl19">{{cite_web|url=https://x.com/NIPCS/status/1783523611006886350|title=@XKacpersky is being flown in on short notice while our boy gets better|date=2024-04-25|author='''Ninjas in Pyjamas'''}}</ref>}}
+{{Stand-in|flag=il|id=BluePho3nix|team=young ninjas|name=Maoz Paz|tournament={{LeagueIconSmall/esl pro league}} [[ESL/Pro_League/Season_19|ESL Pro League Season 19]]<br>{{LeagueIconSmall/blast premier}} [[BLAST/Premier/2024/Spring/Showdown|BLAST Premier: Spring Showdown 2024]] <ref name="2024 changes"/>}}
+{{Stand-in|flag=se|id=jocab|team=young ninjas|name=Jacob Nerheden|for=REZ|forname=Fredrik Sterner|forflag=se|tournament={{LeagueIconSmall/blast premier}} [[BLAST/Premier/2024/Spring/Showdown|BLAST Premier: Spring Showdown 2024]] <ref name="blast acad">{{cite web|url=https://twitter.com/NIPCS/status/1765413947169980820|title=Update ahead of our match|date=2024-03-06|author='''Ninjas in Pyjamas'''}}</ref>}}
+{{Stand-in|flag=za|id=MisteM|team=young ninjas|name=Gareth Ries|for=alex|forlink=alex (Spanish player)|forname=Alejandro Masanet|forflag=es|tournament={{LeagueIconSmall/blast premier}} [[BLAST/Premier/2024/Spring/Showdown|BLAST Premier: Spring Showdown 2024]] <ref name="blast acad"/>}}
+{{Stand-in|flag=se|id=maxster|team=young ninjas|name=Max Jansson|tournament={{LeagueIconSmall/blast premier}} [[BLAST/Premier/2024/Spring/Showdown|BLAST Premier: Spring Showdown 2024]] <ref name="2024 changes"/>}}
+{{Stand-in|flag=se|id=Silence|team=young ninjas|name=Leo Ingvarsson|tournament={{LeagueIconSmall/blast premier}} [[BLAST/Premier/2024/Spring/Showdown|BLAST Premier: Spring Showdown 2024]] <ref name="2024 changes"/>}}
+{{Stand-in|flag=se|id=THREAT|role=Coach|team=ninjas in pyjamas 2021|name=Björn Pers|tournament={{LeagueIconSmall/blast premier}} [[BLAST/Premier/2024/Spring/Showdown|BLAST Premier: Spring Showdown 2024]] <ref name="2024 changes"/>}}
+{{Stand-in|flag=se|id=maxster|team=young ninjas|name=Max Jansson|for=alex|forflag=es|forlink=alex (Spanish player)|forname=Alejandro Masanet|tournament={{LeagueIconSmall/cs:go asia championships}} [[CS Asia Championships/2023|CS Asia Championships 2023]]}}
+{{Stand-in|flag=se|id=maxster|team=young ninjas|name=Max Jansson|tournament={{LeagueIconSmall/roobet}} [[Roobet_Cup/2023|Roobet Cup 2023]] <small>''(Day 2 onwards)''</small><br>{{LeagueIconSmall/thunderpick}} [[Thunderpick/World Championship/2023|Thunderpick World Championship 2023]] <small>''(Day 2 onwards)''</small>}}
+{{Stand-in|flag=se|id=maxster|team=young ninjas|name=Max Jansson|forflag=se|for=Brollan|forname=Ludvig Brolin|tournament={{LeagueIconSmall/roobet}} [[Roobet_Cup/2023|Roobet Cup 2023]] <small>''(Day 1)''</small><br>{{LeagueIconSmall/thunderpick}} [[Thunderpick/World Championship/2023|Thunderpick World Championship 2023]] <small>''(Day 1)''</small>}}
+}}
+
+|content2=
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=fi|id=Aleksib|name=Aleksi Virolainen|joindate=2022-09-08 <ref name="+Aleksib"/>|inactivedate=2023-06-14 <ref name="Aleksib bench"/>|leavedate=2023-06-30 <ref name="-Aleksib"/>|newteam=NAVI}}
+|{{Person|flag=se|id=Plopski|name=Nicolas Gonzalez|joindate=2019-06-19 <ref name="+Plopski"/>|inactivedate=2022-09-08 <ref name="Sep 2022"/>|leavedate=2023-01-13 <ref name="-Plopski"/>|newteam=GODSENT}}
+|{{Person|flag=dk|id=dev1ce|name=Nicolai Reedtz|joindate=2021-04-23 <ref name="+dev1ce"/>|inactivedate=2021-12-13 <ref name="dev1ce medical"/><ref name="dev1ce medical 2"/>|leavedate=2022-10-27 <ref name="-dev1ce"/> |newteam=Astralis}}
+|{{Person|flag=se|id=phzy|role=Stand-in|team=Young Ninjas 2021|name=Love Smidebrant|joindate=2021-12-13 <ref name="dev1ce medical"/><ref name="dev1ce medical 2"/>|leavedate=2022-03-15 <ref name="-phzy"/>|newteam=Young Ninjas}}
+|{{Person|flag=se|id=nawwk|name=Tim Jonasson|joindate={{abbr|2020-01-21|Player was on medical leave from 2020-09-16 to 2020-10-10}} <ref name="-f0rest +nawwk"/><ref name="nawwk inactive"/><ref name="nawwk active"/>|inactivedate=2021-04-23 <ref name="+dev1ce"/>|leavedate=2021-12-16 <ref name="-nawwk"/>|newteam=Apeks}}
+|{{Person|flag=se|id=THREAT|role=Coach|name=Björn Pers|joindate=2020-01-06 <ref name="-pita; THREAT HC"/>|leavedate=2021-12-12 <ref name="THREAT TD"/>|newteam=NIP|newrole=Technical Director}}
+|{{Person|flag=se|id=LNZ|role=Stand-in|team=Young Ninjas 2021|name=Linus Holtäng|joindate=2021-06-01 <ref name="-ztr +LNZ"/> |leavedate=2021-11-17 <ref name="+es3"/> |newteam=Young Ninjas}}
+|{{Person|flag=se|id=ztr|role=Stand-in|team=Young Ninjas 2021|name=Erik Gustafsson|joindate=2021-02-02 <ref name="NIP 2021"/>|leavedate=2021-06-01 <ref name="-ztr +LNZ"/>|newteam=Young Ninjas}}
+|{{Person|flag=se|id=twist|name=Simon Eliasson|joindate=2019-09-27 <ref name="+twist"/>|inactivedate=2021-02-02 <ref name="NIP 2021"/>|leavedate=2021-02-09 <ref name="-twist"/>|newteam=Lemondogs}}
+|{{Person|flag=se|id=Lekr0|igl=y|name=Jonas Olofsson|joindate=2018-06-05 <ref name="+Lekr0"/>|inactivedate=2020-05-19 <ref name="+hampus"/>|leavedate=2020-08-21 <ref name="-Lekr0"/>|newteam=North}}
+|{{Person|flag=se|id=f0rest|name=Patrik Lindberg|joindate=2012-08-10 <ref name="NiP 2012"/>|leavedate=2020-01-21 <ref name="-f0rest +nawwk"/><ref name="DIG 2020"/>|newteam=DIG}}
+|{{Person|flag=se|id=pita|role=Coach|name=Faruk Pita|joindate=2018-02-01 <ref name="-THREAT +pita"/>|leavedate=2020-01-06 <ref name="-pita; THREAT HC"/>|newteam=Copenhagen Flames|newrole=Coach}}
+|{{Person|flag=se|id=GeT_RiGhT|name=Christopher Alesund|joindate=2012-08-10 <ref name="NiP 2012"/>|leavedate=2019-09-26 <ref name="-GeT_RiGhT"/>|newteam=DIG}}
+|{{Person|flag=se|id=draken|role=Stand-in|name=William Sundin|link=Draken (William Sundin)|joindate=2019-03-11 <ref name="dennis inactive; +draken sub"/>|inactivedate=2019-04-10 <ref name="dennis active; draken sub bench"/>|leavedate=2019-07-15 <ref name="-draken sub"/>|newteam=Team Ancient}}
+|{{Person|flag=se|id=dennis|name=Dennis Edman|joindate={{abbr|2018-02-13|Player was inactive from 2019-03-11 to 2019-04-10}} <ref name="+dennis"/><ref name="dennis inactive; +draken sub"/><ref name="dennis active; draken sub bench"/>|inactivedate=2019-06-19 <ref name="+Plopski"/>|leavedate=2019-07-05 <ref name="-dennis"/>|newteam=GamerLegion}}
+|{{Person|flag=se|id=draken|name=William Sundin|link=Draken (William Sundin)|joindate=2017-03-13 <ref name="pyth bench; +draken"/>|leavedate=2018-06-17 <ref name="-draken"/>|newteam=FNC}}
+|{{Person|flag=se|id=Xizt|igl=y|name=Richard Landström|joindate=2012-08-10 <ref name="NiP 2012"/>|inactivedate=2018-02-13 <ref name="+dennis"/>|leavedate=2018-04-01 <ref name="-Xizt"/>|newteam=FaZe|newrole=Stand-in}}
+|{{Person|flag=se|id=THREAT|role=Coach|name=Björn Pers|joindate=2016-01-01 <ref name="+THREAT 2016"/>|leavedate=2018-02-01 <ref name="-THREAT +pita"/>|newteam=retired}}
+|{{Person|flag=se|id=friberg|name=Adam Friberg|joindate=2012-08-10 <ref name="NiP 2012"/>|leavedate=2017-07-31 <ref name="-friberg"/>|newteam=OpTic}}
+|{{Person|flag=se|id=pyth|name=Jacob Mourujärvi|joindate={{abbr|2015-12-29|Player was on medical leave from 2016-08-17 to 2016-11-06}} <ref name="+pyth"/><ref name="disco doplan stands in"/><ref name="NiP announce pyth return"/>|inactivedate=2017-03-13 <ref name="pyth bench; +draken"/>|leavedate=2017-05-19 <ref name="-pyth"/>|newteam=Enyoy}}
+|{{Person|flag=se|id=Maikelele|role=Stand-in|name=Mikail Bill|joindate=2016-08-30 <ref name="maikel stands in"/>|leavedate=2016-11-06 <ref name="NiP announce pyth return"/>|newteam=qwerty}}
+|{{Person|flag=fi|id=allu|name=Aleksi Jalli|joindate=2015-02-24 <ref name="+allu"/>|leavedate=2015-12-07 <ref name="-allu"/>|newteam=ENCE}}
+|{{Person|flag=fi|id=natu|role=Coach|name=Joona Leppänen|joindate=2015-04-27 <ref name="-pita +natu"/>|leavedate=2015-08-28 <ref name="-natu"/>|newteam=ENCE|newrole=Manager}}
+|{{Person|flag=se|id=pita|role=Coach|name=Faruk Pita|joindate=2014-08-13 <ref name="+pita 2014"/>|leavedate=2015-04-27 <ref name="-pita +natu"/>|newteam=CLG|newrole=Coach}}
+|{{Person|flag=se|id=Maikelele|name=Mikail Bill|joindate=2014-11-04 <ref name="+Maikelele"/>|leavedate=2015-03-18 <ref name="-Maikelele"/>|newteam=LGB}}
+|{{Person|flag=se|id=Fifflaren|name=Robin Johansson|joindate=2012-08-10 <ref name="NiP 2012"/>|leavedate=2014-11-03 <ref name="-Fifflaren"/>|newteam=retired}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=se|id=maxster|team=young ninjas 2021|name=Max Jansson|forflag=se|for=hampus|forname=Hampus Poser|tournament={{LeagueIconSmall/blast premier}} [[BLAST/Premier/2023/Spring/Groups|BLAST Premier: Spring Groups 2023]] <small>''(GS match #3 & Play-In)''</small> <ref>{{cite web|url=https://twitter.com/NIPCS/status/1618202053960138752|title=Update about our roster ahead of our match tonight|date=2023-01-25|author='''Ninjas in Pyjamas'''}}</ref>}}
+{{Stand-in|flag=dk|id=calc|role=Coach|team=ninjas in pyjamas 2021|name=Jonas Gundersen|for=djL|forflag=se|forname=Daniel Narancic|tournament={{LeagueIconSmall/global esports tour}} [[Global_Esports_Tour/2022/Dubai|Global Esports Tour Dubai 2022]] <small>''(vs. [[MOUZ]])''</small> <ref>{{cite web|url=https://twitter.com/NIPCS/status/1535601964192616451|title=Unfortunately, Daniel "@djLCSGO" Narancic tested positive for Covid-19 and therefore cannot stand behind the boys today in the Grand Final|date=2022-06-11|author='''Ninjas in Pyjamas'''}}</ref>}}
+{{Stand-in|flag=se|id=ztr|team=young ninjas 2021|name=Erik Gustafsson|forflag=se|for=hampus|forname=Hampus Poser|tournament={{LeagueIconSmall/global esports tour}} [[Global_Esports_Tour/2022/Dubai|Global Esports Tour Dubai 2022]] <ref>{{cite web|url=https://www.hltv.org/news/33986/ztr-to-replace-hampus-for-global-esports-tour-dubai|title=ztr to replace hampus for Global Esports Tour Dubai|date=2022-06-07|publisher=[[HLTV]]|author=[[mitsxha]]}}</ref><br>{{LeagueIconSmall/intel extreme masters 2022}} [[Intel_Extreme_Masters/Season_XVII/Dallas|IEM Dallas 2022]] <ref>{{cite web|url=https://twitter.com/NIPCS/status/1530535368185065476|title=He's back!|date=2022-05-28|author='''Ninjas in Pyjamas'''}}</ref>}}
+{{Stand-in|flag=se|id=phzy|team=young ninjas 2021|name=Love Smidebrant|tournament={{LeagueIconSmall/esl pro league 2019 new}} [[ESL/Pro_League/Season 15|ESL Pro League Season 15]] <small>''(Playoffs)''</small>}}
+{{Stand-in|flag=dk|id=calc|role=Coach|team=ninjas in pyjamas 2021|name=Jonas Gundersen|tournament={{LeagueIconSmall/blast premier gold}} [[BLAST/Premier/2021/World_Final|BLAST Premier: World Final 2021]] <ref name="dev1ce medical"/>}}
+{{Stand-in|flag=se|id=phzy|team=young ninjas 2021|name=Love Smidebrant|forflag=dk|for=dev1ce|forname=Nicolai Reedtz|tournament={{LeagueIconSmall/intel extreme masters 2020}} [[IEM Winter 2021]] <small>''(vs. [[G2 Esports|G2]], [[Team Vitality|VIT]])''</small> <ref>{{cite web|url=https://twitter.com/NIPCS/status/1469381973563093002|title=Last minute roster update: @dev1ce has been feeling unwell for the past day and has been advised by the doctor to rest and recover|date=2021-12-10|author='''Ninjas in Pyjamas'''}}</ref>}}
+{{Stand-in|flag=dk|id=calc|role=Coach|team=ninjas in pyjamas 2021|name=Jonas Gundersen|forflag=se|for=THREAT|forname=Björn Pers|tournament={{LeagueIconSmall/blast premier}} [[BLAST/Premier/2021/Fall/Groups|BLAST Premier: Fall Groups 2021]] <ref>{{cite web|url=https://www.hltv.org/news/32405/nip-coo-to-step-in-for-threat-at-blast-premier-fall-groups|title=NIP COO to step in for THREAT at BLAST Premier Fall Groups|date=2021-09-19|author=[[Professeur]]|publisher=[[HLTV]]}}</ref>}}
+{{Stand-in|flag=se|id=THREAT|team=ninjas in pyjamas 2017|name=Björn Pers|forflag=se|for=nawwk|forname=Tim Jonasson|tournament={{LeagueIconSmall/epl}} [[ESL/Pro League/Season 12/Europe|ESL Pro League Season 12: Europe]] <small>''(vs. [[FaZe Clan|FaZe]], [[Fnatic|FNC]])''</small>}}
+{{Stand-in|flag=se|id=Golden|team=cloud9 orig|name=Maikil Selim|forflag=se|for=Plopski|forname=Nicolas Gonzalez|tournament={{LeagueIconSmall/starladder major}} [[StarLadder/2019/Major|StarLadder Berlin Major 2019]]}}
+{{Stand-in|flag=se|id=pita|team=ninjas in pyjamas 2017|name=Faruk Pita|forflag=se|for=dennis|forname=Dennis Edman|tournament={{LeagueIconSmall/dreamhack masters}} [[DreamHack/2019/Dallas|DreamHack Masters Dallas 2019]]}}
+{{Stand-in|flag=ru|id=flamie|team=natus vincere orig|name=Egor Vasilyev|forflag=se|for=friberg|forname=Adam Friberg|tournament={{LeagueIconSmall/ecs}} [[Esports_Championship_Series/Season_3/Europe|ECS Season 3 - Europe]] <small>''(vs. [[G2 Esports|G2]])''</small>}}
+{{Stand-in|flag=ua|id=s1mple|team=natus vincere orig|name=Oleksandr Kostyliev|forflag=se|for=f0rest|forname=Patrik Lindberg|tournament={{LeagueIconSmall/ecs}} [[Esports_Championship_Series/Season_3/Europe|ECS Season 3 - Europe]] <small>''(vs. [[G2 Esports|G2]])''</small>}}
+{{Stand-in|flag=se|id=freddieb|name=Fredrik Buö|team=epsilon|forflag=se|for=friberg|forname=Adam Friberg|tournament={{LeagueIconSmall/ecs}} [[Esports_Championship_Series/Season_2/Europe|ECS Season 2 - Europe]]}}
+{{Stand-in|flag=se|id=disco doplan|name=Joakim Gidetun|team=epsilon|forflag=se|for=pyth|forname=Jacob Mourujärvi|tournament={{LeagueIconSmall/esl pro league 2016}} [[ESL/Pro League/Season 4/Europe/Week 1-4|ESL Pro League Season 4 - Europe]] <small>''(Week 1, 2)''</small> <ref name="disco doplan stands in"/>}}
+{{Stand-in|flag=se|id=THREAT|name=Björn Pers|team=ninjas in pyjamas 2012|forflag=se|for=pyth|forname=Jacob Mourujärvi|tournament={{LeagueIconSmall/mlg}} [[MLG/2016/Columbus|MLG Major Championship: Columbus 2016]]}}
+{{Stand-in|flag=se|id=Delpan|name=Marcus Larsson|forflag=se|for=Maikelele|forname=Maikel Bill|tournament={{LeagueIconSmall/e-frag}} [[King of Majors]]}}
+}}
+
+|content3=
+===Former===
+{{Squad|status=former|title=2005-2007 Squad
+|{{Person|flag=se|id=walle|name=Dennis Wallenberg|joindate=2005-05-28 <ref name="+walle"/>|leavedate=2007-08-30|newteam=SK}}
+|{{Person|flag=se|id=Tentpole|name=Kristoffer Nordlund|joindate=2007-03-14 <ref name="+face +Tentpole"/>|leavedate=2007-08-30|newteam=SK}}
+|{{Person|flag=se|id=face|name=Johan Klasson|joindate=2007-03-14 <ref name="+face +Tentpole"/>|leavedate=2007-08-30|newteam=MYM}}
+|{{Person|flag=se|id=GeT_RiGhT|name=Christopher Alesund|joindate=2007-08-14 <ref name="+GTR"/>|leavedate=2007-08-30|newteam=SK}}
+|{{Person|flag=se|id=HeatoN|role=Coach|name=Emil Christensen|joindate=2007-08-14 <ref name="+GTR"/>|leavedate=2007-08-30|newteam=Stockholm Magnetik|newrole=Manager}}
+}}
+
+{{Squad|status=former|title=Former Players
+|{{Person|flag=se|id=miniwalle|name=Jonathan Wallenberg|joindate=2007-01-17 <ref name="NiP 2007"/>|leavedate=2007-08-14 <ref name="+GTR"/>|newteam=retired}}
+|{{Person|flag=se|id=HeatoN|igl=y|name=Emil Christensen|joindate=2007-01-17 <ref name="NiP 2007"/>|leavedate=2007-08-14 <ref name="+GTR"/>|newteam=NiP|newrole=Coach}}
+|{{Person|flag=se|id=Bullen|name=Björn Wall|joindate=2007-01-17 <ref name="NiP 2007"/>|leavedate=2007-03-14 <ref name="+face +Tentpole"/>|newteam=retired}}
+|{{Person|flag=no|id=KF3|name=Øyvind Magnestad|joindate=2007-01-17 <ref name="NiP 2007"/>|leavedate=2007-03-14 <ref name="+face +Tentpole"/>|newteam=Team Convention}}
+|{{Person|flag=se|id=ins|name=Oskar Holm|joindate=2005-06-15 <ref name="+zet +ins"/>|leavedate=2007-01-17 <ref name="NiP 2007"/>|newteam=FNC}}
+|{{Person|flag=se|id=zet|name=Marcus Sundström|joindate=2005-06-15 <ref name="+zet +ins"/>|leavedate=2007-01-12 <ref name="-zet"/>|newteam=coL}}
+|{{Person|flag=se|id=RobbaN|name=Robert Dahlström|joindate=2006-03-06 <ref name="+RobbaN 2006"/>|leavedate=2007-01-08 <ref name="-SpawN -RobbaN"/>|newteam=SK}}
+|{{Person|flag=se|id=SpawN|name=Abdisamad Mohamed|role=Stand-in|joindate=2006-08-14 <ref name="+SpawN 2006"/>|leavedate=2007-01-08 <ref name="-SpawN -RobbaN"/>|newteam=SK}}
+|{{Person|flag=se|id=Niko|link=niko (Swedish player)|name=Niklas Johansson|joindate=2007-??-??|leavedate=2007-??-??|newteam=begrip}}
+|{{Person|flag=se|id=HeatoN|igl=y|name=Emil Christensen|joindate=2005-01-01 <ref name="NiP 2005"/>|leavedate=2006-08-14 <ref name="+SpawN 2006"/>|newteam=NiP}}
+|{{Person|flag=se|id=Potti|name=Tommy Ingemarsson|joindate=2005-01-01 <ref name="NiP 2005"/>|leavedate=2006-03-06 <ref name="+RobbaN 2006"/>|newteam=retired}}
+|{{Person|flag=se|id=vilden|name=Christian Lidström|joindate=2005-02-24 <ref name="+vilden"/>|leavedate=2005-05-26 <ref name="Four leave NiP"/>|newteam=SK}}
+|{{Person|flag=se|id=ahl|name=Michael Korduner|joindate=2005-01-01 <ref name="NiP 2005"/>|leavedate=2005-05-26 <ref name="Four leave NiP"/>|newteam=SK}}
+|{{Person|flag=se|id=Hyper|link=Hyper (Swedish player)|name=Daniel Kuusisto|joindate=2005-01-01 <ref name="NiP 2005"/>|leavedate=2005-05-26 <ref name="Four leave NiP"/>|newteam=Raw Gaming}}
+|{{Person|flag=se|id=SpawN|name=Abdisamad Mohamed|joindate=2005-01-01 <ref name="NiP 2005"/>|leavedate=2005-05-26 <ref name="Four leave NiP"/>|newteam=SK}}
+|{{Person|flag=se|id=fisker|name=Christer Eriksson|joindate=2005-01-01 <ref name="NiP 2005"/>|leavedate=2005-04-10|newteam=NoA}}
+}}
+
+
+{{Squad|status=former|title=2001-2002 Squad
+|{{Person|flag=se|id=Potti|name=Tommy Ingemarsson|joindate=2001-??-??|leavedate=2002-06-14 <ref name="-nip 2002"/>|newteam=SK}}
+|{{Person|flag=se|id=HeatoN|igl=y|name=Emil Christensen|joindate=2001-??-??|leavedate=2002-06-14 <ref name="-nip 2002"/>|newteam=SK}}
+|{{Person|flag=no|id=XeqtR|name=Jørgen Johannessen|joindate=2002-01-09 <ref name="+XeqtR2"/>|leavedate=2002-06-14 <ref name="-nip 2002"/>|newteam=sk}}
+|{{Person|flag=se|id=ScreaM|link=ScreaM (Swedish player)|name=Patrick Roth|joindate=2002-04-15 <ref name="+ScreaM +Dracula"/>|leavedate=2002-06-14 <ref name="-nip 2002"/>|newteam=Nordic Division}}
+|{{Person|flag=se|id=Dracula|name=Issa Chebaro|joindate=2002-04-15 <ref name="+ScreaM +Dracula"/>|leavedate=2002-06-14 <ref name="-nip 2002"/>|newteam=}}
+}}
+
+{{Squad|status=former|title=Former Players
+|{{Person|flag=se|id=Medion|name=Erik Engström|joindate=2000-??-??|leavedate=2002-??-?? |newteam=Kompaniet}}
+|{{Person|flag=se|id=Tootzi|name=Christoffer Olsson|joindate=2001-??-??|leavedate=2002-??-??|newteam=antiheroclan}}
+|{{Person|flag=no|id=XeqtR|name=Jørgen Johannessen|joindate=2001-??-??|leavedate=2001-09-24 <ref name="-XeqtR"/>|newteam=mtw}}
+|{{Person|flag=se|id=ahl|name=Michael Korduner|joindate=2001-??-??|leavedate=2002-05-16|newteam=SK}}
+|{{Person|flag=se|id=Hyb|name=Johan Carlund|joindate=2001-??-??|leavedate=2002-04-12 <ref name="-Hyb"/>|newteam=GameOnline}}
+|{{Person|flag=se|id=Vesslan|name=Johan Ryman|joindate=2001-??-??|leavedate=2002-02-21 <ref name="-vesslan"/>|newteam=Nordic Division}}
+}}
+
+
+{{Squad|status=former |title=2000 Squad
+|{{Person|flag=se|id=Potti|name=Tommy Ingemarsson|joindate=2000-??-??|leavedate=2000-11-15|newteam=Eyeballers_(Counter-Strike_team)}}
+|{{Person|flag=se|id=Tootzi|name=Christoffer Olsson|joindate=2000-??-??|leavedate=2000-11-15|newteam=Eyeballers_(Counter-Strike_team)}}
+|{{Person|flag=se|id=Medion|name=Erik Engström|joindate=2000-??-??|leavedate=2000-11-15|newteam=Eyeballers_(Counter-Strike_team)}}
+|{{Person|flag=se|id=Pk|name=|joindate=2000-??-??|leavedate=2000-11-15|newteam=Eyeballers_(Counter-Strike_team)}}
+|{{Person|flag=se|id=Kuros|name=|joindate=2000-??-??|leavedate=2000-11-15|newteam=Eyeballers_(Counter-Strike_team)}}
+|{{Person|flag=se|id=Cogline|name=Alexis Wicen|joindate=2000-??-??|leavedate=2000-11-15|newteam=Eyeballers_(Counter-Strike_team)}}
+|{{Person|flag=se|id=Ammis|name=Anders Lindström|joindate=2000-??-??|leavedate=2000-11-15|newteam=Eyeballers_(Counter-Strike_team)}}
+|{{Person|flag=se|id=Bullet|name=Björn Kornelind|joindate=2000-??-??|leavedate=2000-11-15|newteam=Eyeballers_(Counter-Strike_team)}}
+|{{Person|flag=se|id=Kulspruta|name=Anders Hermansson|joindate=2000-??-??|leavedate=2000-11-15|newteam=Eyeballers_(Counter-Strike_team)}}
+|{{Person|flag=se|id=Hyb|name=Johan Carlund|joindate=2000-10-01|leavedate=2000-11-15|newteam=Eyeballers_(Counter-Strike_team)}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=no|id=|name=Hicham Chahine|role={{abbr|CEO|Chief Executive Officer}}|joindate=2016-06-??}}
+|{{Person|flag=se|id=|name=Majeli Christensen|role={{abbr|CFO|Chief Financial Officer}}|joindate=2021-??-??}}
+|{{Person|flag=uk|id=GrantR|name=Grant Rousseau|role={{abbr|COO|Chief Operating Officer}}|joindate=2025-10-02 <ref>{{cite web|url=https://x.com/NIP/status/1973705075001291141|title=NIP welcomes @GrantRous as our new COO of Esports!|date=2025-10-02|author='''Ninjas in Pyjamas'''}}</ref>}}
+|{{Person|flag=au|id=David McGowan|link=wikipedia:David_McGowan (rower)|name=David McGowan|role=Performance Manager|joindate=2021-02-02 <ref name="NIP 2021"/>}}
+|{{Person|flag=se|id=Jed|manager=y|name=Robin Jedhammar|role=Senior Team Manager|joindate=2019-02-15}}
+|{{Person|flag=uk|id=Anthony Graham|name=Anthony Graham|role=Team Operations Manager|manager=true|joindate=2026-04-28 <ref>{{cite_web|url=https://x.com/anthonygraham0/status/2049072342551158978|title=Extremely excited to share I've joined @NIP as Team Operations Manager|date=2026-04-28|author=[[Anthony Graham]]}}</ref>}}
+|{{Person|flag=de|id=DuDe|name=Dustin Großmann|role=Assistant Coach|joindate=2026-04-15 <ref name="DuDe assistant"/>}}
+|{{Person|flag=se|id=f0rest|name=Patrik Lindberg|role=Brand Ambassador, Content Creator|joindate=2024-11-08 <ref>{{cite web|url=https://nip.gl/pages/welcome-back-f0rest|title=Welcome back, f0rest!|date=2024-11-08|publisher='''Ninjas in Pyjamas'''}}</ref>}}
+|{{Person|flag=au|id=LBP|link=rocketleague:LBP|name=Lachlan Parker|role=Performance Coach|joindate=2025-11-17 <ref name="LBP">{{inside source}}</ref>}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=fi|id=Lindac|name=Linda Rahko|role=Team Manager|joindate=2025-01-15 <ref>{{cite_web|url=https://x.com/lindarahko/status/1879570951207268397|title=this team needs a manager right?|date=2025-01-15|author=[[Linda Rahko]]}}</ref>|leavedate=2026-10-13 <ref>{{cite_web|url=https://x.com/lindarahko/status/2109979320194384156|title=It’s time to close a chapter in my life|date=2026-10-13|author=[[Linda Rahko]]}}</ref>}}
+|{{Person|flag=se|id=THREAT|name=Björn Pers|role=General Manager|joindate=2023-09-28 <ref name="THREAT GM"/>|leavedate=2026-06-01 <ref name="-THREAT 2026"/>}}
+|{{Person|flag=dk|id=Robl|name=Troels Robl|role=Director of Performance|joindate=2022-08-10 <ref>{{cite web|url=https://twitter.com/NIP/status/1557381288612478977|title=The trifecta is complete!|date=2022-08-10|author='''Ninjas in Pyjamas'''}}</ref>|leavedate=2026-04-15 <ref name="-sprayxd"/>}}
+|{{Person|flag=il|id=sprayxd|name=Daniel Kogan|role=Assistant Coach|joindate=2024-09-11 <ref name="September 2024"/>|leavedate=2026-04-15 <ref name="-sprayxd"/>|newteam=biga|newrole=Coach}}
+|{{Person|flag=de|id=DuDe|name=Dustin Großmann|role=Analyst|joindate=2025-10-17 <ref name="dude"/>|leavedate=2026-04-15 <ref name="DuDe assistant"/>|newteam=nip|newrole=Assistant Coach}}
+|{{Person|flag=se|id=|name=Erik Wendel|role=Director of Esports|joindate=2023-09-28 <ref name="THREAT GM"/>|leavedate=2025-05-19 <ref>{{cite web|url=https://x.com/ErikWendel/status/1924501014586986765|title=Today, I’m announcing that I’ve decided to leave NIP|date=2025-05-19|author=[[Erik Wendel]]}}</ref>}}
+|{{Person|flag=de|id=Seda|name=Seda Balgün|role=Team Manager|manager=true|joindate=2024-02-08 <ref name="seda"/>|leavedate=2025-01-??}}
+|{{Person|flag=se|id=slap|name=Fredrik Junbrant|role={{Abbr/TBD}}|joindate=2024-09-11 <ref name="September 2024"/>|leavedate=2024-??-??}}
+|{{Person|flag=se|id=slap|name=Fredrik Junbrant|role=Assistant Coach|joindate=2024-05-01 <ref name="+slap"/>|leavedate=2024-09-11 <ref name="September 2024"/>|newteam=nip|newrole={{Abbr/TBD}}}}
+|{{Person|flag=dk|id=haste|name=Thomas Dyrensborg|role=Analyst|joindate=2023-04-18 <ref name="+haste"/>|leavedate=2024-02-19 <ref name="2024 changes"/>}}
+|{{Person|flag=it|id=Philip|link=Philip (Italian manager)|name=Philip Caserta|role=Team Manager|manager=true|joindate=2022-08-?? <ref>{{cite web|url=https://www.linkedin.com/in/phcaserta/|title=Philip Caserta - Team Manager|date=2022-08-??|author='''Philip Caserta'''}}</ref>|leavedate=2024-01-?? <ref>{{cite web|url=https://www.linkedin.com/in/phcaserta/|title=Philip Caserta - Team Manager|date=2024-01-??|author='''Philip Caserta'''}}</ref>}}
+|{{Person|flag=dk|id=calc|name=Jonas Gundersen|role={{abbr|COO|Chief Operating Officer}}|joindate=2020-01-01 <ref>{{cite web|url=https://esportsobserver.com/jonas-gundersen-coo-nip|title=Ninjas in Pyjamas Appoints New COO, Establishes Stockholm Headquarters|date=2020-01-02|author=[[Graham Ashton]]|publisher=[[The Esports Observer]]}}</ref>|leavedate=2024-02-05 <ref>{{cite web|url=https://www.linkedin.com/feed/update/urn:li:activity:7160180268576694273/|title=I am leaving Ninjas in Pyjamas to start my next venture!|date=2024-02-05|author=[[calc]]}}</ref>|newteam=astralis|newrole=CEO}}
+|{{Person|flag=se|id=|name=Erik Wendel|role=Director of Team Operations|joindate=2021-08-18 <ref>{{cite web|url=https://twitter.com/ErikWendel/status/1427653113335492615|title=NEWS|date=2021-08-17|author=[[Erik Wendel]]}} </ref>|leavedate=2023-09-28 <ref name="THREAT GM"/>|newteam=nip|newrole=Director of Esports}}
+|{{Person|flag=se|id=THREAT|name=Björn Pers|role=Technical Director|joindate=2021-12-12 <ref name="THREAT TD"/>|leavedate=2022-12-30 <ref name="-THREAT"/>|newteam=nip|newrole=General Manager}}
+|{{Person|flag=se|id=JAEGARN|name=Fredrik Andersson|role=Assistant Coach|joindate=2021-02-02 <ref name="NIP 2021"/>|leavedate=2022-??-??}}
+|{{Person|flag=ca|id=mahone|name=Danny Hsieh|role=Analyst|joindate=2020-11-13 <ref name="+mahone"/>|leavedate=2021-12-31 <ref name="-mahone"/>}}
+|{{Person|flag=uy|id=MartinRGB|name=Martin Poggio|role=Content Creator|joindate=2021-04-02 <ref> {{cite web|url=https://twitter.com/NIPCS/status/1377950750958051333|title=IT'S OFFICIAL! THE FIRST EVER PRO CASE OPENER IN CSGO!|author='''Ninjas in Pyjamas'''|date=2021-04-02}} </ref> |leavedate=2021-08-?? <ref>{{inside source|source=MartinRGB}}</ref>|newteam=}}
+|{{Person|flag=se|id=|name=Casey Al-kaisy|role={{abbr|CMO|Chief Marketing Officer}}|joindate=2019-02-15|leavedate=2020-02-?? <ref>{{inside source|source=Kameeleon}}</ref>|newteam=}}
+|{{Person|flag=se|id=THREAT|name=Björn Pers|role=Assistant Coach|joindate=2019-10-18 <ref name="+THREAT 2019"/>|leavedate=2020-01-06 <ref name="-pita; THREAT HC"/>|newteam=NiP|newrole=Coach}}
+|{{Person|flag=se|id=|name=Jens Hofer|role=Sports Psychologist|joindate=2017-??-??|leavedate=2019-01-28 <ref>{{cite web|url=https://twitter.com/jensmhofer/status/1089972487440531466|date=2019-01-28|title=I have decided to move on from NIP and would like to thank everyone at the organization for taking me in and giving me the opportunity to be a part of the Ninjas in Pyjamas!|author=[[Jens Hofer]]}}</ref>|newteam=FNC|newrole=Sports Psychologist}}
+|{{Person|flag=se|id=HeatoN|name=Emil Christensen|role=Manager|joindate=2012-08-10|leavedate=2018-10-10|newteam=godsent |newrole=co-CEO}}
+|{{Person|flag=se|id=yzn|name=Yacine Laghmari|role=Content Creator|joindate=2015-??-??|leavedate=2016-??-??|newteam=GrabbarnaGrus}}
+|{{Person|flag=se|id=|name=Patric Jönsson|role=Interim {{abbr|CEO|Chief Executive Officer}}|joindate=2015-??-??|leavedate=2016-??-??}}
+|{{Person|flag=se|id=per|name=Per Lilliefelth|role={{abbr|CEO|Chief Executive Officer}}|joindate=2013-??-??|leavedate=2015-11-09}}
+|{{Person|flag=se|id=BUDAK|name=Anton Budak|role=Manager|joindate=2012-08-10|leavedate=2015-??-??}}
+|{{Person|flag=se|id=Fiskoo|name=Niklas Fischier|role={{abbr|CEO|Chief Executive Officer}}|joindate=2012-08-10|leavedate=2014-03-22}}
+|{{Person|flag=se|id=|name=Andreas Waleij|role={{abbr|CEO|Chief Executive Officer}}|joindate=|leavedate=}}
+|{{Person|flag=uk|id=Radical|name=James Henderson|role=Head of Staff|joindate=|leavedate=}}
+|{{Person|flag=se|id=|name=Peter Hedlund|role={{abbr|CEO|Chief Executive Officer}}|joindate=|leavedate=2006-12-05 <ref>{{cite web|url=https://www.hltv.org/n/376|date=2006-12-05|title=NiP confirms CEOs departure|author=[[Martin]]|publisher=[[HLTV]]}}</ref>}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=Ninjas in Pyjamas}}
+|name2=Recent Matches|content2={{Team recent matches table|team=Ninjas in Pyjamas}}
+}}
+
+==Trivia==
+*Was a founding member of [[G7 Teams]], a now defunct association of professional esports teams. <ref>{{cite web|url=https://web.archive.org/web/20070801231945/http://www.g7teams.com/pr/2006-08-08_g7teams_forms.pdf|title=G7 MISSION STATMENT|author=[[G7 Teams]]|date=2006-08-08}}</ref>
+*Hold the record for the most finals played and most consecutive finals played at [[Majors|''CS:GO'' Majors]] with 5, doing so at [[DreamHack Winter 2013]], [[ESL Major Series One: Katowice 2014|EMS One: Katowice 2014]], [[ESL One: Cologne 2014]], [[DreamHack Winter 2014]] and [[ESL One: Katowice 2015]].
+*Most [[Majors|Major]] finals lost at 4.
+**Tied with [[Natus Vincere]] and [[FaZe]].
+*Hold the record for the [[List_of_Longest_LAN_winning_streaks|longest map win streak on LAN with 87]], doing so from September 2012 to April 2013, when it was broken by [[Virtus.pro]].
+*Are the first organization to win a big ''[[CS:GO]]'' event with a stand-in, doing so with [[Maikelele]] at [[StarLadder i-League StarSeries Season 2]].
+*Has the longest map win streak in [[CS:GO]] and [[CS2]] Big Events history with 34, doing so from November 2012 to November 2013, when it was broken by [[LGB eSports]]. <ref>{{cite web|url=https://x.com/HLTVorg/status/2036001034628132915|title=This team just can't stop chasing records|author=[[HLTV]]|date=2026-03-23}}</ref> 
+*At times have had unexpected event runs and wins. Such runs have been coined by analyst Duncan "[[Thorin]]" Shields and later collectively adopted by the community as "NiP Magic".
+*Have a team song titled "Standing When It All Falls Down" by [[:wikipedia:John De Sohn|John De Sohn]] featuring [[Roshi]]. <ref>{{cite web|url=https://youtu.be/OCBJPbwJj30|title=IEM Oakland 2016 Aftermovie (Official NiP Team Song by John De Sohn)|author=[[:wikipedia:John De Sohn|John De Sohn]]|publisher='''Ninjas in Pyjamas'''|date=2017-02-11}}</ref>
+
+==Gallery==
+===Rosters===
+====''Counter-Strike 2''====
+<gallery mode="packed-hover" heights="200px">
+NIP at Journey Autumn 2026.jpg|Ninjas in Pyjamas upon winning [[Journey/2026/Autumn|Journey Autumn 2026]]<br><small>From left to right:</small><br>[[sjuush]] · [[Krimbo]] · [[adamb]] · [[stavn]] · [[xKacpersky]] · [[Xizt]]
+Ninjas in Pyjamas at Esports World Cup 2026.jpg|Ninjas in Pyjamas at [[Esports World Cup/2026|Esports World Cup 2026]]<br><small>From left to right:</small><br>[[stavn]] · [[xKacpersky]] · [[sjuush]] · [[Snappi]] · [[n0te]]
+NIP at Stake Ranked Episode 2.jpg|Ninjas in Pyjamas upon winning [[Stake Ranked/Episode 2|Stake Ranked Episode 2]]<br><small>From left to right:</small><br>[[stavn]] · [[sjuush]] · [[xKacpersky]] · [[Snappi]] · [[cairne]] · [[Xizt]]
+NIP at Stake Ranked Episode 1.jpg|Ninjas in Pyjamas at [[Stake Ranked/Episode 1|Stake Ranked Episode 1]]<br><small>From left to right:</small><br>[[r1nkle]] · [[cairne]] · [[sjuush]] · [[xKacpersky]] · [[Snappi]] · [[Xizt]]
+NIP at Roman Imperium Cup III.jpg|Ninjas in Pyjamas upon winning [[Roman Imperium Cup/3|Roman Imperium Cup III]]<br><small>From left to right:</small><br>[[Snappi]] · [[sjuush]] · [[xKacpersky]] · [[maden]] · [[Xizt]] · [[r1nkle]]
+</gallery>
+
+====''Global Offensive''====
+<gallery mode="packed-hover" heights="200px">
+NIP at Antwerp Major 2022 EU RMR.jpg|Ninjas in Pyjamas at [[PGL/2022/Antwerp/Europe B|PGL Major Antwerp 2022: European RMR B]]<br><small>From left to right:</small><br>[[djL]] · [[Plopski]] · [[REZ]] · [[Brollan]] · [[hampus]] · [[es3tag]]
+NIP @ IEM Fall 2021 EU.jpg|Ninjas in Pyjamas upon winning [[IEM Fall 2021: Europe]]<br><small>From left to right:</small><br>[[THREAT]] · [[Plopski]] · [[dev1ce]] · [[LNZ]] · [[hampus]] · [[REZ]]
+NIP @ BLAST Premier Fall Groups 2021.jpg|Ninjas in Pyjamas at a [[BLAST/Premier/2021/Fall/Groups|BLAST Premier: Fall Groups 2021]] content day<br><small>From left to right:</small><br>[[REZ]] · [[dev1ce]] · [[LNZ]] · [[Plopski]] · [[hampus]]
+NiP in June 2020.jpg|Ninjas in Pyjamas in June 2020<br><small>From left to right:</small><br>[[THREAT]] · [[Plopski]] · [[twist]] · [[REZ]] · [[nawwk]] · [[hampus]]
+NiP @ IEM Katowice 2020.jpg|Ninjas in Pyjamas at [[IEM Katowice 2020]]<br><small>From left to right:</small><br>[[nawwk]] · [[Plopski]] · [[Lekr0]] · [[REZ]] · [[twist]]
+NiP in September 2019.jpg|Ninjas in Pyjamas in September 2019<br><small>From left to right:</small><br><small>(top)</small> [[Lekr0]] · [[Plopski]] · [[f0rest]]<br><small>(bottom)</small> [[REZ]] · [[pita]] · [[twist]]
+NiP @ SL Major Berlin 2019.jpg|Ninjas in Pyjamas at the [[StarLadder/2019/Major|StarLadder Major Berlin 2019]]<br><small>From left to right:</small><br>[[Lekr0]] · [[REZ]] · [[f0rest]] · [[Golden]] · [[GeT_RiGhT]]
+NiP @ ESL One Cologne 2019.jpg|Ninjas in Pyjamas at [[ESL/One/2019/Cologne|ESL One: Cologne 2019]]<br><small>From left to right:</small><br>[[Lekr0]] · [[f0rest]] · [[GeT_RiGhT]] · [[Plopski]] · [[REZ]]
+NiP @ BLAST PS Madrid 2019.jpg|Ninjas in Pyjamas at [[BLAST/Pro_Series/2019/Madrid|BLAST Pro Series: Madrid 2019]]<br><small>From left to right:</small><br><small>(top)</small> [[f0rest]] · [[Lekr0]]<br><small>(bottom)</small> [[REZ]] · [[GeT_RiGhT]] · [[dennis]]
+NiP Cologne 2018.jpg|Ninjas in Pyjamas at [[ESL/One/2018/Cologne|ESL One: Cologne 2018]]<br><small>From left to right:</small><br>[[REZ]] · [[GeT_RiGhT]] · [[f0rest]] · [[Lekr0]] · [[dennis]]
+NiP Dallas 2018.jpg|Ninjas in Pyjamas at [[ESL/Pro_League/Season_7/Finals|ESL Pro League Season 7 - Finals]]<br><small>From left to right:</small><br>[[REZ]] · [[f0rest]] · [[GeT_RiGhT]] · [[draken (William Sundin)|draken]] · [[dennis]]
+NiP ELEAGUE CS-GO Premier 2017.jpeg|Ninjas in Pyjamas at [[ELEAGUE/2017/Premier|ELEAGUE CS:GO Premier 2017]]<br><small>From left to right:</small><br>[[draken (William Sundin)|draken]] · [[GeT_RiGhT]] · [[Xizt]] · [[f0rest]] · [[REZ]]
+NiP winning DH Valencia 2017.jpg|Ninjas in Pyjamas upon winning<br>[[DreamHack/2017/Valencia|DreamHack Open Valencia 2017]]<br><small>From left to right:</small><br>[[draken (William Sundin)|draken]] · [[Xizt]] <small>(behind REZ)</small> · [[REZ]] · [[GeT_RiGhT]] · [[f0rest]] · [[THREAT]]
+NiP @ IEM Oakland 2016.jpg|Ninjas in Pyjamas at [[Intel_Extreme_Masters/Season_XI/Oakland|IEM Oakland 2016]]<br><small>From left to right:</small><br>[[friberg]] · [[f0rest]] · [[Xizt]] · [[pyth]] · [[GeT_RiGhT]]
+NiP ESL Pro League Season 4 Finals.jpg|Ninjas in Pyjamas at [[ESL/Pro_League/Season_4/Finals|ESL Pro League Season 4: Finals]]<br><small>From left to right:</small><br>[[friberg]] · [[f0rest]] · [[Xizt]] · [[Maikelele]] · [[GeT_RiGhT]]
+NIP at DH Summer 2016.jpg|Ninjas in Pyjamas at [[DreamHack/2016/Summer|DreamHack Open Summer 2016]]<br><small>From left to right:</small><br>[[friberg]] · [[pyth]] · [[Xizt]] · [[GeT_RiGhT]] · [[f0rest]]
+NIP at DH Masters Malmo 2016.jpg|Ninjas in Pyjamas at [[DreamHack/2016/Malmö|DreamHack Masters Malmö 2016]]<br><small>From left to right:</small><br>[[f0rest]] · [[Xizt]] · [[GeT_RiGhT]] · [[pyth]] · [[friberg]]
+NiP at DH Cluj 2015.jpg|Ninjas in Pyjamas at [[DreamHack/2015/Cluj-Napoca|DreamHack Open Cluj-Napoca 2015]]<br><small>From left to right:</small><br>[[f0rest]] · [[GeT_RiGhT]] · [[Xizt]] · [[allu]] · [[friberg]]
+NiP at DreamHack Valencia 2015.jpg|Ninjas in Pyjamas at [[FACEIT/League/2015/Stage 2/Finals|FACEIT 2015 Stage 2 Finals]]<br><small>From left to right:</small><br>[[f0rest]] · [[allu]] · [[Xizt]] · [[GeT_RiGhT]] · [[friberg]]
+NiP at ESL Cologne 2014.jpg|Ninjas in Pyjamas at [[ESL/Major_Series_One/2014/Katowice|EMS One: Katowice 2014]]<br><small>From left to right:</small><br>[[Fifflaren]] · [[GeT_RiGhT]] · [[friberg]] · [[Xizt]] · [[f0rest]]
+</gallery>
+
+====''Counter-Strike''====
+<gallery mode="packed-hover" heights="200px">
+Ninjas in Pyjamas 2007.jpg|Ninjas in Pyjamas at [[Spixelania]]<br><small>From left to right:</small><br>[[Tentpole]] · [[face]] · [[HeatoN]] · [[miniw]] · [[walle]]
+Ninjas in Pyjamas at NGL One.jpg|Ninjas in Pyjamas at [[NGL-One/Season/I|NGL-One Season I]]<br><small>From left to right:</small><br>[[walle]] · [[zet]] · [[RobbaN]] · [[ins]] · [[SpawN]]
+Ninjas in Pyjamas at cpl Gamers Paradise.jpg|Ninjas in Pyjamas outside Gamers Paradise<br><small>From left to right:</small><br>[[zet]] · [[ins]] · [[HeatoN]] · [[RobbaN]] · [[walle]]
+Ninjas in Pyjamas at dreamhack summer 2005.jpg|Ninjas in Pyjamas at [[DreamHack/2005/Summer|DreamHack Summer 2005]]<br><small>From left to right:</small><br>[[zet]] · [[walle]] · [[HeatoN]] · [[Potti]] · [[ins]]
+Ninjas in Pyjamas at cpl Barcelona.jpg|Ninjas in Pyjamas at [[2005_CPL_Spain|2005 CPL World Tour: Spain]]<br><small>From left to right:</small><br>[[SpawN]] · [[Hyper (Swedish player)|Hyper]] · [[HeatoN]] · [[ahl]] · [[vilden]]
+</gallery>
+
+===Logos===
+<gallery mode="packed" heights="200px">
+NIP Orig Orig Logo.png|Original logo<br><small>(2000 - 2005)</small>
+Ninjas in Pyjamas original.png|Second logo<br><small>(2005 - 2007)</small>
+Ninjas in Pyjamas.png|Third logo<br><small>(2012 - early 2017)</small>
+Ninjas in Pyjamas 2017.png|Fourth logo<br><small>(early 2017 - 2020)</small>
+</gallery>
+
+==References==
+{{Reflist|2}}
+<br>
+{{Team roster}}

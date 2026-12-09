@@ -1,0 +1,236 @@
+{{for|the Belarusian manager|spirit}}
+{{for|the Russian player|spirit (Russian player)}}
+{{Liquipedia links/Team Spirit}}
+{{Tabs static
+|name1={{Team|team spirit}}
+|name2={{Team|team spirit academy}}
+|name3={{Team|team spirit academy black}}
+|name4={{Team|team spirit academy white}}
+|name5={{Team|team spirit academy green}}
+|name6={{Team|team spirit female}}
+|This=1
+}}
+{{Tabs static
+|name1=Overview|link1=Team Spirit
+|name2=Results|link2=Team Spirit/Results
+|name3=Matches|link3=Team Spirit/Matches
+}}
+{{Infobox team
+|name=Team Spirit
+|location=Serbia
+|location2=Russia
+|region=cis
+|image=Team Spirit 2022 full lightmode.png
+|imagedark=Team Spirit 2022 full darkmode.png
+|ceo={{Flag|ru}} Nikita Chukalin
+|manager={{Flag|ru}} Vladislav Drozdov
+|igl={{Flag|ru}} [[magixx]]
+|coaches={{Flag|ru}} [[hally]]<br>{{flag|ru}} [[S0tF1k]]
+|analysts={{Flag|ru}} [[clife]]
+|csgo=y
+|cs2=y
+|twitter=Team__Spirit
+|facebook=teamspiritpage
+|vk=team_spirit
+|telegram=tspiritcs
+|website=https://teamspirit.gg/
+|weibo=7912736021
+|bilibili=3546657450887496
+|youtube=channel/UCCo2nH5KDA1OE4m2VZAEbLg
+|instagram=team__spirit
+|faceit=06272e30-9aeb-4388-9237-732c22fac86e
+|created={{Org}}: 2015-12-06<br>{{CSGO}}: 2016-06-09
+}}
+
+
+'''Team Spirit''' is a [[:Category:Russia|Russian]] esports organization founded in 2015. The organization has been based in [[:wikipedia:Belgrade|Belgrade]], [[:Category:Serbia|Serbia]] since 2022. <ref>{{cite web|url=https://twitter.com/Team__Spirit/status/1507024445596225537|date=2022-03-24|title=Team Spirit opens an office in Belgrade|publisher='''Team Spirit'''}}</ref>
+
+==Timeline==
+{{Tabs dynamic
+|name1=2016
+|name2=2017
+|name3=2018
+|name4=2019
+|name5=2021
+|name6=2022
+|name7=2023
+|name8=2024
+|name9=2025
+|name10=2026
+|This=10
+
+|content1=
+* June 9th - '''Team Spirit''' sign [[Team Phenomenon]] - [[COLDY]], [[S0tF1k]], [[DavCost]], [[kibaken]] and [[Dima]] join, with [[Certus]] serving as the coach. <ref name="Team Spirit">{{cite web|url=http://teamspirit.ru/news/team-spirit-priobreli-komandu-v-discipline-cs-go/|date=2016-06-09|title=TEAM SPIRIT ПРИОБРЕЛИ КОМАНДУ В ДИСЦИПЛИНЕ CS:GO|language={{Flag|ru}} Russian|trans_title=Team Spirit acquire CS:GO roster|author=k1ll|publisher=Team Spirit}}</ref>
+
+|content2=
+* March 30th - [[kibaken]] leaves '''Team Spirit'''. <ref name="kibaken leaves">{{cite web|url=https://vk.com/wall-32151480_125892|date=2017-03-30|title=Сегодня наш состав по CS:GO покидает Антон kibaken Колесников, один из лучших клатчеров в СНГ|language= {{Flag|ru}} Russian|trans_title= Anton kibaken Kolesnikov left our CS:GO squad|publisher=Team Spirit}}</ref>
+* May 10th - [[starix]] joins '''Team Spirit'''. <ref name="starix joins">{{cite web|url=https://www.hltv.org/news/20437-starix-joins-spirit|date=2017-05-10|title=starix joins Spirit|publisher=[[HLTV]]|author=[[MIRAA]]}}</ref>
+* October 4th - [[starix]] steps down from '''Team Spirit'''. <ref name="starix inactive">{{cite web|url=https://www.hltv.org/news/21651/starix-steps-down-from-spirit|date=2017-10-04|title=starix steps down from Spirit|publisher=[[HLTV]]|author=[[Professeur]]}}</ref>
+* October 23rd - [[arch]] is signed by '''Team Spirit''' after a stand-in period. <ref name="arch joins">{{cite web|url=https://www.hltv.org/news/21837/spirit-sign-arch|date=2017-10-23|title=Spirit sign arch|publisher=[[HLTV]]|author=[[Professeur]]}}</ref>
+
+|content3=
+* January 8th - [[somedieyoung]] replaces [[arch]]. <ref name="SDY replace arch">{{cite web|url=https://vk.com/wall-32151480_152910|date=2018-01-08|title=Увы,сегодня мы прощаемся с arch , но ему на смену приходит небезызвестный SDY!|language= {{Flag|ru}} Russian|trans_title= Unfortunately, today we say goodbye to arch, but his replacement will be well known SDY!|publisher=''''Team Spirit'''}}</ref>
+* February 5th - '''Team Spirit''' release [[starix]]. <ref name="starix released">{{cite web|url=https://www.hltv.org/news/22709/starix-released-from-spirit|date=2018-02-05|title=starix released from Spirit|author=[[LucasAM]]|publisher=[[HLTV]]}}</ref>
+
+|content4=
+* February 26th - '''Team Spirit''' part ways with [[DavCost]] and [[Dima]]. <ref name="-davcost, dima">{{cite web|url=http://teamspirit.ru/team-spirit-parts-ways-with-dima-and-davcost-eng/|title=Team Spirit has parted ways with Dima & DavCost|date=2019-02-26|publisher='''Team Spirit'''}}</ref>
+* March 3rd - '''Team Spirit''' sign [[chopper]] and [[iDISBALANCE]]. <ref name="+chopper +iDISBALANCE">{{cite web|url=http://teamspirit.ru/idisbalance-and-chopper-join-team-spirit-eng/|title=Meet the new players of Team Spirit’s CS:GO roster|date=2019-03-03|publisher='''Team Spirit'''}}</ref>
+* September 26th - '''Team Spirit''' part ways with [[COLDYY1]] and [[S0tF1k]]; they also acquire [[mir]] from [[Gambit Esports]] and add [[magixx]] from [[ESPADA]]. <ref name="COLDYY1 S0tF1k leave">{{cite web|url=https://twitter.com/Team__Spirit/status/1177207552528048129|title=Спасибо за все, COLDYY1 и S0tF1k|trans_title=Thanks for everything, COLDYY1 and S0tF1k|language={{Flag|ru}} Russian|date=2019-09-26|author='''Team Spirit'''}}</ref><ref name="mir joins">{{cite web|url=https://teamspirit.ru/welcome-mir/|title=Встречайте, mir!|trans_title=Welcome mir!|language={{Flag|ru}} Russian|date=2019-09-26|publisher='''Team Spirit'''}}</ref><ref name="magixx joins">{{cite web|url=https://teamspirit.ru/magixx-joins-team-spirit/|title=Magixx стал пятым игроком состава Team Spirit по CS:GO|trans_title=Magixx becomes Team Spirit's CSGO fifth player.|language={{Flag|ru}} Russian|date=2019-09-26|publisher='''Team Spirit'''}}</ref>
+
+|content5=
+* January 21st - '''Team Spirit''' place [[iDISBALANCE]] on the transfer list and acquire [[degster]] and [[Patsi]] on loan from [[ESPADA]]. <ref name="TS 2021">{{cite web|url=https://twitter.com/Team__Spirit/status/1352252220016906241|title=We start this year with CS:GO roster changes|date=2021-01-21|author='''Team Spirit'''}}</ref>
+* March 21st - '''Team Spirit''' sign [[S0tF1k]] as an assistant coach. <ref name="+S0tF1k (AC)">{{cite web|url=https://twitter.com/Team__Spirit/status/1373599176496402433|title=Our CS:GO roster has become stronger today - @dimasotf joins our coaching staff!|date=2021-03-21|author='''Team Spirit'''}}</ref>
+* March 28th - [[Patsi]] is transferred to [[Team Spirit Academy]]. <ref name="-Patsi">{{cite web|url=https://vk.com/@team_spirit-predstavlyaem-team-spirit-academy|title=Team Spirit Academy|language={{Flag|ru}} Russian|author='''Team Spirit'''|date=2021-03-28}}</ref>
+*April 2nd - [[iDISBALANCE]] is acquired by [[Nemiga Gaming]]. <ref name="-iDISBALANCE">{{cite web|url=https://twitter.com/Team__Spirit/status/1378021995183476739|title=iDISBALANCE joins @nemigagg|author='''Team Spirit'''|date=2021-04-02}}</ref>
+*July 24th - [[S0tF1k]] and [[hally]] from [[Team Spirit Academy]] switch positions on their respective teams. <ref name="S0t and hally switch">{{cite web|url=https://vk.com/@team_spirit-perestanovki-v-trenerskom-shtabe-spirit-csgo|title=Перестановки в тренерском штабе Spirit CS:GO|language={{Flag|ru}} Russian|trans_title=Rearrangements in the coaching headquarters of Spirit CS:GO|author='''Team Spirit'''|date=2021-07-24}}</ref>
+*November 4th - '''Team Spirit''' bench and transfer-list [[chopper]] and [[mir]]. <ref name="chopper mir bench">{{cite web|url=https://twitter.com/Team__Spirit/status/1456244922722492426|title=Roster changes|author='''Team Spirit'''|date=2021-11-04}}</ref>
+*November 12th - '''Team Spirit''' bench and transfer-list [[sdy]]. <ref name="sdy bench">{{cite web|url=https://twitter.com/Team__Spirit/status/1459219538596306944|title=As of today, Viktor sdy Orudzhev will be put on transfer list|author='''Team Spirit'''|date=2021-11-12}}</ref>
+
+|content6=
+*January 13th - [[sdy]] is acquired by [[MAD Lions]]. <ref name="-sdy">{{cite web|url=https://twitter.com/MADLions_EN/status/1481664839948947458|title=CS:GO roster update!!|date=2022-01-13|author=[[MAD Lions]]}}</ref>
+*February 6th - '''Team Spirit''' promote [[Patsi]] and [[s1ren]] from [[Team Spirit Academy]] and reinstate [[chopper]] to the starting lineup. Additionally, [[hally]] replaces [[Certus]] as head coach. <ref name="+Patsi, s1ren, chopper">{{cite web|url=https://teamspirit.ru/article/61ffd5acbd58c57745d16d4f|title=Team Spirit announces a new CS:GO roster|date=2022-02-06|publisher='''Team Spirit'''}}</ref>
+*June 8th - [[mir]] is acquired by [[Entropiq]]. <ref name="-mir">{{cite web|url=https://www.entropiq.gg/blog/change-in-the-international-cs-go-team-roster|title=Changes in the international CS:GO team roster|date=2022-06-08|publisher=[[Entropiq]]}}</ref>
+*June 11th - '''Team Spirit''' bench and transfer-list [[degster]]. <ref name="degster bench">{{cite web|url=https://teamspirit.gg/article/62a4831bb81b550024d9c721|title=degster has been removed from the active CS:GO roster and put on the transfer list|date=2022-06-11|publisher='''Team Spirit'''}}</ref>
+*June 21st - '''Team Spirit''' sign [[w0nderful]]. <ref name="+w0nderful">{{cite web|url=https://teamspirit.gg/article/62b196feb81b550024d9c724|title=Team Spirit announces a new CS:GO roster player|date=2022-06-21|publisher='''Team Spirit'''}}</ref>
+*July 15th - [[degster]] is acquired by [[OG]]. <ref name="-degster">{{cite web|url=https://twitter.com/Team__Spirit/status/1547944307994202113|title=The esports organization Team Spirit announces the transfer of Abdul degster Gasanov to the organization OG|date=2022-07-15|author='''Team Spirit'''}}</ref>
+
+|content7=
+*January 1st - '''Team Spirit''' sign [[vboff]] as an analyst. <ref name="+vboff">{{inside source|source=vboff}}</ref>
+*February 9th - '''Team Spirit''' part ways with [[vboff]]. <ref name="-vboff">{{inside source|source=vboff}}</ref>
+*February 11th - '''Team Spirit''' sign [[clife]] as an analyst. <ref name="+clife">{{inside source|source=clife}}</ref>
+*June 22nd - '''Team Spirit''' bench [[s1ren]] and [[w0nderful]]. Additionally, [[Patsi]] is acquired by [[Team Liquid]]. <ref name="bench trio">{{cite web|url=https://twitter.com/Team__Spirit/status/1671926092792315914|title=Our sincere thanks to @PatsiCSGO, @s1ren_7 and @w0nderfulof for their time in the main roster!|date=2023-06-22|author='''Team Spirit'''}}</ref><ref name="-Patsi2">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1671958986223157248|title=Welcome Patsi!|date=2023-06-22|author=[[Team Liquid]]}}</ref>
+*July 5th - '''Team Spirit''' promote [[zont1x]], [[ArtFr0st]], and [[donk]] from [[Team Spirit Academy]]. <ref name="+ArtFr0st donk zont1x">{{cite web|url=https://twitter.com/Team__Spirit/status/1676637104724475904|title=Team Spirit are back to Counter-Strike|date=2023-07-05|author='''Team Spirit'''}}</ref>
+*July 10th - [[w0nderful]] is acquired by [[Sprout]]. <ref name="-w0nderful">{{cite web|url=https://sprout.gg/new-horizons/|title=NEW HORIZONS|date=2023-07-10|publisher=[[Sprout]]}}</ref>
+*July 31st - [[s1ren]] is acquired by [[BetBoom Team]]. <ref name="-s1ren">{{cite web|url=https://twitter.com/BetBoomTeam/status/1685938094459998208|title=NEW ROSTER|date=2023-07-31|author=[[BetBoom Team]]}}</ref>
+*December 17th - '''Team Spirit''' bench [[ArtFr0st]] and acquire [[sh1ro]] from [[Cloud9]]. <ref name="+sh1ro">{{cite web|url=https://twitter.com/Team__Spirit/status/1736446744227930337|title=Introducing the newest member of our CS Roster|date=2023-12-17|author='''Team Spirit'''}}</ref>
+
+|content8=
+* January 7th - [[ArtFr0st]] is acquired by [[PARIVISION]]. <ref name="ArtFr0st peri">{{cite web|url=https://twitter.com/parivisiongg/status/1744014037770232254|title=PARIVISION updated roster here!|date=2024-01-07|author=[[PARIVISION]]}}</ref>
+*December 15th - '''Team Spirit''' win the [[Perfect World/Major/2024/Shanghai|Perfect World Major]] in Shanghai, defeating [[FaZe Clan]] 2-1 in the grand final.
+
+|content9=
+* July 7th - '''Team Spirit''' bench [[magixx]] and acquire [[zweih]] from [[Nemiga Gaming]]. <ref name="magixx bench">{{cite web|url=https://teamspirit.gg/article/6869433d69dddf002394f8d1|title=Team Spirit and magixx bid farewell to each other|date=2025-07-07|publisher='''Team Spirit'''}}</ref><ref name="+zweih">{{cite web|url=https://teamspirit.gg/article/686bb6c769dddf002394f8d4|title=Welcome Zweih|date=2025-07-07|publisher='''Team Spirit'''}}</ref>
+* September 8th - '''Team Spirit''' bench [[zont1x]] and acquire [[tN1R]] from [[HEROIC]]. <ref name="zont1x bench">{{cite web|url=https://x.com/Team__Spirit/status/1965052602422587684|title=Miroslav "zont1x" Plakhotia becomes inactive|date=2025-09-08|author='''Team Spirit'''}}</ref><ref name="+tn1r">{{cite_web|url=https://x.com/Team__Spirit/status/1965053344004919417|title=Welcome, @tN1Rcs|date=2025-09-08|author='''Team Spirit'''}}</ref>
+* December 18th - '''Team Spirit''' bench [[chopper]] and [[zweih]] and reinstate [[magixx]] and [[zont1x]] to the starting lineup. <ref name="chopper zweih bench, magixx zont1x back">{{cite web|url=https://teamspirit.gg/article/6943e69669dddf002394f90f|title=Changes in the Team Spirit CS2 roster|date=2025-12-18|publisher='''Team Spirit'''}}</ref>
+* December 30th - [[zweih]] is acquired by [[PARIVISION]]. <ref name="-zweih">{{cite web|url=https://x.com/Team__Spirit/status/2006002475187548366|title=Ivan "zweih" Gogin joins PARIVISION effective immediately|date=2025-12-30|author='''Team Spirit'''}}</ref>
+
+|content10=
+*June 4th - '''Team Spirit''' promote [[S0tF1k]] from the [[Team Spirit Academy|academy team]] as an assistant coach. <ref name="s0tf1k asst. coach">{{cite web|url=https://x.com/Team__Spirit/status/2062595923717353813|title=New Structure of the Team Spirit Coaching Staff|date=2026-06-05|author='''Team Spirit'''}}</ref>
+*November 6th - '''Team Spirit''' release [[chopper]]. <ref name="-chopper">{{cite web|url=https://x.com/Team__Spirit/status/2118710499630043521|title=Dear @chopperis, thank you for everything!|date=2026-11-06|author='''Team Spirit'''}}</ref>
+
+}}
+
+==Player Roster==
+{{Tabs dynamic
+|name1={{GameNoLink/cs2}}&nbsp;CS2
+|name2={{GameNoLink/csgo}}&nbsp;CS:GO
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=ru|id=magixx|igl=y|name=Boris Vorobyev|joindate={{abbr|2019-09-26|Was inactive from 2025-07-07 to 2025-12-18}} <ref name="magixx joins"/><ref name="magixx bench"/><ref name="chopper zweih bench, magixx zont1x back"/>}}
+|{{Person|flag=ua|id=zont1x|name=Myroslav Plakhotia|joindate={{abbr|2023-07-05|Was inactive from 2025-09-08 to 2025-12-18}} <ref name="+ArtFr0st donk zont1x"/><ref name="zont1x bench"/><ref name="chopper zweih bench, magixx zont1x back"/>}}
+|{{Person|flag=ru|id=donk|name=Danil Kryshkovets|joindate=2023-07-05 <ref name="+ArtFr0st donk zont1x"/>}}
+|{{Person|flag=ru|id=sh1ro|name=Dmitriy Sokolov|joindate=2023-12-17 <ref name="+sh1ro"/>}}
+|{{Person|flag=by|id=tN1R|name=Andrey Tatarinovich|joindate=2025-09-08 <ref name="+tn1r"/>}}
+|{{Person|flag=ru|id=hally|role=Coach|name=Sergey Shavayev|joindate=2022-02-06 <ref name="+Patsi, s1ren, chopper"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=ru|id=chopper|igl=y|name=Leonid Vishnyakov|joindate={{abbr|2019-03-03|Was inactive from 2021-11-04 to 2022-02-06}} <ref name="+chopper +iDISBALANCE"/><ref name="chopper mir bench"/><ref name="+Patsi, s1ren, chopper"/>|inactivedate=2025-12-18 <ref name="chopper zweih bench, magixx zont1x back"/>|leavedate=2026-11-06 <ref name="-chopper"/>|newteam=retired}}
+|{{Person|flag=ru|id=zweih|name=Ivan Gogin|joindate=2025-07-07 <ref name="+zweih"/>|inactivedate=2025-12-18 <ref name="chopper zweih bench, magixx zont1x back"/>|leavedate=2025-12-30 <ref name="-zweih"/>|newteam=parivision}}
+|{{Person|flag=ru|id=ArtFr0st|name=Artem Kharitonov|joindate=2023-07-05 <ref name="+ArtFr0st donk zont1x"/>|inactivedate=2023-12-17 <ref name="+sh1ro"/>|leavedate=2024-01-07 <ref name="ArtFr0st peri"/>|newteam=parivision}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=ru|id=S0tF1k|team=spirit academy|role=Coach|name=Dmitriy Forostyanko|forflag=ru|for=hally|forname=Sergey Shavayev|tournament={{LeagueIconSmall/custom|PGL Masters Bucharest 2026 icon lightmode.png|darkmode=PGL Masters Bucharest 2026 icon darkmode.png|link=PGL/2026/Masters}} [[PGL/2026/Masters|PGL Masters Bucharest 2026]] <small>''(Day 4)''</small><br>{{LeagueIconSmall/custom|PGL Astana 2026 icon lightmode.png|darkmode=PGL Astana 2026 icon darkmode.png|link=PGL/2026/Astana}} [[PGL/2026/Astana|PGL Astana 2026]] <ref name="s0tf1k stand-in 2026">{{cite web|url=https://teamspirit.gg/article/69ce3f41b7b84800249ad56a|title=Sergey "hally" Shavayev will miss IEM Rio 2026 and PGL Astana 2026|date=2026-04-02|publisher='''Team Spirit'''}}</ref><br>{{LeagueIconSmall/iem}} [[Intel Extreme Masters/2026/Rio|IEM Rio 2026]] <ref name="s0tf1k stand-in 2026"/>}}
+{{Stand-in|flag=ru|id=lo9d|team=spirit|role=Coach|name=Vladislav Drozdov|forflag=ru|for=hally|forname=Sergey Shavayev|tournament={{LeagueIconSmall/custom|BLAST Bounty icon allmode.png|link=BLAST/Bounty/2025/Spring}} [[BLAST/Bounty/2025/Spring|BLAST Bounty Spring 2025]] <ref>{{cite web|url=https://x.com/team__spirit/status/1882348906602017173|title=Statement|date=2025-01-23|author='''Team Spirit'''}}</ref>}}
+{{Stand-in|flag=ru|id=hally|name=Sergey Shavayev|forflag=ru|for=magixx|forname=Boris Vorobyev|tournament={{LeagueIconSmall/blast premier}} [[BLAST/Premier/2024/Spring/Groups|BLAST Premier: Spring Groups 2024]] <ref name="blast spring groups 24">{{cite web|url=https://twitter.com/Team__Spirit/status/1747932559294554510|title=Team Spirit will play at the BLAST Premier Groups 2024 with replacements|date=2024-01-18|author='''Team Spirit'''}}</ref>}}
+{{Stand-in|flag=ua|id=baz|name=Oleg Kulynych|team=spirit academy|forflag=ru|for=donk|forname=Danil Kryshkovets|tournament={{LeagueIconSmall/blast premier}} [[BLAST/Premier/2024/Spring/Groups|BLAST Premier: Spring Groups 2024]] <ref name="blast spring groups 24"/>}}
+}}
+
+|content2=
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=ru|id=s1ren|name=Pavel Ogloblin|joindate=2022-02-06 <ref name="+Patsi, s1ren, chopper"/>|inactivedate=2023-06-22 <ref name="bench trio"/>|leavedate=2023-07-31 <ref name="-s1ren"/>|newteam=betboom team}}
+|{{Person|flag=ua|id=w0nderful|name=Ihor Zhdanov|joindate=2022-06-21 <ref name="+w0nderful"/>|inactivedate=2023-06-22 <ref name="bench trio"/>|leavedate=2023-07-10 <ref name="-w0nderful"/>|newteam=Sprout}}
+|{{Person|flag=ru|id=Patsi|name=Robert Isyanov|joindate=2022-02-06 <ref name="+Patsi, s1ren, chopper"/>|leavedate=2023-06-22 <ref name="-Patsi2"/>|newteam=TL}}
+|{{Person|flag=ru|id=degster|name=Abdulkhalik Gasanov|joindate=2021-03-??|inactivedate=2022-06-11 <ref name="degster bench"/>|leavedate=2022-07-15 <ref name="-degster"/>|newteam=OG}}
+|{{Person|flag=ru|id=mir|name=Nikolay Bityukov|joindate=2019-09-26 <ref name="mir joins"/>|inactivedate=2021-11-04 <ref name="chopper mir bench"/>|leavedate=2022-06-08 <ref name="-mir"/>|newteam=entropiq}}
+|{{Person|flag=ru|id=Certus|role=Coach|name=Nikolay Poluyanov|joindate=2016-06-09 <ref name="Team Spirit"/>|leavedate=2022-02-06 <ref name="+Patsi, s1ren, chopper"/>|newteam=flowstate|newrole=Coach}}
+|{{Person|flag=ua|id=sdy|name=Viktor Orudzhev|joindate=2018-01-08 <ref name="SDY replace arch"/>|inactivedate=2021-11-12 <ref name="sdy bench"/>|leavedate=2022-01-13 <ref name="-sdy"/>|newteam=MAD Lions}}
+|{{Person|flag=ru|id=iDISBALANCE|name=Artyom Egorov|joindate=2019-03-03 <ref name="+chopper +iDISBALANCE"/>|inactivedate=2021-01-21 <ref name="TS 2021"/>|leavedate=2021-04-02 <ref name="-iDISBALANCE"/>|newteam=nemiga}}
+|{{Person|flag=ru|id=degster|role=Loan|team=espada|name=Abdulkhalik Gasanov|joindate=2021-01-21 <ref name="TS 2021"/>|leavedate=2021-03-??|newteam=Team Spirit 2021}}
+|{{Person|flag=ru|id=Patsi|role=Loan|team=espada|name=Robert Isyanov|joindate=2021-01-21 <ref name="TS 2021"/>|leavedate=2021-03-28 <ref name="-Patsi"/>|newteam=team spirit academy}}
+|{{Person|flag=ua|id=COLDYY1|name=Pavlo Veklenko|joindate=2016-06-09 <ref name="Team Spirit"/>|leavedate=2019-09-26 <ref name="COLDYY1 S0tF1k leave"/>|newteam=Linx Legacy UA}}
+|{{Person|flag=ru|id=S0tF1k|igl=y|name=Dmitriy Forostyanko|joindate=2016-06-09 <ref name="Team Spirit"/>|leavedate=2019-09-26 <ref name="COLDYY1 S0tF1k leave"/>|newteam=espada}}
+|{{Person|flag=ru|id=DavCost|name=Vadim Vasilyev|joindate=2016-06-09 <ref name="Team Spirit"/>|leavedate=2019-02-26 <ref name="-davcost, dima"/>|newteam=owms}}
+|{{Person|flag=ru|id=Dima|name=Dmitriy Bandurka|joindate=2016-06-09 <ref name="Team Spirit"/>|leavedate=2019-02-26 <ref name="-davcost, dima"/>|newteam=vega}}
+|{{Person|flag=ua|id=starix|name=Serhii Ishchuk|joindate=2017-05-10 <ref name="starix joins"/>|inactivedate=2017-10-04 <ref name="starix inactive"/>|leavedate=2018-02-05 <ref name="starix released"/>|newteam=k1ck}}
+|{{Person|flag=ua|id=arch|name=Vladyslav Svistov|joindate=2017-10-23 <ref name="arch joins"/>|leavedate=2018-01-08 <ref name="SDY replace arch"/>|newteam=spray'n'pray}}
+|{{Person|flag=ru|id=kibaken|name=Anton Kolesnikov|joindate=2016-06-09 <ref name="Team Spirit"/>|leavedate=2017-03-30 <ref name="kibaken leaves"/>|newteam=rush3d}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|id=OverDrive|role=Coach|flag=ru|name=Aleksey Biryukov|forflag=ru|forname=Sergey Shavayev|for=hally|tournament={{LeagueIconSmall/pinnacle}} [[Pinnacle_Cup/4|Pinnacle Cup IV]]}}
+{{Stand-in|id=Certus|team=team spirit 2016|flag=ru|name=Nikolay Poluyanov|for=COLDY|forflag=ua|forname=Pavlo Veklenko|tournament={{LeagueIconSmall/eleague}} [[ELEAGUE/2017/Major/Offline Qualifier|ELEAGUE Major 2017 - Offline Qualifier]]}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=ru|id=Cheshir|name=Nikita Chukalin|role=CEO|joindate=2015-12-06}}
+|{{Person|flag=ge|id=-tvd-|name=Konstantin Machaidze|role=Brand Director|joindate=2021-??-??}}
+|{{Person|flag=ru|id=lo9d|manager=y|name=Vladislav Drozdov|role=Team Manager|joindate=2022-03-01 <ref>{{inside source|source=lo9d}}</ref>}}
+|{{Person|flag=ru|id=S0tF1k|role=Assistant Coach|name=Dmitriy Forostyanko|joindate=2026-06-04 <ref name="s0tf1k asst. coach"/>}}
+|{{Person|flag=ru|id=clife|name=Anatoliy Averkov|role=Analyst|joindate=2023-02-11 <ref name="+clife"/>}}
+|{{Person|flag=ru|id=zapiskirizhego|name=Vladimir Petrov|role=Sports Psychologist|joindate=2026-01-06 <ref>{{inside source|source=lo9d}}</ref>}}
+|{{Person|flag=ru|id=Art1st|name=Vyacheslav Lyadnov|role=Esports Host|joindate=2022-12-18 <ref>{{cite web|url=https://vk.com/wall-144430391_11294|title=Давно не было никакой тут информации|trans_title=There hasn't been any information here for a long time|language={{Flag|ru}} Russian|date=2022-12-18|author=[[Art1st]]}}</ref>}}
+|{{Person|flag=ru|id=NickVobelg|name=Nikita Glebov|role=Content Creator|joindate=2024-10-29 <ref>{{cite web|url=https://vk.com/wall-32151480_767607|title=Из-за большого количества турниров в Dota 2 и CS2 мы поняли, что нашим ксерам нужен свой контентмейкер|trans_title=Due to the large number of tournaments in Dota 2 and CS2, we realized that our CS players need their own content maker|language={{Flag|ru}} Russian|date=2024-10-29|author='''Team Spirit'''}}</ref>}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=ru|id=Nokeepeesh|name=Aleksandr Kuznetsov|role=Sports Psychologist|joindate=2018-??-??|leavedate=2026-01-16 <ref>{{cite web|url=https://t.me/betboomteam/5792|title=Александр «nokeepeesh» Кузнецов присоединяется к BetBoom Team в роли психолога|trans_title=Alexander «nokeepeesh» Kuznetsov joins the BetBoom Team as a psychologist|language={{Flag|ru}} Russian|date=2026-01-16|author=[[BetBoom Team]]}}</ref>|newteam=betboom|newrole=Sports Psychologist}}
+|{{Person|flag=xx|id=vboff|name=Vladislav Brusenin|role=Analyst|joindate=2023-01-01 <ref name="+vboff"/>|leavedate=2023-02-09 <ref name="-vboff"/>}}
+|{{Person|flag=ua|id=Eddieh|manager=y|name=Ruslan Buhryn|role=Team Manager|joindate=2015-??-??|leavedate=2022-??-??}}
+|{{Person|flag=ru|id=hally|name=Sergey Shavayev|role=Assistant Coach|joindate=2021-07-24 <ref name="S0t and hally switch"/>|leavedate=2022-02-06 <ref name="+Patsi, s1ren, chopper"/>|newteam=Team Spirit|newrole=Coach}}
+|{{Person|flag=ru|id=S0tF1k|name=Dmitriy Forostyanko|role=Assistant Coach|joindate=2021-03-21 <ref name="+S0tF1k (AC)"/>|leavedate=2021-07-24 <ref name="S0t and hally switch"/>|newteam=Team Spirit Academy|newrole=Coach}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=Team Spirit}}
+|name2=Recent Matches|content2={{Team recent matches table|team=Team Spirit}}
+}}
+
+==Gallery==
+===Rosters===
+====''Counter-Strike 2''====
+<gallery mode="packed-hover" heights="200px">
+Team Spirit at Esports World Cup 2026.jpg|Team Spirit upon winning [[Esports World Cup/2026|Esports World Cup 2026]]<br><small>From left to right:</small><br>[[donk]] ∙ [[tN1R]] ∙ [[magixx]] ∙ [[sh1ro]] ∙ [[hally]] ∙ [[zont1x]]
+Team Spirit at BLAST Rivals Fall 2025.jpg|Team Spirit at [[BLAST/Rivals/2025/Fall|BLAST Rivals Fall 2025]]<br><small>From left to right:</small><br>[[sh1ro]] ∙ [[zweih]] ∙ [[chopper]] ∙ [[donk]] ∙ [[tN1R]]
+Team Spirit at BLAST Bounty Fall 2025.jpg|Team Spirit upon winning [[BLAST/Bounty/2025/Fall|BLAST Bounty Fall 2025]]<br><small>From left to right:</small><br>[[zont1x]] ∙ [[sh1ro]] ∙ [[zweih]] ∙ [[hally]] ∙ [[donk]] ∙ [[chopper]]
+Team Spirit at BLAST Bounty Spring 2025.jpg|Team Spirit upon winning [[BLAST/Bounty/2025/Spring|BLAST Bounty Spring 2025]]<br><small>From left to right:</small><br>[[sh1ro]] ∙ [[lo9d]] ∙ [[magixx]] ∙ [[donk]] ∙ [[chopper]] ∙ [[zont1x]] ∙ [[Nokeepeesh]]
+Spirit at Esports World Cup 2024.jpg|Team Spirit at [[Esports World Cup/2024|Esports World Cup 2024]]<br><small>From left to right:</small><br>[[zont1x]] · [[magixx]] · [[donk]] · [[chopper]] · [[sh1ro]]
+</gallery>
+
+====''Global Offensive''====
+<gallery mode="packed-hover" heights="200px">
+Team Spirit at Antwerp Major 2022 EU RMR.jpg|Team Spirit at [[PGL/2022/Antwerp/Europe B|PGL Major Antwerp 2022: European RMR B]]<br><small>From left to right:</small><br>[[degster]] · [[hally]] · [[chopper]] · [[Patsi]] · [[magixx]] · [[s1ren]]
+Team Spirit @ CCF.jpg|Team Spirit at [[Eden_Esports/Champions_Cup|Champions Cup Finals]]<br><small>From left to right:</small><br>[[iDISBALANCE]], [[magixx]], [[Certus]], [[chopper]], [[mir]], [[somedieyoung]]
+Team Spirit SL Berlin Minors 2019.jpg|Team Spirit at [[Minor_Championship/2019/Berlin/CIS|CIS Minor Championship - Berlin 2019]]<br><small>From left to right:</small><br>[[COLDYY1]], [[Certus]], [[S0tF1k]], [[chopper]], [[somedieyoung]], [[iDISBALANCE]]
+</gallery>
+
+===Logos===
+{{Gallery
+|{{Json|lightmode=Team Spirit.png|darkmode=Team Spirit.png|caption=Original logo<br><small>(prior to October 5, 2016)</small>}}
+|{{Json|lightmode=Team Spirit 2016.png|darkmode=Team Spirit 2016.png|caption=Second logo<br><small>(prior to January 13, 2021)</small>}}
+|{{Json|lightmode=Team Spirit 2021 lightmode.png|darkmode=Team Spirit 2021 darkmode.png|caption=Third logo<br><small>(prior to January 24, 2022)</small>}}
+}}
+
+==References==
+{{Reflist}}
+<br>
+{{Team roster}}

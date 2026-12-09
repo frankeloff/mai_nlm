@@ -1,0 +1,173 @@
+{{Liquipedia links/100 Thieves}}
+{{Tabs static
+|name1=Overview|link1=100 Thieves
+|name2=Results|link2=100 Thieves/Results
+|name3=Matches|link3=100 Thieves/Matches
+}}
+{{Infobox team
+|name=100 Thieves
+|image=100 Thieves full lightmode.png
+|imagedark=100 Thieves full darkmode.png
+|location=United States
+|location2=
+|region=Europe
+|founders={{Flag|us}} [[callofduty:Nadeshot|Nadeshot]]
+|ceo={{Flag|dk}} [[dota2:Maelk|Maelk]]
+|manager={{Flag|us}} [[sgares]]<br>{{Flag|uk}} [[messioso]]
+|igl={{Flag|uk}} [[Gizmy]]
+|coaches={{Flag|dk}} [[gla1ve]]<br>{{Flag|pt}} [[Zander (Portuguese player)|zander]]
+|analysts=
+|website=https://www.100thieves.com
+|instagram=100thievescounterstrike
+|twitter=100T_CS
+|facebook=61581483080122
+|youtube=channel/UC41ZM7O_7AtihFjygBhm8vg
+|tiktok=100thievescs
+|weibo=7975665348
+|douyin=77059590161
+|bilibili=3632316656126656
+|csgo=y
+|cs2=y
+|created={{Org}}: 2016-04-18<br>{{CSGO}}: 2017-12-12<br>{{CS2}}: 2025-11-13
+|disbanded=
+}}
+
+
+'''100 Thieves''' (currently known as '''100 Thieves Roobet''' for sponsorship reasons) is an [[:Category:United States|American]] organization formed by former [[OpTic Gaming]] Call of Duty player, co-owner and personality, Matthew ''"[[callofduty:Nadeshot|Nadeshot]]"'' Haag and NBA team ''[[wikipedia:Cleveland Cavaliers|Cleveland Cavaliers]]''. In late 2017, the organization picked a Brazilian [[Counter-Strike: Global Offensive|''Global Offensive'']] squad; however, due to various setbacks and controversies, this squad eventually parted ways with the organization without having played a single official match. In late October 2019, they re-entered ''Global Offensive'' with the acquisition of the Australian [[Renegades]] roster. A year later, '''100 Thieves''' announced their departure from ''Global Offensive'' once again. In November 2025, they announced their entry into [[Counter-Strike 2]]. 
+
+==Timeline==
+{{tabs dynamic
+|name1=2017
+|name2=2018
+|name3=2019
+|name4=2020
+|name5=2021
+|name6=2025
+|name7=2026
+|This=7
+
+|content1=
+* December 12th - '''100 Thieves''' enter ''[[Counter-Strike: Global Offensive]]'' with the signing of the former [[Immortals]] lineup. <ref name="100Thieves sign ex-Immortals">{{cite web|url=https://twitter.com/100Thieves/status/940780971485306880|title=We're proud to announce that 100 Thieves is officially entering into Counter-Strike: Global Offensive!|author='''100 Thieves'''|date=2017-12-12}}</ref> Additionally, [[bLecker]] is signed as a coach and manager. <ref name="blecker joins">{{cite web|url=https://twitter.com/rblecker/status/940881810157862914|title=Somos 100thieves !!! Essa foi nossa primeira foto juntos e espero ter muitas outras com essa…|trans_title=We are 100thieves! This was our first picture together and I hope to have many more|language={{Flag|ptbr}} Portuguese|author=[[bLecker]]|date=2017-12-13}}</ref>
+
+|content2=
+* January 25th - '''100 Thieves''' release [[kNgV-]] due to "offensive and inappropriate language" used in a Twitter argument with esports journalist Duncan "[[Thorin]]" Shields. <ref name="kNg kicked">{{cite web|url=https://twitter.com/100Thieves/status/956612260700471297|title=An important message from all of us here at 100 Thieves|author='''100 Thieves'''|date=2018-01-25}}</ref>
+* January 31st - '''100 Thieves''' release the rest of the lineup and withdraw from ''Global Offensive''. <ref name="Our future in Counter-Strike: Global Offensive">{{cite web|url=https://twitter.com/100Thieves/status/958792360929869824|title=Our future in Counter-Strike: Global Offensive|author='''100 Thieves'''|date=2018-01-31}}</ref>
+
+|content3=
+* October 31st - '''100 Thieves''' announce their re-entry into ''Global Offensive'' with the acquisition of the [[Renegades]] roster. <ref name="RNG roster to 100T">{{cite web|url=https://twitter.com/100Thieves/status/1189985320982335488|title=Announcing 100 Thieves CS:GO|date=2019-10-31|author='''100 Thieves'''}}</ref>
+
+|content4=
+* April 28th - '''100 Thieves''' part ways with [[kassad]]. <ref name="kassad leaves">{{cite web|url=https://twitter.com/100ThievesLive/status/1255134795505393664|title=After extensive discussions, we’ve mutually agreed to part ways with our CS:GO Head Coach, Kassad.|date=2020-04-28|author='''100 Thieves'''}}</ref>
+* May 26th - '''100 Thieves''' sign [[Chet]] as their new coach. <ref name="ImAPet signed">{{cite web|url=https://twitter.com/100Thieves/status/1265327545341243392|title=Welcome @ImAPet1 as our new CS:GO Head Coach!|date=2020-05-26|author='''100 Thieves'''}}</ref>
+* September 28th - [[Chet]] announces his retirement from professional ''CS:GO'' coaching and parts ways with '''100 Thieves'''. <ref name="chet retires">{{cite web|url=https://twitter.com/chetsingh/status/1310680026535395329?s=20|title=Today I retire from competitive CS:GO|date=2020-09-28|author=[[Chet]]}}</ref>
+* October 18th - '''100 Thieves''' transfer list their roster and announce their departure from the ''Global Offensive'' scene. <ref name="100T release 2020 roster 1">{{cite web|url=https://twitter.com/100Thieves/status/1315710200846798848|title=It is with a heavy heart we announce that 100 Thieves will be exiting CS:GO|date=2020-10-12|author='''100 Thieves'''}}</ref><ref name="100T release 2020 roster 2">{{cite web|url=https://twitter.com/100Thieves/status/1317970477550235649|title=You fought hard|date=2020-10-18|author='''100 Thieves'''}}</ref>
+* October 19th - [[jkaem]] is acquired by [[Apeks]]. <ref name="jkaem to Apeks">{{cite web|url=https://twitter.com/apeksgg/status/1318130964468563968|title=We are very happy to announce our fifth player in the CS:GO-roster. Say hello to @jkaem!|date=2020-10-19|author=[[Apeks]]}}</ref>
+* October 23rd - [[jks]] is acquired by [[Complexity Gaming]]. <ref name="col jks">{{cite web|url=https://complexity.gg/complexity-welcomes-jks-to-col-cs/|title=Complexity Welcomes jks to COL.CS|date=2020-10-23|author=Andrew Miesner|publisher=[[Complexity Gaming]]}}</ref>
+
+|content5=
+* January 24th - [[AZR]], [[Gratisfaction]], and [[Liazz]] are acquired by [[EXTREMUM]]. <ref name="trio leaves">{{cite web|url=https://twitter.com/extremumgg/status/1353326850659913728|title=We are ready to show you another way – #OURWAY|date=2021-01-24|author=[[EXTREMUM]]}}</ref>
+
+|content6=
+*November 12th - '''100 Thieves''' announce their entry into [[Counter-Strike 2]] by appointing [[sgares]] and [[messioso]] as Head of FPS and Head of CS Operations, respectively. <ref name="100T return">{{cite web|url=https://x.com/100T_CS/status/1988668309966057903|title=The pieces are ready to fall|date=2025-11-12|author='''100 Thieves'''}}</ref>
+*November 13th - '''100 Thieves''' sign [[rain]]. <ref name="+rain">{{cite web|url=https://x.com/100T_CS/status/1989030639346282667|title=Long live the King|date=2025-11-13|author='''100 Thieves'''}}</ref>
+*December 19th - '''100 Thieves''' sign [[gla1ve]] as the team's coach. <ref name="+gla1ve">{{cite web|url=https://x.com/100T_CS/status/2002084157191827539|title=Target found|date=2025-12-19|author='''100 Thieves'''}}</ref>
+
+|content7=
+*January 5th - '''100 Thieves''' acquire [[poiii]], [[sirah]], and [[Ag1l]] from [[Alliance]], [[ECSTATIC]], and [[SAW]], respectively. <ref name="+poiii">{{cite web|url=https://x.com/100T_CS/status/2008237458060882379|title=Future of Sweden|date=2026-01-05|author='''100 Thieves'''}}</ref><ref name="+sirah">{{cite web|url=https://x.com/100T_CS/status/2008244824802296007|title=Beating the Unction Allegations|date=2026-01-05|author='''100 Thieves'''}}</ref><ref name="+Ag1l">{{cite web|url=https://x.com/100T_CS/status/2008259260476780824|title=Adding a little bit of spice to the Nordic Squad|date=2026-01-05|author='''100 Thieves'''}}</ref>
+*January 6th - '''100 Thieves''' acquire [[dev1ce]] from [[Astralis]] to complete their roster. <ref name="+dev1ce">{{cite web|url=https://x.com/100T_CS/status/2008599620931420556|title=The King of Danish Counter Strike|date=2026-01-06|author='''100 Thieves'''}}</ref>
+* January 22nd - '''100 Thieves''' sign [[Zander (Portuguese player)|zander]] as an assistant coach. <ref name="+zander">{{cite web|url=https://x.com/zanderwer1/status/2014414145668407449|title=Joined @100T_CS as Assistant Coach.|date=2026-01-22|author=[[Zander (Portuguese player)|zander]]}}</ref>
+* June 29th - '''100 Thieves''' bench [[Ag1l]]. <ref name="ag1l bench">{{cite web|url=https://x.com/100T_CS/status/2071624787881763074|title=We have made the decision to move @ag1LLL to our reserves moving forward as we rebuild our core structure|date=2026-06-29|author='''100 Thieves'''}}</ref>
+* July 1st - '''100 Thieves''' acquire [[Gizmy]] from [[Monte]]. <ref name="+Gizmy">{{cite web|url=https://x.com/100T_CS/status/2072351302693147120|title=It's Coming Home|date=2026-07-01|author='''100 Thieves'''}}</ref>
+* July 16th - '''100 Thieves''' release [[Ag1l]]. <ref name="-ag1l">{{inside source|source=Ag1l}}</ref>
+}}
+
+==Player Roster==
+{{tabs dynamic
+|name1={{GameNoLink/cs2}}&nbsp;CS2
+|name2={{GameNoLink/csgo}}&nbsp;CS:GO
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=no|id=rain|name=Håvard Nygaard|joindate=2025-11-13 <ref name="+rain"/>}}
+|{{Person|flag=se|id=poiii|name=Alex Sundgren|joindate=2026-01-05 <ref name="+poiii"/>}}
+|{{Person|flag=dk|id=sirah|name=William Kjærsgaard|joindate=2026-01-05 <ref name="+sirah"/>}}
+|{{Person|flag=dk|id=dev1ce|name=Nicolai Reedtz|joindate=2026-01-06 <ref name="+dev1ce"/>}}
+|{{Person|flag=uk|id=Gizmy|igl=y|name=Jack von Spreckelsen|joindate=2026-07-01 <ref name="+Gizmy"/>}}
+|{{Person|flag=dk|id=gla1ve|role=Coach|name=Lukas Rossander|joindate=2025-12-19 <ref name="+gla1ve"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=pt|id=Ag1l|name=André Gil|joindate=2026-01-05 <ref name="+Ag1l"/>|inactivedate=2026-06-29 <ref name="ag1l bench"/>|leavedate=2026-07-16 <ref name="-ag1l"/>|newteam=iberian soul}}
+}}
+
+|content2=
+===Former===
+{{Squad|status=former|inactive-dates=y
+|{{Person|id=AZR|flag=au|name=Aaron Ward|joindate=2019-10-31 <ref name="RNG roster to 100T"/>|inactivedate=2020-10-18 <ref name="100T release 2020 roster 1"/><ref name="100T release 2020 roster 2"/>|leavedate=2021-01-24 <ref name="trio leaves"/>|newteam=EXTREMUM}}
+|{{Person|id=Gratisfaction|flag=nz|name=Sean Kaiwai|joindate=2019-10-31 <ref name="RNG roster to 100T"/>|inactivedate=2020-10-18 <ref name="100T release 2020 roster 1"/><ref name="100T release 2020 roster 2"/>|leavedate=2021-01-24 <ref name="trio leaves"/>|newteam=EXTREMUM}}
+|{{Person|id=Liazz|flag=au|name=Jay Tregillgas|joindate=2019-10-31 <ref name="RNG roster to 100T"/>|inactivedate=2020-10-18 <ref name="100T release 2020 roster 1"/><ref name="100T release 2020 roster 2"/>|leavedate=2021-01-24 <ref name="trio leaves"/>|newteam=EXTREMUM}}
+|{{Person|id=jks|flag=au|name=Justin Savage|joindate=2019-10-31 <ref name="RNG roster to 100T"/>|inactivedate=2020-10-18 <ref name="100T release 2020 roster 1"/><ref name="100T release 2020 roster 2"/>|leavedate=2020-10-23 <ref name="col jks"/>|newteam=Complexity}}
+|{{Person|id=jkaem|flag=no|name=Joakim Myrbostad|joindate=2019-10-31 <ref name="RNG roster to 100T"/>|inactivedate=2020-10-18 <ref name="100T release 2020 roster 1"/><ref name="100T release 2020 roster 2"/>|leavedate=2020-10-19 <ref name="jkaem to Apeks"/>|newteam=Apeks}}
+}}
+
+{{Squad|status=former|title=Former Players
+|{{Person|id=Chet|role=Coach|flag=us|name=Chet Singh|joindate=2020-05-26 <ref name="ImAPet signed"/> |leavedate=2020-09-28 <ref name="chet retires"/> |newteam=retired}}
+|{{Person|id=kassad|flag=rs|name=Aleksandar Trifunović|role=Coach|joindate=2019-10-31 <ref name="RNG roster to 100T"/>|leavedate=2020-04-28 <ref name="kassad leaves"/>|newteam=c9|newrole=Coach}}
+}}
+
+
+{{Squad|status=former
+|{{Person|flag=br|id=HEN1|name=Henrique Teles|joindate=2017-12-12 <ref name="100Thieves sign ex-Immortals"/>|leavedate=2018-01-31 <ref name="Our future in Counter-Strike: Global Offensive"/>|newteam=ntc}}
+|{{Person|flag=br|id=LUCAS1|name=Lucas Teles|joindate=2017-12-12 <ref name="100Thieves sign ex-Immortals"/>|leavedate=2018-01-31 <ref name="Our future in Counter-Strike: Global Offensive"/>|newteam=ntc}}
+|{{Person|flag=br|id=fnx|name=Lincoln Lau|joindate=2017-12-12 <ref name="100Thieves sign ex-Immortals"/>|leavedate=2018-01-31 <ref name="Our future in Counter-Strike: Global Offensive"/>|newteam=ntc}}
+|{{Person|flag=br|id=BIT|igl=y|name=Bruno Lima|joindate=2017-12-12 <ref name="100Thieves sign ex-Immortals"/>|leavedate=2018-01-31 <ref name="Our future in Counter-Strike: Global Offensive"/>|newteam=ntc}}
+|{{Person|flag=br|id=bLecker|role=Coach|name=Rodolfo Blecker|joindate=2017-12-12 <ref name="blecker joins"/>|leavedate=2018-01-31 <ref name="Our future in Counter-Strike: Global Offensive"/>|newteam=Neverest eSports|newrole=Team Manager}}
+|{{Person|flag=br|id=kNgV-|name=Vito Giuseppe|joindate=2017-12-12 <ref name="100Thieves sign ex-Immortals"/>|leavedate=2018-01-25 <ref name="kNg kicked"/>|newteam=virtue gaming}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=us|id=Nadeshot|link=callofduty:Nadeshot|name=Matthew Haag|role=Founder|joindate=2017-11-20}}
+|{{Person|flag=dk|id=Maelk|link=dota2:Maelk|name=Jacob Toft-Andersen|role={{abbr|CEO|Chief Executive Officer}}|joindate=2019-06-19}}
+|{{Person|flag=us|id=sgares|name=Sean Gares|role=Head of FPS|joindate=2025-11-12 <ref name="100T return"/>}}
+|{{Person|flag=uk|id=messioso|name=Graham Pitt|role=Head of CS Operations|joindate=2025-11-12 <ref name="100T return"/>}}
+|{{Person|flag=pt|id=zander|link=zander (Portuguese player)|role=Assistant Coach|name=Lucas Carvalho|joindate=2026-01-22 <ref name="+zander"/>}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=es|id=Séns|name=Jaime Callejas|role=Performance Coach|joindate=2025-12-19 <ref name="+séns">{{cite web|url=https://x.com/100T_CS/status/2002107050982248877|title=The beacon to make our players shine|date=2025-12-19|author='''100 Thieves'''}}</ref>|leavedate=2026-06-29 <ref name="-séns">{{cite web|url=https://x.com/100T_CS/status/2071624868433469582|title=Along with the departure of Ag1L, we'll be saying farewell to our performance coach @sensguino|date=2026-06-29|author='''100 Thieves'''}}</ref>}}
+|{{Person|id=GoMeZ|flag=au|name=Chris Orfanellis|role=General Manager|joindate=2019-10-31 <ref name="RNG roster to 100T"/>|leavedate=2020-10-18 <ref name="100T release 2020 roster 1"/><ref name="100T release 2020 roster 2"/>|newteam=ORDER|newrole=CGO}}
+|{{Person|id=bLecker|link=bLecker|flag=br|name=Rodolfo Blecker|role=Team Manager|joindate=2017-12-12 <ref name="blecker joins"/>|leavedate=2018-01-31 <ref name="Our future in Counter-Strike: Global Offensive"/>|newteam=Neverest eSports|newrole=Team Manager}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=100 Thieves}}
+|name2=Recent Matches|content2={{Team recent matches table|team=100 Thieves}}
+}}
+
+==Gallery==
+===Rosters===
+====''Counter-Strike 2''====
+<gallery mode="packed-hover" heights="200px">
+100 Thieves at Esports World Cup 2026 LCQ.jpg|100 Thieves at [[Esports World Cup/2026/Qualifier|Esports World Cup 2026: Last Chance Qualifier]]<br><small>From left to right:</small><br>[[sirah]] ∙ [[Gizmy]] ∙ [[dev1ce]] ∙ [[poiii]] ∙ [[rain]]
+</gallery>
+
+====''Global Offensive''====
+<gallery mode="packed-hover" heights="200px">
+100 Thieves IEM Beijing 2019.jpg|100 Thieves at [[Intel Extreme Masters/Season XIV/Beijing|IEM Beijing 2019]]<br><small>From left to right:</small><br>[[jks]] ∙ [[liazz]] ∙ [[jkaem]] ∙ [[AZR]] ∙ [[Gratisfaction]]
+</gallery>
+
+===Logos===
+{{Gallery
+|{{Json|lightmode=100 Thieves lightmode.png|darkmode=100 Thieves darkmode.png|caption=Alternate logo}}
+}}
+
+==References==
+{{Reflist}}
+<br>
+{{Team roster}}

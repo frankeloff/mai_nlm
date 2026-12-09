@@ -1,0 +1,3003 @@
+{{DISPLAYTITLE:PGL Major Singapore 2026}}
+{{Majors Navbox}}<br/>
+{{PGL Major 2026 Tabs}}
+{{Infobox league
+|name=PGL Major Singapore 2026
+|image=PGL Major Singapore 2026 lightmode.png
+|imagedark=PGL Major Singapore 2026 darkmode.png
+|icon=PGL Major Singapore 2026 icon lightmode.png
+|icondark=PGL Major Singapore 2026 icon darkmode.png
+|organizer=PGL
+|type=Offline
+|prizepoolusd=1,250,000
+|liquipediatier=S-Tier
+|publishertier=Major
+|country=Singapore
+|city=Kallang
+|venue=[https://www.thekallang.com.sg/venues-facilities/singapore-indoor-stadium Singapore Indoor Stadium]
+|venuedesc=Playoffs
+|sdate=2026-11-24
+|edate=2026-12-13
+|web=https://www.pglesports.com/cs2/pgl-major-singapore-2026/
+|sponsor=
+|rulebook=https://github.com/ValveSoftware/counter-strike_rules_and_regs/blob/main/major-supplemental-rulebook.md
+|twitter=pglesports
+|facebook=pgl
+|instagram=pgl_cs2
+|youtube=PGL
+|twitch=PGL
+|kick=PGL
+|game=cs2
+|map1=Ancient
+|map2=Anubis
+|map3=Cache
+|map4=Dust II
+|map5=Inferno
+|map6=Mirage
+|map7=Nuke
+|team_number=32
+|previous=Intel Extreme Masters/2026/Cologne{{!}}IEM Cologne 2026
+|next=FiReSPORTS/Major/2027/Buenos Aires{{!}}FiRe Buenos Aires 2027
+}}
+
+==About==
+===Broadcast Talent===
+{{Tabs dynamic|name1=English Broadcast|name2=Russian Broadcasts|name3=Ukrainian Broadcast<!--|name4=European Broadcasts|-->|This=1}}
+{{Tabs dynamic/tab|1}}
+{{box|start|padding=1em}}
+{{BroadcasterCard
+|position=Desk Host
+|b1=Richard Lewis
+|b2=Tech Girl
+}}
+{{BroadcasterCard
+|position=Stage Host
+|b1=James Banks
+}}
+{{BroadcasterCard
+|position=Sideline Reporter
+|b1=Pala
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Analyst
+|b1=Mauisnake
+|b2=YNk
+|b3=dusT
+|b4=Pimp
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Commentator
+|b1=moses
+|b2=Dinko
+|b3=JustHarry
+|b4=Hugo Byron
+|b5=Scrawny
+|b6=launders
+|b7=SPUNJ
+|b8=Machine
+}}
+{{box|break}}
+{{BroadcasterCard
+|position=Observer
+|b1=Klusia
+|b2=shev
+|b3=jeyrazz
+|b4=Milo
+|b5=Loxar
+}}
+{{box|end}}
+{{Tabs dynamic/tab|2}}
+{{box|start|padding=1em}}
+{{BroadcasterCard
+|position=Host|lang=Russian
+|b1=Cracken|b1link=Cracken_(Russian_talent)
+|b2=Roo
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Analyst|lang=Russian
+|b1=Lampaaa
+|b2=liTTle
+|b3=Siberian
+|b4=Yarushkin
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Commentator|lang=Russian
+|b1=Drenotur
+|b2=Faster
+|b3=radLE|b3name=Eldar Kokhan|b3flag=kz
+|b4=Tsun4m1
+|b5=XiTTeN
+}}
+{{box|end}}
+<!--<hr>
+{{box|start|padding=1em}}
+OKKO section
+{{box|end}}-->
+{{Tabs dynamic/tab|3}}
+{{box|start|padding=1em}}
+{{broadcasterCard
+|position=Host|lang=Ukrainian
+|b1=ASkalone
+|b2=Solodana
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|position=Analyst|lang=Ukrainian
+|b1=GHOOD BHOY
+|b2=m1koo
+|b3=Lyonder
+|b4=Pikor|b4flag=ua|b4name=Maksym Nechyporchuk
+|b5=Thunder
+|b6=Serhman
+|b7=Shiny
+}}
+{{box|break|padding=1em}}
+{{broadcasterCard
+|position=Commentator|lang=Ukrainian
+|b1=ceh9
+|b2=HomeR
+|b3=KvaN
+|b4=Leniniw
+|b5=Petrovich
+|b6=SlaxerCast
+|b7=Yukio
+}}
+{{box|end}}
+<!--
+{{Tabs dynamic/tab|4}}
+{{box|start|padding=1em}}
+{{box|end}}-->
+{{Tabs dynamic/end}}
+
+===Format===
+<!--<span class="mobile-hide">[[File:Swiss System Graphic.png|thumbnail|335px|A graphical explanation of the Swiss System format]]</span>-->
+* '''Stage 1:''' ''November 24<sup>th</sup> - 27<sup>th</sup>, 2026''
+** 16 Team Swiss System Format
+*** Elimination and Advancement matches are {{Abbr/Bo3}}
+*** All other matches are {{Abbr/Bo1}}
+** Top 8 Teams proceed to ''Stage 2''
+** Bottom 8 Teams are eliminated
+
+* '''Stage 2:''' ''November 28<sup>th</sup> - December 1<sup>st</sup>, 2026''
+** 16 Team Swiss System Format
+*** Elimination and Advancement matches are {{Abbr/Bo3}}
+*** All other matches are {{Abbr/Bo1}}
+** Top 8 Teams proceed to ''Stage 3''
+** Bottom 8 Teams are eliminated
+
+* '''Stage 3:''' ''December 2<sup>nd</sup> - December 6<sup>th</sup>, 2026''
+** 16 Team Swiss System Format
+*** All matches are {{Abbr/Bo3}}
+** Top 8 Teams proceed to the ''Playoffs''
+** Bottom 8 Teams are eliminated
+
+* '''Playoffs:''' ''December 10<sup>th</sup> - 13<sup>th</sup>, 2026''
+** Single-Elimination bracket
+** All matches ''(excl. Grand Final)'' are {{Abbr/Bo3}}
+** The Grand Final is {{Abbr/Bo5}}
+
+===Prize Pool===
+{{TeamPrizePool|prizesummary=true|cutafter=8
+|tournament1={{PAGENAME}}/Stage 1
+|tournament2={{PAGENAME}}/Stage 2
+|tournament3={{PAGENAME}}/Stage 3
+|tournament4={{PAGENAME}}/Playoffs
+|{{Slot|usdprize=500,000}}
+|{{Slot|usdprize=170,000}}
+|{{Slot|usdprize=100,000}}
+|{{Slot|usdprize=60,000}}
+|{{Slot|usdprize=45,000|count=4}}
+|{{Slot|usdprize=20,000|count=3}}
+|{{Slot|usdprize=20,000|count=3}}
+|{{Slot|usdprize=20,000|count=2}}
+|{{Slot|usdprize=10,000|count=3}}
+|{{Slot|usdprize=10,000|count=3}}
+|{{Slot|usdprize=10,000|count=2}}
+}}
+
+==Participants==
+<!--{{Tabs dynamic|name1=Predictions|name2=Invites|This=1|hide-showall=true}}
+{{Tabs dynamic/tab|1}}
+'''Note:''' The prediction system is a simulation of 10,000 possible futures, estimating teams' average qualification chances. For each future, the system takes all upcoming events and simulates all matches that will occur, their outcome, and the prize payout from the results. 
+
+The future is then run through the official [https://github.com/ValveSoftware/counter-strike_regional_standings/ Valve Regional Standings model] to record the result. Odds for each match-up are generated via the Valve Regional Standings, with some small modifications to make them more equal.
+{{#invoke:Lua|invoke|module=Features/QualificationChances/Controller|fn=showQualificationChances|datapage=Module:Major/26/0111.json|limit=48|stages={{Json|Stage 3|Stage 2|Stage 1}}}}
+{{Tabs dynamic/tab|2}}-->
+<small>'''Note:''' Following the conclusion of the regional qualifiers, all teams will be seeded solely based on Valve's [https://github.com/ValveSoftware/counter-strike_regional_standings/blob/main/invitation/2026/standings_global_2026_11_02.md Global Standings] within their opening stage.</small>
+===Stage 3 Invites===
+{{TeamParticipantsControls|showplayerinfo=true}}{{TeamParticipants
+|{{Opponent|MOUZ
+|players={{Persons
+|{{Person|torzsi}}
+|{{Person|xertioN}}
+|{{Person|Spinx}}
+|{{Person|xelex}}
+|{{Person|PR}}
+|{{Person|role=coach|sycrone}}
+|{{Person|Nikodeon|status=sub|played=false}}
+}}
+|qualification={{VRS|eu|20261102}}
+}}
+|{{Opponent|Team Vitality
+|players={{Persons
+|{{Person|ZywOo}}
+|{{Person|flameZ}}
+|{{Person|mezii}}
+|{{Person|ropz}}
+|{{Person|jL|played=false}}
+|{{Person|apEX|role=sub|played=true}}
+|{{Person|role=coach|XTQZZZ}}
+}}
+|qualification={{VRS|eu}}
+}}
+|{{Opponent|FURIA
+|players={{Persons
+|{{Person|yuurih}}
+|{{Person|KSCERATO}}
+|{{Person|FalleN}}
+|{{Person|molodoy}}
+|{{Person|YEKINDAR}}
+|{{Person|role=coach|sidde|csub=true}}
+}}
+|qualification={{VRS|am}}
+}}
+|{{Opponent|Aurora Gaming
+|players={{Persons
+|{{Person|XANTARES}}
+|{{Person|Wicadia}}
+|{{Person|woxic}}
+|{{Person|Jimpphat}}
+|{{Person|kyxsan}}
+|{{Person|role=coach|ashhh|csub=true}}
+}}
+|qualification={{VRS|eu}}
+}}
+|{{Opponent|Team Spirit
+|players={{Persons
+|{{Person|magixx}}
+|{{Person|zont1x}}
+|{{Person|donk}}
+|{{Person|sh1ro}}
+|{{Person|tN1R}}
+|{{Person|role=coach|hally}}
+|{{Person|S0tF1k|status=sub|played=false}}
+}}
+|qualification={{VRS|eu}}
+}}
+|{{Opponent|BB Team
+|players={{Persons
+|{{Person|s1ren}}
+|{{Person|zorte}}
+|{{Person|Magnojez}}
+|{{Person|Boombl4}}
+|{{Person|d1Ledez}}
+|{{Person|role=coach|Fierce}}
+|{{Person|dmrr|flag=ru|status=sub|played=false}}
+}}
+|qualification={{VRS|eu}}
+}}
+|{{Opponent|Team Falcons
+|players={{Persons
+|{{Person|NiKo}}
+|{{Person|TeSeS}}
+|{{Person|m0NESY}}
+|{{Person|kyousuke}}
+|{{Person|karrigan}}
+|{{Person|role=coach|zonic}}
+|{{Person|Nucleonz|status=sub|played=false}}
+}}
+|qualification={{VRS|eu}}
+}}
+|{{Opponent|Legacy
+|players={{Persons
+|{{Person|latto}}
+|{{Person|dumau}}
+|{{Person|n1ssim|played=false}}
+|{{Person|arT}}
+|{{Person|try}}
+|{{Person|role=coach|adr}}
+|{{Person|ksloks|role=sub|played=true}}
+}}
+|qualification={{VRS|am}}
+}}
+}}
+
+===Stage 2 Invites===
+{{TeamParticipants
+|{{Opponent|FUT Esports
+|players={{Persons
+|{{Person|dem0n}}
+|{{Person|Krabeni}}
+|{{Person|cmtry|played=false}}
+|{{Person|dziugss}}
+|{{Person|xfl0ud}}
+|{{Person|role=coach|coolio}}
+|{{Person|SunPayus|role=sub|played=true}}
+}}
+|qualification={{VRS|eu}}
+}}
+|{{Opponent|Nemiga Gaming
+|players={{Persons
+|{{Person|khaN}}
+|{{Person|SYPH0}}
+|{{Person|KaiR0N-}}
+|{{Person|robo}}
+|{{Person|Xant3r}}
+|{{Person|role=coach|boX|csub=true}}
+}}
+|qualification={{VRS|eu}}
+}}
+|{{Opponent|G2 Esports
+|players={{Persons
+|{{Person|huNter-}}
+|{{Person|HeavyGod}}
+|{{Person|matys}}
+|{{Person|NertZ}}
+|{{Person|r1nkle}}
+|{{Person|role=coach|sAw}}
+|{{Person|tAk|status=sub|played=false}}
+}}
+|qualification={{VRS|eu}}
+}}
+|{{Opponent|The One
+|players={{Persons
+|{{Person|nafany}}
+|{{Person|Ax1Le}}
+|{{Person|ArtFr0st}}
+|{{Person|fame}}
+|{{Person|BELCHONOKK}}
+|{{Person|role=coach|groove}}
+|{{Person|xeedo|status=sub|played=false|team=k27}}
+}}
+|qualification={{VRS|eu}}
+|notes={{Notes
+|{{Notes|November 9th - '''[[1win Team]]''' will compete as '''The One''' due to local regulations. <ref>{{cite web|url=https://www.hltv.org/news/45947/pgl-announces-name-changes-for-four-teams-at-singapore-major|title=PGL announces name changes for four teams at Singapore Major|date=2026-11-09|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>}}
+}}
+}}
+|{{Opponent|Natus Vincere
+|players={{Persons
+|{{Person|b1t}}
+|{{Person|Aleksib}}
+|{{Person|iM}}
+|{{Person|w0nderful}}
+|{{Person|makazze}}
+|{{Person|role=coach|B1ad3}}
+|{{Person|FAZERY|status=sub|played=false}}
+}}
+|qualification={{VRS|eu}}
+}}
+|{{Opponent|Astralis
+|players={{Persons
+|{{Person|Staehr}}
+|{{Person|jabbi|played=false}}
+|{{Person|phzy}}
+|{{Person|ryu |link=ryu (Lithuanian player)}}
+|{{Person|siuhy}}
+|{{Person|role=coach|NEO}}
+|{{Person|Anlelele|role=sub|played=true|team=Sashi Esport}}
+}}
+|qualification={{VRS|eu}}
+}}
+|{{Opponent|The MongolZ
+|players={{Persons
+|{{Person|bLitz}}
+|{{Person|Techno4K}}
+|{{Person|910}}
+|{{Person|cobrazera}}
+|{{Person|nin9}}
+|{{Person|role=coach|maaRaa|csub=true}}
+}}
+|qualification={{VRS|as}}
+}}
+|{{Opponent|MIBR
+|players={{Persons
+|{{Person|insani}}
+|{{Person|LNZ}}
+|{{Person|venomzera}}
+|{{Person|nqz}}
+|{{Person|tomaszin}}
+|{{Person|role=coach|LETN1|csub=true}}
+}}
+|qualification={{VRS|am}}
+}}
+}}
+
+===Stage 1 Invites===
+{{TeamParticipants
+|{{Opponent|Ninjas in Pyjamas
+|players={{Persons
+|{{Person|sjuush}}
+|{{Person|xKacpersky}}
+|{{Person|stavn}}
+|{{Person|Krimbo}}
+|{{Person|adamb}}
+|{{Person|role=coach|Xizt|csub=true}}
+}}
+|qualification={{VRS|eu}}
+}}
+|{{Opponent|PVISION
+|players={{Persons
+|{{Person|Jame}}
+|{{Person|xiELO}}
+|{{Person|zweih}}
+|{{Person|FL1T}}
+|{{Person|HObbit}}
+|{{Person|role=coach|dastan}}
+|{{Person|slaxejezzz|status=sub|played=false}}
+}}
+|qualification={{VRS|eu}}
+}}
+|{{Opponent|HEROIC
+|players={{Persons
+|{{Person|nilo}}
+|{{Person|Chr1zN}}
+|{{Person|susp}}
+|{{Person|Martinez}}
+|{{Person|Brollan}}
+|{{Person|role=coach|Snappi|csub=true}}
+}}
+|qualification={{VRS|eu}}
+}}
+|{{Opponent|FaZe Clan
+|players={{Persons
+|{{Person|frozen}}
+|{{Person|jcobbb}}
+|{{Person|Twistzz}}
+|{{Person|JBOEN}}
+|{{Person|Neityu}}
+|{{Person|role=coach|enkay J}}
+|{{Person|GruBy|status=sub|played=false}}
+}}
+|qualification={{VRS|eu}}
+}}
+|{{Opponent|Team Liquid
+|players={{Persons
+|{{Person|NAF}}
+|{{Person|EliGE}}
+|{{Person|malbsMd}}
+|{{Person|Jorko}}
+|{{Person|JT}}
+|{{Person|role=coach|flashie|csub=true}}
+}}
+|qualification={{VRS|am}}
+}}
+|{{Opponent|Eternal Fire
+|players={{Persons
+|{{Person|jottAAA}}
+|{{Person|regali}}
+|{{Person|MisteM}}
+|{{Person|Kvem}}
+|{{Person|soulfly}}
+|{{Person|role=coach|Fabre}}
+|{{Person|Hydro2K|flag=tr|status=sub|played=false}}
+}}
+|qualification={{VRS|eu}}
+}}
+|{{Opponent|100 Thieves
+|players={{Persons
+|{{Person|rain}}
+|{{Person|poiii}}
+|{{Person|sirah}}
+|{{Person|dev1ce}}
+|{{Person|Gizmy}}
+|{{Person|role=coach|gla1ve|csub=true}}
+}}
+|qualification={{VRS|eu}}
+}}
+|{{Opponent|9z Team
+|players={{Persons
+|{{Person|max}}
+|{{Person|HUASOPEEK}}
+|{{Person|luchov}}
+|{{Person|meyern|played=false}}
+|{{Person|dgt}}
+|{{Person|role=coach|BIT}}
+|{{Person|history|role=sub|played=true}}
+}}
+|qualification={{VRS|am}}
+}}
+|{{Opponent|M80
+|players={{Persons
+|{{Person|Swisher}}
+|{{Person|slaxz-}}
+|{{Person|s1n}}
+|{{Person|Lake}}
+|{{Person|JBa}}
+|{{Person|role=coach|dephh}}
+|{{Person|M0nstr|flag=us|status=sub|played=false}}
+}}
+|qualification={{VRS|am}}
+}}
+|{{Opponent|DENDELE CS
+|players={{Persons
+|{{Person|gafolo}}
+|{{Person|rdnzao}}
+|{{Person|doc}}
+|{{Person|koala}}
+|{{Person|maxxkor}}
+|{{Person|role=coach|coachi}}
+|{{Person|D10S|status=sub|played=false}}
+}}
+|qualification={{VRS|am}}
+}}
+|{{Opponent|Imperial Esports
+|players={{Persons
+|{{Person|VINI}}
+|{{Person|noway}}
+|{{Person|chelo}}
+|{{Person|decenty}}
+|{{Person|saadzin}}
+|{{Person|role=coach|tacitus|csub=true}}
+}}
+|qualification={{VRS|am}}
+}}
+|{{Opponent|Wildcard
+|players={{Persons
+|{{Person|reck}}
+|{{Person|HexT}}
+|{{Person|nEMANHA}}
+|{{Person|Cxzi}}
+|{{Person|fr3nd}}
+|{{Person|splawik|role=coach|csub=true}}
+}}
+|qualification={{VRS|am}}
+}}
+|{{Opponent|GOSH
+|players={{Persons
+|{{Person|s1mple}}
+|{{Person|Senzu}}
+|{{Person|Magisk}}
+|{{Person|mzinho}}
+|{{Person|asap}}
+|{{Person|role=coach|TaZ}}
+|{{Person|BnTeT|status=sub|played=false}}
+}}
+|qualification={{VRS|as}}
+|notes={{Notes
+|{{Notes|November 9th - '''[[BC.Game Esports]]''' will compete as '''GOSH''' due to local regulations. <ref>{{cite web|url=https://x.com/BCGameEsports/status/2119736694211842401|title=Local regulations in Singapore mean we'll play the PGL Major as @goshcomEN|date=2026-11-09|author=[[BC.Game Esports]]}}</ref>}}
+}}
+}}
+|{{Opponent|FlyQuest
+|players={{Persons
+|{{Person|INS}}
+|{{Person|Vexite}}
+|{{Person|nettik}}
+|{{Person|jks}}
+|{{Person|aliStair}}
+|{{Person|role=coach|AZR|csub=true}}
+}}
+|qualification={{VRS|as}}
+}}
+|{{Opponent|Chinggis Warriors
+|players={{Persons
+|{{Person|ROUX}}
+|{{Person|cool4st}}
+|{{Person|sk0R}}
+|{{Person|fury5k}}
+|{{Person|tikuak}}
+|{{Person|role=coach|Redka|csub=true}}
+}}
+|qualification={{VRS|as}}
+}}
+|{{Opponent|Lynn Vision Gaming
+|players={{Persons
+|{{Person|westmelon}}
+|{{Person|z4kr}}
+|{{Person|EmiliaQAQ}}
+|{{Person|Starry}}
+|{{Person|C4LLM3SU3}}
+|{{Person|role=coach|GUM|csub=true}}
+}}
+|qualification={{VRS|as}}
+}}
+}}
+<!--{{Tabs dynamic/end}}-->
+
+==Results==
+==={{Stage|Stage 1}}===
+{{ShowStandings|page={{PAGENAME}}/Stage 1}}
+:''[[/Stage 1|Click here for detailed results of '''Stage 1''' matches]]''
+<br/>
+
+==={{Stage|Stage 2}}===
+{{ShowStandings|page={{PAGENAME}}/Stage 2}}
+:''[[/Stage 2|Click here for detailed results of '''Stage 2''' matches]]''
+<br/>
+
+==={{Stage|Stage 3}}===
+{{ShowStandings|page={{PAGENAME}}/Stage 3}}
+:''[[/Stage 3|Click here for detailed results of '''Stage 3''' matches]]''
+<br/>
+
+==={{Stage|Playoffs}}===
+{{ShowBracket|2rF0kBRwaC}}
+<br/>
+
+==Additional Content==
+<div>
+===Streams===
+<section begin="streams"/>{{box|start|padding=2em}}
+<section begin="streams-primary"/>{{Streams|title=Primary
+|lang1=usuk |twitch1=PGL |youtube1=PGL |ytmultiple1=true |kick1=PGL |facebook1=PGL
+|lang2=ru |twitch2=cs2_paragon_ru |2twitch2=cs2_paragon_ru2
+|lang3=cn |huya3=825801 |douyu3=6200 |bilibili3=35 |douyin3=269232552752
+|lang4=ua |twitch4=cs2_maincast |youtube4=@CS2_maincast |ytmultiple3=true
+}}<section end="streams-primary"/>
+{{box|break}}
+{{Streams|title=Secondary
+|lang1=usuk |twitch1=pgl_cs2 |youtube1=PGL |ytmultiple1=true |kick1=PGLCS2
+|lang2=ru |twitch2=cs2_paragon_ru3
+|lang3=cn |huya3=825802 |douyu3=6830632 |bilibili3=34 |douyin3=784453168243
+|lang4=ua |twitch4=cs2_maincast2 |youtube4=@CS2_maincast |ytmultiple4=true
+}}
+{{box|end}}<section end="streams"/>
+
+===Articles===
+* {{ExternalMediaLink
+|date=2026-11-13
+|link=https://www.hltv.org/n/45973
+|title=The highs and lows of the Major qualification rollercoaster
+|by=King Dempz
+|of=HLTV
+|type=miscellaneous
+}}
+* {{TeamIcon|gosh 2026}}/{{TeamIcon|100t}} {{ExternalMediaLink
+|date=2026-11-22
+|link=https://www.hltv.org/n/46022
+|title=s1mple and device give Stage 1 some much needed stardust
+|by=NER0
+|of=HLTV
+|type=miscellaneous
+}}
+* {{TeamIcon|dendele}} {{ExternalMediaLink
+|date=2026-11-22
+|link=https://www.hltv.org/n/46021
+|title=No longer a stepping stone for players, DENDELE are on an upward path
+|by=MIRAA
+|of=HLTV
+|type=miscellaneous
+}}
+<!--
+* {{ExternalMediaLink
+|date=2026-11-XX
+|link=
+|title=
+|by=
+|of=HLTV
+|type=preview
+}}
+-->
+
+===Previews===
+* {{ExternalMediaLink
+|date=2026-11-20
+|link=https://www.hltv.org/n/46020
+|title=Infographic: PGL Major Singapore
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2026-11-21
+|link=https://www.hltv.org/n/46015
+|title=Visualized: Every team at PGL Major Singapore Stage 1
+|by=NER0
+|by2=LuzRaposa
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2026-11-21
+|link=https://www.hltv.org/n/46017
+|title=Meet the PGL Major Singapore 2026 rookies
+|by=LucasAM
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2026-11-23
+|link=https://www.hltv.org/n/46028
+|title=PGL Major Singapore teams, format, schedule, talent, fantasy
+|by=King Dempz
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2026-11-27
+|link=https://www.hltv.org/n/46069
+|title=Visualized: Every team at PGL Major Singapore Stage 2
+|by=NER0
+|by2=LuzRaposa
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2026-12-02
+|link=https://www.hltv.org/n/46119
+|title=Visualized: Every team at PGL Major Singapore Stage 3
+|by=NER0
+|by2=LuzRaposa
+|of=HLTV
+|type=preview
+}}
+<!--
+* {{ExternalMediaLink
+|date=2026-11-XX
+|link=
+|title=
+|by=
+|of=HLTV
+|type=preview
+}}
+-->
+<!--
+
+===Conclusions===
+* {{ExternalMediaLink
+|date=2026-12-XX
+|link=
+|title=
+|by=
+|of=HLTV
+|type=conclusion
+}}
+-->
+
+===Interviews===
+====Stage 1====
+=====HLTV=====
+* {{TeamIcon|imp}} {{ExternalMediaLink
+|date=2026-11-24
+|link=https://www.hltv.org/n/46035
+|title=saadzin: "Against EU teams it's a chess game"
+|by=NER0
+|of=HLTV
+|player=saadzin
+|type=interview
+}}
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2026-11-24
+|link=https://www.hltv.org/n/46040
+|title=Chr1zN: "It's the first time we have the pieces to push for a little more than just being at events"
+|by=NER0
+|of=HLTV
+|player=Chr1zN
+|type=interview
+}}
+* {{TeamIcon|ef}} {{ExternalMediaLink
+|date=2026-11-24
+|link=https://www.hltv.org/n/46042
+|title=soulfly full of praise for Fabre: "As you can see, he arrived and we qualified for the Major"
+|by=NER0
+|of=HLTV
+|player=soulfly
+|type=interview
+}}
+* {{TeamIcon|m80}} {{ExternalMediaLink
+|date=2026-11-25
+|link=https://www.hltv.org/n/46046
+|title=Lake: "We play best when we're most energetic"
+|by=NER0
+|of=HLTV
+|player=Lake
+|type=interview
+}}
+* {{TeamIcon|9z}} {{ExternalMediaLink
+|date=2026-11-25
+|link=https://www.hltv.org/n/46049
+|title=HUASOPEEK: "history is another voice with max, he helps a lot inside and outside the game"
+|by=NER0
+|of=HLTV
+|player=HUASOPEEK
+|type=interview
+}}
+* {{TeamIcon|pvision}} {{ExternalMediaLink
+|date=2026-11-26
+|link=https://www.hltv.org/n/46061
+|title=HObbit: "If dastan was on level five when I played with him, now he is level 10"
+|by=NER0
+|of=HLTV
+|player=HObbit
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2026-11-27
+|link=https://www.hltv.org/n/46064
+|title=NAF: "People need to realize that [pressure] is where the fun is"
+|by=NER0
+|of=HLTV
+|player=NAF
+|type=interview
+}}
+* {{TeamIcon|100t}} {{ExternalMediaLink
+|date=2026-11-27
+|link=https://www.hltv.org/n/46062
+|title=Gizmy on leading veterans: "You just need a strong personality, and trust, and you can [earn] trust by showing class and good stuff in game"
+|by=NER0
+|of=HLTV
+|player=Gizmy
+|type=interview
+}}
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2026-11-27
+|link=https://www.hltv.org/n/46071
+|title=Snappi: "Major pressure maybe hit us"
+|by=NER0
+|of=HLTV
+|player=Snappi
+|type=interview
+}}
+* {{TeamIcon|wildcard}} {{ExternalMediaLink
+|date=2026-11-27
+|link=https://www.hltv.org/n/46073
+|title=HexT: "In tier two, salaries are going to be lower until they change, if they change, Major revenue"
+|by=NER0
+|of=HLTV
+|player=HexT
+|type=interview
+}}
+* {{TeamIcon|fq}} {{ExternalMediaLink
+|date=2026-11-28
+|link=https://www.hltv.org/n/46051
+|title=aliStair: "It's really about trying to be the glue because they have so much fucking talent"
+|by=NER0
+|of=HLTV
+|player=aliStair
+|type=interview
+}}
+* {{TeamIcon|100t}} {{ExternalMediaLink
+|date=2026-11-28
+|link=https://www.hltv.org/n/46078
+|title=rain: "I'm happy we've managed to get past [the tier 2 grind] now hopefully"
+|by=NER0
+|of=HLTV
+|player=rain
+|type=interview
+}}
+
+=====Dust2.dk=====
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2026-11-24
+|link=https://www.dust2.dk/nyheder/80198/chr1zn-trods-nederlag-vi-er-et-af-de-bedre-hold-her-i-stadiet
+|title=Chr1zN trods nederlag: "Vi er et af de bedre hold her i stadiet"
+|language=dk
+|trans_title=Chr1zN despite defeat: "We are one of the better teams at this stage"
+|by=mad0
+|of=Dust2.dk
+|player=Chr1zN
+|type=interview
+}}
+* {{TeamIcon|100t}} {{ExternalMediaLink
+|date=2026-11-24
+|link=https://www.dust2.dk/nyheder/80204/sirah-jeg-troede-der-ville-ske-et-eller-andet-sindssygt
+|title=sirah: "Jeg troede, der ville ske et eller andet sindssygt"
+|language=dk
+|trans_title=sirah: "I thought something crazy was going to happen"
+|by=mad0
+|of=Dust2.dk
+|player=sirah
+|type=interview
+}}
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2026-11-24
+|link=https://www.dust2.dk/nyheder/80217/snappi-dejligt-at-faa-en-komfortabel-sejr-for-at-faa-noget-confidence-igen
+|title=Snappi: "Dejligt at få en komfortabel sejr for at få noget confidence igen"
+|language=dk
+|trans_title=Snappi: "It's great to get a comfortable win to regain some confidence"
+|by=mad0
+|of=Dust2.dk
+|player=Snappi
+|type=interview
+}}
+* {{TeamIcon|100t}} {{ExternalMediaLink
+|date=2026-11-24
+|link=https://www.dust2.dk/nyheder/80225/gla1ve-imperial-er-nok-et-hold-jeg-foeler-vi-skal-slaa-med-vores-form
+|title=gla1ve: "Imperial er nok et hold, jeg føler, vi skal slå med vores form"
+|language=dk
+|trans_title=gla1ve: "Imperial is probably a team that I feel we should beat, given our current form"
+|by=mad0
+|of=Dust2.dk
+|player=gla1ve
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2026-11-24
+|link=https://www.dust2.dk/nyheder/80243/jboen-efter-storsejr-over-s1mple-jeg-har-set-op-til-ham-hele-min-karriere
+|title=JBOEN efter storsejr over s1mple: "Jeg har set op til ham hele min karriere"
+|language=dk
+|trans_title=JBOEN after big win over s1mple: "I've looked up to him my whole career"
+|by=Nazary95
+|of=Dust2.dk
+|player=JBOEN
+|type=interview
+}}
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2026-11-25
+|link=https://www.dust2.dk/nyheder/80261/chr1zn-jeg-foeler-virkelig-at-vi-spiller-bedre-men-det-betyder-ikke-man-fortjener-det
+|title=Chr1zN: "Jeg føler virkelig, at vi spiller bedre, men det betyder ikke, man fortjener det"
+|language=dk
+|trans_title=Chr1zN: "I really feel that we are playing better, but that doesn't mean you deserve it"
+|by=mad0
+|of=Dust2.dk
+|player=Chr1zN
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2026-11-25
+|link=https://www.dust2.dk/nyheder/80263/jboen-om-at-falde-paa-maalstregen-det-er-ekstremt-irriterende
+|title=JBOEN om at falde på målstregen: "Det er ekstremt irriterende"
+|language=dk
+|trans_title=JBOEN on stumbling at the finish line: "It's extremely annoying"
+|by=mad0
+|of=Dust2.dk
+|player=JBOEN
+|type=interview
+}}
+* {{TeamIcon|fq}} {{ExternalMediaLink
+|date=2026-11-25
+|link=https://www.dust2.dk/nyheder/80273/vexite-jeg-havde-ikke-forventet-at-det-ville-ske-paa-saa-overbevisende-en-maade
+|title=Vexite: "Jeg havde ikke forventet, at det ville ske på så overbevisende en måde"
+|trans_title=Vexite: "I didn't expect it to happen in such a convincing manner"
+|by=mad0
+|of=Dust2.dk
+|player=Vexite
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2026-11-25
+|link=https://www.dust2.dk/nyheder/80290/stavn-efter-3-0-med-nip-i-singapore-det-foeles-fantastisk
+|title=stavn efter 3-0 med NIP i Singapore: "Det føles fantastisk"
+|language=dk
+|trans_title=stavn after 3-0 with NIP in Singapore: "It feels fantastic"
+|by=Nazary95
+|of=Dust2.dk
+|player=stavn
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2026-11-26
+|link=https://www.dust2.dk/nyheder/80304/jboen-jeg-foeler-allerede-jeg-har-halvandet-ben-ude-af-lejren
+|title=JBOEN: "Jeg føler allerede, jeg har halvandet ben ude af lejren"
+|language=dk
+|trans_title=JBOEN: "I already feel like I have one and a half feet out of the camp"
+|by=unclejakes
+|of=Dust2.dk
+|player=JBOEN
+|type=interview
+}}
+* {{TeamIcon|100t}} {{ExternalMediaLink
+|date=2026-11-26
+|link=https://www.dust2.dk/nyheder/80314/sirah-skulle-vaenne-sig-til-at-spille-for-et-hold-med-strat-bog
+|title=sirah skulle vænne sig til at spille for et hold med strat-bog
+|language=dk
+|trans_title=sirah had to get used to playing for a team with a strategy book
+|by=unclejakes
+|of=Dust2.dk
+|player=sirah
+|type=interview
+}}
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2026-11-27
+|link=https://www.dust2.dk/nyheder/80340/chr1zn-om-major-skuffelse-jeg-foeler-ogsaa-meget-af-det-er-mit-ansvar
+|title=Chr1zN om major-skuffelse: "Jeg føler også, meget af det er mit ansvar"
+|language=dk
+|trans_title=Chr1zN on Major disappointment: "I also feel that a lot of it is my responsibility"
+|by=JSand
+|of=Dust2.dk
+|player=Chr1zN
+|type=interview
+}}
+* {{TeamIcon|100t}} {{ExternalMediaLink
+|date=2026-11-28
+|link=https://www.dust2.dk/nyheder/80353/device-jeg-skal-foele-at-jeg-har-noget-at-bidrage-med
+|title=device: "Jeg skal føle, at jeg har noget at bidrage med"
+|language=dk
+|trans_title=device: "I need to feel that I have something to contribute"
+|by=DOMINA7HOR
+|of=Dust2.dk
+|player=device
+|type=interview
+}}
+
+=====Dust2.com.br=====
+* {{TeamIcon|imp}} {{ExternalMediaLink
+|date=2026-11-24
+|link=https://www.dust2.com.br/noticias/80231/saadzin-valoriza-bootcamp-conseguimos-chegar-no-nosso-melhor-nivel
+|title=saadzin valoriza bootcamp: "Conseguimos chegar no nosso melhor nível"
+|language=ptbr
+|trans_title=saadzin praises bootcamp: "We managed to reach our best level"
+|by=vhporto
+|of=Dust2.com.br
+|player=saadzin
+|type=interview
+}}
+* {{TeamIcon|9z}} {{ExternalMediaLink
+|date=2026-11-24
+|link=https://www.dust2.com.br/noticias/80237/history-tem-futuro-incerto-apos-major-nao-sei-o-que-esperar-da-minha-carreira
+|title=history tem futuro incerto após Major: "Não sei o que esperar da minha carreira"
+|language=ptbr
+|trans_title=history faces an uncertain future after the Major: "I don't know what to expect from my career"
+|by=vhporto
+|of=Dust2.com.br
+|player=history
+|type=interview
+}}
+* {{TeamIcon|dendele}} {{ExternalMediaLink
+|date=2026-11-24
+|link=https://www.dust2.com.br/noticias/80238/doc-podemos-sair-0-3-mas-vamos-jogar-nosso-cs
+|title=doc: "Podemos sair 0-3, mas vamos jogar nosso CS"
+|language=ptbr
+|trans_title=doc: "We might end up 0-3, but we’re going to play our own CS"
+|by=vhporto
+|of=Dust2.com.br
+|player=doc
+|type=interview
+}}
+* {{TeamIcon|9z}} {{ExternalMediaLink
+|date=2026-11-25
+|link=https://www.dust2.com.br/noticias/80275/luchov-prega-cautela-com-fim-de-jejum-vencer-agora-e-perder-amanha-da-no-mesmo
+|title=luchov prega cautela com fim de jejum: "Vencer agora e perder amanhã dá no mesmo"
+|language=ptbr
+|trans_title=luchov urges caution following the end of the winless streak: "Winning today but losing tomorrow amounts to the same thing"
+|by=vhporto
+|of=Dust2.com.br
+|player=luchov
+|type=interview
+}}
+* {{TeamIcon|imp}} {{ExternalMediaLink
+|date=2026-11-25
+|link=https://www.dust2.com.br/noticias/80277/vini-diz-o-que-imperial-precisa-corrigir-e-aponta-parte-dificil-de-ser-capitao
+|title=VINI diz o que Imperial precisa corrigir e aponta parte difícil de ser capitão
+|language=ptbr
+|trans_title=VINI reveals what Imperial needs to fix and points out the difficult part of being captain
+|by=vhporto
+|of=Dust2.com.br
+|player=VINI
+|type=interview
+}}
+* {{TeamIcon|dendele}} {{ExternalMediaLink
+|date=2026-11-25
+|link=https://www.dust2.com.br/noticias/80283/rdnzao-e-questao-de-tempo-para-nos-estabilizarmos-nos-campeonatos-tier-s
+|title=rdnzao: "É questão de tempo para nos estabilizarmos nos campeonatos tier-S"
+|language=ptbr
+|trans_title=rdnzao: "It’s only a matter of time before we establish ourselves in Tier-S tournaments"
+|by=vhporto
+|of=Dust2.com.br
+|player=rdnzao
+|type=interview
+}}
+* {{TeamIcon|9z}} {{ExternalMediaLink
+|date=2026-11-26
+|link=https://www.dust2.com.br/noticias/80313/bit-comenta-major-frustrante-troca-de-awper-e-chances-de-seguir-com-history
+|title=bit comenta Major frustrante, troca de awper e chances de seguir com history
+|language=ptbr
+|trans_title=bit discusses frustrating Major, AWP player change, and the possibility of continuing with history
+|by=vhporto
+|of=Dust2.com.br
+|player=bit
+|type=interview
+}}
+* {{TeamIcon|imp}} {{ExternalMediaLink
+|date=2026-11-26
+|link=https://www.dust2.com.br/noticias/80320/noway-quer-imperial-com-cabeca-aberta-e-sem-tilt-em-jogo-decisivo
+|title=noway quer Imperial "com cabeça aberta e sem tilt" em jogo decisivo
+|language=ptbr
+|trans_title=noway wants Imperial to be "open-minded and tilt-free" in a decisive match
+|by=vhporto
+|of=Dust2.com.br
+|player=noway
+|type=interview
+}}
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2026-11-27
+|link=https://www.dust2.com.br/noticias/80324/brollan-ve-cenario-sueco-melhor-do-que-nos-ultimos-tres-anos
+|title=Brollan vê cenário sueco melhor do que nos últimos três anos
+|trans_title=Brollan sees a better landscape for Sweden than at any point in the last three years
+|by=vhporto
+|of=Dust2.com.br
+|player=Brollan
+|type=interview
+}}
+* {{TeamIcon|imp}} {{ExternalMediaLink
+|date=2026-11-27
+|link=https://www.dust2.com.br/noticias/80347/tacitus-sabemos-que-varios-times-querem-pegar-a-imperial-nos-desrespeitam
+|title=tacitus: "Sabemos que vários times querem pegar a Imperial, nos desrespeitam"
+|language=ptbr
+|trans_title=tacitus: "We know that several teams want to take on Imperial, they disrespect us"
+|by=vhporto
+|of=Dust2.com.br
+|player=tacitus
+|type=interview
+}}
+* {{TeamIcon|100t}} {{ExternalMediaLink
+|date=2026-11-28
+|link=https://www.dust2.com.br/noticias/80354/rain-elogia-mibr-insani-e-apoia-niko-como-igl-ja-e-muito-vocal
+|title=rain elogia MIBR, insani e apoia NiKo como IGL: "Já é muito vocal"
+|trans_title=rain praises MIBR and insani, and supports NiKo as IGL: "He's already very vocal"
+|by=vhporto
+|of=Dust2.com.br
+|player=rain
+|type=interview
+}}
+
+=====All About Counter-Strike=====
+* {{TeamIcon|ef}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://youtu.be/IWp8bFPoGXI
+|title=Eternal Fire soulfly: "We Could Be In Top 10 Consistent If We Keep Our Hunger Inside"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=soulfly
+|type=interview
+}}
+* {{TeamIcon|parivision}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://youtu.be/6UxqbbXpXKs
+|title=HObbit: "It's Always Hard For Us" on PVISION's Style of Play
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=HObbit
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://youtu.be/pk63AE4_N4c
+|title=Krimbo "I Told the Team We Can't Lose Rounds if We Don't Play Sloppy"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=Krimbo
+|type=interview
+}}
+* {{TeamIcon|ef}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://youtu.be/v23DKEXJ2i8
+|title=JottAAA: "Map Pool Was a Bit Strange For Us, We Were Working on Different Maps"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=jottAAA
+|type=interview
+}}
+* {{TeamIcon|heroic}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://youtu.be/kPrMIptZM1Q
+|title=MartinezSa: "It's a Bit Random Sometimes If You Lose Pistols Key Round or Forces" On Bo1s
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=Martinez
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://youtu.be/97NqIstTecA
+|title=Liquid EliGE: "Cache is Actually a Little Bit of a Trauma Map for Us"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=EliGE
+|type=interview
+}}
+* {{TeamIcon|lvg}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://youtu.be/N_bleDUjvBk
+|title=C4LLM3SU3: "We Didn't Expect That Map To Be Honest, It Was Like Low Probability"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=C4LLM3SU3
+|type=interview
+}}
+* {{TeamIcon|imp}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://youtu.be/7cDL1Yn2XWA
+|title=Imperial VINI: "I Think I Could Understand the Gaps They Were Giving Us"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=VINI
+|type=interview
+}}
+
+=====JIN KIN Media=====
+* {{TeamIcon|chinggis}} {{ExternalMediaLink
+|date=2026-11-24
+|link=https://www.bilibili.com/opus/1274231421426204679
+|title=CW fury5k: 从10岁玩CS 1.6, 到27岁迎来第一届Major
+|trans_title=CW fury5k: From playing CS 1.6 at 10 to making his Major debut at 27
+|by=YiNx1nGFPs
+|of=JIN KIN Media
+|player=fury5k
+|type=interview
+}}
+* {{TeamIcon|chinggis}} {{ExternalMediaLink
+|date=2026-11-26
+|link=https://www.bilibili.com/opus/1274978337702281234
+|title=CW ROUX: 赢下GOSH时我满脑子还是比赛, 梦之队我会选ropz和XANTARES
+|trans_title=CW ROUX: I was still locked in when we beat GOSH, and I'd pick ropz and XANTARES for my dream team
+|by=YiNx1nGFPs
+|of=JIN KIN Media
+|player=ROUX
+|type=interview
+}}
+
+=====Perfect World=====
+* {{TeamIcon|100t}} {{ExternalMediaLink
+|date=2026-11-28
+|link=https://news.wmpvp.com/news.html?id=306453&gameTypeStr=2
+|title=完美专访sirah：12岁的我要是看到自己能与rain和dev1ce一起打比赛，一定不会相信
+|trans_title=Perfect World Interview with sirah: If my 12-year-old self could see that I’d end up playing in the same matches as rain and dev1ce, I wouldn’t believe it
+
+|of=Perfect World
+|player=sirah
+|type=interview
+}}
+
+====Stage 2====
+=====HLTV=====
+* {{TeamIcon|the one 2026}} {{ExternalMediaLink
+|date=2026-11-28
+|link=https://www.hltv.org/n/46085
+|title=fame: "It's been very hard preparation, we were at bootcamp for two-and-a-half weeks"
+|by=NER0
+|of=HLTV
+|player=fame
+|type=interview
+}}
+* {{TeamIcon|fut}} {{ExternalMediaLink
+|date=2026-11-28
+|link=https://www.hltv.org/n/46086
+|title=Krabeni: "Everyone in the team wants to play so much, the same as FURIA"
+|by=NER0
+|of=HLTV
+|player=Krabeni
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2026-11-28
+|link=https://www.hltv.org/n/46084
+|title=HeavyGod on G2 lacking a pure entry: "We are just trying to give, everyone, 5% more on this"
+|by=NER0
+|of=HLTV
+|player=HeavyGod
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2026-11-28
+|link=https://www.hltv.org/n/46088
+|title=NEO on finding a fifth for Singapore: "Full chaos"
+|by=NER0
+|of=HLTV
+|player=NEO
+|type=interview
+}}
+* {{TeamIcon|mongolz}} {{ExternalMediaLink
+|date=2026-11-29
+|link=https://www.hltv.org/n/46094
+|title=cobrazera on his second chance in MongolZ: "I think I'm kind of lucky"
+|by=NER0
+|of=HLTV
+|player=cobrazera
+|type=interview
+}}
+* {{TeamIcon|lvg}} {{ExternalMediaLink
+|date=2026-11-29
+|link=https://www.hltv.org/n/46096
+|title=GUM: "The pressure is from the expectation for better results, not from the org disbanding"
+|by=NER0
+|of=HLTV
+|player=GUM
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://www.hltv.org/n/46092
+|title=stavn: "adamb doesn't need a lot of resources, and you can always rely on him"
+|by=NER0
+|of=HLTV
+|player=stavn
+|type=interview
+}}
+* {{TeamIcon|imp}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://www.hltv.org/n/46101
+|title=VINI on inexperience: "When the time started ticking down, they got really nervous"
+|by=NER0
+|of=HLTV
+|player=VINI
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2026-12-01
+|link=https://www.hltv.org/n/46104
+|title=JT: "We have higher aspirations"
+|by=NER0
+|of=HLTV
+|player=JT
+|type=interview
+}}
+* {{TeamIcon|nemiga}} {{ExternalMediaLink
+|date=2026-12-01
+|link=https://www.hltv.org/n/46105
+|title=syph0: "We don't have pressure at the Major like we didn't have pressure at PGL Masters"
+|by=NER0
+|of=HLTV
+|player=syph0
+|type=interview
+}}
+* {{TeamIcon|ef}} {{ExternalMediaLink
+|date=2026-12-01
+|link=https://www.hltv.org/n/46108
+|title=MisteM: "We know we can play with the top dogs"
+|by=NER0
+|of=HLTV
+|player=MisteM
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2026-12-01
+|link=https://www.hltv.org/n/46112
+|title=siuhy: "Now I'm able to lead the team in a way where I know that I can be very effective"
+|by=NER0
+|of=HLTV
+|player=siuhy
+|type=interview
+}}
+* {{TeamIcon|pvision}} {{ExternalMediaLink
+|date=2026-12-01
+|link=https://www.hltv.org/n/46113
+|title=Jame: "We still haven't fully formed our vision of how we should play"
+|by=NER0
+|of=HLTV
+|player=Jame
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2026-12-01
+|link=https://www.hltv.org/n/46115
+|title=sjuush: "We always felt like we had the level of the tier-one teams"
+|by=NER0
+|of=HLTV
+|player=sjuush
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2026-12-02
+|link=https://www.hltv.org/n/46121
+|title=nqz: "We truly hope that we can stick together because we have such a special group here"
+|by=NER0
+|of=HLTV
+|player=nqz
+|type=interview
+}}
+* {{TeamIcon|100t}} {{ExternalMediaLink
+|date=2026-12-02
+|link=https://www.hltv.org/n/46126
+|title=poiii on facing top teams: "We did damage in the beginning with one week of practice, so hopefully we can do even more this time"
+|by=Nohte
+|of=HLTV
+|player=poiii
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2026-12-02
+|link=https://www.hltv.org/n/46131
+|title=B1ad3: "Nowadays mentality and mindset is one of the most crucial aspects in the game because all teams are equal in a lot of stuff"
+|by=NER0
+|of=HLTV
+|player=B1ad3
+|type=interview
+}}
+* {{TeamIcon|fq}} {{ExternalMediaLink
+|date=2026-12-02
+|link=https://www.hltv.org/n/46125
+|title=AZR: "The talent is obviously there and the mentality can be there sometimes"
+|by=NER0
+|of=HLTV
+|player=AZR
+|type=interview
+}}
+
+=====Dust2.dk=====
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2026-11-28
+|link=https://www.dust2.dk/nyheder/80384/anlelele-om-major-debuten-det-foeles-ikke-som-en-major
+|title=Anlelele om major-debuten: "Det føles ikke som en major"
+|language=dk<!--He's Danish-->
+|trans_title=Anlelele on his major debut: "It doesn't feel like a major"
+|by=DOMINA7HOR
+|of=Dust2.dk
+|player=Anlelele
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2026-11-28
+|link=https://www.dust2.dk/nyheder/80395/sjuush-om-krimbo-han-er-ved-at-laere-hvilken-slags-igl-han-vil-vaere
+|title=sjuush om Krimbo: "Han er ved at lære, hvilken slags IGL han vil være"
+|language=dk
+|trans_title=sjuush on Krimbo: "He is in the process of learning what kind of IGL he wants to be"
+|by=mad0
+|of=Dust2.dk
+|player=sjuush
+|type=interview
+}}
+* {{TeamIcon|100t}} {{ExternalMediaLink
+|date=2026-11-28
+|link=https://www.dust2.dk/nyheder/80399/sirah-vi-har-spillet-mange-dage-i-streg-og-det-man-kan-godt-maerke
+|title=sirah: "Vi har spillet mange dage i streg, og det man kan godt mærke"
+|language=dk
+|trans_title=sirah: "We’ve played for many days in a row, and you can really feel it"
+|by=mad0
+|of=Dust2.dk
+|player=sirah
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2026-11-28
+|link=https://www.dust2.dk/nyheder/80406/staehr-om-astralis-2-0-start-jeg-haabede-paa-det-men-jeg-havde-ikke-regnet-med-det
+|title=Staehr om Astralis' 2-0-start: "Jeg håbede på det, men jeg havde ikke regnet med det"
+|language=dk
+|trans_title=Staehr on Astralis' 2-0 start: "I hoped for it, but I hadn't expected it"
+|by=DOMINA7HOR
+|of=Dust2.dk
+|player=Staehr
+|type=interview
+}}
+* {{TeamIcon|100t}} {{ExternalMediaLink
+|date=2026-11-29
+|link=https://www.dust2.dk/nyheder/80429/gla1ve-efter-taet-nederlag-vi-forstaar-ikke-hvordan-vi-skal-lukke-runderne
+|title=gla1ve efter tæt nederlag: "Vi forstår ikke, hvordan vi skal lukke runderne"
+|language=dk
+|trans_title=gla1ve after narrow defeat: "We don't understand how to close out the rounds"
+|by=mad0
+|of=Dust2.dk
+|player=gla1ve
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2026-11-29
+|link=https://www.dust2.dk/nyheder/80438/kritikken-paa-sociale-medier-paavirkede-ikke-r1nkle
+|title=Kritikken på sociale medier påvirkede ikke r1nkle
+|trans_title=The criticism on social media did not affect r1nkle
+|by=mad0
+|of=Dust2.dk
+|player=r1nkle
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2026-11-29
+|link=https://www.dust2.dk/nyheder/80444/siuhy-om-skiftet-til-astralis-det-gav-mig-en-masse-selvitillid
+|title=siuhy om skiftet til Astralis: "Det gav mig en masse selvitillid"
+|trans_title=siuhy on the move to Astralis: "It gave me a lot of confidence"
+|by=mad0
+|of=Dust2.dk
+|player=siuhy
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://www.dust2.dk/nyheder/80471/jorko-efter-exit-tredje-stadie-var-inden-for-vores-raekkevidde
+|title=Jorko efter exit: "Tredje stadie var inden for vores rækkevidde"
+|trans_title=Jorko after exit: "The third stage was within our reach"
+|by=mad0
+|of=Dust2.dk
+|player=Jorko
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://www.dust2.dk/nyheder/80481/staehr-vi-kan-sagtens-slaa-nogle-af-de-gode-hold-i-naeste-stadie
+|title=Staehr: "Vi kan sagtens slå nogle af de gode hold i næste stadie"
+|language=dk
+|trans_title=Staehr: "We can certainly beat some of the good teams in the next stage"
+|by=unclejakes
+|of=Dust2.dk
+|player=Staehr
+|type=interview
+}}
+* {{TeamIcon|100t}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://www.dust2.dk/nyheder/80485/device-vi-vidste-ogsaa-godt-at-vi-havde-brug-for-noget-mere-energi-i-dag
+|title=dev1ce: "Vi vidste også godt, at vi havde brug for noget mere energi i dag"
+|language=dk
+|trans_title=dev1ce: "We also knew that we needed a bit more energy today"
+|by=mad0
+|of=Dust2.dk
+|player=dev1ce
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2026-12-01
+|link=https://www.dust2.dk/nyheder/80490/stavn-efter-avancement-til-tredje-stadie-jeg-tror-100-procent-paa-vi-kan-naa-slutspillet
+|title=stavn efter avancement til tredje stadie: "Jeg tror 100 procent på, vi kan nå slutspillet"
+|language=dk
+|trans_title=stavn after advancing to the third stage: "I believe 100 percent that we can reach the playoffs"
+|by=DOMINA7HOR
+|of=Dust2.dk
+|player=stavn
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2026-12-01
+|link=https://www.dust2.dk/nyheder/80514/lnz-om-insani-rygter-han-skal-goere-det-han-mener-er-bedst-for-ham-selv
+|title=LNZ om insani-rygter: "Han skal gøre det, han mener, er bedst for ham selv"
+|trans_title=LNZ on Insani rumors: "He needs to do what he thinks is best for himself"
+|by=mad0
+|of=Dust2.dk
+|player=LNZ
+|type=interview
+}}
+* {{TeamIcon|100t}} {{ExternalMediaLink
+|date=2026-12-01
+|link=https://www.dust2.dk/nyheder/80527/gla1ve-om-pladsen-i-top-16-lidt-surrealistisk
+|title=gla1ve om pladsen i top 16: "Lidt surrealistisk"
+|language=dk
+|trans_title=gla1ve on the spot in the top 16: "A bit surreal"
+|by=unclejakes
+|of=Dust2.dk
+|player=gla1ve
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2026-12-02
+|link=https://www.dust2.dk/nyheder/80548/aleksib-foer-tredje-stadie-hele-holdet-ved-at-vi-har-hvad-der-skal-til
+|title=Aleksib før tredje stadie: "Hele holdet ved, at vi har, hvad der skal til"
+|trans_title=Aleksib before the third stage: "The whole team knows that we have what it takes"
+|by=mad0
+|of=Dust2.dk
+|player=Aleksib
+|type=interview
+}}
+
+=====Dust2.com.br=====
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2026-11-28
+|link=https://www.dust2.com.br/noticias/80405/insani-adia-decisao-sobre-futuro-nao-quero-focar-nisso-agora
+|title=insani adia decisão sobre futuro: "Não quero focar nisso agora"
+|language=ptbr
+|trans_title=insani postpones decision on his future: "I don't want to focus on that right now"
+|by=vhporto
+|of=Dust2.com.br
+|player=insani
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2026-11-29
+|link=https://www.dust2.com.br/noticias/80435/nqz-ve-mibr-pecando-nas-mesmas-coisas-durante-o-major
+|title=nqz vê MIBR pecando "nas mesmas coisas" durante o Major
+|language=ptbr
+|trans_title=nqz sees MIBR making the same mistakes during the Major
+|by=vhporto
+|of=Dust2.com.br
+|player=nqz
+|type=interview
+}}
+* {{TeamIcon|imp}} {{ExternalMediaLink
+|date=2026-11-29
+|link=https://www.dust2.com.br/noticias/80452/saadzin-avalia-campanha-da-imperial-e-desempenho-individual-no-major
+|title=saadzin avalia campanha da Imperial e desempenho individual no Major
+|language=ptbr
+|trans_title=saadzin evaluates Imperial’s campaign and individual performance at the Major
+|by=vhporto
+|of=Dust2.com.br
+|player=saadzin
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://www.dust2.com.br/noticias/80449/aleksib-celebra-retomada-da-navi-estavamos-encarando-o-fundo-do-poco
+|title=Aleksib celebra retomada da NAVI: "Estávamos encarando o fundo do poço"
+|trans_title=Aleksib celebrates NAVI's resurgence: "We were staring into the abyss"
+|by=vhporto
+|of=Dust2.com.br
+|player=Aleksib
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://www.dust2.com.br/noticias/80455/unico-dinamarques-na-astralis-staehr-comenta-internacionalizacao
+|title=Único dinamarquês na Astralis, Staehr comenta internacionalização
+|trans_title=The only Dane on Astralis, Staehr discusses the team's internationalization
+|by=vhporto
+|of=Dust2.com.br
+|player=Staehr
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://www.dust2.com.br/noticias/80472/tomaszin-falei-comigo-mesmo-antes-do-jogo-voce-esta-realizando-seu-sonho
+|title=tomaszin: "Falei comigo mesmo antes do jogo: 'Você está realizando seu sonho'"
+|language=ptbr
+|trans_title=tomaszin: "I said to myself before the match: 'You are living your dream'"
+|by=vhporto
+|of=Dust2.com.br
+|player=tomaszin
+|type=interview
+}}
+* {{TeamIcon|100t}} {{ExternalMediaLink
+|date=2026-12-01
+|link=https://www.dust2.com.br/noticias/80487/gla1ve-acredita-que-major-perdeu-o-hype-e-quer-mudancas
+|title=gla1ve acredita que Major perdeu o hype e quer mudanças
+|trans_title=gla1ve believes the Major has lost its hype and wants changes
+|by=vhporto
+|of=Dust2.com.br
+|player=gla1ve
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2026-12-01
+|link=https://www.dust2.com.br/noticias/80525/sensacao-de-vazio-diz-lnz-depois-de-eliminacao-do-mibr
+|title="Sensação de vazio", diz LNZ depois de eliminação do MIBR
+|trans_title="A feeling of emptiness," says LNZ following MIBR's elimination
+|by=vhporto
+|of=Dust2.com.br
+|player=LNZ
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2026-12-02
+|link=https://www.dust2.com.br/noticias/80543/b1t-projeta-duelo-contra-legacy-e-celebra-classificacao-sabemos-jogar-contra-times-bons
+|title=b1t projeta duelo contra Legacy e celebra classificação: "Sabemos jogar contra times bons"
+|trans_title=b1t looks ahead to matchup against Legacy and celebrates qualification: "We know how to play against good teams"
+|by=hera
+|of=Dust2.com.br
+|player=b1t
+|type=interview
+}}
+
+=====All About Counter-Strike=====
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://youtu.be/c6bt4G8EocY
+|title=G2 huNter-: "Super Happy With The Performance Of Everything But Especially r1nkle"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=huNter-
+|type=interview
+}}
+* {{TeamIcon|the one 2026}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://youtu.be/sbw7uXQ0J3U
+|title=nafany: "Even Now We Are Always On Bootcamp For Last Four Months"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=nafany
+|type=interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://youtu.be/uQzoLmk97RI
+|title=mibr LNZ: "It’s Taken Awhile But I Think Now We Are Really Integrating [nqz]"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=LNZ
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://youtu.be/ekNaJINOVkM
+|title=Anlelele: "I Got The Call From Staehr, I Was A Bit In Shock And It All Happened A Bit Fast"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=Anlelele
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://youtu.be/kfwR7Ywe-A8
+|title=G2’s Coach sAw: "I Do Think The Whole Narrative Of [Our] T Sides Can Be A Bit Wrong"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=sAw
+|type=interview
+}}
+* {{TeamIcon|fut}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://youtu.be/caCmE1oaCDk
+|title=Krabeni: "It’s Pretty Good I Have A Player Like [SunPayUs] But We Still Trying To Find The Balance"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=Krabeni
+|type=interview
+}}
+* {{TeamIcon|fq}} {{ExternalMediaLink
+|date=2026-12-01
+|link=https://youtu.be/BU_yLbMcAFM
+|title="It's A Bit Of The Boys And I Guess Huge Learning Curve" - aliStair On His Improvement As IGL
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=aliStair
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2026-12-01
+|link=https://youtu.be/AXT2QEScyZA
+|title=phzy: "I Knew We Had It In Us With staehr And ryu, They Performing So Good This Major"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=phzy
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2026-12-02
+|link=https://youtu.be/Du9tfvVTcAY
+|title=NiP adamb: "I Feel Like Everyone Can Do Everything In This Team"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=adamb
+|type=interview
+}}
+* {{TeamIcon|100t}} {{ExternalMediaLink
+|date=2026-12-02
+|link=https://youtu.be/HBB0VyEtwOA
+|title=100 Thieves poiii: "[Major] Was A Studio Environment, So It Felt Like The Tier-2 LANs"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=poiii
+|type=interview
+}}
+* {{TeamIcon|nemiga}} {{ExternalMediaLink
+|date=2026-12-02
+|link=https://youtu.be/GkWPi8umgNs
+|title=KaiR0N-: "We Had A Gameplan For Mid And What To Do , But [MIBR] Prepared For It And Countered It"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=KaiR0N-
+|type=interview
+}}
+
+=====Perfect World=====
+* {{TeamIcon|mongolz}} {{ExternalMediaLink
+|date=2026-11-28
+|link=https://news.wmpvp.com/news.html?id=306475&gameTypeStr=2
+|title=完美专访cobrazera：现在队伍的化学反应非常好，大家都很积极
+|trans_title=Perfect World Interview with cobrazera: The team’s chemistry is excellent right now, and everyone is highly motivated
+
+|of=Perfect World
+|player=cobrazera
+|type=interview
+}}
+* {{TeamIcon|the one 2026}} {{ExternalMediaLink
+|date=2026-11-28
+|link=https://news.wmpvp.com/news.html?id=306484&gameTypeStr=2
+|title=完美专访groove：我从小就很喜欢这种穿衣风格，大概五岁时就开始了
+|trans_title=Perfect World Interview with groove: I've loved this style of dressing since I was little, starting around the age of five
+
+|of=Perfect World
+|player=groove
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2026-11-28
+|link=https://news.wmpvp.com/news.html?id=306499&gameTypeStr=2
+|title=完美专访r1nkle：对阵谁其实并不重要，我们需要在每场比赛中全力以赴
+|trans_title=Perfect World Interview with r1nkle: It doesn't really matter who we play against, we need to give our all in every single match
+
+|of=Perfect World
+|player=r1nkle
+|type=interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2026-11-28
+|link=https://news.wmpvp.com/news.html?id=306504&gameTypeStr=2
+|title=完美专访JT：我还是很想念T.c，不过学习一些新东西感觉也很好
+|trans_title=Perfect World Interview with JT: I still really miss T.c, but it also feels great to learn some new things
+|of=Perfect World
+|player=JT
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2026-11-29
+|link=https://news.wmpvp.com/news.html?id=306540&gameTypeStr=2
+|title=完美专访Aleksib：我很高兴我们现在打得更好了，也希望我们能在Major期间保持这样的状态
+|trans_title=Perfect World Interview with Aleksib: I’m glad we’re playing better now, and I hope we can maintain this form during the Major
+|of=Perfect World
+|player=Aleksib
+|type=interview
+}}
+* {{TeamIcon|pvision}} {{ExternalMediaLink
+|date=2026-11-29
+|link=https://news.wmpvp.com/news.html?id=306547&gameTypeStr=2
+|title=完美专访dastan：队内没有消极的氛围，这是我很喜欢的一点
+|trans_title=Perfect World Interview with dastan: There’s no negative atmosphere within the team, that’s something I really like
+|of=Perfect World
+|player=dastan
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2026-11-29
+|link=https://news.wmpvp.com/news.html?id=306543&gameTypeStr=2
+|title=完美专访NertZ：这三场胜利能帮助我们建立起信心
+|trans_title=Perfect World Interview with NertZ: These three victories will help us build confidence
+|of=Perfect World
+|player=NertZ
+|type=interview
+}}
+* {{TeamIcon|lvg}} {{ExternalMediaLink
+|date=2026-11-29
+|link=https://news.wmpvp.com/news.html?id=306545&gameTypeStr=2
+|title=完美专访EmiliaQAQ：不能全怪V社修改贴纸机制，更多的还是因为我们的成绩太差了
+|language=cn
+|trans_title=Perfect World Interview with EmiliaQAQ: We can’t entirely blame Valve for changing the sticker mechanics, the bigger issue is that our own performance has been too poor
+|of=Perfect World
+|player=EmiliaQAQ
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://news.wmpvp.com/news.html?id=306588&gameTypeStr=2
+|title=完美专访phzy：HooXi对想要执行的打法要求更严格，而siuhy的思路更开放
+|trans_title=Perfect World Interview with phzy: HooXi is more demanding regarding the execution of specific playstyles, whereas siuhy’s approach is more open-ended
+|of=Perfect World
+|player=phzy
+|type=interview
+}}
+* {{TeamIcon|fq}} {{ExternalMediaLink
+|date=2026-11-30
+|link=https://news.wmpvp.com/news.html?id=306591&gameTypeStr=2
+|title=完美专访jks：在目前的VRS体系和发展趋势下，我们的处境确实很艰难
+|trans_title=Perfect World Interview with jks: Given the current VRS system and development trends, we are indeed in a very difficult position
+|of=Perfect World
+|player=jks
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2026-12-01
+|link=https://news.wmpvp.com/news.html?id=306595&gameTypeStr=2
+|title=完美专访Krimbo：以指挥身份参加Major给我带来了很多全新的体验，也有很大的压力
+|trans_title=Perfect World Interview with Krimbo: Competing in a Major as an IGL has brought me many new experiences, and significant pressure
+|of=Perfect World
+|player=Krimbo
+|type=interview
+}}
+* {{TeamIcon|100t}} {{ExternalMediaLink
+|date=2026-12-01
+|link=https://news.wmpvp.com/news.html?id=306629&gameTypeStr=2
+|title=完美专访dev1ce：我在Astralis的最后那段日子里过得很艰难；我在想是不是应该终止职业生涯
+|trans_title=Perfect World Interview with dev1ce: My final days at Astralis were extremely difficult; I even considered ending my professional career
+|of=Perfect World
+|player=dev1ce
+|type=interview
+}}
+
+====Stage 3====
+=====HLTV=====
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://www.hltv.org/n/46144
+|title=MATYS on G2's struggles: "It was really tough mentally; you start to question yourself, question everything"
+|by=Sumljiv
+|of=HLTV
+|player=MATYS
+|type=interview
+}}
+* {{TeamIcon|falcons}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://www.hltv.org/n/46139
+|title=NiKo: "The season was a complete waste, so we just want to give it our all for this Major"
+|by=Nohte
+|of=HLTV
+|player=NiKo
+|type=interview
+}}
+* {{TeamIcon|fut}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://www.hltv.org/n/46142
+|title=xfl0ud on SunPayus: "The team is young, he's an unc, but we are finding the middle way"
+|by=Sumljiv
+|of=HLTV
+|player=xfl0ud
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://www.hltv.org/n/46149
+|title=FalleN on not retiring: "It doesn't change much, because everything we [were doing] was pretending that I wouldn't retire"
+|by=Nohte
+|of=HLTV
+|player=FalleN
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://www.hltv.org/n/46154
+|title=xertioN: "Yesterday wasn't a good showcase of how we want to play, today was a step forward"
+|by=Nohte
+|of=HLTV
+|player=xertioN
+|type=interview
+}}
+* {{TeamIcon|legacy}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://www.hltv.org/n/46158
+|title=latto on ksloks: "We are trying to put him in more fights so he gets more confidence in his style"
+|by=Sumljiv
+|of=HLTV
+|player=latto
+|type=interview
+}}
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://www.hltv.org/n/46161
+|title=ropz: "To close out the season with a Major win would make everything else kind of meaningless, even if we had these bad results now"
+|by=Nohte
+|of=HLTV
+|player=ropz
+|type=interview
+}}
+* {{TeamIcon|the one 2026}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://www.hltv.org/n/46159
+|title=nafany: "When it was 2021 or 2022, making the Major was like a Happy New Year, but now it's like regular holidays"
+|by=Sumljiv
+|of=HLTV
+|player=nafany
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://www.hltv.org/n/46173
+|title=Staehr on his future: "I have made a decision; people have to wait and see"
+|by=Sumljiv
+|of=HLTV
+|player=Staehr
+|type=interview
+}}
+* {{TeamIcon|100t}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://www.hltv.org/n/46177
+|title=gla1ve: "There's no doubt that everyone on this team wants more than Stage 3"
+|by=Sumljiv
+|of=HLTV
+|player=gla1ve
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://www.hltv.org/n/46170
+|title=Krimbo: "There's definitely some exhaustion, but this tournament is the dream of every CS player"
+|by=Sumljiv
+|of=HLTV
+|player=Krimbo
+|type=interview
+}}
+* {{TeamIcon|fut}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://www.hltv.org/n/46175
+|title=dem0n: "Last [Major] we were missing the balls in important games; now we could show our balls"
+|by=Nohte
+|of=HLTV
+|player=dem0n
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://www.hltv.org/n/46180
+|title=molodoy on FalleN's U-turn: "He told us on the first day of the Major; everybody was shocked"
+|by=Nohte
+|of=HLTV
+|player=molodoy
+|type=interview
+}}
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2026-12-05
+|link=https://www.hltv.org/n/46183
+|title=mezii: "We want to win trophies; if we mess up before, it's going to be a big disappointment"
+|by=Sumljiv
+|of=HLTV
+|player=mezii
+|type=interview
+}}
+* {{TeamIcon|the one 2026}} {{ExternalMediaLink
+|date=2026-12-05
+|link=https://www.hltv.org/n/46186
+|title=fame: "With nafany and groove, they give you space so you can come to them and bring your ideas"
+|by=Nohte
+|of=HLTV
+|player=fame
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2026-12-07
+|link=https://www.hltv.org/n/46197
+|title=b1t: "I'm glad that we managed to show good CS, we weren't over this long journey and we understood that our potential was much higher"
+|by=Nohte
+|of=HLTV
+|player=b1t
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2026-12-07
+|link=https://www.hltv.org/n/46202
+|title=sycrone on MOUZ's season: "I give it a 7.5/10"
+|by=Sumljiv
+|of=HLTV
+|player=sycrone
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2026-12-08
+|link=https://www.hltv.org/n/46193
+|title=Xizt on Krimbo: "He's been a leader for us since day one"
+|by=Sumljiv
+|of=HLTV
+|player=Xizt
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2026-12-08
+|link=https://www.hltv.org/n/46190
+|title=huNter-: "The last couple of months were one of the toughest periods in my career, but we just kept believing"
+|by=Nohte
+|of=HLTV
+|player=huNter-
+|type=interview
+}}
+
+=====Dust2.dk=====
+* {{TeamIcon|falcons}} {{ExternalMediaLink
+|date=2026-12-02
+|link=https://www.dust2.dk/nyheder/80553/zonic-hvis-vi-kan-vinde-majoren-med-karrigan-efter-15-maaned-saa-kan-vi-ogsaa-goere-det-igen
+|title=zonic: "Hvis vi kan vinde majoren med karrigan efter 1,5 måned, så kan vi også gøre det igen"
+|language=dk
+|trans_title=zonic: "If we can win the Major with karrigan after 1.5 months, then we can do it again"
+|by=BoHi3L
+|of=Dust2.dk
+|player=zonic
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2026-12-02
+|link=https://www.dust2.dk/nyheder/80558/anlelele-vi-skal-vaere-mere-rolige-og-lytte-til-hinanden
+|title=Anlelele: "Vi skal være mere rolige og lytte til hinanden"
+|language=dk
+|trans_title=Anlelele: "We need to be calmer and listen to each other"
+|by=mad0
+|of=Dust2.dk
+|player=Anlelele
+|type=interview
+}}
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2026-12-02
+|link=https://www.dust2.dk/nyheder/80567/apex-om-hedt-raaberi-naar-man-raaber-meget-raaber-folk-tilbage-mod-dig
+|title=apEX om hedt råberi: "Når man råber meget, råber folk tilbage mod dig"
+|trans_title=apEX on heated shouting: "When you shout a lot, people shout back at you"
+|by=mad0
+|of=Dust2.dk
+|player=apEX
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2026-12-02
+|link=https://www.dust2.dk/nyheder/80576/sjuush-jeg-er-spaendt-paa-at-moede-aurora-saa-kan-vi-ogsaa-faa-revanche-fra-malta
+|title=sjuush: "Jeg er spændt på at møde Aurora, så kan vi også få revanche fra Malta"
+|language=dk
+|trans_title=sjuush: "I’m excited to meet Aurora; that way, we can also get our revenge from Malta"
+|by=unclejakes
+|of=Dust2.dk
+|player=sjuush
+|type=interview
+}}
+* {{TeamIcon|100t}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://www.dust2.dk/nyheder/80604/sirah-om-at-have-ryggen-mod-muren-det-har-ret-meget-vaeret-et-tema-for-os
+|title=sirah om at have ryggen mod muren: "Det har ret meget været et tema for os"
+|language=dk
+|trans_title=sirah on having their backs against the wall: "That has very much been a theme for us."
+|by=mad0
+|of=Dust2.dk
+|player=sirah
+|type=interview
+}}
+* {{TeamIcon|falcons}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://www.dust2.dk/nyheder/80611/teses-efter-nederlag-vi-forventede-en-sejr-og-at-smadre-dem
+|title=TeSeS efter nederlag: "Vi forventede en sejr og at smadre dem"
+|language=dk
+|trans_title=TeSeS after defeat: "We expected a win and to crush them"
+|by=mad0
+|of=Dust2.dk
+|player=TeSeS
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://www.dust2.dk/nyheder/80620/staehr-holder-kortene-taet-til-kroppen-om-fremtiden-i-astralis-folk-maa-vente-og-se
+|title=Staehr holder kortene tæt til kroppen om fremtiden i Astralis: "Folk må vente og se"
+|language=dk
+|trans_title=Staehr is keeping his cards close to his chest regarding his future at Astralis: "People will have to wait and see"
+|by=BoHi3L
+|of=Dust2.dk
+|player=Staehr
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://www.dust2.dk/nyheder/80652/sycrone-mouz-har-altid-haft-en-staerk-vision-omkring-at-investere-i-talent
+|title=sycrone: "MOUZ har altid haft en stærk vision omkring at investere i talent"
+|language=dk
+|trans_title=sycrone: "MOUZ has always had a strong vision around investing in talent"
+|by=DOMINA7HOR
+|of=Dust2.dk
+|player=sycrone
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://www.dust2.dk/nyheder/80653/stavn-vi-havde-3-chance-for-at-komme-til-majoren-og-nu-er-vi-en-kamp-fra-slutspillet
+|title=stavn: "Vi havde 3% chance for at komme til majoren, og nu er vi én kamp fra slutspillet"
+|language=dk
+|trans_title=stavn: "We had a 3% chance of making it to the major, and now we're one game away from the playoffs"
+|by=mad0
+|of=Dust2.dk
+|player=stavn
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://www.dust2.dk/nyheder/80662/staehr-efter-major-exit-det-er-nederen-at-ryge-ud-af-stage-3-uden-at-vinde
+|title=Staehr efter major-exit: "Det er nederen at ryge ud af Stage 3 uden at vinde"
+|language=dk
+|trans_title=Staehr after major exit: "It's a shame to get out of Stage 3 without winning"
+|by=DOMINA7HOR
+|of=Dust2.dk
+|player=Staehr
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://www.dust2.dk/nyheder/80661/anlelele-om-foerste-major-det-har-vaeret-fantastisk
+|title=Anlelele om første major: "Det har været fantastisk"
+|language=dk
+|trans_title=Anlelele about his first major: "It's been fantastic"
+|by=DOMINA7HOR
+|of=Dust2.dk
+|player=Anlelele
+|type=interview
+}}
+* {{TeamIcon|100t}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://www.dust2.dk/nyheder/80672/device-efter-haard-major-vi-havde-vores-chancer
+|title=device efter hård major: "Vi havde vores chancer"
+|language=dk
+|trans_title=device after tough major: "We had our chances"
+|by=DOMINA7HOR
+|of=Dust2.dk
+|player=dev1ce
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://www.dust2.dk/nyheder/80675/yekindar-det-her-er-den-fjerde-major-i-traek-hvor-vi-gaar-videre-3-0
+|title=YEKINDAR: "Det her er den fjerde major i træk, hvor vi går videre 3-0"
+|trans_title=YEKINDAR: "This is the fourth major in a row where we go 3-0"
+|by=unclejakes
+|of=Dust2.dk
+|player=YEKINDAR
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2026-12-05
+|link=https://www.dust2.dk/nyheder/80690/sjuush-foer-afgoerende-kamp-jeg-er-sikker-paa-at-vi-kommer-videre
+|title=sjuush før afgørende kamp: "Jeg er sikker på, at vi kommer videre"
+|language=dk
+|trans_title=sjuush before decisive match: "I'm sure we'll advance"
+|by=mad0
+|of=Dust2.dk
+|player=sjuush
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2026-12-05
+|link=https://www.dust2.dk/nyheder/80697/sycrone-efter-overraskende-nederlag-vi-skal-have-lidt-mere-ro-i-de-afgoerende-momenter
+|title=sycrone efter overraskende nederlag: "Vi skal have lidt mere ro i de afgørende momenter"
+|language=dk
+|trans_title=sycrone after surprising defeat: "We need to be a little more calm in the crucial moments"
+|by=mad0
+|of=Dust2.dk
+|player=sycrone
+|type=interview
+}}
+* {{TeamIcon|falcons}} {{ExternalMediaLink
+|date=2026-12-05
+|link=https://www.dust2.dk/nyheder/80705/zonic-efter-major-exit-vi-har-proevet-alt
+|title=zonic efter major-exit: "Vi har prøvet alt"
+|language=dk
+|trans_title=zonic after major exit: "We've tried everything"
+|by=mad0
+|of=Dust2.dk
+|player=zonic
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2026-12-06
+|link=https://www.dust2.dk/nyheder/80718/sjuush-om-slutspilspladsen-det-er-en-fantastisk-foelelse
+|title=sjuush om slutspilspladsen: "Det er en fantastisk følelse"
+|language=dk
+|trans_title=sjuush about the playoff spot: "It's a fantastic feeling"
+|by=mad0
+|of=Dust2.dk
+|player=sjuush
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2026-12-06
+|link=https://www.dust2.dk/nyheder/80722/aleksib-jeg-kan-ikke-se-et-hold-lige-nu-der-er-meget-bedre-end-de-andre
+|title=Aleksib: "Jeg kan ikke se et hold lige nu, der er meget bedre end de andre"
+|trans_title=Aleksib: "I don't see a team right now that is much better than the others"
+|by=mad0
+|of=Dust2.dk
+|player=Aleksib
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2026-12-07
+|link=https://www.dust2.dk/nyheder/80730/sycrone-trods-major-exit-vi-har-taget-store-skridt-fremad
+|title=sycrone trods major-exit: "Vi har taget store skridt fremad"
+|language=dk
+|trans_title=sycrone despite Major exit: "We have taken big steps forward"
+|by=DOMINA7HOR
+|of=Dust2.dk
+|player=sycrone
+|type=interview
+}}
+
+=====Dust2.com.br=====
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2026-12-01
+|link=https://www.dust2.com.br/noticias/80517/fallen-priorizou-vontade-de-jogar-muito-maior-do-que-a-gloria-de-parar-no-topo
+|title=FalleN priorizou vontade de jogar: "Muito maior do que a glória de parar no topo"
+|language=ptbr
+|trans_title=FalleN prioritized the desire to play: "Much greater than the glory of retiring at the top"
+|by=vhporto
+|of=Dust2.com.br
+|player=FalleN
+|type=interview
+}}
+* {{TeamIcon|legacy}} {{ExternalMediaLink
+|date=2026-12-02
+|link=https://www.dust2.com.br/noticias/80565/ksloks-celebra-experiencia-no-tier-s-e-compara-no-brasil-realmente-e-mais-facil
+|title=ksloks celebra experiência no tier-S e compara: "No Brasil realmente é mais fácil"
+|language=ptbr
+|trans_title=ksloks celebrates his experience at the tier-S level and draws a comparison: "In Brazil, it’s genuinely easier"
+|by=vhporto
+|of=Dust2.com.br
+|player=ksloks
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://www.dust2.com.br/noticias/80578/sidde-revela-que-furia-estava-proxima-de-assinar-com-substituto-de-fallen
+|title=sidde revela que FURIA estava próxima de assinar com substituto de FalleN
+|language=ptbr
+|trans_title=sidde reveals that FURIA was close to signing a replacement for FalleN.
+|by=vhporto
+|of=Dust2.com.br
+|player=sidde
+|type=interview
+}}
+* {{TeamIcon|falcons}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://www.dust2.com.br/noticias/80557/niko-evita-comentar-troca-para-igl-focar-no-major-e-ver-o-que-acontece
+|title=NiKo evita comentar troca para IGL: "Focar no Major e ver o que acontece"
+|trans_title=NiKo avoids commenting on switch to IGL role: "Focus on the Major and see what happens"
+|by=vhporto
+|of=Dust2.com.br
+|player=NiKo
+|type=interview
+}}
+* {{TeamIcon|legacy}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://www.dust2.com.br/noticias/80612/art-adia-busca-por-reforco-na-legacy-nosso-foco-e-poder-sonhar-nesse-major
+|title=arT adia busca por reforço na Legacy: "Nosso foco é poder sonhar nesse Major"
+|language=ptbr
+|trans_title=arT puts search for a reinforcement at Legacy on hold: "Our focus is on being able to dream about this Major"
+|by=vhporto
+|of=Dust2.com.br
+|player=arT
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://www.dust2.com.br/noticias/80622/molodoy-sobre-fallen-boa-historia-para-o-cs-ter-lendas-continuando
+|title=molodoy sobre FalleN: "Boa história para o CS ter lendas continuando"
+|trans_title=molodoy on FalleN: "A good story for CS—having legends continue"
+|by=vhporto
+|of=Dust2.com.br
+|player=molodoy
+|type=interview
+}}
+* {{TeamIcon|legacy}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://www.dust2.com.br/noticias/80649/dumau-quer-legacy-sem-medo-em-partida-eliminatoria-do-major
+|title=dumau quer Legacy sem medo em partida eliminatória do Major
+|language=ptbr
+|trans_title=dumau wants Legacy without fear in Major elimination match
+|by=vhporto
+|of=Dust2.com.br
+|player=dumau
+|type=interview
+}}
+* {{TeamIcon|falcons}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://www.dust2.com.br/noticias/80660/zonic-lamenta-performance-da-falcons-atual-campea-de-major-esta-constrangedora
+|title=zonic lamenta performance da Falcons, atual campeã de Major: "Está constrangedora"
+|trans_title=zonic laments the performance of Falcons, the current Major champions: "It's embarrassing"
+|by=vhporto
+|of=Dust2.com.br
+|player=zonic
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://www.dust2.com.br/noticias/80673/kscerato-fala-sobre-comparacao-com-coldzera-tenho-que-me-colocar-no-meu-lugar
+|title=KSCERATO fala sobre comparação com coldzera: "Tenho que me colocar no meu lugar"
+|language=ptbr
+|trans_title=KSCERATO talks about comparisons to coldzera: "I have to know my place"
+|by=vhporto
+|of=Dust2.com.br
+|player=KSCERATO
+|type=interview
+}}
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2026-12-05
+|link=https://www.dust2.com.br/noticias/80695/apex-cita-segredo-de-longevidade-e-diz-que-dinheiro-e-fama-podem-afetar-nova-geracao
+|title=apEX cita segredo de longevidade e diz que dinheiro e fama podem afetar nova geração
+|trans_title=apEX cites the secret to longevity and says that money and fame can affect the new generation
+|by=vhporto
+|of=Dust2.com.br
+|player=apEX
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2026-12-05
+|link=https://www.dust2.com.br/noticias/80701/torzsi-aposta-em-classificacao-da-mouz-vamos-chegar-la-tenho-muita-certeza
+|title=torzsi aposta em classificação da MOUZ: "Vamos chegar lá, tenho muita certeza"
+|trans_title=torzsi bets on MOUZ qualifying: "We'll get there, I'm very sure of it"
+|by=vhporto
+|of=Dust2.com.br
+|player=torzsi
+|type=interview
+}}
+* {{TeamIcon|legacy}} {{ExternalMediaLink
+|date=2026-12-06
+|link=https://www.dust2.com.br/noticias/80717/adr-lamenta-eliminacao-da-legacy-em-jogo-apertado-e-o-processo
+|title=adr lamenta eliminação da Legacy em jogo apertado: "É o processo"
+|language=ptbr
+|trans_title=adr laments Legacy's elimination in a close match: "It's the process"
+|by=vhporto
+|of=Dust2.com.br
+|player=adr
+|type=interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2026-12-07
+|link=https://www.dust2.com.br/noticias/80724/um-sonho-krimbo-celebra-nip-nos-playoffs-apos-3-de-chance-de-ir-ao-major
+|title="Um sonho": Krimbo celebra NIP nos playoffs após 3% de chance de ir ao Major
+|trans_title="A dream": Krimbo celebrates NIP in the playoffs after having just a 3% chance of reaching the Major
+|by=vhporto
+|of=Dust2.com.br
+|player=Krimbo
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2026-12-07
+|link=https://www.dust2.com.br/noticias/80733/xertion-admite-golpe-ao-ficar-de-fora-dos-playoffs-e-uma-bencao-jogar-no-palco
+|title=xertioN admite golpe ao ficar de fora dos playoffs: "É uma bênção jogar no palco"
+|trans_title=xertioN acknowledges the blow of missing the playoffs: "It's a blessing to play on stage"
+|by=vhporto
+|of=Dust2.com.br
+|player=xertioN
+|type=interview
+}}
+
+=====All About Counter-Strike=====
+* {{TeamIcon|falcons}} {{ExternalMediaLink
+|date=2026-12-02
+|link=https://youtu.be/cwmAPc7NYV0
+|title=Falcons karrigan: "We Are Playing Seven Maps Now"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=karrigan
+|type=interview
+}}
+* {{TeamIcon|spirit}} {{ExternalMediaLink
+|date=2026-12-02
+|link=https://youtu.be/JgB7oN_-ErM
+|title=Team Spirit tN1R: "I [Thought] They Will Pick Cache Against Us"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=tN1R
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://youtu.be/vluD5sg1nrc
+|title=MOUZ sycrone: "It Was Quite Messy, It Was Also Chaotic"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=sycrone
+|type=interview
+}}
+* {{TeamIcon|fut}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://youtu.be/YwrVDpq_RYs
+|title=xfl0ud: "In This Team Everyone Is Focusing Individually So Good… We Are Getting So Many Multikills"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=xfl0ud
+|type=interview
+}}
+* {{TeamIcon|legacy}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://youtu.be/9aKzOzaX4pA
+|title=arT: "It Was Very Tough, Because We Are Losing, Losing, Losing, So It's Hard To Get Confidence Back"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=arT
+|type=interview
+}}
+* {{TeamIcon|the one 2026}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://youtu.be/4ruFkm931io
+|title=1w BELCHONOKK: "You Have To Make A Decision Every 3-5 Seconds [In Tier-1 CS]"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=BELCHONOKK
+|type=interview
+}}
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://youtu.be/PLvR82fRZlo
+|title=Vitality flameZ: "I Think We Just Played Like S***, We Give So Many Rounds Away"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=flameZ
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://youtu.be/H7A4yoRhHx0
+|title=FalleN: "I Was Confident After Losing First Map We Could Make It Back On Inferno And Mirage"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=FalleN
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://youtu.be/w2cX67d4Rm8
+|title=MOUZ Spinx: "It's Really Annoying, But I'm Just Happy We Won It This Time"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=Spinx
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://youtu.be/7WpLyUtwS9A
+|title=G2 MATYS: "We Were Absolutely Awful [On Mirage] To Be Honest"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=matys
+|type=interview
+}}
+* {{TeamIcon|vit}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://youtu.be/JFARG8aGZcA
+|title=Vitality apEX: "Not Perfect Yet, Not The Vitality We Know Yet But Step By Step"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=apEX
+|type=interview
+}}
+* {{TeamIcon|fut}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://youtu.be/1PwmQGa2_2w
+|title=FUT coolio: "If I Look At Any Other Team We Have The Best Mental"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=coolio
+|type=interview
+}}
+* {{TeamIcon|legacy}} {{ExternalMediaLink
+|date=2026-12-06
+|link=https://youtu.be/a2FvHyyGytU
+|title=dumau: "We Don't Want To Be Cowards And Hide Ourselves From The Fights And Not Take A Decision"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=dumau
+|type=interview
+}}
+* {{TeamIcon|the one 2026}} {{ExternalMediaLink
+|date=2026-12-07
+|link=https://youtu.be/DGiClUOBBYo
+|title=1w Ax1Le: "It's Really Good Feelings, It Was A Long Way To Come Back Here"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=Ax1Le
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2026-12-07
+|link=https://youtu.be/qY76ckBlvuU
+|title=NAVI makazze: "We Are Playing Good, But We Are Not Closing"
+|by=Devilwalk
+|of=All About Counter-Strike
+|player=makazze
+|type=interview
+}}
+
+=====Perfect World=====
+* {{TeamIcon|spirit}} {{ExternalMediaLink
+|date=2026-12-02
+|link=https://news.wmpvp.com/news.html?id=306680&gameTypeStr=2
+|title=完美专访zont1x：我认为我们最终还是凭借枪法压制了对手
+|trans_title=Perfect World Interview with zont1x: I think we ultimately managed to overpower our opponents through superior aim
+|of=Perfect World
+|player=zont1x
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://news.wmpvp.com/news.html?id=306700&gameTypeStr=2
+|title=完美专访KSCERATO：我一直在努力让FalleN留下，三座冠军也帮助他做出了这个决定
+|trans_title=Perfect World Interview with KSCERATO: I kept urging FalleN to stay, three championship titles helped him make the decision
+|of=Perfect World
+|player=KSCERATO
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://news.wmpvp.com/news.html?id=306700&gameTypeStr=2
+|title=完美专访iM：如今练习战术变得更加困难；长期保持同一套阵容对我们很有帮助
+|trans_title=Perfect World Interview with iM: Practicing tactics has become more difficult these days; Keeping the same roster together for a long time has been a great help to us
+|of=Perfect World
+|player=iM
+|type=interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://news.wmpvp.com/news.html?id=306725&gameTypeStr=2
+|title=完美专访HeavyGod：相信自己，相信身边的队友，作为一个团队去打比赛
+|trans_title=Perfect World Interview with HeavyGod: Believe in yourself, trust your teammates, and play as a team
+|of=Perfect World
+|player=HeavyGod
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://news.wmpvp.com/news.html?id=306736&gameTypeStr=2
+|title=完美专访xertioN：昨天的失利给我们敲响了警钟，庆幸它发生在淘汰赛之前
+|trans_title=Perfect World Interview with xertioN: Yesterday’s defeat served as a wake-up call—thankfully, it happened before the playoffs
+|of=Perfect World
+|player=xertioN
+|type=interview
+}}
+* {{TeamIcon|spirit}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://news.wmpvp.com/news.html?id=306730&gameTypeStr=2
+|title=完美专访tN1R：我们解决了许多问题，如今更加冷静，也更加信任彼此
+|trans_title=Perfect World Interview with tN1R: We’ve resolved many issues, we’re calmer now and trust each other more
+|of=Perfect World
+|player=tN1R
+|type=interview
+}}
+* {{TeamIcon|legacy}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://news.wmpvp.com/news.html?id=306745&gameTypeStr=2
+|title=完美专访dumau：变阵更多是出于对队内氛围的考虑，我们需要一些改变
+|trans_title=Perfect World Interview with dumau: The roster change was primarily driven by considerations regarding team atmosphere we needed a shift
+|of=Perfect World
+|player=dumau
+|type=interview
+}}
+* {{TeamIcon|the one 2026}} {{ExternalMediaLink
+|date=2026-12-03
+|link=https://news.wmpvp.com/news.html?id=306756&gameTypeStr=2
+|title=完美专访Ax1Le：groove就像我们的第二个父亲，很享受再次并肩作战的感觉
+|trans_title=Perfect World Interview with Ax1Le: groove is like a second father to us, it’s great to be fighting side-by-side again
+|of=Perfect World
+|player=Ax1Le
+|type=interview
+}}
+* {{TeamIcon|furia}} {{ExternalMediaLink
+|date=2026-12-04
+|link=https://news.wmpvp.com/news.html?id=306771&gameTypeStr=2
+|title=完美专访FalleN：四五天前改变退役决定，计划参加上海Major
+|trans_title=Perfect World Interview with FalleN: Changed retirement decision four or five days ago, plans to compete in the Shanghai Major
+|of=Perfect World
+|player=FalleN
+|type=interview
+}}
+<!--
+====Playoffs====
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2026-12-XX
+|link=
+|title=
+|by=
+|of=HLTV
+|player=
+|type=interview
+}}
+-->
+
+===Videos and Photos===
+====Galleries====
+=====Stage 1=====
+* {{ExternalMediaLink
+|date=2026-11-24
+|link=https://www.hltv.org/gallery/13215
+|title=PGL Major Singapore 2026 Stage 1 - Day 1
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2026-11-25
+|link=https://www.hltv.org/gallery/13216
+|title=PGL Major Singapore 2026 Stage 1 - Day 2
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2026-11-26
+|link=https://www.hltv.org/gallery/13217
+|title=PGL Major Singapore 2026 Stage 1 - Day 3
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2026-11-27
+|link=https://www.hltv.org/gallery/13218
+|title=PGL Major Singapore 2026 Stage 1 - Day 4
+|of=HLTV
+|type=gallery
+}}
+
+=====Stage 2=====
+* {{ExternalMediaLink
+|date=2026-11-28
+|link=https://www.hltv.org/gallery/13219
+|title=PGL Major Singapore 2026 Stage 2 - Day 1
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2026-11-29
+|link=https://www.hltv.org/gallery/13220
+|title=PGL Major Singapore 2026 Stage 2 - Day 2
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2026-11-30
+|link=https://www.hltv.org/gallery/13221
+|title=PGL Major Singapore 2026 Stage 2 - Day 3
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2026-12-01
+|link=https://www.hltv.org/gallery/13222
+|title=PGL Major Singapore 2026 Stage 2 - Day 4
+|of=HLTV
+|type=gallery
+}}
+
+=====Stage 3 & Playoffs=====
+* {{ExternalMediaLink
+|date=2026-12-02
+|link=https://www.hltv.org/gallery/13223
+|title=PGL Major Singapore 2026 - Day 1
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2026-12-03
+|link=https://www.hltv.org/gallery/13224
+|title=PGL Major Singapore 2026 - Day 2
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2026-12-04
+|link=https://www.hltv.org/gallery/13225
+|title=PGL Major Singapore 2026 - Day 3
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2026-12-05
+|link=https://www.hltv.org/gallery/13226
+|title=PGL Major Singapore 2026 - Day 4
+|of=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2026-12-06
+|link=https://www.hltv.org/gallery/13227
+|title=PGL Major Singapore 2026 - Day 5
+|of=HLTV
+|type=gallery
+}}
+<!--
+
+====Highlights====
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2026-12-XX
+|link=
+|title=
+|of=HLTV
+|player=
+|type=highlight
+}}
+-->
+<!--
+
+====Player Spotlights====
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2026-12-XX
+|link=
+|title=
+|by=
+|player=
+|type=playerspotlight
+}}
+-->
+
+===Country Representation===
+{| class="sortable wikitable" style="text-align:left;"
+! #
+! Country/Region
+! #P
+! ΔPrev. Major
+!class="unsortable"| Players
+|-
+| 1
+| {{Flag|ru}} [[:Category:Russia|Russia]]
+| 22
+| +6
+| [[magixx]], [[donk]], [[sh1ro]], [[s1ren]], [[zorte]], [[Magnojez]], [[Boombl4]], [[d1Ledez]], [[m0NESY]], [[kyousuke]], [[KaiR0N-]], [[robo]], [[Xant3r]], [[nafany]], [[Ax1Le]], [[ArtFr0st]], [[fame]], [[BELCHONOKK]], [[Jame]], [[xiELO]], [[zweih]], [[FL1T]]
+|-
+| 2
+| {{Flag|br}} [[:Category:Brazil|Brazil]]
+| 20
+| -4
+| [[yuurih]], [[KSCERATO]], [[FalleN]], [[latto]], [[dumau]], [[arT]], [[ksloks]], [[insani]], [[venomzera]], [[nqz]], [[history]], [[gafolo]], [[rdnzao]], [[doc]], [[koala]], [[VINI]], [[noway]], [[chelo]], [[decenty]], [[saadzin]], 
+|-
+| 3
+| {{Flag|mn}} [[:Category:Mongolia|Mongolia]]
+| 12
+| +7
+| [[bLitz]], [[Techno4K]], [[910]], [[cobrazera]], [[nin9]], [[Senzu]], [[mzinho]], [[ROUX]], [[cool4st]], [[sk0R]], [[fury5k]], [[tikuak]]
+|-
+| 4
+| {{Flag|dk}} [[:Category:Denmark|Denmark]]
+| 10
+| +1
+| [[TeSeS]], [[karrigan]], [[Staehr]], [[sjuush]], [[stavn]], [[Chr1zN]], [[JBOEN]], [[sirah]], [[dev1ce]], [[Magisk]]
+|-
+| 5
+| {{Flag|se}} [[:Category:Sweden|Sweden]]
+| 7
+| 0
+| [[phzy]], [[LNZ]], [[adamb]], [[nilo]], [[susp]], [[Brollan]], [[poiii]]
+|-
+| 5
+| {{Flag|ua}} [[:Category:Ukraine|Ukraine]]
+| 7
+| -3
+| [[zont1x]], [[dem0n]], [[r1nkle]], [[b1t]], [[w0nderful]], [[Kvem]], [[s1mple]]
+|-
+| 7
+| {{Flag|tr}} [[:Category:Turkey|Turkey]]
+| 6
+| 0
+| [[XANTARES]], [[Wicadia]], [[woxic]], [[xfl0ud]], [[jottAAA]], [[soulfly]]
+|-
+| 7
+| {{Flag|us}} [[:Category:United States|USA]]
+| 6
+| -1
+| [[EliGE]], [[Swisher]], [[Lake]], [[JBa]], [[reck]], [[Cxzi]]
+|-
+| 9
+| {{Flag|au}} [[:Category:Australia|Australia]]
+| 5
+| -3
+| [[asap]], [[INS]], [[Vexite]], [[jks]], [[aliStair]]
+|-
+| 9
+| {{Flag|cn}} [[:Category:China|China]]
+| 5
+| -5
+| [[westmelon]], [[z4kr]], [[EmiliaQAQ]], [[Starry]], [[C4LLM3SU3]]
+|-
+| 9
+| {{Flag|il}} [[:Category:Israel|Israel]]
+| 5
+| 0
+| [[xertioN]], [[Spinx]], [[flameZ]], [[HeavyGod]], [[NertZ]] 
+|-
+| 12
+| {{Flag|ar}} [[:Category:Argentina|Argentina]]
+| 4
+| 0
+| [[try]], [[tomaszin]], [[luchov]], [[maxxkor]] 
+|-
+| 12
+| {{Flag|kz}} [[:Category:Kazakhstan|Kazakhstan]]
+| 4
+| +3
+| [[molodoy]], [[khaN]], [[SYPH0]], [[HObbit]]
+|-
+| 12
+| {{Flag|pl}} [[:Category:Poland|Poland]]
+| 4
+| -1
+| [[siuhy]], [[xKacpersky]], [[jcobbb]], [[fr3nd]]
+|-
+| 15
+| {{Flag|ca}} [[:Category:Canada|Canada]]
+| 3
+| +2
+| [[Twistzz]], [[NAF]], [[HexT]]
+|-
+| 15
+| {{Flag|fr}} [[:Category:France|France]]
+| 3
+| 0
+| [[ZywOo]], [[apEX]], [[Neityu]] 
+|-
+| 15
+| {{Flag|de}} [[:Category:Germany|Germany]]
+| 3
+| -2
+| [[Krimbo]], [[slaxz-]], [[s1n]]
+|-
+| 18
+| {{nowrap|{{Flag|ba}} [[:Category:Bosnia and Herzegovina|Bosnia and Herzegovina]]}}
+| 2
+| 0
+| [[NiKo]], [[huNter-]]
+|-
+| 18
+| {{Flag|fi}} [[:Category:Finland|Finland]]
+| 2
+| +1
+| [[Jimpphat]], [[Aleksib]]
+|-
+| 18
+| {{Flag|hu}} [[:Category:Hungary|Hungary]]
+| 2
+| 0
+| [[torzsi]], [[xelex]]
+|-
+| 18
+| {{Flag|xk}} [[:Category:Kosovo|Kosovo]]
+| 2
+| 0
+| [[Krabeni]], [[makazze]]
+|-
+| 18
+| {{Flag|lt}} [[:Category:Lithuania|Lithuania]]
+| 2
+| -1
+| [[dziugss]], [[Ryu_(Lithuanian_player)|ryu]] 
+|-
+| 18
+| {{Flag|ro}} [[:Category:Romania|Romania]]
+| 2
+| -1
+| [[iM]], [[regali]]
+|-
+| 18
+| {{Flag|sk}} [[:Category:Slovakia|Slovakia]]
+| 2
+| +1
+| [[matys]], [[frozen]]
+|-
+| 18
+| {{Flag|za}} [[:Category:South Africa|South Africa]]
+| 2
+| +1
+| [[JT]], [[MisteM]]
+|-
+| 18
+| {{Flag|es}} [[:Category:Spain|Spain]]
+| 2
+| +1
+| [[SunPayus]], [[Martinez]]
+|-
+| 18
+| {{Flag|uk}} [[:Category:United Kingdom|United Kingdom]]
+| 2
+| -1
+| [[mezii]], [[Gizmy]]
+|-
+| 18
+| {{Flag|uy}} [[:Category:Uruguay|Uruguay]]
+| 2
+| 0
+| [[max]], [[dgt]]
+|-
+| 29
+| {{Flag|by}} [[:Category:Belarus|Belarus]]
+| 1
+| -1
+| [[tN1R]]
+|-
+| 29
+| {{Flag|bg}} [[:Category:Bulgaria|Bulgaria]]
+| 1
+| 0
+| [[Jorko]]
+|-
+| 29
+| {{Flag|cl}} [[:Category:Chile|Chile]]
+| 1
+| 0
+| [[HUASOPEEK]]
+|-
+| 29
+| {{Flag|cz}} [[:Category:Czech Republic|Czechia]]
+| 1
+| -2
+| [[PR]]
+|-
+| 29
+| {{Flag|ee}} [[:Category:Estonia|Estonia]]
+| 1
+| 0
+| [[ropz]]
+|-
+| 29
+| {{Flag|gt}} [[:Category:Guatemala|Guatemala]]
+| 1
+| 0
+| [[malbsMd]]
+|-
+| 29
+| {{Flag|lv}} [[:Category:Latvia|Latvia]]
+| 1
+| 0
+| [[YEKINDAR]]
+|-
+| 29
+| {{Flag|nz}} [[:Category:New Zealand|New Zealand]]
+| 1
+| 0
+| [[nettik]]
+|-
+| 29
+| {{Flag|mk}} [[:Category:North Macedonia|North Macedonia]]
+| 1
+| 0
+| [[kyxsan]]
+|-
+| 29
+| {{Flag|no}} [[:Category:Norway|Norway]]
+| 1
+| +1
+| [[rain]]
+|-
+| 29
+| {{Flag|rs}} [[:Category:Serbia|Serbia]]
+| 1
+| +1
+| [[nEMANHA]]
+|-
+| 29
+| {{Flag|vn}} [[:Category:Vietnam|Vietnam]]
+| 1
+| +1
+| [[Anlelele]]
+|-
+|}
+</div>
+
+==References==
+{{Reflist}}
+<br>
+{{PGL Navbox}}

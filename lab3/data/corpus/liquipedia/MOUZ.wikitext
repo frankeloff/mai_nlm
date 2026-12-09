@@ -1,0 +1,639 @@
+{{Liquipedia links/mousesports}}{{for|the Polish player|mouz (Polish player)}}
+{{Tabs static
+|name1={{Team|mousesports}}
+|name2={{Team|mouz nxt}}
+|name3={{Team|mousesports ladies}}
+|This=1
+}}
+{{Person Tabs|team=1}}
+{{Infobox team
+|name=MOUZ
+|image=MOUZ full allmode.png
+|location=Germany
+|location2=Europe
+|region=Europe
+|ceo={{Flag|de}} Stefan Wendt
+|manager={{Flag|de}} Sabrina Imo
+|igl={{Flag|il}} [[xertioN]]
+|coaches={{Flag|dk}} [[sycrone]]<br>{{Flag|dk}} [[Xyp9x]]
+|analysts=
+|cs1=y
+|css=y
+|csgo=y
+|cs2=y
+|website=http://www.mousesports.com
+|twitter=mousesports
+|facebook=mousesports
+|vk=<!--mousesports_official-->
+|youtube=mouzmovie
+|twitch=team/mousesports
+|esea=
+|pubsteam=mousesports
+|instagram=mousesports
+|weibo=7909718284
+|faceit=ab4bff1e-675f-4f5a-9df6-01bad1781455
+|reddit=mousesports
+|created={{Org}}: 2002-03-24<br>{{CS}}: 2002-03-24<br>{{CSS}}: 2010-06-27<br>{{CSGO}}: 2012-08-16
+}}
+
+
+'''MOUZ''' (formerly known as '''mousesports''') is a [[:Category:Germany|German]] professional gaming organization based in [[wikipedia:Hamburg|Hamburg]].
+
+==History==
+{{See also|mousesports/History|l1=History of MOUZ}}
+
+===Timeline===
+{{Tabs dynamic
+|name1=2002
+|name2=2003
+|name3=2004
+|name4=2005
+|name5=2006
+|name6=2007
+|name7=2008
+|name8=2009
+|name9=2010
+|name10=2011
+|name11=2012
+|name12=2013
+|name13=2014
+|name14=2015
+|name15=2016
+|name16=2017
+|name17=2018
+|name18=2019
+|name19=2020
+|name20=2021
+|name21=2022
+|name22=2023
+|name23=2024
+|name24=2025
+|name25=2026
+|This=25
+|hide-showall=true
+
+|content1=
+*March 24th - '''mousesports''' is formed; its initial ''[[Counter-Strike]]'' roster consists of [[Roman R.]], [[Niels K.]], [[Johnny R.]], [[puCSt]] and [[silencer]].
+*November 18th - [[impi (Austrian player)|impi]] and [[gore]] join '''mousesports'''. <ref name="+impi +gore">{{cite web|url=https://fragbite.se/cs/news/257/nya-spelare-i-mousesports|title=Nya spelare i Mousesports|trans_title=New players in Mousesports|language={{Flag|se}} Swedish|author=[[flpee]]|date=2002-11-18|publisher=[[Fragbite]]}}</ref>
+
+|content2=
+*June 15th - [[impi (Austrian player)|impi]], [[gore]] and [[Johnny R.]] leave '''mousesports'''; the former two join [[Infernum]], while the latter joins [[a-Losers]]. <ref name="-impi -gore -Johnny R">{{cite web|url=https://fragbite.se/cs/news/2041/mycket-hander-runt-tyskland|title=Mycket händer runt Tyskland|trans_title=A lot is happening around Germany|language={{Flag|se}} Swedish|author=[[hawg]]|date=2003-06-15|publisher=[[Fragbite]]}}</ref>
+*June 18th - [[koj]] and [[DonKamilo]] join '''mousesports'''. <ref name="+koj +DonKamilo">{{cite web|url=https://fragbite.se/cs/news/2070/mousesports-nya-mannar|title=Mousesports nya mannar|trans_title=Mousesports new men|language={{Flag|se}} Swedish|author=[[flpee]]|date=2003-06-18|publisher=[[Fragbite]]}}</ref>
+*July 2nd - '''mousesports''' and [[a-Losers]] trade [[DonKamilo]] for [[grAyFox]] and [[todi]]; [[Niels K.]] becomes inactive. <ref name="-DonKamilo +grAyFox">{{cite web|url=https://fragbite.se/cs/news/2240/mousesports-och-a-losers-byter-lite|title=Mousesports och a-Losers byter lite|trans_title=Mousesports and a-Losers change a bit|language={{Flag|se}} Swedish|author=[[flpee]]|date=2003-07-02|publisher=[[Fragbite]]}}</ref><ref name="+todi; Niels K benched">{{cite web|url=https://fragbite.se/cs/news/2251/mousesports-femte-spelare|title=Mousesports femte spelare|trans_title=Mousesports' fifth player|language={{Flag|se}} Swedish|author=[[flpee]]|date=2003-07-02|publisher=[[Fragbite]]}}</ref>
+*August 7th - '''mousesports''' add [[PapsT]] and [[gore]] after their departure from [[Infernum]]. <ref name="+PapsT 2003">{{cite web|url=https://fragbite.se/cs/news/2580/mousesports-rekryterar-infernumcs-lagger-ner|title=Mousesports rekryterar – Infernum.cs lägger ner|trans_title=Mousesports recruits - Infernum.cs shuts down|language={{Flag|se}} Swedish|author=[[flpee]]|date=2003-08-08|publisher=[[Fragbite]]}}</ref><ref name="+gore 2003">{{cite web|url=http://www.esreality.com/?a=post&id=465535|title=Infernum.CS - Over And Out!|author=[[aaa----]]|date=2003-08-08|publisher=[[ESReality.com]]}}</ref>
+*August 12th - '''mousesports''' part ways with [[grAyFox]], [[todi]], [[koj]] and [[silencer]]; [[Johnny R.]] rejoins after leaving [[a-Losers]]. <ref name="Mousesports kick off their CS team">{{cite web|url=https://fragbite.se/cs/news/2609/mousesports-sparkar-sitt-cs-lag|title=Mousesports sparkar sitt CS-lag |trans_title=Mousesports kick off their CS team|language={{Flag|se}} Swedish|author=[[samot]]|date=2003-08-12|publisher=[[Fragbite]]}}</ref><ref name="Johnny R. rejoins">{{cite web|url=https://fragbite.se/cs/news/2618/det-svanger-i-mousesports|title=Det svänger i Mousesports|trans_title=It swings in Mousesports|language={{Flag|se}} Swedish|author=[[flpee]]|date=2003-08-12|publisher=[[Fragbite]]}}</ref>
+*August 20th - '''mousesports''' add [[Blizzard]] from [[a-Losers]] and [[mO]], who becomes a reserve player along with [[puCSt]]. <ref name="Blizzard and mO join">{{cite web|url=https://fragbite.se/cs/news/2692/mousesports-forstarker|title=Mousesports förstärker|trans_title=Mousesports reinforce|language={{Flag|se}} Swedish|author=[[flpee]]|date=2003-08-20|publisher=[[Fragbite]]}}</ref>
+*August 29th - [[puCSt]] shifts to an organizational role; '''mousesports''' add [[grAyFox]] as his replacement. <ref name="grAyfox joins">{{cite web|url=https://fragbite.se/cs/news/2769/grayfox-hittar-hem|title=grAyFox hittar hem|trans_title=grAyFox finds home|language={{Flag|se}} Swedish|author=[[flpee]]|date=2003-08-29|publisher=[[Fragbite]]}}</ref>
+*October 20th - [[neo (German player)|neo]] replaces [[PapsT]]. <ref name="neo joins">{{cite web|url=https://fragbite.se/cs/news/3359/mousesports-plockar-pa-sig|title=Mousesports plockar på sig|trans_title=Mousesports picks itself|language={{Flag|se}} Swedish|author=[[flpee]]|date=2003-10-20|publisher=[[Fragbite]]}}</ref>
+
+|content3=
+*July 17th - '''mousesports''' bench [[Johnny R.]] <ref name="Johnny R. benched">{{cite web|url=https://fragbite.se/cs/news/5814/johnny-r-bankad-i-mousesports|title=Johnny R bänkad i Mousesports|trans_title=Johnny R benched in Mousesports|language={{Flag|se}} Swedish|author=[[flpee]]|date=2004-07-17|publisher=[[Fragbite]]}}</ref>
+*October 28th - '''mousesports''' add [[todi]] from [[ALTERNATE aTTaX]]. <ref name="todi joins 2004">{{cite web|url=https://www.4players.de/cs.php/dispnews/-/Aktuelle_News/36421.html|date=2004-11-01|title=Newsschnipselchen zusammengefasst|trans_title=News snippets summarized|language={{Flag|de}} German|author=[[Counterstrike.de]]}}</ref>
+*November 2nd - [[Johnny R.]] departs from the team. <ref name="Johnny R. leaves 2004">{{cite web|url=https://fragbite.se/cs/news/6727/johnny-r-lagger-bossan-pa-hyllan|title=Johnny R. lägger bössan på hyllan|trans_title=Johnny R. puts the gun on the shelf|language={{Flag|se}} Swedish|author=[[Nallen]]|date=2004-11-02|publisher=[[Fragbite]]}}</ref><ref name="Johnny R. interview 2004">{{cite web|url=https://fragbite.se/cs/news/6884/intervju-med-johnny-r|title=Intervju med Johnny R|trans_title=Interview with Johnny R|language={{Flag|se}} Swedish|author=[[flpee]]|date=2004-11-20|publisher=[[Fragbite]]}}</ref>
+
+|content4=
+*January 5th - '''mousesports''' add [[PapsT]] from [[DkH]]. <ref name="PapsT joins 2005">{{cite web|url=https://fragbite.se/cs/news/7258/mousesports-spelar-weg-med-inhoppare|title=Mousesports spelar WEG med inhoppare|trans_title=Mousesports plays WEG with jumpers|language={{Flag|se}} Swedish|author=[[flpee]]|date=2005-07-26|publisher=[[Fragbite]]}}</ref>
+*January 16th - '''mousesports''' create a temporary European team with [[bishop (Dutch player)|bishop]], [[y4sin]] and [[Gero-iNci]], who play with [[Johnny R.]] and [[Roman R.]] while the main squad competes at [[WEG_2005_S01|WEG 2005: Season 1]] in Korea. <ref name="European team 2005">{{cite web|url=https://fragbite.se/cs/news/7352/mousesports-hittar-tyska-ersattare-for-weg-laget|title=Mousesports hittar tyska ersättare för WEG-laget|trans_title=Mousesports finds German replacements for the WEG team|language={{Flag|se}} Swedish|author=[[samot]]|date=2005-01-16|publisher=[[Fragbite]]}}</ref>
+*February 8th - [[gore]] and [[Johnny R.]] swap their teams; they also become reserve players in them. <ref name="gore and Johnny R. swap teams">{{cite web|url=https://fragbite.se/cs/news/7528/gore-aker-hem-fran-korea-ersattare-okand|title=gore åker hem från Korea – ersättare okänd *|trans_title=gore returns from Korea - replacement unknown *|language={{Flag|se}} Swedish|author=[[flpee]]|date=2005-02-08|publisher=[[Fragbite]]}}</ref>
+*July 26th - [[todi]] departs from the team and joins [[a-Losers]]; [[gore]] returns to the active lineup. <ref name="todi leaves">{{cite web|url=https://fragbite.se/cs/news/8816/todi-atervander-till-a-losers-och-counter-strike-16|title=todi återvänder till a-Losers och Counter-strike 1.6|trans_title=todi returns to a-Losers and Counter-strike 1.6|language={{Flag|se}} Swedish|author=[[flpee]]|date=2005-07-26|publisher=[[Fragbite]]}}</ref>
+
+|content5=
+*January 1st - '''mousesports''' add [[elemeNt]] and [[fleks]]; [[PapsT]] is benched. Additionally, [[neo (German player)|neo]] leaves and joins [[Team64]]. <ref name="elemeNt and fleks join">{{cite web|url=https://www.readmore.de/news/840-fleks-und-element-zu-mousesports|title=fleks und elemeNt zu mousesports|trans_title=fleks and elemeNt to mousesports|language={{Flag|de}} German|author=[[Simon Wondracek]]|date=2006-01-01|publisher=[[Readmore.de]]}}</ref><ref name="elemeNt and fleks join fragbite">{{cite web|url=https://fragbite.se/cs/news/9881/element-till-mousesports|title=elemeNt till Mousesports|trans_title=elemeNt to Mousesports|language={{Flag|se}} Swedish|author=[[pik]]|date=2006-01-01|publisher=[[Fragbite]]}}</ref>
+*June 16th - '''mousesports''' bench [[fleks]]; [[PapsT]] returns to the active lineup. <ref name="fleks benched">{{cite web|url=https://fragbite.se/cs/news/10751/mousesports-ersatter-fleks-med-papst|title=Mousesports ersätter fleks med PapsT|trans_title=Mousesports replaces fleks with PapsT|language={{Flag|se}} Swedish|author=[[samot]]|date=2006-06-16|publisher=[[Fragbite]]}}</ref>
+*August 7th - [[PapsT]] and [[elemeNt]] leave the team; [[Johnny R.]] joins as a stand-in. [[fleks]] returns to the active lineup. <ref name="PapsT and elemeNt leave">{{cite web|url=https://fragbite.se/cs/news/11103/johnny-r-ater-i-mousesports-kapio-ersatter-vid-nyar|title=Johnny R åter i Mousesports, Kapio ersätter vid nyår|trans_title=Johnny R again in Mousesports, Kapio replaces at New Year|language={{Flag|se}} Swedish|author=[[flpee]]|date=2006-08-07|publisher=[[Fragbite]]}}</ref>
+*September 14th - [[Johnny R.]] departs from '''mousesports''' as they add [[neo (German player)|neo]] to replace [[gore]] and [[silver (German player)|silver]], the latter on a temporary basis. <ref name="Johnny R. leaves">{{cite web|url=https://fragbite.se/cs/news/11315/mousesports-med-annu-ett-spelarbyte-infor-wcg|title=Mousesports med ännu ett spelarbyte inför WCG|trans_title=Mousesports with another player change for WCG|language={{Flag|se}} Swedish|author=[[1kk TTl]]|date=2006-09-14|publisher=[[Fragbite]]}}</ref>
+*December 4th - [[Roman R.]] leaves '''mousesports'''; [[gore]] returns to the active lineup. <ref name="Roman R leaves">{{cite web|url=https://www.hltv.org/n/375|title=Roman R leaves mousesports|author=[[atticus]]|date=2007-12-04|publisher=[[HLTV]]}}</ref>
+
+|content6=
+*January 1st - [[neo (German player)|neo]] and [[fleks]] depart from the team; '''mousesports''' add [[Tixo]], [[Kapio]] and [[silver (German player)|silver]] to complete their lineup. <ref name="mouz 2007">{{cite web|url=https://fragbite.se/cs/news/11940/mousesports-med-nytt-lag-tixo-silver-och-kapio-in|title=Mousesports med nytt lag: Tixo, silver och Kapio in|trans_title=Mousesports with new team: Tixo, silver and Kapio in|language={{Flag|se}} Swedish|author=[[flpee]]|date=2007-01-01|publisher=[[Fragbite]]}}</ref>
+*July 12th - [[cyx]] and [[gob b]] replace [[silver (German player)|silver]] and [[Blizzard]]. <ref name="cyx and gob b join">{{cite web|url=https://fragbite.se/cs/news/12869/andringar-i-mousesports-blizzard-och-silver-ute|title=Ändringar i Mousesports – Blizzard och silver ute|trans_title=Changes in Mousesports - Blizzard and silver out|language={{Flag|se}} Swedish|author=[[ql]]|date=2007-07-12|publisher=[[Fragbite]]}}</ref>
+
+|content7=
+*February 19th - '''mousesports''' sign [[loomit]]. <ref name="loomit joins">{{cite web|url=https://www.hltv.org/n/1241|title=mousesports picks up loomit|author=[[Nix0n]]|date=2008-02-19|publisher=[[HLTV]]}}</ref>
+*March 9th - '''mousesports''' win the [[Intel_Extreme_Masters/Season_II/World_Championship|IEM Season II World Championship]] after beating [[e-STRO]] 2-1 in the grand final.
+*April 18th - '''mousesports''' release [[loomit]]. <ref name="loomit released">{{cite web|url=https://www.hltv.org/n/1378|title=mousesports add bara for ESWC|author=[[8Ball^]]|date=2008-04-18|publisher=[[HLTV]]}}</ref>
+*July 27th - [[Blizzard]] rejoins '''mousesports''' as their sixth player. <ref name="Blizzard rejoins 2008">{{cite web|url=https://www.hltv.org/n/1558|title=Blizzard back in mousesports|author=[[Nomad]]|date=2008-07-27|publisher=[[HLTV]]}}</ref>
+
+|content8=
+*May 19th - [[gore]] leaves '''mousesports'''. <ref name="gore leaves 2009">{{cite web|url=https://fragbite.se/cs/news/15436/mousesports-gore-pensioneras-150-blizzard-ersatter|title=mousesports: gore pensioneras – Blizzard ersätter|trans_title=mousesports: gore retires - Blizzard replaces|language={{Flag|se}} Swedish|author=[[velox]]|date=2009-05-19|publisher=[[Fragbite]]}}</ref>
+*June 19th - '''mousesports''' acquire [[cash]] from [[n!faculty]]. <ref name="cash joins">{{cite web|url=https://www.hltv.org/n/2539|title=mouz sign cash|author=[[MIRAA]]|date=2009-06-19|publisher=[[HLTV]]}}</ref>
+*November - [[cash]] leaves '''mousesports'''.
+
+|content9=
+<big>''Counter-Strike''</big>
+*January 1st - '''mousesports''' acquire [[roman]] from [[Team ALTERNATE]]. <ref name="roman joins">{{cite web|url=https://www.hltv.org/n/3348|title=mousesports snare roman|author=[[Nix0n]]|date=2009-12-02|publisher=[[HLTV]]}}</ref>
+*July 28th - [[cyx]] passes away in a car accident caused by tire failure after missing his flight to [[Intel Extreme Masters/Season V/Global Challenge Shanghai|IEM V Global Challenge Shanghai]] at the Frankfurt airport. <ref name="cyx passes away">{{cite web|url=https://www.hltv.org/n/4888|title=cyx killed in car accident|author=[[Nix0n]]|date=2010-07-29|publisher=[[HLTV]]}}</ref>
+*November 5th - '''mousesports''' sign [[karrigan]]. <ref name="karrigan joins 2010">{{cite web|url=https://www.hltv.org/n/5643|title=mousesports add karrigan|author=[[Pus]]|date=2010-11-05|publisher=[[HLTV]]}}</ref>
+*December 5th - [[Kapio]] and [[gob b]] depart from '''mousesports'''. <ref name="Kapio and gob b leave">{{cite web|url=https://www.hltv.org/n/5807|title=mousesports win EPS Germany 17|author=[[Nix0n]]|date=2010-12-05|publisher=[[HLTV]]}}</ref>
+*December 15th - '''mousesports''' sign [[approx]]. <ref name="approx joins">{{cite web|url=https://www.hltv.org/n/5836|title=mouz sign approx|author=[[MIRAA]]|date=2010-12-15|publisher=[[HLTV]]}}</ref>
+*December 28th - '''mousesports''' sign [[ninja]]. <ref name="ninja joins">{{cite web|url=https://www.hltv.org/n/5879|title=mousesports capture ninja|author=[[MIRAA]]|date=2010-12-28|publisher=[[HLTV]]}}</ref>
+
+<br><big>''Counter-Strike: Source''</big>
+*June 27th - '''mousesports''' enter ''[[Counter-Strike: Source]]'' - [[bishop (Dutch player)|bishop]], [[spite]], [[biw0]], [[LiMO]], [[SlyCer]] and [[asmo]] join. <ref name="mouz css">{{cite web|url=https://www.vakarm.net/news/read/Mousesports-sur-CS-S/1605|title=Mousesports sur CS:S !|trans_title=Mousesports on CS: S!|language={{Flag|fr}} French|author=[[Goube Maxime]]|date=2010-06-27|publisher=[[Vakarm]]}}</ref>
+
+|content10=
+<big>''Counter-Strike''</big>
+*January 23rd - [[Blizzard]] leaves '''mousesports''' and joins [[Team Bavarian Heaven]]. <ref name="Blizzard leaves 2011">{{cite web|url=https://www.hltv.org/n/6071|title=ex-mouz trio sign for TBH|author=[[MIRAA]]|date=2011-01-23|publisher=[[HLTV]]}}</ref>
+*February 22nd - '''mousesports''' sign [[ODIE]] as the sixth player. <ref name="ODIE joins">{{cite web|url=https://www.hltv.org/n/6244|title=mousesports add ODIE as sixth|author=[[Pus]]|date=2011-02-22|publisher=[[HLTV]]}}</ref>
+*June 23rd - '''mousesports''' sign [[gob b]]. <ref name="gob b joins 2011">{{cite web|url=https://www.hltv.org/n/7047|title=mousesports reintroduce gob b|author=[[Pus]]|date=2011-06-23|publisher=[[HLTV]]}}</ref>
+*July 15th - [[zonixx]] replaces [[approx]]; [[Tixo]] becomes inactive. <ref name="zonixx replaces approx">{{cite web|url=https://www.hltv.org/n/7158|title=mouz announce lineup changes|author=[[Nix0n]]|date=2011-07-15|publisher=[[HLTV]]}}</ref>
+*July 27th - [[gore]] joins '''mousesports''' as a stand-in. <ref name="gore joins 2011">{{cite web|url=https://www.hltv.org/n/7225|title=gore joins mouz as substitute|author=[[Nix0n]]|date=2011-07-27|publisher=[[HLTV]]}}</ref>
+*December 8th - [[zonic]] replaces [[ninja]] as he shifts to an organizational role. <ref name="zonic replaces ninja">{{cite web|url=https://www.hltv.org/n/7897|title=zonic replaces ninja in mousesports|author=[[DeletedAccount^_^]]|date=2011-12-08|publisher=[[HLTV]]}}</ref>
+*December 19th - [[Tixo]] leaves '''mousesports''' and joins [[Team ALTERNATE]]. <ref name="Tixo leaves">{{cite web|url=https://www.hltv.org/n/7953|title=Tixo returns to Alternate|author=[[Nix0n]]|date=2011-12-19|publisher=[[HLTV]]}}</ref>
+
+<br><big>''Counter-Strike: Source''</big>
+*'''mousesports''' release their squad.
+*July 12th - '''mousesports''' sign a new team consisting of [[TuGuX]], [[mnL]], [[strux1]], [[RattlesnK]], and [[Mx]]. <ref name="mouz css 2">{{cite web|url=https://www.vakarm.net/news/read/Du-neuf-chez-Mousesports/1878|title=Du neuf chez Mousesports|trans_title=New at Mousesports|language={{Flag|fr}} French|author=[[RegisRixhon]]|date=2011-07-12|publisher=[[Vakarm]]}}</ref>
+*December 13th - [[TuGuX]], [[mnL]] and [[strux1]] leave '''mousesports'''. <ref name="TuGuX mnL strux1 leave">{{cite web|url=https://www.vakarm.net/news/read/On-suit-la-mode-chez-Mousesports/2028|title=On suit la mode chez Mousesports|trans_title=We follow fashion at Mousesports|language={{Flag|fr}} French|author=[[Costanzo Dorian]]|date=2011-12-13|publisher=[[Vakarm]]}}</ref>
+*December 31st - '''mousesports''' sign [[Hughsy]], [[RE1EASE]] and [[pt]]. <ref name="Hughsy RE1EASE pt join">{{cite web|url=https://www.vakarm.net/news/read/Mousesports-au-service-de-sa-majeste/2039|title=Mousesports au service de sa majesté|trans_title=Mousesports at the service of his majesty|language={{Flag|fr}} French|author=[[Costanzo Dorian]]|date=2011-12-31|publisher=[[Vakarm]]}}</ref>
+
+|content11=
+<big>''Counter-Strike''</big>
+*January 29th - '''mousesports''' announce a temporary 'B' squad consisting of [[ninja]], [[RSK68]], [[xall]], [[Relay]] and [[hool]]. <ref name="B squad announced">{{cite web|url=https://www.hltv.org/n/8120|title=mousesports announce b squad|author=[[Nix0n]]|date=2012-01-29|publisher=[[HLTV]]}}</ref>
+*February 13th - '''mousesports''' discard their 'B' squad: [[RSK68]], [[xall]] and [[hool]] are released, [[ninja]] and [[Relay]] become stand-ins in the main team. <ref name="B squad discarded">{{cite web|url=https://www.hltv.org/n/8176|title=mousesports discard B squad|author=[[Nix0n]]|date=2012-02-13|publisher=[[HLTV]]}}</ref>
+*March 17th - '''mousesports''' announce the shutdown of their ''[[Counter-Strike]]'' division after that spring's [[ESL/Pro_Series|EPS]] season ends; [[ninja]] enters the active lineup after [[zonic]] departs from the team. <ref name="zonic leaves">{{cite web|url=https://www.hltv.org/n/8323|title=mousesports shuts down CS division|author=[[Nix0n]]|date=2012-03-17|publisher=[[HLTV]]}}</ref>
+*March - '''mousesports''' part ways with [[Relay]].
+*March 25th - [[karrigan]] signs with [[Fnatic]]. <ref name="karrigan signs with Fnatic">{{cite web|url=https://www.hltv.org/n/8355|title=karrigan signs with fnatic|author=[[Nix0n]]|date=2012-03-25|publisher=[[HLTV]]}}</ref>
+*April 28th - '''mousesports''' release their ''[[Counter-Strike]]'' roster after winning [[ESL/Pro_Series/Germany/Spring_2012|EPS Germany: Spring 2012]]: [[roman]], [[zonixx]], [[gob b]] and [[ninja]] depart from the team. <ref name="mousesports release CS roster">{{cite web|url=https://www.hltv.org/n/8480|title=mousesports win EPS Spring 2012|author=[[Nix0n]]|date=2012-04-28|publisher=[[HLTV]]}}</ref>
+
+<br><big>''Counter-Strike: Source''</big>
+*January 27th - '''mousesports''' sign a second squad, consisting of [[KRAEUTERHUMPEN]], [[d0n]], [[smn]], [[strux1]], and [[stavros]]. <ref name="mouz css.ger">{{cite web|url=https://www.vakarm.net/news/read/Mousesports-se-met-a-jour/2063|title=Mousesports se met à jour|trans_title=Mousesports updates|language={{Flag|fr}} French|author=[[Goube Maxime]]|date=2012-01-27|publisher=[[Vakarm]]}}</ref>
+*April 13th - '''mousesports''' release their [[:Category:Germany|German]] squad. <ref name="mouz.de is released ">{{cite web|url=https://www.vakarm.net/news/read/Mousesports-se-concentre-sur-ses-Anglais/2158|title=Mousesports se concentre sur ses Anglais|trans_title=Mousesports focuses on its English|language={{Flag|fr}} French|author=[[neL]]|date=2012-04-13|publisher=[[Vakarm]]}}</ref>
+*August 16th - '''mousesports'''<nowiki>'</nowiki> [[:Category:United Kingdom|British]] squad makes its switch to ''[[Counter-Strike: Global Offensive]]''. <ref name="mousesports makes switch to CS:GO">{{cite web|url=https://www.hltv.org/n/8948|date=2012-08-16|title=mousesports makes switch to CS:GO|author=[[Nix0n]]|publisher=[[HLTV]]}}</ref>
+
+<br><big>''Counter-Strike: Global Offensive''</big>
+*October 18th - '''mousesports''' acquire [[Team xXx]]'s roster, consisting of: [[approx]], [[nex]], [[stavros]], [[strux1]] and [[Troubley]]. <ref name="Team xXx join mousesports">{{cite web|url=https://www.hltv.org/n/9329|date=2012-10-18|title=Team xXx join mousesports|author=[[lurppis]]|publisher=[[HLTV]]}}</ref>
+*December 10th - '''mousesports''' release their British squad; they also sign [[karrigan]] and [[zonixx]] to replace [[stavros]] and [[strux1]]. <ref name="mouz sign karrigan; UK squad released">{{cite web|url=https://www.hltv.org/n/9715|title=mouz sign karrigan; UK squad released|author=[[Tgwri1s]]|date=2012-12-10|publisher=[[HLTV]]}}</ref>
+
+|content12=
+*February 3rd - '''mousesports''' sign [[nooky]] to replace [[nex]]. <ref name="mouz confirm nooky capture">{{cite web|url=https://www.hltv.org/n/9953|title=mouz confirm nooky capture|author=[[MIRAA]]|date=2013-02-03|publisher=[[HLTV]]}}</ref>
+*April 9th - '''mousesports''' replace [[zonixx]] with [[stavros]]. <ref name="stavros returns to mousesports">{{cite web|url=https://www.hltv.org/n/10483|title=stavros returns to mousesports|author=[[MIRAA]]|date=2013-04-09|publisher=[[HLTV]]}}</ref>
+*April 22nd - [[stavros]] leaves '''mousesports'''. <ref name="stavros leaves mousesports">{{cite web|url=https://www.hltv.org/n/10591|title=stavros leaves mousesports|author=[[MIRAA]]|date=2013-04-22|publisher=[[HLTV]]}}</ref>
+*May 15th - '''mousesports''' release their German squad. <ref name="Troubley confirms mouz breakup">{{cite web|url=https://www.hltv.org/n/10691|title=Troubley confirms mouz breakup|author=[[MIRAA]]|date=2013-05-15|publisher=[[HLTV]]}}</ref>
+*October 21st - '''mousesports''' acquire [[PartyDaddlers]]' roster, which consists of [[chrisJ]], [[crisby]], [[LEGIJA]], [[tiziaN]] and [[Troubley]]. <ref name="PartyDaddlers">{{cite web|url=https://www.hltv.org/n/11530|title=mousesports sign Party Daddlers|author=[[lurppis]]|date=2013-10-21|publisher=[[HLTV]]}}</ref>
+*December 3rd - '''mousesports''' sign [[gob b]] to replace [[Troubley]]. <ref name="Troubley leaves mouz; gob b joins">{{cite web|url=https://www.hltv.org/n/11825|title=Troubley leaves mouz; gob b joins|author=[[MIRAA]]|date=2013-12-03|publisher=[[HLTV]]}}</ref>
+
+|content13=
+*January 16th - '''mousesports''' sign [[cadiaN]] and [[cLy]] to replace [[crisby]] and [[gob b]]. <ref name="cadiaN, cLy join mousesports">{{cite web|url=https://www.hltv.org/n/11945|title=cadiaN, cLy join mousesports|author=[[MIRAA]]|date=2014-01-16|publisher=[[HLTV]]}}</ref>
+*February 20th - '''mousesports''' replace [[cLy]] with [[tabseN]]. <ref name="Playing Ducks disband">{{cite web|url=https://www.hltv.org/n/12072|title=Playing Ducks disband|author=[[MIRAA]]|date=2014-02-20|publisher=[[HLTV]]}}</ref>
+*March 23rd - '''mousesports''' sign [[nooky]] as a replacement for [[cadiaN]]. <ref name="nooky returns to mouz">{{cite web|url=https://www.hltv.org/n/12249|title=nooky returns to mouz|author=[[lurppis]]|date=2014-03-23|publisher=[[HLTV]]}}</ref>
+*June 4th - '''mousesports''' release [[Spiidi]]. <ref name="Spiidi left">{{cite web|url=https://www.hltv.org/n/12530|title=mouz release Spiidi|author=[[MIRAA]]|date=2014-06-04|publisher=[[HLTV]]}}</ref>
+*July 1st - '''mousesports''' sign [[allu]]. <ref name="allu join">{{cite web|url=https://www.hltv.org/n/12722|title=mouz sign allu|author=[[MIRAA]]|date=2014-07-01|publisher=[[HLTV]]}}</ref>
+*September 6th - '''mousesports''' replace [[nooky]] with [[kzy]] after the former announces his retirement post-EPS season. <ref name="nooky retire">{{cite web|url=https://www.hltv.org/n/13123|title=nooky to retire after EPS Finals|author=[[MIRAA]]|date=2014-08-26|publisher=[[HLTV]]}}</ref>
+*September 22nd - [[kzy]] leaves '''mousesports'''. <ref name="kzy leaves mousesports">{{cite web|url=https://www.hltv.org/n/13261|title=kzy leaves mousesports|author=[[MIRAA]]|date=2014-09-22|publisher=[[HLTV]]}}</ref>
+*October 13th - [[karrigan]] joins '''mousesports''' as a stand-in. <ref name="karrigan joins mouz for ESWC">{{cite web|url=https://www.hltv.org/n/13391|title=karrigan joins mouz for ESWC|author=[[MIRAA]]|date=2014-10-13|publisher=[[HLTV]]}}</ref>
+*December 9th - [[karrigan]] leaves '''mousesports''' and transfers to [[Team Dignitas]]. <ref name="karrigan signs for dignitas">{{cite web|url=https://www.hltv.org/n/13805|title=karrigan signs for dignitas|author=[[MIRAA]]|date=2014-12-09|publisher=[[HLTV]]}}</ref>
+
+|content14=
+*January 1st - [[allu]] transfers to [[3DMAX]]; '''mousesports''' sign [[gob b]] as an in-game leader. <ref name="allu and stonde joins 3DMAX">{{cite web|url=http://3dmax.fr/2015/allu-and-stonde-joins-3dmax|title=allu and stonde join 3DMAX|date=2015-01-01|publisher=[[3DMAX]]}}</ref><ref name="gob full">{{cite web|url=https://csgo.99damage.de/de/changes/24313|title=gob b unterschreibt Vollzeit-Profivertrag bei mousesports|trans_title=gob b signs a full-time professional contract with mousesports|language={{Flag|de}} German|trans_language={{Flag|usuk}} English|author=[[flpee]]|date=2015-01-01|publisher=[[99damage]]}}</ref>
+*January 3rd - '''mousesports''' release [[tabseN]] and sign [[Troubley]] and [[zonixx]]. <ref name="Troubley zonix join">{{cite web|url=https://web.archive.org/web/20150206225618/http://www.mousesports.com/en/news/11250|title=mouz unveils CS:GO roster for 2015|date=2015-01-03|author=[[René Lannte]]|publisher='''mousesports'''}}</ref>
+*February 21st - [[zonixx]] leaves '''mousesports''' after the disappointing performance in the [[ESL One: Katowice 2015 - Offline Qualifier]]. <ref name="zonixx leaves">{{cite web|url=https://web.archive.org/web/20150325060940/http://www.mousesports.com/en/news/11283|title=mousesports without zonixx|date=2015-02-21|author=[[René Lannte]]|publisher='''mousesports'''}}</ref>
+*March 4th - '''mousesports''' acquire [[NiKo]] from [[iNation]] as [[Troubley]] leaves '''mousesports''' and joins [[PENTA Sports]]. <ref name="NiKo join">{{cite web|url=https://www.hltv.org/n/14379|title=mousesports pick up NiKo|date=2015-03-04|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*May 4th - '''mousesports''' sign the [[PENTA Sports|PENTA]]-trio [[denis]], [[nex]] and [[Spiidi]]; [[LEGIJA]] and [[NiKo]] remain as substitutes while [[nooky]] leaves. <ref name="PENTA trio">{{cite web|url=https://www.hltv.org/n/14913|title=mouz sign PENTA trio|date=2015-05-04|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*June 10th - [[LEGIJA]] leaves '''mousesports''' to join [[Nihilum Gaming]] as a coach. <ref name="LEGIJA leaves">{{cite web|url=https://www.hltv.org/n/15143|title=LEGIJA joins Nihilum as coach|author=[[MIRAA]]|date=2015-06-10|publisher=[[HLTV]]}}</ref>
+*August 30th - [[NiKo]] replaces [[Spiidi]] in the active lineup; the latter remains as a substitute. <ref name="NiKo as Starter">{{cite web|url=https://web.archive.org/web/20160504094554/http://blog.mousesports.com/2015/08/niko-to-replace-spiidi-in-csgo-starting-lineup|title=Niko to replace Spiidi in CS:GO starting lineup|date=2015-08-30|author=[[René Lannte]]|publisher='''mousesports'''}}</ref>
+*September 17th - [[Spiidi]] leaves the team and transfers to [[PENTA Sports]]. <ref name="spiidi leaves">{{cite web|url=https://www.hltv.org/n/15967|title=PENTA sign Spiidi, tahsiN|author=[[MIRAA]]|date=2015-09-17|publisher=[[HLTV]]}}</ref>
+*December 16th - [[Spiidi]] rejoins the team and replaces [[gob b]]. <ref name="Spiidi for gob">{{cite web|url=https://www.hltv.org/n/16644|title=Spiidi returns to mouz; gob b leaves|author=[[MIRAA]]|date=2015-12-16|publisher=[[HLTV]]}}</ref>
+
+|content15=
+*March 11th - '''mousesports''' sign [[Kapio]] as a coach and [[enkay J]] as an analyst for the [[MLG/2016/Columbus|MLG Major: Columbus 2016]]. <ref name="+Kapio +enkay">{{cite web|url=https://www.hltv.org/n/17313|title=mouz add two coaches for Major|author=[[MIRAA]]|date=2016-03-11|publisher=[[HLTV]]}}</ref>
+*May 1st - [[enkay J]] leaves '''mousesports'''. <ref name="-enkay">{{cite web|url=https://twitter.com/enkay_J/status/726804616957071360|title=I hereby want to announce that I'm no longer with @mousesports|date=2016-05-01|author=[[enkayJ]]}}</ref>
+*June 9th - [[kassad]] joins '''mousesports''' as their coach for the [[ESL/One/2016/Cologne/Offline_Qualifier|ESL One Cologne Qualifier]] and [[ELEAGUE/Season_1#Group_E|ELEAGUE Season 1]]. <ref name="+kassad">{{cite web|url=https://www.hltv.org/n/17983|date=2016-09-09|title=mousesports trial kassad as coach|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>
+*August 22nd - [[oskar]] replaces [[nex]] in the active lineup. <ref name="oskar join">{{cite web|url=https://www.hltv.org/n/18473|date=2016-08-22|title=oskar joins mousesports|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>
+*September 13th - [[kassad]] leaves the team; '''mousesports''' sign [[lmbt]] as their new coach. <ref name="+lmbt">{{cite web|url=https://www.facebook.com/mousesports/photos/a.188613260905.137179.79038225905/10153789395910906|title=Facebook announcement on kassad leaving|date=2016-09-13|publisher='''mousesports'''}}</ref><ref name="ESEA Roster History">{{cite web|url=https://play.esea.net/teams/86298?tab=roster|date=2016-09-15|title=mousesports Roster History|publisher=[[ESEA]]}}</ref>
+*October 4th - '''mousesports''' bench [[oskar]]. <ref name="oskar benched">{{cite web|url=https://www.hltv.org/n/18850|date=2016-10-04|title=mouz bench oskar, nex to stand-in|author=[[stich]]|publisher=[[HLTV]]}}</ref>
+*October 8th - [[loWel]] is acquired from [[PENTA Sports]]. <ref name="loWel join">{{cite web|url=http://www.mousesports.com/stories/lowel-to-replace-oskar-in-cs-go-lineup|date=2016-10-08|title=loWel to replace oskar in CS:GO lineup|publisher='''mousesports'''}}</ref>
+
+|content16=
+*January 2nd - [[nex]] is acquired by the newly created player owned organisation [[BIG]]. <ref name="nex joins BIG">{{cite web|url=https://www.hltv.org/n/19561|date=2017-01-02|title=ex-NRG trio create BIG|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*January 29th - '''mouseports''' bench [[chrisJ]] just after the [[ELEAGUE/2017/Major|Major]] to replace him with [[oskar]]; [[Spiidi]] takes the in-game leading role. <ref name="oskar chris bench">{{cite web|url=http://www.mousesports.com/stories/oskar-returns-to-active-roster|date=2017-01-29|title=Oskar returns to active roster|publisher='''mousesports'''}}</ref><ref name="NiKo vows to improve team">{{cite web|url=https://www.hltv.org/n/19769|date=2017-01-30|title=NiKo vows to improve team|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*February 9th - [[FaZe Clan]] announce an agreement with '''mousesports''' for the transfer of [[NiKo]] after the conclusion of [[DreamHack/2017/Las_Vegas|DreamHack Masters Las Vegas]]. As a result [[chrisJ]] returns to the active roster. <ref name="niko to faze">{{cite web|url=https://www.facebook.com/notes/faze-clan/faze-csgo-purchase-niko/1345331265540933|date=2017-02-09|title=FaZe CS:GO purchase NiKo|publisher=[[FaZe Clan]]}}</ref><ref name="chrisj active">{{cite web|url=https://www.hltv.org/n/19829|date=2017-02-11|title=chrisJ to return to mouz active roster|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*April 12th - '''mousesports''' bench [[Spiidi]] and sign [[ropz]]. <ref name="Spiidi benched; +ropz">{{cite web|url=https://www.hltv.org/n/20230|date=2017-04-12|title=ropz joins mousesports|author=[[Professeur]]|publisher=[[HLTV]]}}</ref>
+*August 2nd - '''mousesports''' release [[loWel]]. <ref name="loWel released">{{cite web|url=https://twitter.com/mousesports/status/892761917655207937|date=2017-08-02|title=We say good bye to @mouzloWel & want to thank our Spanish rifler for all the effort he put in on and off the server|author='''mousesports'''}}</ref>
+*August 4th - '''mousesports''' acquire [[suNny]] from [[PENTA Sports]]. <ref name="+suNny">{{cite web|url=http://www.mousesports.com/stories/welcome-sunny|date=2017-08-04|title=mousesports welcomes suNny|publisher='''mousesports'''}}</ref>
+*August 8th - '''mousesports''' sign [[STYKO]] from [[HellRaisers]]; they also release [[denis]]. <ref name="STYKO join">{{cite web|url=http://www.mousesports.com/stories/welcome-styko|date=2017-08-04|title=mousesports welcomes STYKO|publisher='''mousesports'''}}</ref>
+*December 11th - [[Spiidi]] is bought out of contract by a new organization called [[Sprout]] after almost 8 months of being benched. <ref name="Spiidi Sprout">{{cite web|url=https://www.hltv.org/n/22255|date=2017-12-11|title=Seed sign with Sprout|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+
+|content17=
+*June 27th - '''mousesports''' sign [[Snax]] to replace [[STYKO]]. <ref name="Snax for STYKO">{{cite web|url=http://www.mousesports.com/stories/snax-joins-mouz|date=2018-06-27|title=Snax joins mousesports|publisher='''mousesports'''}}</ref>
+*August 9th - [[STYKO]] is loaned to [[Cloud9]] after previously being a stand-in with the team. <ref name="styko c9">{{cite web|url=https://twitter.com/Cloud9/status/1027725786625789953|date=2018-08-09|publisher=[[Cloud9]]|title=We are happy to announce that @STYKOcsgo will be staying on our #C9CSGO roster through September as a Stand-in!}}</ref>
+*September 23rd - [[STYKO]] returns to '''mousesports'''<nowiki>'</nowiki>s bench after his loan period with [[Cloud9]] ends. <ref name="flusha stand-in">{{cite web|url=https://www.hltv.org/n/24869|title=Cloud9 turn to flusha for BLAST Pro Series Istanbul|date=2018-09-23|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*October 15th - [[STYKO]] makes his return to the active lineup, replacing [[Snax]] who is benched. <ref name="STYKO back">{{cite web|url=http://www.mousesports.com/stories/styko-returns-to-starting-lineup|title=STYKO returns to starting lineup|date=2018-10-15|publisher='''mousesports'''}}</ref>
+*December 24th - [[Snax]] is acquired by [[Virtus.pro]]. <ref name="2019 vp roster">{{cite web|url=https://virtus.pro/en/articles/snax-byali-and-toao-to-be-a-part-of-the-new-cs-go-roster|title=Snax, byali, and TOAO to be a part of the new CS:GO roster|author=[[Virtus.pro]]|date=2018-12-24}}</ref>
+
+|content18=
+*February 4th - '''mousesports''' bench [[chrisJ]], [[STYKO]] and [[lmbt]]. <ref name="bench 3">{{cite web|url=http://www.mousesports.com/stories/csgo-changes-2019|title=Changes to our Counter-Strike division|date=2019-02-04|publisher='''mousesports'''}}</ref>
+*March 14th - '''mousesports''' announce their new roster consisting of [[chrisJ]], [[ropz]], [[karrigan]], [[woxic]], and [[frozen]]; [[oskar]] is released and [[suNny]] is benched. <ref name="mouz 2019">{{cite web|url=http://mousesports.com/stories/mouz-csgo-2019|title=Announcing the 2019 CS:GO roster|date=2019-03-14|publisher='''mousesports'''}}</ref>
+*March 17th - [[lmbt]] is acquired by [[HellRaisers]]. <ref name="lmbt hr">{{cite web|url=https://hellraisers.pro/news-en/oskar-lmbt-are-back-in-hellraisers|title=oskar & lmbt are back in HellRaisers|date=2019-03-17|publisher=[[HellRaisers]]}}</ref>
+*April 4th - '''mousesports''' sign [[Rejin]] as coach. <ref name="+Rejin (C)">{{cite web|url=https://twitter.com/mousesports/status/1113817259875753984|title=Happy to announce the missing piece to the puzzle - welcome new CS:GO head coach Allan @RejinCS Petersen!|date=2019-04-04|author='''mousesports'''}}</ref>
+*August 7th - [[STYKO]]<nowiki>'s</nowiki> contract with '''mousesports''' expires; he joins [[NoChance]] on a permanent basis. <ref name="styko left">{{cite web|url=https://twitter.com/NoChanceGG/status/1159102307075862528|title=We are happy to announce from today @STYKOcsgo will fully represent NoChance following his release from @mousesports|date=2019-08-07|author=[[NoChance]]}}</ref>
+*August 23rd - [[suNny]] is acquired by [[ENCE]]. <ref name="-suNny">{{cite web|url=https://www.ence.gg/blogs/news/ence-welcomes-miikka-sunny-kemppi|title=ENCE welcomes Miikka "suNny" Kemppi|date=2019-08-23|author=[[ENCE]]}}</ref>
+
+|content19=
+*July 15th - '''mousesports''' announce [[innersh1ne]] as their new analyst. <ref name="+innersh1ne">{{cite web|url=https://twitter.com/mousesports/status/1283354432374222848|title=After working together for some time now, we officially welcome @innersh1necsgo as our CS:GO analyst!|date=2020-07-15|author='''mousesports'''}}</ref>
+*August 10th - '''mousesports''' sign [[Bymas]]. <ref name="+Bymas">{{cite web|url=https://twitter.com/mousesports/status/1292847287102840833|title=Welcome @bymascs as our new development player and official 6th man on our CS:GO roster|date=2020-08-10|author='''mousesports'''}}</ref>
+*August 27th - '''mousesports''' bench [[woxic]]. <ref name="woxic bench">{{cite web|url=https://twitter.com/mousesports/status/1299064314326904833|title=<nowiki>[..]</nowiki> we've decided to promote @bymascs to the starting roster to replace @w0xic|date=2020-08-27|author='''mousesports'''}}</ref>
+*September 5th - '''mousesports''' suspend [[Rejin]] pending an investigation of his usage of the coach bug. <ref name="Rejin suspended">{{cite web|url=https://twitter.com/mousesports/status/1302005108818030595|title=<nowiki>[...]</nowiki>, we decided to suspend him from all his duties in our team until a full investigation has been concluded|date=2020-09-05|author='''mousesports'''}}</ref>
+*September 19th - [[woxic]] is acquired by [[Cloud9]]. <ref name="-woxic">{{cite web|url=https://twitter.com/Cloud9/status/1307394841165418496|title=The 5th page in #C9CSGO’s new chapter is here!|date=2020-09-19|author=[[Cloud9]]}}</ref>
+*October 6th - '''mousesports''' part ways with [[Rejin]] as a result of his culpability in the coaching bug scandal. <ref name="-Rejin">{{cite web|url=https://twitter.com/mousesports/status/1313499415760515074|title=After the investigation of @ESIC_Official concluded, we decided to permanently part ways with our coach @RejinCS|date=2020-10-06|author='''mousesports'''}}</ref>
+*November 14th - '''mousesports''' acquire [[mithR]] from [[Renegades]] as their new coach. <ref name="+mith">{{cite web|url=https://twitter.com/mousesports/status/1327634898002309121|title=Welcome @mithRTV as new mouz CS:GO Head Coach|date=2020-11-14|author='''mousesports'''}}</ref>
+
+|content20=
+*January 23rd - '''mousesports''' bench [[chrisJ]] as they acquire [[acoR]] from [[MAD Lions]]. <ref name="chrisJ benched; +acoR">{{cite web|url=https://twitter.com/mousesports/status/1353038720488910849|title=Please welcome @acoRCS to mouz CS:GO|author='''mousesports'''|date=2021-01-23}}</ref>
+*January 26th - [[chrisJ]] is loaned to [[FunPlus Phoenix]]. <ref name="chrisJ FPX loan">{{cite web|url=https://twitter.com/mousesports/status/1354081669234388992|title=For the coming month, our long-time player @chrisJcsgo will reunite with former teammate @STYKOcsgo in FPX on loan|author='''mousesports'''|date=2021-01-26}}</ref>
+*February 10th - '''mousesports''' acquire [[dexter]] from [[Renegades]]. <ref name="+dexter">{{cite web|url=https://twitter.com/mousesports/status/1359577883874795521|title=Welcome @dextersjourney|author='''mousesports'''|date=2021-02-10}}</ref>
+*February 15th - '''mousesports''' terminate [[karrigan]]'s contract by mutual agreement and he leaves the team. <ref name="-karrigan">{{cite web|url=https://twitter.com/mousesports/status/1361247425093066752|title=Time to say goodbye|author='''mousesports'''|date=2021-02-15}}</ref>
+*March 1st - [[chrisJ]]'s loan with [[FunPlus Phoenix]] ends and he returns to '''mousesports'''<nowiki>'</nowiki> bench. <ref name="chrisJ FPX loan ends">{{cite web|url=https://twitter.com/FPX_Esports/status/1366404605911859203|title=Thank you @chrisJcsgo, wish you all the best in the future endeavors!|author=[[FunPlus Phoenix]]|date=2021-03-01}}</ref>
+*March 31st - [[innersh1ne]]'s contract with '''mousesports''' expires and he leaves the team. <ref name="-innersh1ne">{{cite web|url=https://twitter.com/innersh1necsgo/status/1377242899172229120|title=Parting ways with mousesports|author=[[innersh1ne]]|date=2021-03-31}}</ref>
+*October 14th - '''mousesports''' rebrand as '''MOUZ'''. <ref name="mouz rebrand">{{cite web|url=https://www.mousesports.com/news/rebranding/|title=The new MOUZ|publisher='''MOUZ'''|date=2021-10-14}}</ref>
+*October 26th - '''MOUZ''' sign [[koi (Colin Thor)|koi]] as their assistant coach and analyst. <ref name="+koi">{{cite web|url=https://twitter.com/koi_csgo/status/1452949379749396485|date=2021-10-26|title=Officially joined @mousesports as their CSGO analyst/asst coach after a few months of work behind the scenes|author=[[koi (Colin Thor)|koi]]}}</ref>
+*December 29th - '''MOUZ''' part ways with [[ropz]]. <ref name="-ropz">{{cite web|url=https://twitter.com/mousesports/status/1476221475413704711|date=2021-12-29|title=Farewell @ropzicle|author='''MOUZ'''}}</ref>
+*December 30th - '''MOUZ''' part ways with [[mithR]] as he is signed by [[Apeks Rebels]] as their coach. <ref name="-mith">{{cite web|url=https://apeks.gg/welcome-to-apeks-mithr|date=2021-12-30|title=Welcome to Apeks, mithR!|publisher=[[Apeks]]}}</ref>
+*December 31st - '''MOUZ''' part ways with [[koi (Colin Thor)|koi]]. <ref name="-koi">{{cite web|url=https://twitter.com/koi_csgo/status/1475611546969649154|date=2021-12-27|title=As of 1/1 I will no longer be with MOUZ as they look to restructure in 2022|author=[[koi (Colin Thor)|koi]]}}</ref>
+
+|content21=
+*January 3rd - '''MOUZ''' bench [[acoR]] and promote [[torzsi]] from [[MOUZ NXT]]. <ref name="acoR bench">{{cite web|url=https://twitter.com/mousesports/status/1478028688398692356|date=2022-01-03|title=Due to the promotion of torzsi, we are moving acoR to the bench for now|author='''MOUZ'''}}</ref><ref name="+torzsi">{{cite web|url=https://twitter.com/mousesports/status/1478028500703588359|date=2022-01-03|title=#MOUZ ROSTER UPDATE|author='''MOUZ'''}}</ref>
+*January 5th - '''MOUZ''' part ways with [[chrisJ]]. <ref name="-chrisJ">{{cite web|url=https://twitter.com/mousesports/status/1478743099274899465|date=2022-01-05|title=End of an era|author='''MOUZ'''}}</ref>
+*January 6th - '''MOUZ''' promote [[sycrone]] from [[MOUZ NXT]] as the team's new head coach. <ref name="+sycrone">{{cite web|url=https://twitter.com/mousesports/status/1479105538025680900|date=2022-01-06|title=#MOUZ ROSTER UPDATE|author='''MOUZ'''}}</ref>
+*January 7th - '''MOUZ''' sign [[NBK-]] as he comes out of retirement. <ref name="+NBK">{{cite web|url=https://twitter.com/mousesports/status/1479467955675189253|date=2022-01-07|title=IL REVIENT|trans_title=THE RETURN|language={{Flag|fr}} French|author='''MOUZ'''}}</ref>
+*February 4th - [[frozen]] signs a multi-year contract extension with '''MOUZ'''. <ref name="frozen contract 2022">{{cite web|url=https://mousesports.com/news/prodigy-frozen-extends-his-contract-with-mouz-csgo/|date=2022-02-04|title=Prodigy frozen extends his contract with MOUZ|publisher='''MOUZ'''}}</ref>
+*March 18th - '''MOUZ''' bench [[NBK-]] and promote [[JDC]] from [[MOUZ NXT]] as his replacement. <ref name="+JDC">{{cite web|url=https://twitter.com/mousesports/status/1504820197378740225|date=2022-03-18|title=Today we are announcing changes to our CS:GO team|author='''MOUZ'''}}</ref>
+*August 12th - '''MOUZ''' release [[NBK-]]. <ref name="-NBK">{{cite web|url=https://twitter.com/mousesports/status/1558106037441466372|date=2022-08-12|title=Thank you, @NBK|author='''MOUZ'''}}</ref>
+*August 26th - '''MOUZ''' bench [[Bymas]] and promote [[xertioN]] from [[MOUZ NXT]] as his replacement. <ref name="+xertion">{{cite web|url=https://twitter.com/mousesports/status/1563169404937850880|date=2022-08-26|title=ROSTER UPDATE|author='''MOUZ'''}}</ref>
+*August 30th - '''MOUZ''' release [[acoR]]. <ref name="-acoR">{{cite web|url=https://twitter.com/mousesports/status/1564633773567778826|date=2022-08-30|title=Goodbye @acoRCS!|author='''MOUZ'''}}</ref>
+
+|content22=
+*February 2nd - '''MOUZ''' release [[Bymas]]. <ref name="-Bymas"> {{cite web|url=https://twitter.com/mousesports/status/1621184180125138946|date=2023-02-02|title=Thank you, @bymascs|author='''MOUZ'''}}</ref>
+*April 26th - '''MOUZ''' sign [[netrick]] as an analyst. <ref name="+netrick"> {{cite_web|url=https://twitter.com/mousesports/status/1651179365533732867|date=2023-04-26|title=It's official! We have signed @netrickcs to support our CS division as analyst|author='''MOUZ'''}}</ref>
+*June 28th - '''MOUZ''' bench [[JDC]]. <ref name="JDC bench">{{cite web|url=https://twitter.com/mousesports/status/1674070186507354114|date=2023-06-28|title=As of today, @JDC_CSGO will be moving to the bench|author='''MOUZ'''}}</ref>
+*June 30th - '''MOUZ''' part ways with [[dexter]]. <ref name="-dexter">{{cite web|url=https://mousesports.com/news/farewell-dexter|date=2023-06-30|title=Farewell Dexter|publisher='''MOUZ'''}}</ref>
+*July 3rd - '''MOUZ''' acquire [[siuhy]] from [[GamerLegion]]. <ref name="+siuhy">{{cite web|url=https://mousesports.com/news/siuhy-returns-to-mouz/|date=2023-07-03|title=Siuhy returns to MOUZ|publisher='''MOUZ'''}}</ref>
+*July 11th - '''MOUZ''' promote [[Jimpphat]] from [[MOUZ NXT]]. <ref name="+Jimpphat">{{cite web|url=https://twitter.com/mousesports/status/1678731683535765504|date=2023-07-11|title=Another one!|author='''MOUZ'''}}</ref>
+*August 15th - [[JDC]] is acquired by [[00 Nation]]. <ref name="-JDC">{{cite web|url=https://twitter.com/zerozeronation/status/1691479866971996161|title=There's no question about it|date=2023-08-15|author=[[00 Nation]]}}</ref>
+*December 4th - [[frozen]] is acquired by [[FaZe Clan]]. <ref name="-frozen">{{cite web|url=https://twitter.com/FaZeClan/status/1731750220868854038|title=The CS team needed a new 5th, so we knew exactly what we had to do...|date=2023-12-04|author=[[FaZe Clan]]}}</ref>
+*December 5th - [[siuhy]] signs a multi-year contract extension with '''MOUZ'''. <ref>{{cite web|url=https://mousesports.com/news/siuhy-inks-long-term-contract/|title=SIUHY INKS LONG-TERM CONTRACT|date=2023-12-05|publisher='''MOUZ'''}}</ref>
+*December 7th - [[torzsi]] signs a multi-year contract extension with '''MOUZ'''. <ref>{{cite web|url=https://twitter.com/mousesports/status/1732792088020848761|title=@torzsics is here to stay|date=2023-12-07|author='''MOUZ'''}}</ref>
+*December 31st - '''MOUZ''' part ways with [[netrick]]. <ref name="-netrick">{{inside source|source=René Lannte}}</ref>
+
+|content23=
+*January 9th - '''MOUZ''' acquire [[Brollan]] on loan from [[Ninjas in Pyjamas]]. <ref name="+brollan loan">{{cite web|url=https://mousesports.com/news/tjena-brollan/|title=Tjena Brollan|trans_title=Hello Brollan|date=2024-01-09|publisher='''MOUZ'''}}</ref>
+*January 15th - [[sycrone]] signs a multi-year contract extension with '''MOUZ'''. <ref>{{cite web|url=https://twitter.com/mousesports/status/1746926022694420988|title=We secured a vital puzzle piece for the upcoming adventures|date=2024-01-15|author='''MOUZ'''}} </ref>
+*February 29th - [[xertioN]] signs a multi-year contract extension with '''MOUZ'''. <ref>{{cite web|url=https://mousesports.com/news/xertion-renews-contract-with-mouz/|title=xertioN Renews Contract with MOUZ|date=2024-02-29|publisher='''MOUZ'''}} </ref>
+*March 16th - '''MOUZ''' sign [[Xyp9x]] as an assistant coach. <ref name="+xyp assistant">{{cite_web|url=https://mousesports.com/news/welcome-xyp9x/|title=MOUZ Welcomes Xyp9x as Assistant Coach: A New Chapter Begins|date=2024-03-16|publisher='''MOUZ'''}} </ref>
+*June 11th - '''MOUZ''' acquire [[Brollan]] from [[Ninjas In Pyjamas]] on a permanent basis. <ref name="+brollan">{{cite_web|url=https://mousesports.com/news/brollan-joins-mouz-on-long-term-contract|title=Brollan Joins MOUZ on Long-Term Contract|date=2024-06-11|publisher='''MOUZ'''}}</ref>
+
+|content24=
+*January 11th - [[Jimpphat]] signs a multi-year contract extension with '''MOUZ'''. <ref>{{cite web|url=https://mousesports.com/news/jimpphat-extends-with-mouz/|title=Jimpphat Extends with MOUZ|date=2025-01-11|publisher='''MOUZ'''}}</ref>
+*January 22nd - '''MOUZ''' bench [[siuhy]]. <ref name="siuhy bench">{{cite web|url=https://x.com/mousesports/status/1882126084852130211|title=We are announcing updates to our Counter-Strike roster, effective immediately|date=2025-01-22|author='''MOUZ'''}}</ref>
+*January 23rd - '''MOUZ''' acquire [[Spinx]] from [[Team Vitality]]. <ref name="+Spinx">{{cite web|url=https://x.com/mousesports/status/1882382814353748316|title=1 Major win, 2 IEM wins and 3 HLTV Top 20 medals under his belt|date=2025-01-23|author='''MOUZ'''}}</ref>
+*March 6th - [[xertioN]] signs a multi-year contract extension with '''MOUZ'''. <ref>{{cite web|url=https://mousesports.com/news/xertion-extension/|title=MOUZ extends contract with xertioN|date=2025-03-06|publisher='''MOUZ'''}} </ref>
+*April 4th - [[siuhy]] is loaned on a trial to [[Team Liquid]] until the end of the [[BLAST/Major/2025/Austin|Austin Major]]. <ref name="siuhy loan">{{cite web|url=https://x.com/mousesports/status/1908104508472754393|title=We’ve reached an agreement for @siuhycs to go on loan to @TeamLiquidCS until the end of the Austin Major|date=2025-04-04|author='''MOUZ'''}} </ref>
+*June 11th - [[siuhy]] is acquired by [[Team Liquid]] on a permanent basis. <ref name="-siuhy>{{cite web|url=https://x.com/mousesports/status/1932837734021792195|title=FAREWELL @siuhycs|date=2025-06-11|author='''MOUZ'''}}</ref>
+*September 27th - [[torzsi]] signs a multi-year contract extension with '''MOUZ'''. <ref>{{cite web|url=https://mousesports.com/news/he-stays-home-torzsi-extends-his-contract/|title=He stays home: torzsi extends his contract|date=2025-09-27|publisher='''MOUZ'''}} </ref>
+
+|content25=
+*March 18th - [[sycrone]] and [[Xyp9x]] sign multi-year contract extensions with '''MOUZ'''. <ref>{{cite web|url=https://mousesports.com/news/mouz-secures-coaching-future/|title=MOUZ Secures Coaching Future: Sycrone and Xyp9x Re-Sign|date=2026-03-18|publisher='''MOUZ'''}}</ref>
+*April 18th - '''MOUZ''' bench [[Jimpphat]] and [[Brollan]], promote [[xelex]] from [[MOUZ NXT]], and acquire [[jL]] on loan from [[Natus Vincere]] as their replacements. <ref name="Jimpphat Brollan bench">{{cite web|url=https://x.com/mousesports/status/2045559269488025800|title=We are making the following roster changes effective immediately|date=2026-04-18|author='''MOUZ'''}}</ref>
+* May 24th - '''MOUZ''' part ways with [[jL]] upon the expiration of his loan. <ref name="-jL loan">{{cite web|url=https://x.com/mousesports/status/2058426760090325093|title=This marks the end of the jL loan|date=2026-05-24|author='''MOUZ'''}}</ref>
+* July 2nd - '''MOUZ''' release [[Jimpphat]]. <ref name="-Jimpphat">{{cite web|url=https://x.com/mousesports/status/2072636404555817272|title=1503 Days of Jimi "Jimpphat" Salo|date=2026-07-02|author='''MOUZ'''}}</ref>
+* July 7th - [[Brollan]] is acquired by [[HEROIC]]. <ref name="-Brollan">{{cite web|url=https://x.com/mousesports/status/2074463440601592105|title=903 Days of MOUZ @Brollan|date=2026-07-07|author='''MOUZ'''}}</ref>
+* July 14th - '''MOUZ''' acquire [[PR]] from [[GamerLegion]] to complete their roster. <ref name="+PR">{{cite web|url=https://x.com/mousesports/status/2077014919426224210|title=Room for a new PR|date=2026-07-14|author='''MOUZ'''}}</ref>
+}}
+
+==Player Roster==
+{{Tabs dynamic
+|name1={{GameNoLink/cs2}}&nbsp;CS2
+|name2={{GameNoLink/csgo}}&nbsp;CS:GO
+|name3={{GameNoLink/css}}&nbsp;CS:S
+|name4={{GameNoLink/cs16}}&nbsp;CS
+|This=1
+
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=hu|id=torzsi|name=Ádám Torzsás|joindate=2022-01-03 <ref name="+torzsi"/>}}
+|{{Person|flag=il|id=xertioN|igl=y|name=Dorian Berman|joindate=2022-08-26 <ref name="+xertion"/>}}
+|{{Person|flag=il|id=Spinx|name=Lotan Giladi|joindate=2025-01-23 <ref name="+Spinx"/>}}
+|{{Person|flag=hu|id=xelex|name=Adrian Vincze|joindate=2026-04-18 <ref name="Jimpphat Brollan bench"/>}}
+|{{Person|flag=cz|id=PR|name=Oldřich Nový|joindate=2026-07-14 <ref name="+PR"/>}}
+|{{Person|flag=dk|id=sycrone|role=Coach|name=Dennis Nielsen|joindate=2022-01-06 <ref name="+sycrone"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=se|id=Brollan|igl=y|name=Ludvig Brolin|joindate={{abbr|2024-01-09|Was on loan from Ninjas in Pyjamas until 2024-06-11}} <ref name="+brollan loan"/><ref name="+brollan"/>|inactivedate=2026-04-18 <ref name="Jimpphat Brollan bench"/>|leavedate=2026-07-07 <ref name="-Brollan"/>|newteam=heroic}}
+|{{Person|flag=fi|id=Jimpphat|name=Jimi Salo|joindate=2023-07-11 <ref name="+Jimpphat"/>|inactivedate=2026-04-18 <ref name="Jimpphat Brollan bench"/>|leavedate=2026-07-02 <ref name="-Jimpphat"/>|newteam=aurora}}
+|{{Person|flag=lt|id=jL|name=Justinas Lekavičius|team=navi|role=loan|joindate=2026-04-18 <ref name="Jimpphat Brollan bench"/>|leavedate=2026-05-24 <ref name="-jL loan"/>|newteam=navi|newrole=Inactive}}
+|{{Person|flag=pl|id=siuhy|igl=y|name=Kamil Szkaradek|role=On Trial Loan|team=Team Liquid|joindate=2023-07-03 <ref name="+siuhy"/>|inactivedate=2025-01-22 <ref name="siuhy bench"/><ref name="siuhy loan"/>|leavedate=2025-06-11 <ref name="-siuhy"/>|newteam=team liquid}}
+|{{Person|flag=sk|id=frozen|name=David Čerňanský|joindate=2019-03-14 <ref name="mouz 2019"/>|leavedate=2023-12-04 <ref name="-frozen"/>|newteam=faze}}
+}}
+{{Stand-ins table|
+{{Stand-in|flag=se|id=Brollan|team=mouz|name=Ludvig Brolin|tournament={{LeagueIconSmall/iem}} [[Intel Extreme Masters/2026/Cologne|IEM Cologne Major 2026]] <ref name="Jimpphat Brollan bench"/>}}
+{{Stand-in|flag=dk|id=Xyp9x|team=mouz|role=Coach|name=Andreas Højsleth|for=sycrone|forflag=dk|forname=Dennis Nielsen|tournament={{LeagueIconSmall/custom|BLAST Open icon allmode.png|link=BLAST/Open/2025/Spring}} [[BLAST/Open/2025/Spring|BLAST Open Spring 2025]] <small>''(QF & SF)''</small> <ref>{{cite web|url=https://x.com/mousesports/status/1904156505835790742|title=Our head coach, @sycronecs, will be absent during the BLAST Lisbon Playoffs, as he attends his brother's wedding|date=2025-03-24|author='''MOUZ'''}}</ref>}}
+{{Stand-in|flag=hu|id=xelex|team=mnxt|name=Adrian Vincze|tournament={{LeagueIconSmall/iem}} [[Intel Extreme Masters/2025/Katowice|IEM Katowice 2025]] <ref name="siuhy bench"/>}}
+{{Stand-in|flag=se|id=Brollan|team=nip|name=Ludvig Brolin|tournament={{LeagueIconSmall/blast premier gold}} [[BLAST/Premier/2023/World Final|BLAST Premier: World Final 2023]] <ref>{{cite web|url=https://twitter.com/mousesports/status/1731704983962165583|title=This is our roster for the @BLASTPremier World Final|date=2023-12-04|author='''MOUZ'''}}</ref>}}
+{{Stand-in|flag=be|id=Nexius|team=mnxt|name=Bram Campana|for=Jimpphat|forflag=fi|forname=Jimi Salo|tournament={{LeagueIconSmall/iem}} [[Intel Extreme Masters/2023/Sydney|IEM Sydney 2023]] <ref>{{cite web|url=https://twitter.com/mousesports/status/1713207047355789363|title=Due to visa issues, we are making a roster change for #IEM Sydney|date=2023-10-14|author='''MOUZ'''}}</ref>}}
+}}
+
+|content2=
+===Former===
+{{Tabs dynamic
+|name1={{FlagNoLink|de}} {{FlagNoLink|eu}} 2013 – 2023
+|name2={{FlagNoLink|de}} 2012 – 2013
+|name3={{FlagNoLink|uk}} 2012
+|This=1
+
+|content1=
+{{Squad|status=former|title=Former Players
+|{{Person|flag=de|id=JDC|name=Jon de Castro|joindate=2022-03-18 <ref name="+JDC"/>|inactivedate=2023-06-28 <ref name="JDC bench"/>|leavedate=2023-08-15 <ref name="-JDC"/>|newteam=00 nation}}
+|{{Person|flag=au|id=dexter|igl=y|name=Christopher Nong|joindate=2021-02-10 <ref name="+dexter"/>|leavedate=2023-06-30 <ref name="-dexter"/>|newteam=FNC}}
+|{{Person|flag=lt|id=Bymas|name=Aurimas Pipiras|joindate=2020-08-10 <ref name="+Bymas"/>|inactivedate=2022-08-26 <ref name="+xertion"/>|leavedate=2023-02-02 <ref name="-Bymas"/>|newteam=into the breach}}
+|{{Person|flag=dk|id=acoR|name=Frederik Gyldstrand|joindate=2021-01-23 <ref name="chrisJ benched; +acoR"/>|inactivedate=2022-01-03 <ref name="acoR bench"/>|leavedate=2022-08-30 <ref name="-acoR"/>|newteam=gamerlegion}}
+|{{Person|flag=fr|id=NBK-|name=Nathan Schmitt|joindate=2022-01-07 <ref name="+NBK"/>|inactivedate=2022-03-18 <ref name="+JDC"/>|leavedate=2022-08-12 <ref name="-NBK"/>|newteam=Falcons}}
+|{{Person|flag=nl|id=chrisJ|name=Chris de Jong|joindate={{abbr|2013-10-21|Was inactive from 2017-01-29 to 2017-02-11 and from 2019-02-04 to 2019-03-14}} <ref name="PartyDaddlers"/><ref name="oskar chris bench"/><ref name="chrisj active"/><ref name="bench 3"/><ref name="mouz 2019"/>|inactivedate={{abbr|2021-01-23|On loan to FunPlus Phoenix from 2021-01-26 to 2021-03-01}} <ref name="chrisJ benched; +acoR"/><ref name="chrisJ FPX loan"/><ref name="chrisJ FPX loan ends"/>|leavedate=2022-01-05 <ref name="-chrisJ"/>|newteam=inactive}}
+|{{Person|flag=dk|id=mithR|role=Coach|name=Torbjørn Nyborg|joindate=2020-11-14 <ref name="+mith"/>|leavedate=2021-12-30 <ref name="-mith"/>|newteam=Apeks Rebels|newrole=Coach}}
+|{{Person|flag=ee|id=ropz|name=Robin Kool|joindate=2017-04-12 <ref name="Spiidi benched; +ropz"/>|leavedate=2021-12-29 <ref name="-ropz"/>|newteam=faze}}
+|{{Person|flag=dk|id=karrigan|igl=y|name=Finn Andersen|joindate=2019-03-14 <ref name="mouz 2019"/>|leavedate=2021-02-15 <ref name="-karrigan"/>|newteam=FaZe}}
+|{{Person|flag=dk|id=Rejin|role=Coach|name=Allan Petersen|joindate=2019-04-04 <ref name="+Rejin (C)"/>|inactivedate=2020-09-05 <ref name="Rejin suspended"/>|leavedate=2020-10-06 <ref name="-Rejin"/>|newteam=mad lions|newrole=Organization}}
+|{{Person|flag=tr|id=woxic|name=Özgür Eker|joindate=2019-03-14 <ref name="mouz 2019"/>|inactivedate=2020-08-27 <ref name="woxic bench"/>|leavedate=2020-09-19 <ref name="-woxic"/>|newteam=c9}}
+|{{Person|flag=fi|id=suNny|name=Miikka Kemppi|joindate=2017-08-04 <ref name="+suNny"/>|inactivedate=2019-03-14 <ref name="mouz 2019"/>|leavedate=2019-08-23 <ref name="-suNny"/>|newteam=ence}}
+|{{Person|flag=sk|id=STYKO|name=Martin Styk|joindate={{abbr|2017-08-08|Player was inactive from 2018-06-27 to 2018-10-15}} <ref name="STYKO join"/><ref name="STYKO back"/>|inactivedate=2019-02-04 <ref name="bench 3"/>|leavedate=2019-08-07 <ref name="styko left"/>|newteam=nochance}}
+|{{Person|flag=ua|id=lmbt|role=Coach|name=Serhii Bezhanov|joindate=2016-09-11 <ref name="ESEA Roster History"/>|inactivedate=2019-02-04 <ref name="bench 3"/>|leavedate=2019-03-17 <ref name="lmbt hr"/>|newteam=hr|newrole=Coach}}
+|{{Person|flag=cz|id=oskar|name=Tomáš Šťastný|joindate=2016-08-22 <ref name="oskar join"/><ref name="oskar chris bench"/>|leavedate=2019-03-14 <ref name="mouz 2019"/>|newteam=hr}}
+|{{Person|flag=pl|id=Snax|name=Janusz Pogorzelski|joindate=2018-06-27 <ref name="Snax for STYKO"/>|inactivedate=2018-10-15 <ref name="STYKO back"/>|leavedate=2018-12-24 <ref name="2019 vp roster"/>|newteam=vp}}
+|{{Person|flag=de|id=Spiidi|name=Timo Richter|joindate=2015-12-16 <ref name="Spiidi for gob"/>|inactivedate=2017-04-12 <ref name="Spiidi benched; +ropz"/>|leavedate=2017-12-11 <ref name="Spiidi Sprout"/>|newteam=seed}}
+|{{Person|flag=de|id=denis|name=Denis Howell|joindate=2015-05-04 <ref name="PENTA trio"/>|leavedate=2017-08-08 <ref name="STYKO join"/>|newteam=seed}}
+|{{Person|flag=es|id=loWel|name=Christian Antoran|joindate=2016-10-08 <ref name="loWel join"/>|leavedate=2017-08-02 <ref name="loWel released"/>|newteam=dig}}
+|{{Person|flag=ba|id=NiKo|name=Nikola Kovač|joindate={{abbr|2015-03-04|Player was inactive from 2015-05-04 to 2015-08-30}} <ref name="NiKo join"/><ref name="PENTA trio"/><ref name="NiKo as Starter"/>|leavedate=2017-02-19 <ref name="niko to faze"/>|newteam=faze}}
+|{{Person|flag=de|id=nex|name=Johannes Maget|joindate=2015-05-04 <ref name="PENTA trio"/>|inactivedate=2016-08-22 <ref name="oskar join"/>|leavedate=2017-01-02 <ref name="nex joins BIG"/>|newteam=big}}
+|{{Person|flag=rs|id=kassad|role=Trial Coach|name=Aleksandar Trifunović|joindate=2016-06-09 <ref name="+kassad"/>|leavedate=2016-09-11 <ref name="+lmbt"/>|newteam=rng|newrole=Coach}}
+|{{Person|flag=de|id=Kapio|role=Coach|name=Navid Javadi|joindate=2016-03-11 <ref name="+Kapio +enkay"/>|leavedate=2016-04-??|newteam=big|newrole=Assistant Coach}}
+|{{Person|flag=de|id=gob b|igl=y|name=Fatih Dayik|joindate=2015-01-01 <ref name="gob full"/>|leavedate=2015-12-16 <ref name="Spiidi for gob"/>|newteam=ex-method}}
+|{{Person|flag=de|id=Spiidi|name=Timo Richter|joindate=2015-05-04 <ref name="PENTA trio"/>|inactivedate=2015-08-30 <ref name="NiKo as Starter"/>|leavedate=2015-09-17 <ref name="spiidi leaves"/>|newteam=penta}}
+|{{Person|flag=de|id=LEGIJA|name=Nikola Ninić|joindate=2013-10-21 <ref name="PartyDaddlers"/>|inactivedate=2015-05-04 <ref name="PENTA trio"/>|leavedate=2015-06-10 <ref name="LEGIJA leaves"/>|newteam=nihilum|newrole=Coach}}
+|{{Person|flag=de|id=Troubley|name=Tobias Tabbert|joindate=2015-01-03 <ref name="Troubley zonix join"/>|leavedate=2015-03-04 <ref name="NiKo join"/>|newteam=penta}}
+|{{Person|flag=de|id=zonixx|name=Michele Köhler|joindate=2015-01-03 <ref name="Troubley zonix join"/>|leavedate=2015-02-21 <ref name="zonixx leaves"/>|newteam=eou}}
+|{{Person|flag=de|id=tabseN|name=Johannes Wodarz|joindate=2014-02-20 <ref name="Playing Ducks disband"/>|leavedate=2015-01-03 <ref name="Troubley zonix join"/>|newteam=pducks}}
+|{{Person|flag=fi|id=allu|name=Aleksi Jalli|joindate=2014-07-01 <ref name="allu join"/>|leavedate=2015-01-01 <ref name="allu and stonde joins 3DMAX"/>|newteam=3dmax}}
+|{{Person|flag=dk|id=karrigan|role=Stand-in|igl=y|name=Finn Andersen|joindate=2014-10-13 <ref name="karrigan joins mouz for ESWC"/>|leavedate=2014-12-09 <ref name="karrigan signs for dignitas"/>|newteam=dig}}
+|{{Person|flag=de|id=kzy|name=Oliver Heck|joindate=2014-09-06 <ref name="nooky retire"/>|leavedate=2014-09-22 <ref name="kzy leaves mousesports"/>|newteam=pducks}}
+|{{Person|flag=de|id=nooky|name=Andre Utesch|igl=y|joindate=2014-03-23 <ref name="nooky returns to mouz"/>|leavedate=2014-09-06 <ref name="nooky retire"/>|newteam=Planetkey}}
+|{{Person|flag=de|id=Spiidi|name=Timo Richter|joindate=2014-03-??|leavedate=2014-06-04 <ref name="Spiidi left"/>|newteam=penta}}
+|{{Person|flag=de|id=tiziaN|name=Tizian  Feldbusch|joindate=2013-10-21 <ref name="PartyDaddlers"/>|leavedate=2014-03-??|newteam=alternate}}
+|{{Person|flag=dk|id=cadiaN|name=Casper Møller|joindate=2014-01-16 <ref name="cadiaN, cLy join mousesports"/>|leavedate=2014-03-23 <ref name="nooky returns to mouz"/>|newteam=tricked}}
+|{{Person|flag=de|id=cLy|name=Anil Gülec|joindate=2014-01-16 <ref name="cadiaN, cLy join mousesports"/>|leavedate=2014-02-20 <ref name="Playing Ducks disband"/>|newteam=/10/}}
+|{{Person|flag=de|id=gob b|name=Fatih Dayik|igl=y|joindate=2013-12-03 <ref name="Troubley leaves mouz; gob b joins"/>|leavedate=2014-01-16 <ref name="cadiaN, cLy join mousesports"/>|newteam=alternate}}
+|{{Person|flag=de|id=crisby|name=Christian Schmitt|joindate=2013-10-21 <ref name="PartyDaddlers"/>|leavedate=2014-01-16 <ref name="cadiaN, cLy join mousesports"/>|newteam=server-forge}}
+|{{Person|flag=de|id=Troubley|name=Tobias Tabbert|igl=y|joindate=2013-10-21 <ref name="PartyDaddlers"/>|leavedate=2013-12-03 <ref name="Troubley leaves mouz; gob b joins"/>|newteam=planetkey}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=de|id=JDC|team=MOUZ NXT 2021|name=Jon de Castro|forflag=lt|for=Bymas|forname=Aurimas Pipiras|tournament={{LeagueIconSmall/iem}} [[IEM Katowice 2022]] <ref>{{cite web|url=https://twitter.com/mousesports/status/1492883089395269640|date=2022-02-13|title=Due to a COVID-19 case, we are making a roster change for #IEM Katowice|author='''MOUZ'''}}</ref>}}
+{{Stand-in|flag=nl|id=chrisJ|team=MOUZ 2021|name=Chris de Jong|forflag=lt|for=Bymas|forname=Aurimas Pipiras|tournament={{LeagueIconSmall/dreamhack open}} [[DreamHack/2021/November|DreamHack Open November 2021]] <small>''(Day 1)''</small> <ref>{{cite web|url=https://twitter.com/mousesports/status/1458381407684861952|title=We are making changes to the roster for today's #DHO47 match due to an illness|date=2021-11-10|author='''mousesports'''}}</ref>}}
+{{Stand-in|flag=dk|id=NaToSaphiX|team=|name=Niels Christian Sillassen|forflag=tr|for=woxic|forname=Özgür Eker|tournament={{LeagueIconSmall/the summit}} [[Cs_summit/5|cs_summit 5]]}}
+{{Stand-in|flag=us|id=n0thing|team=|name=Jordan Gilbert|forflag=cz|for=oskar|forname=Tomáš Šťastný|tournament={{LeagueIconSmall/esl one 2016}} [[ESL/One/2018/Belo_Horizonte|ESL One Belo Horizonte 2018]]}}
+{{Stand-in|flag=ua|id=s1mple|team=Natus Vincere orig|name=Oleksandr Kostyliev|forflag=sk|for=STYKO|forname=Martin Styk|tournament={{LeagueIconSmall/ecs orig}} [[Esports_Championship_Series/Season_5/Europe|ECS Season 5 - Europe]] <small>''(vs. [[Virtus.pro|VP]])''</small>}}
+{{Stand-in|flag=de|id=tabseN|name=Johannes Wodarz|forflag=de|for=Spiidi|forname=Timo Richter|tournament={{LeagueIconSmall/ecs orig}} [[Esports_Championship_Series/Season_1/Europe|ECS Season 1 - Europe]]}}
+{{Stand-in|flag=de|id=Tixo|name=Manuel Makohl|forflag=de|for=LEGIJA|forname=Nikola Ninić|tournament={{LeagueIconSmall/gocl}} [[CS:GO_Champions_League/Season_1|CS:GO Champions League Season 1]]}}
+{{Stand-in|flag=de|id=tabseN|team=Playing Ducks 2014|name=Johannes Wodarz|tournament={{LeagueIconSmall/esea}} [[ESEA/Season_18/Invite|ESEA Season 18: Global Invite Division]]<br>{{LeagueIconSmall/gocl}} [[CS:GO_Champions_League/Season_1|CS:GO Champions League Season 1]]<br>{{LeagueIconSmall/gsl}} [[Game Show League Season 2]]}}
+{{Stand-in|flag=ba|id=NiKolinho|team=iNation orig|name=Nikola Kovač|forflag=de|for=Troubley|forname=Tobias Tabbert|tournament={{LeagueIconSmall/gsl}} [[Game Show League Season 2]]}}
+{{Stand-in|flag=de|id=gob b|team=Team ALTERNATE 2013|name=Fatih Dayik|forflag=fi|for=allu|forname=Aleksi Jalli|tournament={{LeagueIconSmall/esea}} [[ESEA/Season_17/Invite|ESEA Season 17: Global Invite Division]]}}
+{{Stand-in|flag=de|id=nooky|name=Andre Utesch|tournament={{LeagueIconSmall/esl pro series}} [[ESL/Pro_Series/Germany/Winter 2014|ESL Pro Series Germany: Winter 2014]] <ref name="nooky retire"/>}}
+{{Stand-in|flag=se|id=schneider|name=Andreas Lindberg|tournament={{LeagueIconSmall/hitbox}} [[Hitbox/Arena_Championship/3|Hitbox Arena Championship 3]]}}
+{{Stand-in|flag=de|id=nooky|name=Andre Utesch|tournament={{LeagueIconSmall/esl pro series}} [[ESL/Pro_Series/Germany/Summer_2014|ESL Pro Series Germany: Summer 2014]] <ref name="nooky retire"/>}}
+}}
+
+|content2=
+{{Squad|status=former
+|{{Person|flag=de|id=approx|name=Manuel Zeitz|joindate=2012-10-18 <ref name="Team xXx join mousesports"/>|leavedate=2013-05-15 <ref name="Troubley confirms mouz breakup"/>|newteam=eyes on u}}
+|{{Person|flag=de|id=Troubley|name=Tobias Tabbert|joindate=2012-10-18 <ref name="Team xXx join mousesports"/>|leavedate=2013-05-15 <ref name="Troubley confirms mouz breakup"/>|newteam=mouz}} 
+|{{Person|flag=dk|id=karrigan|igl=y|name=Finn Andersen|joindate=2012-12-10 <ref name="mouz sign karrigan; UK squad released"/>|leavedate=2013-05-15 <ref name="Troubley confirms mouz breakup"/>|newteam=fnc}}
+|{{Person|flag=de|id=nooky|name=Andre Utsech|joindate=2013-02-03 <ref name="mouz confirm nooky capture"/>|leavedate=2013-05-15 <ref name="Troubley confirms mouz breakup"/>|newteam=logix}}
+|{{Person|flag=de|id=stavros|name=Dimitrios Smoilis|joindate=2013-04-09 <ref name="stavros returns to mousesports"/>|leavedate=2013-04-22 <ref name="stavros leaves mousesports"/>|newteam=tcm}}
+}}
+
+{{Squad|status=former|title=Former Players
+|{{Person|flag=de|id=zonixx|name=Michele Köhler|joindate=2012-12-10 <ref name="mouz sign karrigan; UK squad released"/>|leavedate=2013-04-09 <ref name="stavros returns to mousesports"/>|newteam=eyes on u}}
+|{{Person|flag=de|id=nex|name=Johannes Maget|joindate=2012-10-18 <ref name="Team xXx join mousesports"/>|leavedate=2013-02-03 <ref name="mouz confirm nooky capture"/>|newteam=planetkey}}
+|{{Person|flag=de|id=stavros|name=Dimitrios Smoilis|joindate=2012-10-18 <ref name="Team xXx join mousesports"/>|leavedate=2012-12-10 <ref name="mouz sign karrigan; UK squad released"/>|newteam=tcm}}
+|{{Person|flag=de|id=strux1|name=Hendrik Goetzendorff|joindate=2012-10-18 <ref name="Team xXx join mousesports"/>|leavedate=2012-12-10 <ref name="mouz sign karrigan; UK squad released"/>|newteam=tcm}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=at|id=TORNADOTONI|name=Robert Radosevic|forflag=de|for=approx|forname=Manuel Zeitz|tournament={{LeagueIconSmall/starseries}} [[StarLadder/StarSeries/IV|StarLadder StarSeries IV]]}}
+{{Stand-in|flag=dk|id=crZy|name=Sune Hansen|forflag=de|for=stavros|forname=Dimitrios Smoilis|tournament={{LeagueIconSmall/esl pro series}} [[ESL/Pro_Series/Germany/Winter_2012|EPS Germany Winter 2012]]}}
+{{Stand-in|flag=uk|id=weber|name=Brandon Weber|forflag=de|for=nex|forname=Johannes Maget|tournament={{LeagueIconSmall/esl pro series}} [[ESL/Pro_Series/Germany/Winter_2012|EPS Germany Winter 2012]]}}
+}}
+
+|content3=
+{{Squad|status=former
+|{{Person|flag=uk|id=Mx|name=James Smale|joindate=2012-08-16 <ref name="mousesports makes switch to CS:GO"/>|leavedate=2012-12-10 <ref name="mouz sign karrigan; UK squad released"/>|newteam=anexis}}
+|{{Person|flag=uk|id=RattlesnK|igl=y|name=Sam Gawn|joindate=2012-08-16 <ref name="mousesports makes switch to CS:GO"/>|leavedate=2012-12-10 <ref name="mouz sign karrigan; UK squad released"/>|newteam=anexis}}
+|{{Person|flag=uk|id=pt|name=Pete Wright|joindate=2012-08-16 <ref name="mousesports makes switch to CS:GO"/>|leavedate=2012-12-10 <ref name="mouz sign karrigan; UK squad released"/>|newteam=4kings}}
+|{{Person|flag=no|id=stingeR|name=Lasse Midtstue|joindate=2012-??-??|leavedate=2012-12-10 <ref name="mouz sign karrigan; UK squad released"/>|newteam=fnc}}
+|{{Person|flag=no|id=prb|name=Preben Gammelsæter|joindate=2012-??-??|leavedate=2012-12-10 <ref name="mouz sign karrigan; UK squad released"/>|newteam=anexis}}
+}}
+
+{{Squad|status=former|title=Former Players
+|{{Person|flag=uk|id=Hughsy|name=Lewis Hughes|joindate=2012-08-16 <ref name="mousesports makes switch to CS:GO"/>|leavedate=2012-??-??|newteam=anexis}}
+|{{Person|flag=uk|id=RE1EASE|name=Daniel Mullan|joindate=2012-08-16 <ref name="mousesports makes switch to CS:GO"/>|leavedate=2012-??-??|newteam=anexis}}
+}}
+}}
+
+|content3=
+===Former===
+{{Squad|status=former|title=mousesports.int
+|{{Person|flag=uk|id=RattlesnK|igl=y|name=Sam Gawn|joindate=2011-07-12 <ref name="mouz css 2"/>|leavedate=2012-08-16 <ref name="mousesports makes switch to CS:GO"/>|newteam=mouz}}
+|{{Person|flag=uk|id=Mx|name=Jim Smale|joindate=2011-07-12 <ref name="mouz css 2"/>|leavedate=2012-08-16 <ref name="mousesports makes switch to CS:GO"/>|newteam=mouz}}
+|{{Person|flag=uk|id=Hughsy|name=Lewis Hughes|joindate=2011-12-31 <ref name="Hughsy RE1EASE pt join"/>|leavedate=2012-08-16 <ref name="mousesports makes switch to CS:GO"/>|newteam=mouz}}
+|{{Person|flag=uk|id=RE1EASE|name=Daniel Mulla|joindate=2011-12-31 <ref name="Hughsy RE1EASE pt join"/>|leavedate=2012-08-16 <ref name="mousesports makes switch to CS:GO"/>|newteam=mouz}}
+|{{Person|flag=uk|id=pt|name=Pete Wright|joindate=2011-12-31 <ref name="Hughsy RE1EASE pt join"/>|leavedate=2012-08-16 <ref name="mousesports makes switch to CS:GO"/>|newteam=mouz}}
+}}
+
+{{Squad|status=former|title=Former Players
+|{{Person|flag=de|id=TuGuX|igl=y|name=Tugay Keskin|joindate=2011-07-12 <ref name="mouz css 2"/>|leavedate=2011-12-13 <ref name="TuGuX mnL strux1 leave"/>|newteam=logix}}
+|{{Person|flag=de|id=mnL|name=Manuel Oberlein|joindate=2011-07-12 <ref name="mouz css 2"/>|leavedate=2011-12-13 <ref name="TuGuX mnL strux1 leave"/>|newteam=alternate}}
+|{{Person|flag=de|id=strux1|name=Hendrik Goetzendorff|joindate=2011-07-12 <ref name="mouz css 2"/>|leavedate=2011-12-13 <ref name="TuGuX mnL strux1 leave"/>|newteam=mouz}}
+}}
+
+
+{{Squad|status=former|title=mousesports.de
+|{{Person|flag=de|id=KRAEUTERHUMPEN|igl=y|name=Patrick Jakobi|joindate=2012-01-27 <ref name="mouz css.ger"/>|leavedate=2012-04-13 <ref name="mouz.de is released "/>|newteam=wild-play}}
+|{{Person|flag=de|id=d0n|name=Yannick Metzger|joindate=2012-01-27 <ref name="mouz css.ger"/>|leavedate=2012-04-13 <ref name="mouz.de is released "/>|newteam=wild-play}}
+|{{Person|flag=de|id=smn|name=Simon Beck|joindate=2012-01-27 <ref name="mouz css.ger"/>|leavedate=2012-04-13 <ref name="mouz.de is released "/>|newteam=wild-play}}
+|{{Person|flag=de|id=strux1|name=Hendrik Goetzendorff|joindate=2012-01-27 <ref name="mouz css.ger"/>|leavedate=2012-04-13 <ref name="mouz.de is released "/>|newteam=wild-play}}
+|{{Person|flag=de|id=stavros|name=Diminitros Smoilis|joindate=2012-01-27 <ref name="mouz css.ger"/>|leavedate=2012-04-13 <ref name="mouz.de is released "/>|newteam=wild-play}}
+}}
+
+
+{{Squad|status=former
+|{{Person|flag=nl|id=bishop|link=bishop (Dutch player)|name=Jan Willem Koch|joindate=2010-06-27 <ref name="mouz css"/>|leavedate=2011-??-??|newteam=}}
+|{{Person|flag=de|id=spite|name=Tim Kazyska|joindate=2010-06-27 <ref name="mouz css"/>|leavedate=2011-??-??|newteam=}}
+|{{Person|flag=de|id=biw0|name=Rene Derwing|joindate=2010-06-27 <ref name="mouz css"/>|leavedate=2011-??-??|newteam=}}
+|{{Person|flag=de|id=LiMO|name=Maik Dehn|joindate=2010-06-27 <ref name="mouz css"/>|leavedate=2011-??-??|newteam=}}
+|{{Person|flag=de|id=SlyCer|name=Marco Schwab|joindate=2010-06-27 <ref name="mouz css"/>|leavedate=2011-??-??|newteam=}}
+|{{Person|flag=de|id=asmo|name=Azmican Berberoglu|joindate=2010-06-27 <ref name="mouz css"/>|leavedate=2011-??-??|newteam=inactive}}
+}}
+
+|content4=
+===Former===
+{{Squad|status=former
+|{{Person|flag=de|id=roman|name=Roman Ausserdorfer|joindate=2010-01-01 <ref name="roman joins"/>|leavedate=2012-04-28 <ref name="mousesports release CS roster"/>|newteam=dotpixels}}
+|{{Person|flag=de|id=gob b|igl=y|name=Fatih Dayik|joindate=2011-06-23 <ref name="gob b joins 2011"/>|leavedate=2012-04-28 <ref name="mousesports release CS roster"/>|newteam=zuom}}
+|{{Person|flag=de|id=zonixx|name=Michele Köhler|joindate=2011-07-15 <ref name="zonixx replaces approx"/>|leavedate=2012-04-28 <ref name="mousesports release CS roster"/>|newteam=zuom}}
+|{{Person|flag=de|id=ninja|name=Thanh Vinh Bui|joindate=2012-01-29 <ref name="B squad announced"/><ref name="B squad discarded"/>|leavedate=2012-04-28 <ref name="mousesports release CS roster"/>|newteam=zuom}}
+}}
+
+{{Squad|status=former|title=Former Players
+|{{Person|flag=dk|id=karrigan|name=Finn Andersen|joindate=2010-11-05 <ref name="karrigan joins 2010"/>|leavedate=2012-03-25 <ref name="karrigan signs with Fnatic"/>|newteam=fnc}}
+|{{Person|flag=de|id=Relay|name=Lukas Nething|joindate=2012-01-29 <ref name="B squad announced"/><ref name="B squad discarded"/>|leavedate=2012-03-??|newteam=}}
+|{{Person|flag=dk|id=zonic|name=Danny Sørensen|joindate=2011-12-08 <ref name="zonic replaces ninja"/>|leavedate=2012-03-17 <ref name="zonic leaves"/>|newteam=roccat}}
+|{{Person|flag=de|id=RSK68|name=Filip Filipowski|joindate=2012-01-29 <ref name="B squad announced"/>|leavedate=2012-02-13 <ref name="B squad discarded"/>|newteam=}}
+|{{Person|flag=de|id=xall|name=Koray Yaman|joindate=2012-01-29 <ref name="B squad announced"/>|leavedate=2012-02-13 <ref name="B squad discarded"/>|newteam=inactive}}
+|{{Person|flag=de|id=hool|name=Julian Walter|joindate=2012-01-29 <ref name="B squad announced"/>|leavedate=2012-02-13 <ref name="B squad discarded"/>|newteam=retired}}
+|{{Person|flag=de|id=Tixo|name=Manuel Makohl|joindate=2007-01-01 <ref name="mouz 2007"/>|leavedate=2011-12-19 <ref name="Tixo leaves"/>|newteam=alternate}}
+|{{Person|flag=de|id=Blizzard|name=Christian Chmiel|joindate=2008-07-27 <ref name="Blizzard rejoins 2008" />|leavedate=2011-01-06 <ref name="Blizzard leaves 2011"/>|newteam=tbh}}
+|{{Person|flag=de|id=ODIE|name=Max Knappe|joindate=2011-02-22 <ref name="ODIE joins"/>|leavedate=2011-??-??|newteam=}}
+|{{Person|flag=de|id=approx|name=Manuel Zeitz|joindate=2010-12-15 <ref name="approx joins"/>|leavedate=2011-07-15 <ref name="zonixx replaces approx"/>|newteam=alternate}} 
+|{{Person|flag=de|id=ninja|name=Thanh Vinh Bui|joindate=2010-12-28 <ref name="ninja joins"/>|leavedate=2011-12-08 <ref name="zonic replaces ninja"/>|newteam=mouz|newrole=Organization}}
+|{{Person|flag=at|id=gore|role=Stand-in|name=Franz Burghardt|joindate=2011-07-27 <ref name="gore joins 2011"/>|leavedate=2011-??-??|newteam=retired}}
+|{{Person|flag=de|id=gob b|name=Fatih Dayik|joindate=2007-07-12 <ref name="cyx and gob b join"/>|leavedate=2010-12-05 <ref name="Kapio and gob b leave"/>|newteam=esc}}
+|{{Person|flag=de|id=Kapio|name=Navid Javadi|joindate=2007-01-02 <ref name="mouz 2007"/>|leavedate=2010-12-05 <ref name="Kapio and gob b leave"/>|newteam=esc}}
+|{{Person|flag=de|id=cyx|name=Antonio Daniloski|joindate=2007-07-12 <ref name="cyx and gob b join"/>|leavedate=2010-07-28 <ref name="cyx passes away"/>|newteam=passed away}}
+|{{Person|flag=de|id=cash|name=Christopher Steen|joindate=2009-06-19 <ref name="cash joins"/>|leavedate=2009-11-??|newteam=alternate}}
+|{{Person|flag=at|id=gore|name=Franz Burghardt|joindate=2003-08-07 <ref name="+gore 2003"/>|leavedate=2009-05-19 <ref name="gore leaves 2009" />|newteam=n!faculty}}
+|{{Person|flag=de|id=loomit|name=Christoph Normann|joindate=2008-02-19 <ref name="loomit joins"/>|leavedate=2008-04-18 <ref name="loomit released"/>|newteam=snogard}}
+|{{Person|flag=de|id=Blizzard|name=Christian Chmiel|joindate=2003-08-20 <ref name="Blizzard and mO join"/>|leavedate=2007-07-12 <ref name="cyx and gob b join"/>|newteam=hoorai}}
+|{{Person|flag=de|id=silver|link=silver (German player)|name=Tim Hochgrebe|joindate=2006-09-14 <ref name="Johnny R. leaves"/><ref name="mouz 2007"/>|leavedate=2007-07-12 <ref name="cyx and gob b join"/>|newteam=hoorai}}
+|{{Person|flag=de|id=fleks|name=Martin Wehrmann|joindate=2006-09-14 <ref name="elemeNt and fleks join"/>|leavedate=2007-01-01 <ref name="mouz 2007"/>|newteam=a-losers}}
+|{{Person|flag=de|id=neo|link=neo (German player)|name=Michael Mitrega|joindate=2006-09-14 <ref name="Johnny R. leaves"/>|leavedate=2007-01-01 <ref name="mouz 2007"/>|newteam=a-losers}}
+|{{Person|flag=de|id=Roman R.|name=Roman Reinhardt|joindate=2002-03-24|leavedate=2006-12-04 <ref name="Roman R leaves"/>|newteam=a-losers}}
+|{{Person|flag=de|id=Johnny R.|role=Stand-in|name=Jonas Bollack|joindate=2006-08-07 <ref name="PapsT and elemeNt leave"/>|leavedate=2006-09-14 <ref name="Johnny R. leaves"/>|newteam=retired}}
+|{{Person|flag=no|id=elemeNt|name=Ola Moum|joindate=2006-01-01 <ref name="elemeNt and fleks join"/>|leavedate=2006-08-07 <ref name="PapsT and elemeNt leave"/>|newteam=mym}}
+|{{Person|flag=at|id=PapsT|name=Michael Schmidt|joindate=2005-01-05 <ref name="PapsT joins 2005"/>|leavedate=2006-08-07 <ref name="PapsT and elemeNt leave"/>|newteam=mtw}}
+|{{Person|flag=de|id=neo|link=neo (German player)|name=Michael Mitrega|joindate=2003-10-20 <ref name="neo joins"/>|leavedate=2006-01-01 <ref name="elemeNt and fleks join"/>|newteam=team64}}
+|{{Person|flag=de|id=todi|name=Christian Hackmann|joindate=2004-10-28 <ref name="todi joins 2004"/>|leavedate=2005-07-26 <ref name="todi leaves"/>|newteam=a-losers}}
+|{{Person|flag=de|id=Gero-iNci|role=Stand-in|name=Gero B.|joindate=2005-01-16 <ref name="European team 2005"/>|leavedate=2005-03-20|newteam=}}
+|{{Person|flag=tr|id=y4sin|role=Stand-in|name=Yasin Kovanci|joindate=2005-01-16 <ref name="European team 2005"/>|leavedate=2005-03-20|newteam=}}
+|{{Person|flag=nl|id=bishop|link=bishop (Dutch player)|role=Stand-in|name=Jan Willem Koch|joindate=2005-01-16 <ref name="European team 2005"/>|leavedate=2005-03-20|newteam=}}
+|{{Person|flag=de|id=Johnny R.|name=Jonas Bollack|joindate=2003-08-12 <ref name="Johnny R. rejoins"/>|leavedate=2004-11-02 <ref name="Johnny R. leaves 2004"/>|newteam=mouz|newrole=Stand-in}}
+|{{Person|flag=at|id=PapsT|name=Michael Schmidt|joindate=2003-08-07 <ref name="+PapsT 2003"/>|leavedate=2003-10-20 <ref name="neo joins"/>|newteam=mouz}}
+|{{Person|flag=de|id=grAyFox|name=Dave Ilija|joindate=2003-08-29 <ref name="grAyfox joins"/>|leavedate=2003-??-??|newteam=}}
+|{{Person|flag=de|id=mO|name=Moritz Lorey|joindate=2003-08-20 <ref name="Blizzard and mO join"/>|leavedate=2003-??-??|newteam=}}
+|{{Person|flag=de|id=puCSt|name=Christian Pust|joindate=2002-03-24|leavedate=2003-08-29 <ref name="grAyfox joins"/>|newteam=mouz|newrole=Organization}}
+|{{Person|flag=de|id=silencer|name=Sebastian Schweitzer|joindate=2002-03-24|leavedate=2003-08-12 <ref name="Mousesports kick off their CS team"/>|newteam=}}
+|{{Person|flag=de|id=koj|name=Konsta Tiihonen|joindate=2003-06-18 <ref name="+koj +DonKamilo"/>|leavedate=2003-08-12 <ref name="Mousesports kick off their CS team"/>|newteam=retired}}
+|{{Person|flag=de|id=todi|name=Christian Hackmann|joindate=2003-07-02 <ref name="+todi; Niels K benched"/>|leavedate=2003-08-12 <ref name="Mousesports kick off their CS team"/>|newteam=}}
+|{{Person|flag=de|id=grAyFox|name=Dave Ilija|joindate=2003-07-02 <ref name="-DonKamilo +grAyFox"/>|leavedate=2003-08-12 <ref name="Mousesports kick off their CS team"/>|newteam=}}
+|{{Person|flag=de|id=Niels K.|name=Niels Karowski|joindate=2002-03-24|leavedate=2003-07-02 <ref name="+todi; Niels K benched"/>|newteam=}}
+|{{Person|flag=de|id=DonKamilo|name=Kamil Sleczek|joindate=2003-06-18 <ref name="+koj +DonKamilo"/>|leavedate=2003-07-02 <ref name="-DonKamilo +grAyFox"/>|newteam=a-losers}}
+|{{Person|flag=de|id=Johnny R.|name=Jonas Bollack|joindate=2002-03-24|leavedate=2003-06-15 <ref name="-impi -gore -Johnny R"/>|newteam=a-losers}}
+|{{Person|flag=at|id=impi|link=impi (Austrian player)|name=Thomas Svetits|joindate=2002-11-18 <ref name="+impi +gore"/>|leavedate=2003-06-15 <ref name="-impi -gore -Johnny R"/>|newteam=infernum}}
+|{{Person|flag=at|id=gore|name=Franz Burghardt|joindate=2002-11-18 <ref name="+impi +gore"/>|leavedate=2003-06-15 <ref name="-impi -gore -Johnny R"/>|newteam=infernum}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=de|id=Blizzard|name=Christian Chmiel|tournament={{LeagueIconSmall/esl pro series}} [[ESL/Pro_Series/Germany/Spring_2012/Counter-Strike|ESL Pro Series Germany: Spring 2012]] <small>''(Finals)''</small>}}
+{{Stand-in|flag=dk|id=karrigan|team=Fnatic orig|name=Finn Andersen|tournament={{LeagueIconSmall/esl pro series}} [[ESL/Pro_Series/Germany/Spring_2012/Counter-Strike|ESL Pro Series Germany: Spring 2012]]}}
+{{Stand-in|flag=de|id=bara|name=Nils Waldowski|forflag=de|for=cyx|forname=Antonio Daniloski|tournament={{LeagueIconSmall/eswc}} [[Electronic_Sports_World_Cup/2008|ESWC 2008]]}}
+{{Stand-in|flag=de|id=seraph|name=Direnc Öz|forflag=de|for=cash|forname=Christopher Steen|tournament={{LeagueIconSmall/world cyber games}} [[World_Cyber_Games/2009|WCG 2009]]}}
+{{Stand-in|flag=us|id=Hare|name=Michael O'Toole|forflag=at|for=gore|forname=Franz Burghardt|tournament={{LeagueIconSmall/weg}} [[WEG_2005_S01|World e-Sports Masters 2005 Season 1]]}}
+{{Stand-in|flag=de|id=r4id|name=Tim Kreutzer|forflag=de|for=Johnny R.|forname=Jonas Bollack|tournament={{LeagueIconSmall/cpl}} [[2004 CPL Summer Championship]]}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=de|id=Stefan Wendt|name=Stefan Wendt|role=CEO|joindate=2016-??-?? <ref name="Wendt CEO">{{cite web|url=https://esportsobserver.com/mousesports-ceo-sells-shares|date=2018-11-29|title=Mousesport CEO Sells Shares in Organization; Stefan Wendt Takes Over|author=[[The Esports Observer]]}}</ref>}}
+|{{Person|flag=de|id=René Lannte|name=René Lannte|role=COO|joindate=2006-08-?? <ref>{{cite web|url=https://web.archive.org/web/20080306182218/http://www.mousesports.com:80/en/user/10149|title=User: mousesports<nowiki>|</nowiki>René - mousesports - english|publisher='''mousesports'''}}</ref>}}
+|{{Person|flag=de|id=Jan Dominicus|name=Jan Dominicus|role=CBDO|joindate=2018-09-??}}
+|{{Person|flag=de|id=Nandalee|name=Sabrina Imo|role=Head of Team Operations|manager=y|joindate=2022-09-01 <ref>{{cite web|url=https://twitter.com/NandaIee/status/1565367762612113410|date=2022-09-01|title=After 5.5 years of being impartial, I am showing colour now|author=[[Sabrina Szöllösi]]}}</ref>}}
+|{{Person|flag=dk|id=Xyp9x|name=Andreas Højsleth|role=Assistant Coach|joindate=2024-03-16 <ref name="+xyp assistant"/>}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=dk|id=netrick|name=Jonas Wenzelsen|role=Analyst|joindate=2023-04-26 <ref name="+netrick"/>|leavedate=2023-12-31 <ref name="-netrick"/>|newteam=retired}}
+|{{Person|flag=de|id=Finn|name=Finn Luca Wettern|role=Team Manager|manager=y|joindate=2022-06-04 <ref>{{cite web|url=https://twitter.com/manager_finn/status/1533086322709102592|date=2022-06-04|title=I‘m super happy to announce that @mousesports will be my new home|author=[[Finn Luca Wettern]]}}</ref>|leavedate=2023-05-12 <ref>{{cite web|url=https://twitter.com/BIGCLANgg/status/1657020159217790979|date=2023-05-12|title=We are delighted to have @manager_finn return as a team manager!|author=[[BIG]]}}</ref>|newteam=big|newrole=Team Manager}}
+|{{Person|flag=de|id=|name=Leon Packheiser|role=Global Team Manager|joindate=2020-01-??|leavedate=2022-06-12 <ref>{{cite web|url=https://twitter.com/LeonPackheiser/status/1536314933570306048|date=2022-06-13|title=Yesterday was my last day at @mousesports as I will start a new chapter|author=[[Leon Packheiser]]}}</ref>}}
+|{{Person|flag=us|id=koi|link=koi (Colin Thor)|name=Colin Thor|role=Assistant Coach, Analyst|joindate=2021-10-26 <ref name="+koi"/>|leavedate=2021-12-31 <ref name="-koi"/>|newteam=Davenport University|newrole=Coach}}
+|{{Person|flag=ru|id=innersh1ne|name=Viacheslav Britvin|role=Analyst|joindate=2020-07-15 <ref name="+innersh1ne"/>|leavedate=2021-03-31 <ref name="-innersh1ne"/>|newteam=FaZe|newrole=Analyst}}
+|{{Person|flag=de|id=django|name=Cengiz Tüylü|role={{abbr|CEO|Chief Executive Officer}}|joindate=2002-??-??|leavedate=2018-11-29 <ref name="Wendt CEO"/>}}
+|{{Person|flag=de|id=PsYcHo|name=Christian Lenz|role=Manager|joindate=2014-12-??|leavedate=2017-01-??|newteam=BIG|newrole=CGO}}
+|{{Person|flag=de|id=enkay J|name=Niclas Krumhorn|role=Analyst|joindate=2016-03-11 <ref name="+Kapio +enkay"/>|leavedate=2016-05-01 <ref name="-enkay"/>|newteam=nV|newrole=Analyst}}
+|{{Person|flag=de|id=JulZ|name=Julius Brandi|role=Team Manager|joindate=200?-??-?? <ref>{{cite web|url=https://web.archive.org/web/20080109034809/http://www.mousesports.com:80/en/user/1058008/|title=User: mousesports<nowiki>|</nowiki>JulZ - mousesports - english|publisher='''mousesports'''}}</ref>|leavedate=200?-??-??}}
+|{{Person|flag=es|id=XoC|name=Sergio Gonzalez|role=Team Manager|joindate=|leavedate=}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=MOUZ}}
+|name2=Recent Matches|content2={{Team recent matches table|team=MOUZ}}
+}}
+
+==Features==
+<div>
+*{{ExternalMediaLink
+|date=2021-12-28
+|link=https://www.hltv.org/n/33025
+|title=Flashback: The "budget superteam" of mousesports 2018
+|by=Rizzolini
+|of=HLTV
+|type=Miscellaneous
+}}
+</div>
+
+==Gallery==
+===Rosters===
+====''[[Counter-Strike 2]]''====
+<gallery mode="packed-hover" heights="200px">
+MOUZ at BLAST Bounty Summer 2026.jpg|MOUZ upon winning [[BLAST/Bounty/2026/Summer|BLAST Bounty Summer 2026]]<br><small>From left to right:</small><br>[[PR]] · [[Spinx]] · [[xertioN]] · [[xelex]] · [[torzsi]] · [[sycrone]]
+MOUZ at PGL Cluj-Napoca 2025.jpg|MOUZ upon winning [[PGL/2025/Cluj-Napoca|PGL Cluj-Napoca 2025]]<br><small>From left to right:</small><br>[[Jimpphat]] · [[torzsi]] · [[Spinx]] · [[sycrone]] · [[Brollan]] · [[xertioN]]
+MOUZ at ESL Pro League S19.jpg|MOUZ upon winning [[ESL/Pro League/Season 19|ESL Pro League Season 19]]<br><small>From left to right:</small><br>[[xertioN]] · [[Brollan]] · [[siuhy]] · [[Jimpphat]] · [[torzsi]] · [[sycrone]]
+</gallery>
+
+====''[[Global Offensive]]''====
+<gallery mode="packed-hover" heights="200px">
+MOUZ at ESL Pro League S18.jpg|MOUZ at [[ESL/Pro League/Season 18|ESL Pro League Season 18]]<br><small>From left to right:</small><br>[[frozen]] · [[siuhy]] · [[xertioN]] · [[Jimpphat]] · [[torzsi]] · [[sycrone]]
+Mouz June 2021.jpg|mousesports in June 2021<br><small>From left to right:</small><br>[[mithR]] · [[acoR]] · [[ropz]] · [[frozen]] · [[dexter]] · [[Bymas]]
+Mousesports @ EPL S10 Finals.jpg|mousesports upon winning [[ESL/Pro League/Season 10/Finals|ESL Pro League Season 10: Finals]]<br><small>From left to right:</small><br>[[karrigan]] · [[frozen]] · [[Rejin]] · [[chrisJ]] · [[woxic]] · [[ropz]]
+Mousesports IEM Sydney 2019.jpg|mousesports at [[IEM Sydney 2019]]<br><small>From left to right:</small><br>[[chrisJ]] · [[woxic]] · [[karrigan]] · [[frozen]] · [[ropz]]
+Mousesports EPL Odense 2018.jpg|mousesports at [[ESL/Pro League/Season 8/Finals|ESL Pro League Season 8 - Finals]]<br><small>From left to right:</small><br>[[STYKO]] · [[oskar]] · [[chrisJ]] · [[ropz]] · [[suNny]]
+Mousesports at ESL NY 2018.jpg|mousesports at [[ESL/One/2018/New York|ESL One: New York 2018]]<br><small>From left to right:</small><br>[[oskar]] · [[Snax]] · [[chrisJ]] · [[suNny]] · [[ropz]]
+Mouz EPL S7.jpg|mousesports at [[ESL/Pro League/Season 7/Finals|ESL Pro League Season 7 - Finals]]<br><small>From left to right:</small><br>[[oskar]] · [[chrisJ]] · [[STYKO]] · [[ropz]] · [[suNny]]
+Mousesports at DreamHack Tours 2017.jpg|mousesports at [[DreamHack/2017/Tours|DreamHack Open Tours 2017]]<br><small>From left to right:</small><br>[[denis]] · [[ropz]] · [[chrisJ]] · [[loWel]] · [[oskar]]
+Mouz IEM Oakland 2016.jpg|mousesports at [[IEM Oakland 2016]]<br><small>From left to right:</small><br>[[chrisJ]] · [[loWel]] · [[NiKo]] · [[Spiidi]] · [[denis]]
+Mousesports at DH Leipzig 2016.jpg|mousesports at [[DreamHack/2016/Leipzig|DreamHack Open Leipzig 2016]]<br><small>From left to right:</small><br>[[Spiidi]] · [[nex]] · [[NiKo]] · [[denis]] · [[chrisJ]]
+Mousesports at DH Cluj 2015.jpg|mousesports at [[DreamHack/2015/Cluj-Napoca|DreamHack Open Cluj-Napoca 2015]]<br><small>From left to right:</small><br>[[denis]] · [[gob b]] · [[NiKo]] · [[chrisJ]] · [[nex]]
+Mousesports @ ESL Meisterschaft Summer 2015.jpg|mousesports at [[ESL/Meisterschaft/2015/Summer|ESL Meisterschaft: Summer 2015]]<br><small>From left to right:</small><br>[[nex]] · [[chrisJ]] · [[denis]] · [[gob b]] · [[Spiidi]]
+Mousesports @ EPS Germany Spring 2014.jpg|mousesports at [[ESL/Pro Series/Germany/Spring 2014|EPS Germany: Spring 2014]]<br><small>From left to right:</small><br>[[tabseN]] · [[LEGIJA]] · [[nooky]] · [[chrisJ]] · [[gob b]]
+Mouz @ EMS One Fall 2013 Finals.jpg|mousesports at [[ESL Major Series One/Fall/Main Event|EMS One - Fall 2013]]<br><small>From left to right:</small><br>[[chrisJ]] · [[tiziaN]] · [[Troubley]] · [[crisby]] · [[LEGIJA]]
+</gallery>
+
+====''[[Counter-Strike]]''====
+<gallery mode="packed-hover" heights="200px">
+Mouz @ IEM SIV GC Chengdu.jpg|mousesports at [[Intel Extreme Masters/Season IV/Global Challenge Chengdu|IEM Chengdu 2009]]<br><small>From left to right:</small><br>[[cyx]] · [[Tixo]] · [[cash]] · [[gob b]] · [[Kapio]]
+Mouz @ IEM IV Global Challenge Gamescom.jpg|mousesports upon winning [[Intel Extreme Masters/Season IV/Global Challenge Gamescom|IEM IV Global Challenge Gamescom]]<br><small>From left to right:</small><br>[[Kapio]] · [[cyx]] · [[cash]] · [[gob b]] · [[Tixo]]
+Mouz @ WEM 2008.jpg|mousesports at [[WEM/2008|WEM 2008]]<br><small>From left to right:</small><br>[[Kapio]] · [[cyx]] · [[gore]] · [[gob b]] · [[Tixo]]
+Mouz @ IEM II.jpg|mousesports upon winning [[Intel Extreme Masters/Season II/World Championship|IEM II]]<br><small>From left to right:</small><br>[[cyx]] · [[Tixo]] · [[gob b]] · [[gore]] · [[Kapio]] · Team Manager
+Mouz @ KODE5 Netherlands 2007.jpg|mousesports at [[KODE5/2007/Netherlands|KODE5 Netherlands 2007]]<br><small>From left to right:</small><br>[[Kapio]] · [[gob b]] · [[gore]] · [[Tixo]] · [[cyx]]
+Mouz @ ISC06.jpg|mousesports at [[2006 Intel Summer Championship]]<br><small>From left to right:</small><br>[[fleks]] · [[Roman R.]] · [[Blizzard]] · [[elemeNt]] · [[ahl]]
+Mouz @ ESWC 2005.jpg|mousesports upon placing third at [[Electronic Sports World Cup/2005|ESWC 2005]]<br><small>From left to right:</small><br>[[gore]] · [[PapsT]] · [[neo (German player)|neo]] · [[Roman R.]] · [[Blizzard]]
+</gallery>
+
+===Logos===
+<gallery mode="packed" heights="200px">
+Mousesports.png|Alternative shield logo<br><small>(used prior to ''[[Global Offensive]]'')</small>
+Mouz logo.png|Original logo<br><small>(used prior to 14<sup>th</sup> October 2021)</small>
+</gallery>
+
+==Trivia==
+*Was a founding member of the, now defunct, [[G7 Teams]]. <ref>{{cite web|url=https://web.archive.org/web/20070801231945/http://www.g7teams.com/pr/2006-08-08_g7teams_forms.pdf|title=G7 teams launched|author=[[G7 Teams]]|date=2006-08-08}}</ref>
+*The organization's name directly refers to "sports played with a computer mouse", or in other words, "'''mousesports'''".
+*Is the organisation that has participated in the most [[Majors|CS:GO and CS2 Majors]] (18) without ever winning one.
+
+==References==
+{{Reflist|2}}
+<br>
+{{Team roster}}

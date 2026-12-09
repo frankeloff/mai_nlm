@@ -1,0 +1,999 @@
+The biggest Counter-Strike tournaments from 2001 to 2012 were called the majors, similarly to the [[Majors|Valve Major Championships]], but they were not funded by Valve. Only five tournaments were called the majors : [[CPL|CPL Winter]], [[CPL|CPL Summer]], [[Electronic_Sports_World_Cup|ESWC]], [[World_Cyber_Games|WCG]] and [[Intel_Extreme_Masters|IEM World Championship]]. 
+
+The inclusion of some events is up for debate, but three events are not included in the list for the following reasons:<br>
+*[[World_Cyber_Games/2001|WCG 2001]]: was played at the same time as [[2001_CPL_Winter_Championship|CPL Winter 2001]] but had fewer top-tier teams in attendance.
+*[[2005_CPL_Summer_Championship|CPL Summer 2005]]: was played at the same time as [[Electronic_Sports_World_Cup/2005|ESWC 2005]] but had fewer top-tier teams in attendance.
+*[[Intel_Extreme_Masters/Season_I/World_Championship|IEM Season 1]]: Only European teams were allowed to play.
+
+==Events==
+{| class="wikitable sortable" style="padding:0;margin-top:-1px;margin-bottom:0px;width:1025px"
+|-
+!colspan=5|Major tournaments
+|-
+!colspan=5|2001
+|-
+!width="120"|Event
+!width="150"|Date
+!width="170"|Winner
+!width="170"|Runner-Up
+!width="40"|Prize Money
+|-
+|[[2001 CPL Winter Championship|CPL Winter 2001]]
+|align=center|''2001-12-05 to 2001-12-09''
+|{{Team|nip|2001-12-09}}
+|{{Team|X3|2001-12-09}}
+|align=center|''$150,000''
+|-
+!colspan=5|2002
+|-
+|[[2002 CPL Summer Championship|CPL Summer 2002]]
+|align=center|''2002-06-20 to 2002-06-24''
+|{{Team|sk|2002-06-24}}
+|{{Team|GameOnline|2002-06-24}}
+|align=center|''$100,000''
+|-
+|[[WCG/2002|WCG 2002]]
+|align=center|''2002-10-28 to 2002-11-03''
+|{{Team|M19|2002-11-03}}
+|{{Team|nerve|2002-11-03}}
+|align=center|''$85,000''
+|-
+|[[2002 CPL Winter Championship|CPL Winter 2002]]
+|align=center|''2002-12-18 to 2002-12-22''
+|{{Team|Team 3D|2002-12-22}}
+|{{Team|GameOnline|2002-12-22}}
+|align=center|''$100,000''
+|-
+!colspan=5|2003
+|-
+|[[Electronic Sports World Cup/2003|ESWC 2003]]
+|align=center|''2003-07-12 to 2003-07-22''
+|{{Team|team9|2003-07-22}}
+|{{Team|zEx|2003-07-22}}
+|align=center|''$100,000''
+|-
+|[[2003 CPL Summer Championship|CPL Summer 2003]]
+|align=center|''2003-07-30 to 2003-08-03''
+|{{Team|sk|2003-08-03}}
+|{{Team|Team9|2003-08-03}}
+|align=center|''$200,000''
+|-
+|[[WCG/2003|WCG 2003]]
+|align=center|''2003-10-12 to 2003-10-18''
+|{{Team|sk|2003-10-18}}
+|{{Team|Team 3D|2003-10-18}}
+|align=center|''$70,000''
+|-
+|[[2003 CPL Winter Championship|CPL Winter 2003]]
+|align=center|''2003-12-16 to 2003-12-20''
+|{{Team|sk|2003-12-20}}
+|{{Team|NoA|2003-12-20}}
+|align=center|''$100,000''
+|-
+!colspan=5|2004
+|-
+|[[Electronic Sports World Cup/2004|ESWC 2004]]
+|align=center|''2004-07-07 to 2004-07-11''
+|{{Team|the titans|2004-07-11}}
+|{{Team|spixel|2004-07-11}}
+|align=center|''$100,000''
+|-
+|[[2004 CPL Summer Championship|CPL Summer 2004]]
+|align=center|''2004-07-28 to 2004-08-01''
+|{{Team|Eyeballers_(Counter-Strike_team)|2004-08-01}}
+|{{Team|sk|2004-08-01}}
+|align=center|''$100,000''
+|-
+|[[WCG/2004|WCG 2004]]
+|align=center|''2004-10-06 to 2004-10-10''
+|{{Team|Team 3D|2004-10-10}}
+|{{Team|the titans|2004-10-10}}
+|align=center|''$85,000''
+|-
+|[[2004 CPL Winter Championship|CPL Winter 2004]]
+|align=center|''2004-12-15 to 2004-12-19''
+|{{Team|NoA|2004-12-19}}
+|{{Team|Eyeballers_(Counter-Strike_team)|2004-12-19}}
+|align=center|''$100,000''
+|-
+!colspan=5|2005
+|-
+|[[Electronic Sports World Cup/2005|ESWC 2005]]
+|align=center|''2005-07-06 to 2005-07-10''
+|{{Team|col|2005-07-10}}
+|{{Team|sk|2005-07-10}}
+|align=center|''$120,000''
+|-
+|[[2005 CPL Winter Championship|CPL Winter 2005]]
+|align=center|''2005-12-14 to 2005-12-18''
+|{{Team|sk|2005-12-18}}
+|{{Team|Lunatic-Hai|2005-12-18}}
+|align=center|''$60,000''
+|-
+!colspan=5|2006
+|-
+|[[Electronic Sports World Cup/2006|ESWC 2006]]
+|align=center|''2006-06-28 to 2006-07-02''
+|{{Team|mibr|2006-07-02}}
+|{{Team|fnc|2006-07-02}}
+|align=center|''$160,000''
+|-
+|[[2006 Intel Summer Championship|CPL Summer 2006]]
+|align=center|''2006-07-05 to 2006-07-09''
+|{{Team|col|2006-07-09}}
+|{{Team|alternate|2006-07-09}}
+|align=center|''$139,500''
+|-
+|[[WCG/2006|WCG 2006]]
+|align=center|''2006-10-18 to 2006-10-22''
+|{{Team|Pentagram|2006-10-22}}
+|{{Team|nip|2006-10-22}}
+|align=center|''$105,000''
+|-
+|[[2006 CPL Winter Championship|CPL Winter 2006]]
+|align=center|''2006-12-16 to 2006-12-20''
+|{{Team|fnc|2006-12-20}}
+|{{Team|MYM|2006-12-20}}
+|align=center|''$100,000''
+|-
+!colspan=5|2007
+|-
+|[[Electronic Sports World Cup/2007|ESWC 2007]]
+|align=center|''2007-07-05 to 2007-07-08''
+|{{Team|pentagram|2007-07-08}}
+|{{Team|noa|2007-07-08}}
+|align=center|''$76,000''
+|-
+|[[WCG/2007|WCG 2007]]
+|align=center|''2007-10-03 to 2007-10-07''
+|{{Team|Emulate|2007-10-07}}
+|{{Team|NoA|2007-10-07}}
+|align=center|''$95,000''
+|-
+!colspan=5|2008
+|-
+|[[Intel_Extreme_Masters/Season_II/World_Championship|IEM Season II]]
+|align=center|''2008-03-06 to 2008-03-09''
+|{{Team|mouz|2008-03-09}}
+|{{Team|e-STRO|2008-03-09}}
+|align=center|''$122,500''
+|-
+|[[Electronic_Sports_World_Cup/2008|ESWC 2008]]
+|align=center|''2008-08-24 to 2008-08-27''
+|{{Team|mym|2008-08-27}}
+|{{Team|e-stro|2008-08-27}}
+|align=center|''$79,000''
+|-
+|[[WCG/2008|WCG 2008]]
+|align=center|''2008-11-05 to 2008-11-08''
+|{{Team|mTw|2008-11-08}}
+|{{Team|sk|2008-11-08}}
+|align=center|''$87,500''
+|-
+!colspan=5|2009
+|-
+|[[Intel_Extreme_Masters/Season_III/World_Championship|IEM Season III]]
+|align=center|''2009-03-06 to 2009-03-08''
+|{{Team|fnc|2009-03-08}}
+|{{Team|MYM|2009-03-08}}
+|align=center|''$125,000''
+|-
+|[[WCG/2009|WCG 2009]]
+|align=center|''2009-11-11 to 2009-11-15''
+|{{Team|AGAiN|2009-11-15}}
+|{{Team|fnc|2009-11-15}}
+|align=center|''$63,000''
+|-
+!colspan=5|2010
+|-
+|[[Intel_Extreme_Masters/Season_IV/World_Championship|IEM Season IV]]
+|align=center|''2010-03-06 to 2010-03-08''
+|{{Team|navi|2010-03-08}}
+|{{Team|fnc|2010-03-08}}
+|align=center|''$100,000''
+|-
+|[[Electronic Sports World Cup/2010|ESWC 2010]]
+|align=center|''2010-06-30 to 2010-07-06''
+|{{Team|navi|2010-07-06}}
+|{{Team|sk|2010-07-06}}
+|align=center|''$73,500''
+|-
+|[[WCG/2010|WCG 2010]]
+|align=center|''2010-09-30 to 2010-10-03''
+|{{Team|navi|2010-10-03}}
+|{{Team|mTw|2010-10-03}}
+|align=center|''$40,000''
+|-
+!colspan=5|2011
+|-
+|[[Intel_Extreme_Masters/Season_V/World_Championship|IEM Season V]]
+|align=center|''2011-03-01 to 2011-03-05''
+|{{Team|navi|2011-03-05}}
+|{{Team|Frag eXecutors|2011-03-05}}
+|align=center|''$80,000''
+|-
+|[[Electronic Sports World Cup/2011/Counter-Strike|ESWC 2011]]
+|align=center|''2011-10-20 to 2011-10-25''
+|{{Team|sk|2011-10-25}}
+|{{Team|navi|2011-10-25}}
+|align=center|''$33,000''
+|-
+|[[WCG/2011|WCG 2011]]
+|align=center|''2011-12-08 to 2011-12-11''
+|{{Team|esc gaming|2011-12-11}}
+|{{Team|sk|2011-12-11}}
+|align=center|''$34,000''
+|-
+!colspan=5|2012
+|-
+|[[Intel_Extreme_Masters/Season_VI/World_Championship|IEM Season VI]]
+|align=center|''2012-03-06 to 2012-03-10''
+|{{Team|esc gaming|2012-03-10}}
+|{{Team|navi|2012-03-10}}
+|align=center|''$100,000''
+|-
+|}
+
+==Selected Statistics==
+Note: Only organisations and players with at least one gold medal are included
+{{box|start|padding=2em}}
+====Players medal tally====
+
+{| class="wikitable sortable" border="1"
+|-
+!Nation
+!{{Medal|1}}
+!{{Medal|2}}
+!{{Medal|3}}
+!Total
+|-
+|style="background:#F2F2F2;"|{{player|NEO|flag=pl}}
+|style="background:#FDEA9D" align=center| '''6'''
+|align=center|'''2'''
+|align=center|'''2'''
+|align=center|'''10'''
+|-
+|style="background:#F2F2F2;"|{{player|TaZ|flag=pl}}
+|style="background:#FDEA9D" align=center| '''6'''
+|align=center|'''2'''
+|align=center|'''2'''
+|align=center|'''10'''
+|-
+|style="background:#F2F2F2;"|{{player|kuben|flag=pl}}
+|style="background:#FDEA9D" align=center| '''6'''
+|align=center|'''2'''
+|align=center|'''2'''
+|align=center|'''10'''
+|-
+|style="background:#F2F2F2;"|{{player|Loord|flag=pl}}
+|style="background:#FDEA9D" align=center| '''6'''
+|align=center|'''2'''
+|align=center|'''2'''
+|align=center|'''10'''
+|-
+|style="background:#F2F2F2;"|{{player|HeatoN|flag=se}}
+|style="background:#FDEA9D" align=center| '''5'''
+|align=center|'''1'''
+|align=center|'''2'''
+|align=center|'''8'''
+|-
+|style="background:#F2F2F2;"|{{player|Potti|flag=se}}
+|style="background:#FDEA9D" align=center| '''5'''
+|align=center|'''1'''
+|align=center|'''2'''
+|align=center|'''8'''
+|-
+|style="background:#F2F2F2;"|{{player|ahl|flag=se}}
+|style="background:#FDEA9D" align=center| '''5'''
+|align=center|'''1'''
+|align=center|'''2'''
+|align=center|'''8'''
+|-
+|style="background:#F2F2F2;"|{{player|starix|flag=ua}}
+|style="background:#FDEA9D" align=center| '''4'''
+|align=center|'''2'''
+|align=center|'''1'''
+|align=center|'''7'''
+|-
+|style="background:#F2F2F2;"|{{player|Edward|flag=ua}}
+|style="background:#FDEA9D" align=center| '''4'''
+|align=center|'''2'''
+|align=center|'''0'''
+|align=center|'''6'''
+|-
+|style="background:#F2F2F2;"|{{player|markeloff|flag=ua}}
+|style="background:#FDEA9D" align=center| '''4'''
+|align=center|'''2'''
+|align=center|'''0'''
+|align=center|'''6'''
+|-
+|style="background:#F2F2F2;"|{{player|Zeus|link=Zeus (Ukrainian player)|flag=ua}}
+|style="background:#FDEA9D" align=center| '''4'''
+|align=center|'''2'''
+|align=center|'''0'''
+|align=center|'''6'''
+|-
+|style="background:#F2F2F2;"|{{player|ceh9|flag=ua}}
+|style="background:#FDEA9D" align=center| '''4'''
+|align=center|'''2'''
+|align=center|'''0'''
+|align=center|'''6'''
+|-
+|style="background:#F2F2F2;"|{{player|LUq|flag=pl}}
+|style="background:#FDEA9D" align=center| '''4'''
+|align=center|'''1'''
+|align=center|'''1'''
+|align=center|'''6'''
+|-
+|style="background:#F2F2F2;"|{{player|fisker|flag=se}}
+|style="background:#FDEA9D" align=center| '''4'''
+|align=center|'''1'''
+|align=center|'''1'''
+|align=center|'''6'''
+|-
+|style="background:#F2F2F2;"|{{player|f0rest|flag=se}}
+|style="background:#FDEA9D" align=center| '''3'''
+|align=center|'''4'''
+|align=center|'''3'''
+|align=center|'''10'''
+|-
+|style="background:#F2F2F2;"|{{player|elemeNt|flag=no}}
+|style="background:#FDEA9D" align=center| '''3'''
+|align=center|'''3'''
+|align=center|'''1'''
+|align=center|'''7'''
+|-
+|style="background:#F2F2F2;"|{{player|XeqtR|flag=no}}
+|style="background:#FDEA9D" align=center| '''3'''
+|align=center|'''1'''
+|align=center|'''1'''
+|align=center|'''5'''
+|-
+|style="background:#F2F2F2;"|{{player|cArn|flag=se}}
+|style="background:#FDEA9D" align=center| '''2'''
+|align=center|'''3'''
+|align=center|'''3'''
+|align=center|'''8'''
+|-
+|style="background:#F2F2F2;"|{{player|dsn|flag=se}}
+|style="background:#FDEA9D" align=center| '''2'''
+|align=center|'''3'''
+|align=center|'''3'''
+|align=center|'''8'''
+|-
+|style="background:#F2F2F2;"|{{player|GeT_RiGhT|flag=se}}
+|style="background:#FDEA9D" align=center| '''2'''
+|align=center|'''3'''
+|align=center|'''0'''
+|align=center|'''5'''
+|-
+|style="background:#F2F2F2;"|{{player|KSharp|flag=us}}
+|style="background:#FDEA9D" align=center| '''2'''
+|align=center|'''2'''
+|align=center|'''1'''
+|align=center|'''5'''
+|-
+|style="background:#F2F2F2;"|{{player|Rambo|flag=us}}
+|style="background:#FDEA9D" align=center| '''2'''
+|align=center|'''2'''
+|align=center|'''1'''
+|align=center|'''5'''
+|-
+|style="background:#F2F2F2;"|{{player|whimp|flag=dk}}
+|style="background:#FDEA9D" align=center| '''2'''
+|align=center|'''2'''
+|align=center|'''1'''
+|align=center|'''5'''
+|-
+|style="background:#F2F2F2;"|{{player|SpawN|flag=se}}
+|style="background:#FDEA9D" align=center| '''2'''
+|align=center|'''2'''
+|align=center|'''0'''
+|align=center|'''4'''
+|-
+|style="background:#F2F2F2;"|{{player|vesslan|flag=se}}
+|style="background:#FDEA9D" align=center| '''2'''
+|align=center|'''1'''
+|align=center|'''1'''
+|align=center|'''4'''
+|-
+|style="background:#F2F2F2;"|{{player|moto|flag=us}}
+|style="background:#FDEA9D" align=center| '''2'''
+|align=center|'''1'''
+|align=center|'''1'''
+|align=center|'''4'''
+|-
+|style="background:#F2F2F2;"|{{player|pasha|flag=pl}}
+|style="background:#FDEA9D" align=center| '''2'''
+|align=center|'''1'''
+|align=center|'''1'''
+|align=center|'''4'''
+|-
+|style="background:#F2F2F2;"|{{player|sunman|flag=us}}
+|style="background:#FDEA9D" align=center| '''2'''
+|align=center|'''1'''
+|align=center|'''0'''
+|align=center|'''3'''
+|-
+|style="background:#F2F2F2;"|{{player|vilden|flag=se}}
+|style="background:#FDEA9D" align=center| '''2'''
+|align=center|'''1'''
+|align=center|'''0'''
+|align=center|'''3'''
+|-
+|style="background:#F2F2F2;"|{{player|fRoD|flag=us}}
+|style="background:#FDEA9D" align=center| '''2'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''2'''
+|-
+|style="background:#F2F2F2;"|{{player|Warden|flag=us}}
+|style="background:#FDEA9D" align=center| '''2'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''2'''
+|-
+|style="background:#F2F2F2;"|{{player|tr1p|flag=us}}
+|style="background:#FDEA9D" align=center| '''2'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''2'''
+|-
+|style="background:#F2F2F2;"|{{player|Storm|flag=us}}
+|style="background:#FDEA9D" align=center| '''2'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''2'''
+|-
+|style="background:#F2F2F2;"|{{player|zonic|flag=dk}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''4'''
+|align=center|'''4'''
+|align=center|'''9'''
+|-
+|style="background:#F2F2F2;"|{{player|RobbaN|flag=se}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''4'''
+|align=center|'''1'''
+|align=center|'''6'''
+|-
+|style="background:#F2F2F2;"|{{player|ave|flag=dk}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''3'''
+|align=center|'''4'''
+|align=center|'''8'''
+|-
+|style="background:#F2F2F2;"|{{player|Sunde|flag=dk}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''3'''
+|align=center|'''3'''
+|align=center|'''7'''
+|-
+|style="background:#F2F2F2;"|{{player|Gux|flag=se}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''2'''
+|align=center|'''1'''
+|align=center|'''4'''
+|-
+|style="background:#F2F2F2;"|{{player|Bullseye|flag=us}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''2'''
+|align=center|'''1'''
+|align=center|'''4'''
+|-
+|style="background:#F2F2F2;"|{{player|mJe|flag=dk}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''2'''
+|align=center|'''1'''
+|align=center|'''4'''
+|-
+|style="background:#F2F2F2;"|{{player|face|flag=se}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''2'''
+|align=center|'''1'''
+|align=center|'''4'''
+|-
+|style="background:#F2F2F2;"|{{player|Tentpole|flag=se}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''2'''
+|align=center|'''1'''
+|align=center|'''4'''
+|-
+|style="background:#F2F2F2;"|{{player|boms|flag=us}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''2'''
+|align=center|'''0'''
+|align=center|'''3'''
+|-
+|style="background:#F2F2F2;"|{{player|shaGuar|flag=ca}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''2'''
+|align=center|'''0'''
+|align=center|'''3'''
+|-
+|style="background:#F2F2F2;"|{{player|Hyb|flag=se}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''2'''
+|align=center|'''0'''
+|align=center|'''3'''
+|-
+|style="background:#F2F2F2;"|{{player|Drally|flag=dk}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''2'''
+|align=center|'''0'''
+|align=center|'''3'''
+|-
+|style="background:#F2F2F2;"|{{player|eGene|flag=dk}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''2'''
+|align=center|'''0'''
+|align=center|'''3'''
+|-
+|style="background:#F2F2F2;"|{{player|Kapio|flag=de}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''1'''
+|align=center|'''1'''
+|align=center|'''3'''
+|-
+|style="background:#F2F2F2;"|{{player|Tixo|flag=de}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''1'''
+|align=center|'''1'''
+|align=center|'''3'''
+|-
+|style="background:#F2F2F2;"|{{player|KK|flag=dk}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''1'''
+|align=center|'''0'''
+|align=center|'''2'''
+|-
+|style="background:#F2F2F2;"|{{player|Delpan|flag=se}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''1'''
+|align=center|'''0'''
+|align=center|'''2'''
+|-
+|style="background:#F2F2F2;"|{{player|Luciano|flag=se}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''1'''
+|align=center|'''0'''
+|align=center|'''2'''
+|-
+|style="background:#F2F2F2;"|{{player|quick|flag=se}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''1'''
+|align=center|'''0'''
+|align=center|'''2'''
+|-
+|style="background:#F2F2F2;"|{{player|GudeN|flag=se}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''1'''
+|align=center|'''0'''
+|align=center|'''2'''
+|-
+|style="background:#F2F2F2;"|{{player|archie|flag=se}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''1'''
+|align=center|'''0'''
+|align=center|'''2'''
+|-
+|style="background:#F2F2F2;"|{{player|Lucchese|flag=se}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''1'''
+|align=center|'''0'''
+|align=center|'''2'''
+|-
+|style="background:#F2F2F2;"|{{player|volcano|flag=us}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''1'''
+|align=center|'''0'''
+|align=center|'''2'''
+|-
+|style="background:#F2F2F2;"|{{player|Naikon|flag=no}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''1'''
+|align=center|'''0'''
+|align=center|'''2'''
+|-
+|style="background:#F2F2F2;"|{{player|method|flag=us}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''1'''
+|align=center|'''0'''
+|align=center|'''2'''
+|-
+|style="background:#F2F2F2;"|{{player|Archi|flag=se}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''2'''
+|align=center|'''3'''
+|-
+|style="background:#F2F2F2;"|{{player|gore|flag=at}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''2'''
+|align=center|'''3'''
+|-
+|style="background:#F2F2F2;"|{{player|Medion|flag=se}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''1'''
+|align=center|'''2'''
+|-
+|style="background:#F2F2F2;"|{{player|gob b|flag=de}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''1'''
+|align=center|'''2'''
+|-
+|style="background:#F2F2F2;"|{{player|Steel|link=Steel_(Ognian_Gueorguiev)|flag=ca}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''1'''
+|align=center|'''2'''
+|-
+|style="background:#F2F2F2;"|{{player|Xenon|flag=se}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|style="background:#F2F2F2;"|{{player|DarK|flag=no}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|style="background:#F2F2F2;"|{{player|NooK|flag=ru}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|style="background:#F2F2F2;"|{{player|Rider|flag=ru}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|style="background:#F2F2F2;"|{{player|Rado|flag=ru}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|style="background:#F2F2F2;"|{{player|MadFan|flag=ru}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|style="background:#F2F2F2;"|{{player|KaLbI4|flag=ru}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|style="background:#F2F2F2;"|{{player|EraZ|flag=dk}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|style="background:#F2F2F2;"|{{player|Hyper|link=Hyper (Swedish player)|flag=se}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|style="background:#F2F2F2;"|{{player|IsKall|flag=se}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|style="background:#F2F2F2;"|{{player|Snajdan|flag=se}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|style="background:#F2F2F2;"|{{player|cogu|flag=br}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|style="background:#F2F2F2;"|{{player|fnx|flag=br}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|style="background:#F2F2F2;"|{{player|nak|flag=br}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|style="background:#F2F2F2;"|{{player|bruno|link=bruno (Brazilian player)|flag=br}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|style="background:#F2F2F2;"|{{player|KIKO|flag=br}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|style="background:#F2F2F2;"|{{player|mSx|flag=fr}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|style="background:#F2F2F2;"|{{player|HaRts|flag=fr}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|style="background:#F2F2F2;"|{{player|R!Go|flag=fr}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|style="background:#F2F2F2;"|{{player|ioRek|flag=fr}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|style="background:#F2F2F2;"|{{player|MaT|flag=fr}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|style="background:#F2F2F2;"|{{player|cyx|flag=de}}
+|style="background:#FDEA9D" align=center| '''1'''
+|align=center|'''0'''
+|align=center|'''0'''
+|align=center|'''1'''
+|-
+|}
+{{box|break|padding=2em}}
+
+===Organization medal table===
+
+{| class="wikitable plainrowheaders sortable"
+|-
+!scope=col|Team
+!scope=col style="width: 60px;" |{{Medal|1}}
+!scope=col style="width: 60px;"|{{Medal|2}}
+!scope=col style="width: 60px;"|{{Medal|3}}
+!scope=col|Total
+|-
+|{{TeamIcon|sk|2011-12-11}}
+|style="background:#FDEA9D" align=center|'''6'''
+|style="text-align:center;" |5
+|style="text-align:center;" |4
+|style="text-align:center;" |15
+|-
+|{{TeamIcon|navi|2012-03-10}}
+|style="background:#FDEA9D" align=center|'''4'''
+|style="text-align:center;" |2
+|style="text-align:center;" |0
+|style="text-align:center;" |6
+|-
+|{{TeamIcon|fnc|2010-03-08}}
+|style="background:#FDEA9D" align=center|'''2'''
+|style="text-align:center;" |3
+|style="text-align:center;" |3
+|style="text-align:center;" |8
+|-
+|{{TeamIcon|Team 3D|2004-10-10}}
+|style="background:#FDEA9D" align=center|'''2'''
+|style="text-align:center;" |1
+|style="text-align:center;" |1
+|style="text-align:center;" |4
+|-
+|{{TeamIcon|pgs|2007-07-08}}
+|style="background:#FDEA9D" align=center|'''2'''
+|style="text-align:center;" |0
+|style="text-align:center;" |1
+|style="text-align:center;" |3
+|-
+|{{TeamIcon|col|2006-07-09}}
+|style="background:#FDEA9D" align=center|'''2'''
+|style="text-align:center;" |0
+|style="text-align:center;" |0
+|style="text-align:center;" |2
+|-
+|{{TeamIcon|esc gaming|2012-03-10}}
+|style="background:#FDEA9D" align=center|'''2'''
+|style="text-align:center;" |0
+|style="text-align:center;" |0
+|style="text-align:center;" |2
+|-
+|{{TeamIcon|noa|2007-10-07}}
+|style="background:#FDEA9D" align=center|'''1'''
+|style="text-align:center;" |3
+|style="text-align:center;" |0
+|style="text-align:center;" |4
+|-
+|{{TeamIcon|mym|2009-03-08}}
+|style="background:#FDEA9D" align=center|'''1'''
+|style="text-align:center;" |2
+|style="text-align:center;" |0
+|style="text-align:center;" |3
+|-
+|{{TeamIcon|mtw|2010-10-03}}
+|style="background:#FDEA9D" align=center|'''1'''
+|style="text-align:center;" |1
+|style="text-align:center;" |5
+|style="text-align:center;" |7
+|-
+|{{TeamIcon|team9|2003-08-03}}
+|style="background:#FDEA9D" align=center|'''1'''
+|style="text-align:center;" |1
+|style="text-align:center;" |1
+|style="text-align:center;" |3
+|-
+|{{TeamIcon|nip|2001-12-09}}
+|style="background:#FDEA9D" align=center|'''1'''
+|style="text-align:center;" |1
+|style="text-align:center;" |0
+|style="text-align:center;" |2
+|-
+|{{TeamIcon|the titans|2004-10-10}}
+|style="background:#FDEA9D" align=center|'''1'''
+|style="text-align:center;" |1
+|style="text-align:center;" |0
+|style="text-align:center;" |2
+|-
+|{{TeamIcon|Eyeballers_(Counter-Strike_team)|2004-12-19}}
+|style="background:#FDEA9D" align=center|'''1'''
+|style="text-align:center;" |1
+|style="text-align:center;" |0
+|style="text-align:center;" |2
+|-
+|{{TeamIcon|mouz|2008-03-09}}
+|style="background:#FDEA9D" align=center|'''1'''
+|style="text-align:center;" |0
+|style="text-align:center;" |4
+|style="text-align:center;" |5
+|-
+|{{TeamIcon|m19|2002-11-03}}
+|style="background:#FDEA9D" align=center|'''1'''
+|style="text-align:center;" |0
+|style="text-align:center;" |0
+|style="text-align:center;" |1
+|-
+|{{TeamIcon|emulate|2007-10-07}}
+|style="background:#FDEA9D" align=center|'''1'''
+|style="text-align:center;" |0
+|style="text-align:center;" |0
+|style="text-align:center;" |1
+|-
+|{{TeamIcon|AGAiN|2009-11-15}}
+|style="background:#FDEA9D" align=center|'''1'''
+|style="text-align:center;" |0
+|style="text-align:center;" |0
+|style="text-align:center;" |1
+|-
+|{{TeamIcon|mibr|2006-07-02}}
+|style="background:#FDEA9D" align=center|'''1'''
+|style="text-align:center;" |0
+|style="text-align:center;" |0
+|style="text-align:center;" |1
+|-
+|}
+{{box|break|padding=2em}}
+
+===Country medal table===
+{| class="wikitable plainrowheaders sortable"
+|-
+!scope=col|Team
+!scope=col style="width: 60px;" |{{Medal|1}}
+!scope=col style="width: 60px;"|{{Medal|2}}
+!scope=col style="width: 60px;"|{{Medal|3}}
+!scope=col|Total
+|-
+|{{TeamIcon|sweden}}
+|style="background:#FDEA9D" align=center|'''52'''
+|style="text-align:center;" |60
+|style="text-align:center;" |45
+|style="text-align:center;" |157
+|-
+|{{TeamIcon|poland}}
+|style="background:#FDEA9D" align=center|'''30'''
+|style="text-align:center;" |10
+|style="text-align:center;" |10
+|style="text-align:center;" |50
+|-
+|{{TeamIcon|usa}}
+|style="background:#FDEA9D" align=center|'''21'''
+|style="text-align:center;" |15
+|style="text-align:center;" |17
+|style="text-align:center;" |53
+|-
+|{{TeamIcon|ukraine}}
+|style="background:#FDEA9D" align=center|'''20'''
+|style="text-align:center;" |10
+|style="text-align:center;" |5
+|style="text-align:center;" |35
+|-
+|{{TeamIcon|denmark}}
+|style="background:#FDEA9D" align=center|'''10'''
+|style="text-align:center;" |26
+|style="text-align:center;" |21
+|style="text-align:center;" |57
+|-
+|{{TeamIcon|norway}}
+|style="background:#FDEA9D" align=center|'''8'''
+|style="text-align:center;" |11
+|style="text-align:center;" |2
+|style="text-align:center;" |21
+|-
+|{{TeamIcon|russia}}
+|style="background:#FDEA9D" align=center|'''5'''
+|style="text-align:center;" |0
+|style="text-align:center;" |10
+|style="text-align:center;" |15
+|-
+|{{TeamIcon|brazil}}
+|style="background:#FDEA9D" align=center|'''5'''
+|style="text-align:center;" |0
+|style="text-align:center;" |0
+|style="text-align:center;" |5
+|-
+|{{TeamIcon|france}}
+|style="background:#FDEA9D" align=center|'''5'''
+|style="text-align:center;" |0
+|style="text-align:center;" |0
+|style="text-align:center;" |5
+|-
+|{{TeamIcon|germany}}
+|style="background:#FDEA9D" align=center|'''4'''
+|style="text-align:center;" |5
+|style="text-align:center;" |26
+|style="text-align:center;" |35
+|-
+|{{TeamIcon|canada}}
+|style="background:#FDEA9D" align=center|'''2'''
+|style="text-align:center;" |7
+|style="text-align:center;" |3
+|style="text-align:center;" |12
+|-
+|{{TeamIcon|austria}}
+|style="background:#FDEA9D" align=center|'''1'''
+|style="text-align:center;" |0
+|style="text-align:center;" |3
+|style="text-align:center;" |4
+|-
+|{{TeamIcon|south korea}}
+|style="background:#FDEA9D" align=center|'''0'''
+|style="text-align:center;" |15
+|style="text-align:center;" |10
+|style="text-align:center;" |25
+|-
+|{{TeamIcon|finland}}
+|style="background:#FDEA9D" align=center|'''0'''
+|style="text-align:center;" |1
+|style="text-align:center;" |5
+|style="text-align:center;" |6
+|-
+|{{TeamIcon|romania}}
+|style="background:#FDEA9D" align=center|'''0'''
+|style="text-align:center;" |0
+|style="text-align:center;" |5
+|style="text-align:center;" |5
+|-
+|}
+{{box|end}}
+
+==References==
+{{Reflist}}

@@ -1,0 +1,2128 @@
+{{DISPLAYTITLE:ELEAGUE Major Atlanta 2017}}
+{{Majors Navbox}}
+{{ELEAGUE Navbox}}<br/>
+{{Tabs static
+|name1=Overview |link1=ELEAGUE/2017/Major
+|name2=Qualifier |link2=ELEAGUE/2017/Major/Offline Qualifier
+}}
+{{Infobox league
+|publishertier=Major
+|liquipediatier=S-Tier
+|valve=yes
+|name=ELEAGUE Major Atlanta 2017
+|shortname=Atlanta Major 2017
+|series=ELEAGUE
+|valvemajor=true
+|image=ELEAGUE Major Atlanta allmode.png
+|icon=ELEAGUE-icon.png
+|organizer=ELEAGUE
+|sponsor=[https://www.dell.com/ Dell]<br>[https://www.hyperxgaming.com/ HyperX]<br>[http://www.dell.com/en-us/gaming/alienware?cs=19/ Alienware]<br>[http://arbys.com/ Arby's]
+|rulebook=http://cdn.eleague.com/csgo/eleague_major_RuleBook.pdf
+|game=csgo
+|type=Offline
+|country=United States
+|city=Atlanta
+|venue=[http://www.eleague.com/news/state-of-the-art-tournament-facility G-FUEL ELEAGUE Arena]
+|venuedesc=Group Stage
+|venue2=[http://foxtheatre.org/ Fox Theatre]
+|venue2desc=Playoffs
+|format=
+|sdate=2017-01-22
+|edate=2017-01-29
+|web=https://www.eleague.com/major-2017
+|prizepoolusd=1,000,000
+|twitch=eleaguetv
+|twitter=ELEAGUETV
+|map1=Cache
+|map2=Cobblestone
+|map3=Dust II
+|map4=Mirage
+|map5=Nuke
+|map6=Overpass
+|map7=Train
+|team_number=16
+|previous=ESL/One/2016/Cologne{{!}}ESL Cologne 2016
+|next=PGL/2017/Krakow{{!}}PGL Kraków 2017
+}}
+
+==About==
+===Broadcast Talent===
+{{Tabs dynamic|name1=English Broadcast|name2=Russian Broadcast|This=1}}
+{{Tabs_dynamic/tab|1}}
+{{box|start|padding=1em}}
+{{BroadcasterCard|lang=English
+|position=Host
+|b1=Richard Lewis
+}}
+{{BroadcasterCard|lang=English
+|position=Reporter
+|b1=Chris Puckett
+|b2=Smix
+}}
+{{BroadcasterCard|lang=English
+|position=Analyst
+|b1=Thorin
+|b2=moses
+<!--|b3=YNK EL pls (I have asked -alch)-->
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard|lang=English
+|position=Commentator
+|b1=Anders
+|b2=Semmler
+|b3=James Bardolph
+|b4=ddk
+|b5=HenryG
+|b6=Sadokist
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard|lang=English
+|position=Director
+|b1=Steve Daily|b1name=Steve Daily |b1flag=us
+}}
+{{BroadcasterCard|lang=English
+|position=Producer
+|b1=Alchemist
+}}
+{{BroadcasterCard|lang=English
+|position=Gameplay Director
+|b1=Reece Fowler |b1flag=uk
+}}
+{{box|break}}
+{{BroadcasterCard|lang=English
+|position=Observer
+|b1=kVIN_S
+|b2=Prius
+|b3=sapphiRe
+}}
+{{box|end}}
+{{Tabs dynamic/tab|2}}
+{{box|start|padding=1em}}
+{{BroadcasterCard|lang=Russian
+|position=Desk Host
+|b1=Tonya
+}}
+{{broadcasterCard|lang=Russian
+|position=Analyst
+|b1=ami
+|b2=petr1k
+|b3=Tafa
+|b4=xaoc
+}}
+{{box|break}}
+{{broadcasterCard|lang=Russian
+|position=Commentator
+|b5=HomeR
+|b2=KvaN
+|b3=LENINIW
+|b1=SL4M
+|b4=strike
+}}
+{{box|end}}
+{{Tabs dynamic/end}}
+
+===Format===
+[[File:Swiss System Graphic.png|thumbnail|335px|A graphical explanation of the Swiss System format]]
+* '''Group Stage:'''
+** 16 Team Swiss System Format
+** All matches are {{Abbr/Bo1}}
+** Top 8 Teams proceed to Playoffs
+** Bottom 8 Teams are eliminated
+** {{Swiss Explained|width=1000px|pool tiebreaking=true
+|pool1=1<sup>st</sup>-4<sup>th</sup> place teams from '''[[ESL/One/2016/Cologne|ESL One: Cologne 2016]]'''
+|pool2=5-8<sup>th</sup> place teams from '''[[ESL/One/2016/Cologne|ESL One: Cologne 2016]]'''
+|pool3=1<sup>st</sup>-2<sup>nd</sup> place teams and two teams in 3<sup>rd</sup>-5<sup>th</sup> place from the '''[[ELEAGUE/2017/Major/Offline Qualifier|Offline Qualifier]]'''
+|pool4=Remaining team in 3<sup>rd</sup>-5<sup>th</sup> place and teams in 6-8<sup>th</sup> place from the '''[[ELEAGUE/2017/Major/Offline Qualifier|Offline Qualifier]]'''
+}}
+
+* '''Playoffs:'''
+** Single-Elimination bracket
+** All matches are {{Abbr/Bo3}}
+
+===Prize Pool===
+$1,000,000 {{Abbr/USD}} are spread among the teams as seen below:
+{{prize pool start |cutafter=8 |localcurrency=seed }}
+{{prize pool slot|place=1 |usdprize=500,000 |localprize=[[PGL/2017/Krakow|PGL Major Kraków 2017]]<br>[[ELEAGUE/Clash_for_Cash:_The_Rematch|Clash for Cash: The Rematch]]|astralis |lastvs1=vp |lastscore1=2 |lastvsscore1=1 }}
+{{prize pool slot|place=2 |usdprize=150,000 |localprize=[[PGL/2017/Krakow|PGL Major Kraków 2017]]<br>[[ELEAGUE/Clash_for_Cash:_The_Rematch|Clash for Cash: The Rematch]]|vp |lastvs1=astralis |lastscore1=1 |lastvsscore1=2 }}
+{{prize pool slot|place=3-4 |localprize=[[PGL/2017/Krakow|PGL Major Kraków 2017]]|usdprize=70,000  |date=2017-01-28
+|fnatic |lastvs1=astralis |lastscore1=0 |lastvsscore1=2
+|sk |lastvs2=vp |lastscore2=0 |lastvsscore2=2
+}}
+{{prize pool slot|place=5-8|localprize=[[PGL/2017/Krakow|PGL Major Kraków 2017]]|usdprize=35,000
+|navi |lastvs1=astralis |lastscore1=1 |lastvsscore1=2 |date1=2017-01-27
+|gambit |lastvs2=fnatic |lastscore2=1 |lastvsscore2=2 |date2=2017-01-27
+|north |lastvs3=vp |lastscore3=1 |lastvsscore3=2 |date3=2017-01-27
+|faze |lastvs4=sk |lastscore4=1 |lastvsscore4=2 |date4=2017-01-28
+}}
+{{prize pool slot|place=9-11|localprize=[[PGL/2017/Krakow/Offline Qualifier|PGL Major Kraków 2017 Qualifier]]|usdprize=8,750  |date=2017-01-25
+|nv |lastvs1=faze |lastscore1=11 |lastvsscore1=16
+|godsent |lastvs2=north |lastscore2=17 |lastvsscore2=19
+|liquid |lastvs3=astralis |lastscore3=3 |lastvsscore3=16
+}}
+{{prize pool slot|place=12-14|localprize=[[PGL/2017/Krakow/Offline Qualifier|PGL Major Kraków 2017 Qualifier]]|usdprize=8,750  |date=2017-01-25
+|optic gaming |lastvs1=godsent |lastscore1=8 |lastvsscore1=16
+|g2e |lastvs2=north |lastscore2=9 |lastvsscore2=16
+|mouz |lastvs3=tl |lastscore3=4 |lastvsscore3=16
+}}
+{{prize pool slot|place=15-16|localprize=[[PGL/2017/Krakow/Offline Qualifier|PGL Major Kraków 2017 Qualifier]]|usdprize=8,750  |date=2017-01-24
+|f3 |lastvs1=optic |lastscore1=13 |lastvsscore1=16
+|hr|lastvs2=north |lastscore2=15 |lastvsscore2=19
+}}
+{{Prize pool end}}
+
+==Participants==
+{{TeamCardToggleButton|playerinfo=true}}
+===Legends===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=SK Gaming
+|p1=FalleN|p1flag=br
+|p2=fer|p2flag=br
+|p3=coldzera|p3flag=br
+|p4=TACO
+|p5=fox |p5link=fox (Portuguese player)
+|c=dead
+|qualifier=[[ESL/One/2016/Cologne|Cologne Major 2016]]
+|inotes={{NoteBig
+|n1={{player|fox|link=fox (Portuguese player)|flag=pt}} will play in place of {{player|fnx|flag=br}} after the latter was benched by '''[[SK Gaming]]''' following internal issues.
+}}
+}}
+{{TeamCard
+|team=Team Liquid 
+|p1=nitr0
+|p2=EliGE
+|p3=Hiko
+|p4=jdm64
+|p5=Pimp
+|c=zews
+|qualifier=[[ESL/One/2016/Cologne|Cologne Major 2016]]
+}}
+{{TeamCard
+|team=Virtus.pro
+|p1=TaZ
+|p2=NEO
+|p3=pashaBiceps
+|p4=Snax
+|p5=byali
+|c=kuben
+|qualifier=[[ESL/One/2016/Cologne|Cologne Major 2016]]
+}}
+{{TeamCard
+|team=Fnatic
+|p1=olofmeister
+|p2=dennis
+|p3=twist
+|p4=KRIMZ
+|p5=disco doplan
+|c=Jumpy
+|qualifier=[[ESL/One/2016/Cologne|Cologne Major 2016]]
+|inotes={{NoteBig
+|n1='''[[fnatic]]''' replace {{player|wenton|flag=se}} with {{player|disco doplan|flag=se}}.
+|n2='''[[GODSENT]]''' acquire the spot of '''[[Fnatic]]''' by signing {{player|flusha|flag=se}}, {{player|JW|flag=se}} and {{player|KRIMZ|flag=se}}.
+|n3='''[[fnatic]]''' reacquire the spot of '''[[GODSENT]]''' by trading {{player|Lekr0|flag=se}} for {{player|KRIMZ |flag=se}}.
+}}
+}}
+{{TeamCard
+|team=Astralis
+|p1=device|p1flag=dk
+|p2=dupreeh|p2flag=dk
+|p3=Xyp9x|p3flag=dk
+|p4=Kjaerbye|p4flag=dk
+|p5=gla1ve|p5flag=dk
+|c=zonic
+|qualifier=[[ESL/One/2016/Cologne|Cologne Major 2016]]
+|inotes={{NoteBig
+|n1='''[[Astralis]]''' bench {{player|karrigan|flag=dk}} and sign {{player|gla1ve|flag=dk}} as his replacement. <ref>{{cite web|url=https://twitter.com/AstralisCS/status/785849270838652929|date=2016-10-11|title=@karriganCSGO has been benched by our coach @CSzonic|author='''Astralis'''}}</ref> <ref>{{cite web|url=https://www.hltv.org/n/19029|title=gla1ve joins Astralis|date=2016-10-24|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=FlipSid3 Tactics
+|p1=B1ad3
+|p2=markeloff
+|p3=WorldEdit
+|p4=wayLander
+|p5=electronic
+|c= |cflag=
+|qualifier=[[ESL/One/2016/Cologne|Cologne Major 2016]]
+|inotes={{NoteBig
+|n1='''[[FlipSid3 Tactics]]''' bench {{player|Shara|flag=ua}} by mutual agreement and sign {{player|electronic|flag=ru}} on a trial basis.<ref>{{cite web|url=https://www.hltv.org/news/18746-flipsid3-trial-electronic|date=2016-09-21|title=FlipSid3 trial electronic|author=Luis "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=Natus Vincere
+|p1=seized
+|p2=Edward
+|p3=GuardiaN
+|p4=flamie
+|p5=s1mple
+|c=starix
+|qualifier=[[ESL/One/2016/Cologne|Cologne Major 2016]]
+|inotes={{NoteBig
+|n1='''[[Natus Vincere]]''' bench {{player|Zeus|link=Zeus (Ukrainian player)|flag=ua}} and acquire {{player|s1mple|flag=ua}} from '''[[Team Liquid]]'''.
+}}
+}}
+{{TeamCard
+|team=Gambit Esports
+|p1=Dosia
+|p2=AdreN |p2link=AdreN (Kazakh player)
+|p3=mou
+|p4=Zeus |p4link=Zeus (Ukrainian player)
+|p5=HObbit
+|c=kane
+|qualifier=[[ESL/One/2016/Cologne|Cologne Major 2016]]
+|inotes={{NoteBig
+|n1='''[[Gambit Esports]]''' replace {{player|spaze|flag=ru}} and {{player|hooch|flag=ru}} with {{player|Zeus|link=Zeus (Ukrainian player)|flag=ua}} and {{player|HObbit|flag=kz}}.
+}}
+}}
+{{TeamCard columns end}}
+
+===Challengers===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=GODSENT
+|p1=pronax
+|p2=znajder
+|p3=flusha
+|p4=JW
+|p5=Lekr0
+|c=rdl
+|qualifier=[[ELEAGUE/2017/Major/Offline Qualifier|Offline Qualifier]]
+|inotes={{NoteBig
+|n1='''[[GODSENT]]''' acquire the spot of '''[[Fnatic]]''' by signing {{player|flusha|flag=se}}, {{player|JW|flag=se}} and {{player|KRIMZ|flag=se}}.
+|n2='''[[fnatic]]''' reacquire the spot of '''[[GODSENT]]''' by trading {{player|Lekr0|flag=se}} for {{player|KRIMZ |flag=se}}.
+}}
+}}
+{{TeamCard
+|team=FaZe Clan
+|p1=rain
+|p2=aizy
+|p3=allu
+|p4=karrigan
+|p5=kioShiMa
+|c=RobbaN
+|qualifier=[[ELEAGUE/2017/Major/Offline Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=North
+|notes=10
+|p1=MSL
+|p2=k0nfig
+|p3=RUBINO
+|p4=cajunb
+|p5=Magisk
+|c=ruggah
+|qualifier=[[ELEAGUE/2017/Major/Offline Qualifier|Offline Qualifier]]
+|inotes={{NoteBig
+|n1=The roster of '''[[Team Dignitas]]''' becomes '''[[North]]''' following the expiration of the players' contracts.
+}}
+}}
+{{TeamCard
+|team=mousesports
+|image=Mousesports_new.png
+|p1=chrisJ
+|p2=NiKo
+|p3=denis
+|p4=Spiidi
+|p5=loWel
+|c=lmbt
+|qualifier=[[ELEAGUE/2017/Major/Offline Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=OpTic Gaming
+|p1=NAF
+|p2=RUSH
+|p3=mixwell
+|p4=tarik
+|p5=stanislaw
+|qualifier=[[ELEAGUE/2017/Major/Offline Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=Team EnVyUs
+|p1=Happy
+|p2=NBK-
+|p3=kennyS
+|p4=apEX
+|p5=SIXER
+|c=enkay J
+|qualifier=[[ELEAGUE/2017/Major/Offline Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=G2 Esports
+|p1=shox
+|p2=RpK
+|p3=SmithZz
+|p4=ScreaM |p4link=ScreaM (Belgian player)
+|p5=bodyy
+|c=NiaK|cflag=fr
+|qualifier=[[ELEAGUE/2017/Major/Offline Qualifier|Offline Qualifier]]
+}}
+{{TeamCard
+|team=HellRaisers
+|p1=ANGE1
+|p2=STYKO
+|p3=Zero
+|p4=bondik
+|p5=DeadFox
+|c=Johnta
+|qualifier=[[ELEAGUE/2017/Major/Offline Qualifier|Offline Qualifier]]
+}}
+{{TeamCard columns end}}
+
+==Results==
+===Group Stage===
+{{SwissTableStart|rounds=5}}
+{{SwissTableRow |place=1 |navi |win_m=3 |lose_m=0 |win_g=48 |lose_g=12 |diff=+36|bg=up
+|opponent1={{TeamIcon|mouz}} |result1=win |map1=Cobblestone |opponent2={{TeamIcon|nv}} |result2=win |map2=Cobblestone |opponent3={{TeamIcon|sk}} |result3=win |map3=Dust II |opponent4={{TeamIcon|tbd}} |result4= |map4= |opponent5={{TeamIcon|tbd}} |result5= |map5=
+}}
+{{SwissTableRow |place=1 |vp |win_m=3 |lose_m=0 |win_g=48 |lose_g=37 |diff=+11|bg=up
+|opponent1={{TeamIcon|optic}} |result1=win |map1=Cobblestone |opponent2={{TeamIcon|g2e}} |result2=win |map2=Nuke |opponent3={{TeamIcon|gambit}} |result3=win |map3=Train |opponent4={{TeamIcon|tbd}} |result4= |map4= |opponent5={{TeamIcon|tbd}} |result5= |map5= 
+}}
+{{SwissTableRow |place=3 |gambit |win_m=3 |lose_m=1 |win_g=58 |lose_g=47 |diff=+11|bg=stayup
+|opponent1={{TeamIcon|north}} |result1=win|map1=Cobblestone |opponent2={{TeamIcon|godsent}} |result2=win |map2=Overpass |opponent3={{TeamIcon|vp}} |result3=lose |map3=Train |opponent4={{TeamIcon|faze}} |result4=win |map4=Overpass |opponent5={{TeamIcon|tbd}} |result5= |map5= 
+}}
+{{SwissTableRow |place=3 |fnatic |win_m=3 |lose_m=1 |win_g=58 |lose_g=51 |diff=+7|bg=stayup
+|opponent1={{TeamIcon|g2e}} |result1=lose |map1=Cache |opponent2={{TeamIcon|north}} |result2=win |map2=Cobblestone |opponent3={{TeamIcon|mouz}} |result3=win |map3=Dust II |opponent4={{TeamIcon|nv}} |result4=win |map4=Cobblestone |opponent5={{TeamIcon|tbd}} |result5= |map5= 
+}}
+{{SwissTableRow |place=3 |sk |win_m=3 |lose_m=1 |win_g=57|lose_g=57 |diff=0|bg=stayup
+|opponent1={{TeamIcon|hr}} |result1=win |map1=Mirage |opponent2={{TeamIcon|faze}} |result2=win |map2=Mirage |opponent3={{TeamIcon|navi}} |result3=lose |map3=Dust II |opponent4={{TeamIcon|astralis}} |result4=win |map4=Dust II |opponent5={{TeamIcon|tbd}} |result5= |map5= 
+}}
+{{SwissTableRow |place=6 |astralis |win_m=3 |lose_m=2 |win_g=71 |lose_g=55 |diff=+16|bg=stay
+|opponent1={{TeamIcon|godsent}} |result1=lose |map1=Train |opponent2={{TeamIcon|optic}} |result2=win |map2=Train |opponent3={{TeamIcon|g2e}} |result3=win |map3=Train |opponent4={{TeamIcon|sk}} |result4=lose |map4=Dust II |opponent5={{TeamIcon|tl}} |result5=win |map5=Mirage
+}}
+{{SwissTableRow |place=6 |faze |win_m=3 |lose_m=2 |win_g=85 |lose_g=73 |diff=+12|bg=stay
+|opponent1={{TeamIcon|f3}} |result1=win |map1=Nuke |opponent2={{TeamIcon|sk}} |result2=lose |map2=Mirage |opponent3={{TeamIcon|tl}} |result3=win |map3=Nuke |opponent4={{TeamIcon|gambit}} |result4=lose |map4=Overpass |opponent5={{TeamIcon|nv}} |result5=win |map5=Nuke
+}}
+{{SwissTableRow |place=6 |north |win_m=3 |lose_m=2 |win_g=75 |lose_g=73 |diff=+2|bg=stay
+|opponent1={{TeamIcon|gambit}} |result1=lose |map1=Cobblestone |opponent2={{TeamIcon|fnatic}} |result2=lose |map2=Cobblestone |opponent3={{TeamIcon|hr}} |result3=win |map3=Mirage |opponent4={{TeamIcon|g2e}} |result4=win |map4=Overpass |opponent5={{TeamIcon|godsent}} |result5=win |map5=Overpass 
+}}
+{{SwissTableRow |place=9 |nv |win_m=2 |lose_m=3 |win_g=69 |lose_g=72 |diff=-3|bg=down
+|opponent1={{TeamIcon|tl}} |result1=win |map1=Cache |opponent2={{TeamIcon|navi}} |result2=lose |map2=Cobblestone |opponent3={{TeamIcon|godsent}} |result3=win |map3=Cache |opponent4={{TeamIcon|fnatic}} |result4=lose |map4=Cobblestone |opponent5={{TeamIcon|faze}} |result5=lose |map5=Nuke
+}}
+{{SwissTableRow |place=9 |godsent |win_m=2 |lose_m=3 |win_g=61 |lose_g=65 |diff=-4|bg=down
+|opponent1={{TeamIcon|astralis}} |result1=win |map1=Train |opponent2={{TeamIcon|gambit}} |result2=lose |map2=Overpass |opponent3={{TeamIcon|nv}} |result3=lose |map3=Cache |opponent4={{TeamIcon|optic}} |result4=win |map4=Cache |opponent5={{TeamIcon|north}} |result5=lose |map5=Overpass 
+}}
+{{SwissTableRow |place=9 |tl |win_m=2 |lose_m=3 |win_g=74 |lose_g=81 |diff=-7|bg=down
+|opponent1={{TeamIcon|nv}} |result1=lose |map1=Cache |opponent2={{TeamIcon|f3}} |result2=win |map2=Overpass |opponent3={{TeamIcon|faze}} |result3=lose |map3=Nuke |opponent4={{TeamIcon|mouz}} |result4=win |map4=Nuke |opponent5={{TeamIcon|astralis}} |result5=lose |map5=Mirage
+}}
+{{SwissTableRow |place=12 |optic |win_m=1 |lose_m=3 |win_g=49 |lose_g=61 |diff=-12|bg=down
+|opponent1={{TeamIcon|vp}} |result1=lose |map1=Cobblestone |opponent2={{TeamIcon|astralis}} |result2=lose |map2=Train |opponent3={{TeamIcon|f3}} |result3=win |map3=Train |opponent4={{TeamIcon|godsent}} |result4=lose |map4=Cache |opponent5={{TeamIcon|tbd}} |result5= |map5= 
+}}
+{{SwissTableRow |place=12 |g2e |win_m=1 |lose_m=3 |win_g=44 |lose_g=58 |diff=-14|bg=down
+|opponent1={{TeamIcon|fnc}} |result1=win |map1=Cache |opponent2={{TeamIcon|vp}} |result2=lose |map2=Nuke |opponent3={{TeamIcon|astralis}} |result3=lose |map3=Train |opponent4={{TeamIcon|north}} |result4=lose |map4=Overpass |opponent5={{TeamIcon|tbd}} |result5= |map5= 
+}}
+{{SwissTableRow |place=12 |mouz |win_m=1 |lose_m=3 |win_g=34 |lose_g=55 |diff=-21|bg=down
+|opponent1={{TeamIcon|navi}} |result1=lose |map1=Cobblestone |opponent2={{TeamIcon|hr}} |result2=win |map2=Cache |opponent3={{TeamIcon|fnatic}} |result3=lose |map3=Dust II |opponent4={{TeamIcon|tl}} |result4=lose |map4=Nuke |opponent5={{TeamIcon|tbd}} |result5= |map5= 
+}}
+{{SwissTableRow |place=15 |f3 |win_m=0 |lose_m=3 |win_g=36 |lose_g=48 |diff=-12|bg=down
+|opponent1={{TeamIcon|faze}} |result1=lose |map1=Nuke |opponent2={{TeamIcon|liquid}} |result2=lose |map2=Overpass |opponent3={{TeamIcon|optic}} |result3=lose |map3=Train |opponent4={{TeamIcon|tbd}} |result4= |map4= |opponent5={{TeamIcon|tbd}} |result5= |map5= 
+}}
+{{SwissTableRow |place=15 |hr |win_m=0 |lose_m=3 |win_g=29 |lose_g=51 |diff=-22|bg=down
+|opponent1={{TeamIcon|sk}} |result1=lose |map1=Mirage |opponent2={{TeamIcon|mouz}} |result2=lose |map2=Cache |opponent3={{TeamIcon|north}} |result3=lose |map3=Mirage |opponent4={{TeamIcon|tbd}} |result4= |map4= |opponent5={{TeamIcon|tbd}} |result5= |map5= 
+}}
+{{SwissTableEnd}}
+
+===Detailed Results===
+{{Toggle group start|state=hide}}
+====Round 1====
+{{Matchlist|id=K2BYLP2O45|width=350px|collapsed=false|title=Round 1 Matches
+|{{Match
+	|opponent1={{TeamOpponent|gambit}}|opponent2={{TeamOpponent|north}}
+	|date=January 22, 2017 - 10:00 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=a40S9exwe98
+	|hltv=2307321
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=t|t1t=9|t1ct=7|t2t=2|t2ct=6
+		|stats=40885}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|fnatic}}|opponent2={{TeamOpponent|g2e}}
+	|date=January 22, 2017 - 11:30 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=GuPmNurNxjY
+	|hltv=2307322
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=t|t1t=9|t1ct=1|t2t=10|t2ct=6
+		|stats=40886}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|sk}}|opponent2={{TeamOpponent|hr}}
+	|date=January 22, 2017 - 12:30 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=UYUPh2w1_iY
+	|hltv=2307323
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=11|t1ct=5|t2t=3|t2ct=4
+		|stats=40887}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|vp}}|opponent2={{TeamOpponent|optic}}
+	|date=January 22, 2017 - 13:45 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=1x-LMHAO6ro
+	|hltv=2307324
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=10|t1ct=6|t2t=9|t2ct=4
+		|stats=40888}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|navi}}|opponent2={{TeamOpponent|mouz}}
+	|date=January 22, 2017 - 15:00 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=YTmUlidNvxY
+	|hltv=2307325
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=3|t1ct=13|t2t=2|t2ct=1
+		|stats=40891}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|liquid}}|opponent2={{TeamOpponent|nv}}
+	|date=January 22, 2017 - 16:15 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=LBI2NfKbpiI
+	|hltv=2307326
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=9|t1ct=6|t2t=9|t2ct=6
+		|o1t1firstside=t|o1t1t=2|o1t1ct=1|o1t2t=2|o1t2ct=1
+		|o2t1firstside=ct|o2t1t=2|o2t1ct=1|o2t2t=2|o2t2ct=1
+		|o3t1firstside=t|o3t1t=0|o3t1ct=0|o3t2t=1|o3t2ct=3
+		|stats=40896}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|astralis}}|opponent2={{TeamOpponent|godsent}}
+	|date=January 22, 2017 - 17:50 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=Z-z0Mmn3IO0
+	|hltv=2307327
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=3|t1ct=3|t2t=4|t2ct=12
+		|stats=40901}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|f3}}|opponent2={{TeamOpponent|faze}}
+	|date=January 22, 2017 - 18:50 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=I8ZHjCnvWa8
+	|hltv=2307328
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=t|t1t=6|t1ct=3|t2t=7|t2ct=9
+		|stats=40902}}
+}}
+}}
+
+====Round 2====
+{{Toggle group start|state=hide}}
+{{box|start|padding=2em}}
+=====High=====
+{{Matchlist|id=9SGLH9FYP8|width=350px|collapsed=false|title=Round 2 High Matches
+|{{Match
+	|opponent1={{TeamOpponent|navi}}|opponent2={{TeamOpponent|nv}}
+	|date=January 23, 2017 - 11:15 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=Wa9h0gBSaNg
+	|hltv=2307518
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=4|t1ct=12|t2t=3|t2ct=3
+		|stats=40912}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|faze}}|opponent2={{TeamOpponent|sk}}
+	|date=January 23, 2017 - 12:30 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=MXm8v-hj3Rw
+	|hltv=2307519
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=9|t1ct=6|t2t=9|t2ct=6
+		|o1t1firstside=ct|o1t1t=1|o1t1ct=1|o1t2t=2|o1t2ct=2
+		|stats=40913}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|godsent}}|opponent2={{TeamOpponent|gambit}}
+	|date=January 23, 2017 - 18:15 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=OqAJcV86O7w
+	|hltv=2307523
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=t|t1t=4|t1ct=5|t2t=5|t2ct=11
+		|stats=40920}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|vp}}|opponent2={{TeamOpponent|g2e}}
+	|date=January 23, 2017 - 19:30 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=UonVXGlzeoM
+	|hltv=2307524
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=t|t1t=7|t1ct=9|t2t=6|t2ct=8
+		|stats=40921}}
+}}
+}}
+{{box|break|padding=2em}}
+
+=====Low=====
+{{Matchlist|id=TFJNU4BN7S|width=350px|collapsed=false|title=Round 2 Low Matches
+|{{Match
+	|opponent1={{TeamOpponent|mouz}}|opponent2={{TeamOpponent|hr}}
+	|date=January 23, 2017 - 10:15 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=1IzyHomR3l8
+	|hltv=2307517
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=4|t1ct=12|t2t=3|t2ct=4
+		|stats=40911}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|f3}}|opponent2={{TeamOpponent|liquid}}
+	|date=January 23, 2017 - 13:45 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=EmutjmamjNQ
+	|hltv=2307520
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=t|t1t=9|t1ct=5|t2t=10|t2ct=6
+		|stats=40917}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|north}}|opponent2={{TeamOpponent|fnatic}}
+	|date=January 23, 2017 - 15:00 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=xLwsttz3ibA
+	|hltv=2307521
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=t|t1t=10|t1ct=3|t2t=11|t2ct=5
+		|stats=40918}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|optic}}|opponent2={{TeamOpponent|astralis}}
+	|date=January 23, 2017 - 16:55 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=wgidC-Fy1uI
+	|hltv=2307522
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=7|t1ct=5|t2t=8|t2ct=8
+		|stats=40919}}
+}}
+}}
+{{box|end|padding=2em}}
+{{Toggle group end}}
+
+====Round 3====
+{{Toggle group start|state=hide}}
+{{box|start|padding=2em}}
+=====High=====
+{{Matchlist|id=YE2AYX1HC0|width=350px|collapsed=false|title=Round 3 High Matches
+|{{Match
+	|opponent1={{TeamOpponent|vp}}|opponent2={{TeamOpponent|gambit}}
+	|date=January 24, 2017 - 13:55 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=GP0KceELKGQ
+	|hltv=2307528
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=ct|t1t=8|t1ct=8|t2t=7|t2ct=3
+		|stats=40935}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|sk}}|opponent2={{TeamOpponent|navi}}
+	|date=January 24, 2017 - 16:15 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=AyRCaheSRxM
+	|hltv=2307530
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=3|t1ct=0|t2t=4|t2ct=12
+		|stats=40940}}
+}}
+}}
+{{box|break|padding=2em}}
+
+=====Mid=====
+{{Matchlist|id=YBABJOBDPR|width=350px|collapsed=false|title=Round 3 Mid Matches
+|{{Match
+	|opponent1={{TeamOpponent|fnatic}}|opponent2={{TeamOpponent|mouz}}
+	|date=January 24, 2017 - 10:00 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=fvE1MPVhI1c
+	|hltv=2307525
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=6|t1ct=10|t2t=2|t2ct=9
+		|stats=40925}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|godsent}}|opponent2={{TeamOpponent|nv}}
+	|date=January 24, 2017 - 11:30 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=-Ug-jVqptOU
+	|hltv=2307526
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=t|t1t=3|t1ct=0|t2t=4|t2ct=12
+		|stats=40928}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|g2e}}|opponent2={{TeamOpponent|astralis}}
+	|date=January 24, 2017 - 15:30 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=wSmfpbIPmPc
+	|hltv=2307529
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=ct|t1t=1|t1ct=4|t2t=11|t2ct=5
+		|stats=40937}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|liquid}}|opponent2={{TeamOpponent|faze}}
+	|date=January 24, 2017 - 17:30 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=UadvRPHJKVU
+	|hltv=2307531
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=t|t1t=7|t1ct=8|t2t=7|t2ct=8
+		|o1t1firstside=ct|o1t1t=1|o1t1ct=2|o1t2t=1|o1t2ct=2
+		|o2t1firstside=t|o2t1t=0|o2t1ct=0|o2t2t=1|o2t2ct=3
+		|stats=40941}}
+}}
+}}
+{{box|break|padding=2em}}
+
+=====Low=====
+{{Matchlist|id=B3E3SSWTBW|width=350px|collapsed=false|title=Round 3 Low Matches
+|{{Match
+	|opponent1={{TeamOpponent|north}}|opponent2={{TeamOpponent|hr}}
+	|date=January 24, 2017 - 12:15 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=11P7sPTAJ3w
+	|hltv=2307527
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=8|t1ct=7|t2t=8|t2ct=7
+		|o1t1firstside=ct|o1t1t=1|o1t1ct=3|o1t2t=0|o1t2ct=0
+		|stats=40931}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|f3}}|opponent2={{TeamOpponent|optic}}
+	|date=January 24, 2017 - 19:15 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=
+	|hltv=2307532
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=10|t1ct=3|t2t=11|t2ct=5
+		|stats=40944}}
+}}
+}}
+{{box|end|padding=2em}}
+{{Toggle group end}}
+
+====Round 4====
+{{Toggle group start|state=hide}}
+{{box|start|padding=2em}}
+=====High=====
+{{Matchlist|id=ROO8ZRI4PA|width=350px|collapsed=false|title=Round 4 High Matches
+|{{Match
+	|opponent1={{TeamOpponent|nv}}|opponent2={{TeamOpponent|fnatic}}
+	|date=January 25, 2017 - 11:30 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=2evl2QwhLoQ
+	|hltv=2307534
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=t|t1t=8|t1ct=3|t2t=9|t2ct=7
+		|stats=40951}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|sk}}|opponent2={{TeamOpponent|astralis}}
+	|date=January 25, 2017 - 15:00 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=5yvtMUyuLTg
+	|hltv=2307537
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=7|t1ct=8|t2t=7|t2ct=8
+		|o1t1firstside=ct|o1t1t=3|o1t1ct=1|o1t2t=2|o1t2ct=0
+		|stats=40956}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|gambit}}|opponent2={{TeamOpponent|faze}}
+	|date=January 25, 2017 - 16:35 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=UpKwY6iocHw
+	|hltv=2307538
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=t|t1t=8|t1ct=8|t2t=7|t2ct=7
+		|stats=40962}}
+}}
+}}
+{{box|break|padding=2em}}
+
+=====Low=====
+{{Matchlist|id=LEOP7QNI0H|width=350px|collapsed=false|title=Round 4 Low Matches
+|{{Match
+	|opponent1={{TeamOpponent|north}}|opponent2={{TeamOpponent|g2e}}
+	|date=January 25, 2017 - 10:15 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=kaW0TPTcFGc
+	|hltv=2307533
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=t|t1t=11|t1ct=5|t2t=5|t2ct=4
+		|stats=40946}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|mouz}}|opponent2={{TeamOpponent|liquid}}
+	|date=January 25, 2017 - 12:55 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=5n6l_4F8lZI
+	|hltv=2307535
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=t|t1t=4|t1ct=0|t2t=5|t2ct=11
+		|stats=40952}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|godsent}}|opponent2={{TeamOpponent|optic}}
+	|date=January 25, 2017 - 14:00 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=xfk9yUksMDo
+	|hltv=2307536
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=t|t1t=10|t1ct=6|t2t=3|t2ct=5
+		|stats=40953}}
+}}
+}}
+{{box|end|padding=2em}}
+{{Toggle group end}}
+
+====Round 5====
+{{Matchlist|id=4QQ2PR4UV8|width=350px|collapsed=false|title=Round 5 Matches
+|{{Match
+	|opponent1={{TeamOpponent|north}}|opponent2={{TeamOpponent|godsent}}
+	|date=January 25, 2017 - 18:15 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=Wpfy2tZFb9o
+	|hltv=2307539
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=t|t1t=7|t1ct=8|t2t=7|t2ct=8
+		|o1t1firstside=ct|o1t1t=2|o1t1ct=2|o1t2t=1|o1t2ct=1
+		|stats=40963}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|faze}}|opponent2={{TeamOpponent|nv}}
+	|date=January 25, 2017 - 20:20 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=VzMUzzM3Ai0
+	|hltv=2307540
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=t|t1t=9|t1ct=7|t2t=5|t2ct=6
+		|stats=40965}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|tl}}|opponent2={{TeamOpponent|astralis}}
+	|date=January 25, 2017 - 21:20 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv|vod=https://www.youtube.com/watch?v=smLyrFUGT4M
+	|hltv=2307541
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=3|t1ct=0|t2t=4|t2ct=12
+		|stats=40967}}
+}}
+}}
+{{Toggle group end}}
+<br/>
+
+===Playoffs===
+{{Bracket|Bracket/8|id=MDVK5NYYO6
+
+<!-- Quarterfinals -->
+|R1M1={{Match
+	|opponent1={{TeamOpponent|navi|score=1}}|opponent2={{TeamOpponent|astralis|score=2}}
+	|date=January 27, 2017 - 10:00 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv
+	|hltv=2307542
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=ct|t1t=4|t1ct=3|t2t=12|t2ct=4
+		|stats=40976|vod=https://www.youtube.com/watch?v=uEf6tiezJ5c}}
+	|map2={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=9|t1ct=7|t2t=8|t2ct=6
+		|stats=40977|vod=https://www.youtube.com/watch?v=uEf6tiezJ5c?t=1h6m40s}}
+	|map3={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=2|t1ct=8|t2t=7|t2ct=9
+		|stats=40980|vod=https://www.youtube.com/watch?v=uEf6tiezJ5c?t=2h51m34s}}
+}}
+|R1M2={{Match
+	|opponent1={{TeamOpponent|fnatic|score=2}}|opponent2={{TeamOpponent|gambit|score=1}}
+	|date=January 27, 2017 - 14:45 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv
+	|hltv=2307543
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=t|t1t=10|t1ct=6|t2t=2|t2ct=5
+		|stats=40984|vod=https://www.youtube.com/watch?v=Pbkgt2JrPLQ}}
+	|map2={{Map|map=Overpass|finished=true
+		|t1firstside=ct|t1t=0|t1ct=3|t2t=12|t2ct=4
+		|stats=40987|vod=https://www.youtube.com/watch?v=Pbkgt2JrPLQ?t=1h6m22s}}
+	|map3={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=9|t1ct=7|t2t=1|t2ct=6
+		|stats=40988|vod=https://www.youtube.com/watch?v=Pbkgt2JrPLQ?t=2h3m36s}}
+}}
+|R1M3={{Match
+	|opponent1={{TeamOpponent|vp|score=2}}|opponent2={{TeamOpponent|north|score=1}}
+	|date=January 27, 2017 - 18:35 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv
+	|hltv=2307544
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=ct|t1t=2|t1ct=14|t2t=1|t2ct=3
+		|stats=40991|vod=https://www.youtube.com/watch?v=5S9qSsX-UWM}}
+	|map2={{Map|map=Cache|finished=true
+		|t1firstside=t|t1t=6|t1ct=6|t2t=7|t2ct=9
+		|stats=40992|vod=https://www.youtube.com/watch?v=5S9qSsX-UWM?t=55m11s}}
+	|map3={{Map|map=Cobblestone|finished=true
+		|t1firstside=t|t1t=3|t1ct=13|t2t=1|t2ct=12
+		|stats=40993|vod=https://www.youtube.com/watch?v=5S9qSsX-UWM?t=2h5m38s}}
+}}
+|R1M4={{Match
+	|opponent1={{TeamOpponent|faze|score=1}}|opponent2={{TeamOpponent|sk|score=2}}
+	|date=January 28, 2017 - 10:00 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv
+	|hltv=2307545
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=12|t1ct=4|t2t=4|t2ct=3
+		|stats=41000|vod=https://www.youtube.com/watch?v=_aMNRtNmc3k}}
+	|map2={{Map|map=Train|finished=true
+		|t1firstside=ct|t1t=0|t1ct=3|t2t=12|t2ct=4
+		|stats=41004|vod=https://www.youtube.com/watch?v=_aMNRtNmc3k?t=1h2m2s}}
+	|map3={{Map|map=Overpass|finished=true
+		|t1firstside=t|t1t=5|t1ct=0|t2t=6|t2ct=10
+		|stats=41007|vod=https://www.youtube.com/watch?v=_aMNRtNmc3k?t=1h47m56s}}
+}}
+
+<!-- Semifinals -->
+|R2M1={{Match
+	|opponent1={{TeamOpponent|astralis|score=2}}|opponent2={{TeamOpponent|fnatic|score=0}}
+	|date=January 28, 2017 - 13:40 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv
+	|hltv=2307546
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=6|t1ct=9|t2t=6|t2ct=9
+		|o1t1firstside=t|o1t1t=3|o1t1ct=1|o1t2t=1|o1t2ct=0
+		|stats=41009|vod=https://www.youtube.com/watch?v=dQ0Bmy0jVhA?t=1m30s}}
+	|map2={{Map|map=Nuke|finished=true
+		|t1firstside=t|t1t=12|t1ct=4|t2t=2|t2ct=3
+		|stats=41011|vod=https://www.youtube.com/watch?v=dQ0Bmy0jVhA?t=1h38m25s}}
+	|map3={{Map|map=Dust II|finished=skip}}
+}}
+|R2M2={{Match
+	|opponent1={{TeamOpponent|vp|score=2}}|opponent2={{TeamOpponent|sk|score=0}}
+	|date=January 28, 2017 - 17:00 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv
+	|hltv=2307547
+	|map1={{Map|map=Train|finished=true
+		|t1firstside=ct|t1t=5|t1ct=10|t2t=5|t2ct=10
+		|o1t1firstside=t|o1t1t=1|o1t1ct=3|o1t2t=0|o1t2ct=2
+		|stats=41012|vod=https://www.youtube.com/watch?v=ib81VeiDCy8}}
+	|map2={{Map|map=Cobblestone|finished=true
+		|t1firstside=t|t1t=6|t1ct=10|t2t=5|t2ct=9
+		|stats=41014|vod=https://www.youtube.com/watch?v=ib81VeiDCy8?t=1h39m55s}}
+	|map3={{Map|map=Overpass|finished=skip}}
+}}
+
+<!-- Grand Final -->
+|R3M1={{Match
+	|opponent1={{TeamOpponent|astralis|score=2}}|opponent2={{TeamOpponent|vp|score=1}}
+	|date=January 29, 2017 - 10:00 {{Abbr/EST}}|finished=true
+	|stream=eleaguetv
+	|hltv=2307548
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=6|t1ct=6|t2t=9|t2ct=7
+		|stats=41021|vod=https://www.youtube.com/watch?v=eyJ669JsqvA?t=56m45s}}
+	|map2={{Map|map=Overpass|finished=true
+		|t1firstside=t|t1t=9|t1ct=7|t2t=8|t2ct=6
+		|stats=41023|vod=https://www.youtube.com/watch?v=eyJ669JsqvA?t=2h16m35s}}
+	|map3={{Map|map=Train|finished=true
+		|t1firstside=ct|t1t=10|t1ct=6|t2t=9|t2ct=5
+		|stats=41025|vod=https://www.youtube.com/watch?v=eyJ669JsqvA?t=3h49m6s}}
+}}
+}}
+
+==Additional Content==
+<div>
+===Streams===
+*{{Flag|usuk}} [https://www.twitch.tv/eleaguetv ELEAGUE TV (Twitch)]
+*{{Flag|usuk}} [https://gaming.youtube.com/eleague ELEAGUE TV (YouTube)]
+*{{Flag|ru}} [https://www.twitch.tv/starladder5 StarLadderTV]
+*{{Flag|de}} [https://www.twitch.tv/99damage 99Damage]
+*{{Flag|fr}} [https://www.twitch.tv/ogamingcs O'GamingTV]
+*{{Flag|hu}} [https://www.twitch.tv/spilertv SpílerTV]
+*{{Flag|cn}} [http://www.huomao.com/channel/CSGO HuomaoTV]
+
+===Previews===
+*  {{ExternalMediaLink
+|date=2017-01-18
+|link=https://www.hltv.org/news/19644-el-major-preview-the-underdogs
+|title=EL Major preview: The Underdogs
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=preview
+}}
+*  {{ExternalMediaLink
+|date=2017-01-19
+|link=https://www.hltv.org/news/19650-el-major-preview-the-mid-tier
+|title=EL Major preview: The Mid-tier
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=preview
+}}
+*  {{ExternalMediaLink
+|date=2017-01-20
+|link=https://www.hltv.org/news/19657-el-major-preview-the-favourites
+|title=EL Major preview: The Favourites
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=preview
+}}
+*  {{ExternalMediaLink
+|date=2017-01-20
+|link=https://www.hltv.org/news/19658-eleague-major-rookies
+|title=ELEAGUE Major rookies
+|by=LucasAM
+|of=HLTV
+|type=preview
+}}
+*  {{ExternalMediaLink
+|date=2017-01-21
+|link=https://www.hltv.org/news/19665-eleague-major-veterans
+|title=ELEAGUE Major: Veterans
+|by=Professeur
+|of=HLTV
+|type=preview
+}}
+*  {{ExternalMediaLink
+|date=2017-01-22
+|link=https://www.hltv.org/news/19668-eleague-major-viewers-guide
+|title=ELEAGUE Major viewer's guide
+|by=Benja
+|of=HLTV
+|type=preview
+}}
+*  {{ExternalMediaLink
+|date=2017-01-27
+|link=https://www.hltv.org/news/19742-eleague-major-playoffs-preview
+|title=ELEAGUE Major playoffs preview
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=preview
+}}
+<!--
+*  {{ExternalMediaLink
+|date=
+|link=
+|title=
+|by=
+|of=
+|type=
+}}
+-->
+
+===Conclusion===
+*  {{ExternalMediaLink
+|date=2017-01-31
+|link=https://www.hltv.org/news/19772/what-we-learned-from-eleague-major
+|title=What we learned from ELEAGUE Major
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=conclusion
+}}
+
+===Interviews===
+====HLTV====
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-01-20
+|link=https://www.hltv.org/news/19660-xyp9x-i-love-the-swiss-format
+|title=Xyp9x: "I love the Swiss format"
+|by=Sander
+|of=HLTV
+|player=Xyp9x
+|type=interview
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2017-01-22
+|link=https://www.hltv.org/news/19672-hobbit-we-prepared-for-everyone
+|title=HObbit: "We prepared for everyone"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=HObbit
+|type=interview
+}}
+* {{TeamIcon|g2e}} {{ExternalMediaLink
+|date=2017-01-22
+|link=https://www.hltv.org/news/19675-shox-faze-can-do-pretty-well-here
+|title=shox: "FaZe can do pretty well here"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=shox
+|type=interview
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2017-01-22
+|link=https://www.hltv.org/news/19676-fox-we-played-12-14-hours-a-day
+|title=fox: "We played 12-14 hours a day"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Fox (Portuguese player)
+|type=interview
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2017-01-22
+|link=https://www.hltv.org/news/19679-snax-its-always-close-vs-optic
+|title=Snax: "It's always close vs. OpTic"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Snax
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2017-01-22
+|link=https://www.hltv.org/news/19681-s1mple-hope-to-show-beautiful-cs
+|title=s1mple: "Hope to show beautiful CS"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=s1mple
+|type=interview
+}}
+* {{TeamIcon|godsent}} {{ExternalMediaLink
+|date=2017-01-22
+|link=https://www.youtube.com/watch?v=Y8Mo7tsMko0
+|title=pronax: "I'm happy it went to Train"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=pronax
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2017-01-22
+|link=https://www.youtube.com/watch?v=ADpOdiZ8VrY
+|title=kioShiMa: "Everyone's happy with their roles"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=kioShiMa
+|type=interview
+}}
+* {{TeamIcon|nv}} {{ExternalMediaLink
+|date=2017-01-23
+|link=https://www.hltv.org/news/19683-apex-it-was-hard-after-jdms-1v5
+|title=apEX: "It was hard after jdm's 1v5"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=apEX
+|type=interview
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2017-01-23
+|link=https://www.youtube.com/watch?v=2HFmfMEkhJo
+|title=chrisJ: "Confident about our map pool"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=chrisJ
+|type=interview
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2017-01-23
+|link=https://www.hltv.org/news/19695-fallen-gonna-fight-as-hard-as-we-can
+|title=FalleN: "Gonna fight as hard as we can"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=FalleN
+|type=interview
+}}
+* {{TeamIcon|liquid}} {{ExternalMediaLink
+|date=2017-01-23
+|link=https://www.youtube.com/watch?v=QhfwpzshyXU
+|title=Hiko: "It doesn't feel like we won <nowiki>[</nowiki>vs. FlipSid3<nowiki>]</nowiki>"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Hiko
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2017-01-23
+|link=https://www.hltv.org/news/19699-dennis-yolo-teams-will-go-far
+|title=dennis: "<nowiki>[</nowiki>YOLO teams<nowiki>]</nowiki> will go far"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=dennis
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-01-23
+|link=https://www.youtube.com/watch?v=ajdAUD11sVY
+|title=device: "It's important for us to start well"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=dev1ce
+|type=interview
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2017-01-24
+|link=https://www.hltv.org/news/19705-pasha-hope-gambit-will-be-nervous
+|title=pasha: "Hope Gambit will be nervous"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=pasha
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2017-01-24
+|link=https://www.hltv.org/news/19707-olofmeister-didnt-expect-dust2
+|title=olofmeister: "Didn't expect Dust2"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=olofmeister
+|type=interview
+}}
+* {{TeamIcon|north}} {{ExternalMediaLink
+|date=2017-01-24
+|link=https://www.youtube.com/watch?v=i4geIL9QCPI
+|title=MSL: "We had a great bootcamp"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=MSL
+|type=interview
+}}
+* {{TeamIcon|optic}} {{ExternalMediaLink
+|date=2017-01-24
+|link=https://www.youtube.com/watch?v=D0os2cqHyy4
+|title=RUSH: "Our preparation was limited"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=RUSH
+|type=interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2017-01-25
+|link=https://www.hltv.org/news/19716-guardian-came-with-only-one-goal
+|title=GuardiaN: "Came with only one goal"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=GuardiaN
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2017-01-25
+|link=https://www.hltv.org/news/19719-karrigan-allus-1v2-was-key
+|title=karrigan: "allu's 1v2 was key"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=karrigan
+|type=interview
+}}
+* {{TeamIcon|north}} {{ExternalMediaLink
+|date=2017-01-25
+|link=https://www.hltv.org/news/19725-k0nfig-we-didnt-expect-much-vs-g2
+|title=k0nfig: "We didn't expect much vs G2"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=k0nfig
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2017-01-25
+|link=https://www.hltv.org/news/19728-disco-doplan-we-can-beat-everyone
+|title=disco doplan: "We can beat everyone"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=disco_doplan
+|type=interview
+}}
+* {{TeamIcon|godsent}} {{ExternalMediaLink
+|date=2017-01-25
+|link=https://www.hltv.org/news/19730-znajder-id-like-to-beat-pimp
+|title=znajder: "I'd like to beat <nowiki>[</nowiki>...<nowiki>]</nowiki> Pimp"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=znajder
+|type=interview
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2017-01-25
+|link=https://www.hltv.org/news/19732-taco-we-studied-astralis-a-lot
+|title=TACO: "We studied Astralis a lot"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=TACO
+|type=interview
+}}
+* {{TeamIcon|north}} {{ExternalMediaLink
+|date=2017-01-26
+|link=https://www.hltv.org/news/19735-cajunb-k0nfigs-knife-helped-economy
+|title=cajunb: k0nfig's knife helped economy
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=cajunb
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2017-01-26
+|link=https://www.hltv.org/news/19737-rain-knew-nv-would-play-pug-style
+|title=rain: "Knew nV would play pug-style"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=rain
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-01-26
+|link=https://www.hltv.org/news/19739-dupreeh-i-dont-fear-navi-at-all
+|title=dupreeh: "I don't fear Na`Vi at all"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=dupreeh
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2017-01-26
+|link=https://www.hltv.org/news/19743-kioshima-happy-to-face-sk
+|title=kioShiMa: "Happy to face SK"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=kioShiMa
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2017-01-27
+|link=https://www.hltv.org/news/19746-disco-doplan-we-have-what-it-takes
+|title=disco doplan: "We have what it takes"
+|by=LucasAM
+|of=HLTV
+|player=disco_doplan
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-01-27
+|link=https://www.hltv.org/news/19749-gla1ve-we-didnt-prepare-mirage
+|title=gla1ve: "We didn't prepare Mirage" 
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=gla1ve
+|type=interview
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2017-01-27
+|link=https://www.youtube.com/watch?v=tUighUhSzMQ
+|title=olofmeister: "Astralis clear favourites" 
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=olofmeister
+|type=interview
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2017-01-28
+|link=https://www.hltv.org/news/19755-taz-faze-always-a-hard-opponent
+|title=TaZ: "FaZe always a hard opponent"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=TaZ
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-01-29
+|link=https://www.hltv.org/news/19761-astralis-the-job-isnt-done
+|title=Astralis: "The job isn't done"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-01-29
+|link=https://www.youtube.com/watch?v=rQsNi4WtG-E
+|title=Kjaerbye: "We never gave up"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Kjaerbye
+|type=interview
+}}
+
+====Fragbite====
+* {{TeamIcon|g2e}} {{ExternalMediaLink
+|date=2017-01-22
+|link=http://fragbite.se/fragtv/video/3037/bodyy-om-majorn-franska-svenska-shufflen-och-swissformatet
+|title=bodyy about the major, the french & swedish shuffle and the swiss format
+|by=Ding1
+|of=Fragbite
+|player=bodyy
+|type=interview
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2017-01-22
+|link=http://fragbite.se/fragtv/video/3038/neo-astralis-plays-really-good-counter-strike
+|title=NEO: "Astralis plays really good Counter-Strike"
+|by=Ding1
+|of=Fragbite
+|player=NEO
+|type=interview
+}}
+* {{TeamIcon|godsent}} {{ExternalMediaLink
+|date=2017-01-23
+|link=http://fragbite.se/fragtv/video/3040/lekr0-i-wanna-face-sk-i-think-they-are-the-top-one-contender
+|title=Lekr0: "I wanna face SK, I think they are the top one contender"
+|by=Ding1
+|of=Fragbite
+|player=Lekr0
+|type=interview
+}}
+* {{TeamIcon|envyus}} {{ExternalMediaLink
+|date=2017-01-23
+|link=http://fragbite.se/fragtv/video/3042/kennys-we-are-not-at-our-best-at-the-moment
+|title=kennyS: "We are not at our best at the moment"
+|by=Ding1
+|of=Fragbite
+|player=kennyS
+|type=interview
+}}
+* {{TeamIcon|csgo}} {{ExternalMediaLink
+|date=2017-01-23
+|link=http://fragbite.se/fragtv/video/3045/30-questions-with-duncan-thorin-shields
+|title=30 questions with Duncan "Thorin" Shields
+|by=Ding1
+|of=Fragbite
+|player=Thorin
+|type=interview
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2017-01-24
+|link=http://fragbite.se/fragtv/video/3050/fox-im-gonna-be-a-dad-so-my-plans-for-the-future-is-to-play-in-europe
+|title=Fox: "I’m gonna be a dad so my plans for the future is to play in Europe"
+|by=Ding1
+|of=Fragbite
+|player=Fox (Portuguese player)
+|type=interview
+}}
+* {{TeamIcon|liquid}} {{ExternalMediaLink
+|date=2017-01-24
+|link=http://fragbite.se/fragtv/video/3048/jdm-om-eleagues-regler-i-dont-think-that-it-bandanan-is-anything-close-similar-to-having-a-hat-or-beanie
+|title=JDM on ELEAGUE rules: "I don’t think that it <nowiki>[</nowiki>bandana<nowiki>]</nowiki> is anything close similar to having a hat or beanie"
+|by=Ding1
+|of=Fragbite
+|player=jdm64
+|type=interview
+}}
+* {{TeamIcon|godsent}} {{ExternalMediaLink
+|date=2017-01-24
+|link=http://fragbite.se/fragtv/video/3051/pronax-om-rykterna-even-if-there-would-be-some-truth-in-it-contracts-wouldnt-be-cheap-to-buy-out
+|title=Pronax on rumors: "Even if there would be some truth in it, contracts wouldn’t be cheap to buy out"
+|by=Ding1
+|of=Fragbite
+|player=pronax
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2017-01-24
+|link=http://fragbite.se/fragtv/video/3053/disco-doplan-om-att-bara-ha-spelat-cs-i-3-ar-it-went-so-fast
+|title=disco doplan on playing CS:GO for only 3 years: "It went so fast."
+|by=Ding1
+|of=Fragbite
+|player=disco_doplan
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-01-25
+|link=http://fragbite.se/fragtv/video/3056/gla1ve-i-think-sk-navi-are-the-best-teams-here-right-now-with-us-of-course
+|title=gla1ve: "I think SK & Na´Vi are the best teams here right now, with us of course"
+|by=Ding1
+|of=Fragbite
+|player=gla1ve
+|type=interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2017-01-25
+|link=http://fragbite.se/fragtv/video/3057/karrigan-i-think-elige-has-proven-himself-as-the-best-na-player-by-far
+|title=Karrigan: "I think Elige has proven himself as the best NA player by far"
+|by=Ding1
+|of=Fragbite
+|player=karrigan
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2017-01-25
+|link=https://fragbite.se/cs/video/3058/olofm-i-have-a-feeling-that-we-can-beat-anybody
+|title=olofm: "I have a feeling that we can beat anybody"
+|by=Ding1
+|of=Fragbite
+|player=olofmeister
+|type=interview
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2017-01-26
+|link=http://fragbite.se/fragtv/video/3060/zeus-om-att-vara-underdogs-i-think-that-it-actually-was-our-strength
+|title=Zeus on being underdog: ”I think that it actually was our strength”
+|by=Ding1
+|of=Fragbite
+|player=Zeus
+|type=interview
+}}
+* {{TeamIcon|north}} {{ExternalMediaLink
+|date=2017-01-26
+|link=http://fragbite.se/fragtv/video/3061/magisk-om-k0nfigs-kniv-i-was-yelling-kill-him-kill-him
+|title=Magisk on k0nfig's knife: "I was yelling KILL HIM KILL HIM"
+|by=Ding1
+|of=Fragbite
+|player=Magisk
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-01-27
+|link=http://fragbite.se/fragtv/video/3062/dupreeh-we-are-actually-peaking-at-playoffs
+|title=dupreeh: "We are actually peaking at playoffs"
+|by=Ding1
+|of=Fragbite
+|player=dupreeh
+|type=interview
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2017-01-28
+|link=http://fragbite.se/fragtv/video/3064/twist-ive-learned-so-much-from-olof-dennis-they-have-been-hard-on-me-but-its-for-the-best
+|title=twist: I've learned so much from olof & dennis, they have been hard on me but it's for the best"
+|by=Ding1
+|of=Fragbite
+|player=twist
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-01-29
+|link=http://fragbite.se/fragtv/video/3065/xyp9x-virtus-is-just-legendary-it-will-be-a-harder-match
+|title=Xyp9x: "Virtus is just legendary, it will be a harder match"
+|by=Ding1
+|of=Fragbite
+|player=Xyp9x
+|type=interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-01-30
+|link=http://fragbite.se/fragtv/video/3068/zonic-these-two-additions-gla1ve-the-sport-psychologist-have-been-the-best-thing-that-could-have-happened-to-the-team
+|title=zonic: "These two additions <nowiki>[</nowiki>gla1ve & the sport psychologist<nowiki>]</nowiki> have been the best thing that could have happened to the team"
+|by=Ding1
+|of=Fragbite
+|player=zonic
+|type=interview
+}}
+
+====Other====
+*{{TeamIcon|HR}}{{ExternalMediaLink
+|date=2017-01-21
+|link=https://www.playzone.cz/cs/clanek/styko-nas-ciel-je-postupit-medzi-top8
+|title=STYKO: Náš cieľ je postúpiť medzi TOP8
+|trans_title=STYKO: Our goal is to advance to the TOP8
+|language=cz
+|by=MrKenny
+|of=PLAYzone
+|player=STYKO
+|type=interview
+}}
+
+===Videos and Photos===
+====Galleries====
+=====HLTV=====
+*{{ExternalMediaLink
+|date=2017-01-22
+|link=https://www.hltv.org/gallery/9975/eleague-major-2017-day-1
+|title=ELEAGUE Major 2017 - Day 1
+|by=HLTV
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2017-01-23
+|link=https://www.hltv.org/gallery/9987/eleague-major-2017-day-2
+|title=ELEAGUE Major 2017 - Day 2
+|by=HLTV
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2017-01-24
+|link=https://www.hltv.org/gallery/10001/eleague-major-2017-day-3
+|title=ELEAGUE Major 2017 - Day 3
+|by=HLTV
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2017-01-25
+|link=https://www.hltv.org/gallery/10012/eleague-major-2017-day-4
+|title=ELEAGUE Major 2017 - Day 4
+|by=HLTV
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2017-01-27
+|link=https://www.hltv.org/gallery/10035/eleague-major-2017-day-5
+|title=ELEAGUE Major 2017 - Day 5
+|by=HLTV
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2017-01-28
+|link=https://www.hltv.org/gallery/10047/eleague-major-2017-day-6
+|title=ELEAGUE Major 2017 - Day 6
+|by=HLTV
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2017-01-29
+|link=https://www.hltv.org/gallery/10061/eleague-major-2017-day-7
+|title=ELEAGUE Major 2017 - Day 7
+|by=HLTV
+|type=gallery
+}}
+
+=====ELEAGUE=====
+*{{ExternalMediaLink
+|date=2017-01-19
+|link=https://www.eleague.com/major-2017/gallery/media-day1
+|title=ELEAGUE Major - Media Day 1
+|by=ELEAGUE
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2017-01-20
+|link=https://www.eleague.com/major-2017/gallery/media-day2
+|title=ELEAGUE Major - Media Day 2
+|by=ELEAGUE
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2017-01-22
+|link=https://www.eleague.com/major-2017/gallery/day1
+|title=ELEAGUE Major - Day 1
+|by=ELEAGUE
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2017-01-23
+|link=https://www.eleague.com/major-2017/gallery/day2
+|title=ELEAGUE Major - Day 2
+|by=ELEAGUE
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2017-01-24
+|link=https://www.eleague.com/major-2017/gallery/day3
+|title=ELEAGUE Major - Day 3
+|by=ELEAGUE
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2017-01-25
+|link=https://www.eleague.com/major-2017/gallery/day4
+|title=ELEAGUE Major - Day 4
+|by=ELEAGUE
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2017-01-27
+|link=https://www.eleague.com/major-2017/gallery/quarterfinals
+|title=ELEAGUE Major - Quarterfinals
+|by=ELEAGUE
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2017-01-28
+|link=https://www.eleague.com/major-2017/gallery/semifinals
+|title=ELEAGUE Major - Semifinals
+|by=ELEAGUE
+|type=gallery
+}}
+*{{ExternalMediaLink
+|date=2017-01-29
+|link=https://www.eleague.com/major-2017/gallery/finals
+|title=ELEAGUE Major - Grand Final
+|by=ELEAGUE
+|type=gallery
+}}
+
+=====Fragbite=====
+*{{ExternalMediaLink
+|date=2017-01-22
+|link=http://fragbite.se/cs/gallery/10798/eleague-major-2017
+|title=Eleague Major 2017
+|by=Fragbite
+|type=gallery
+}}
+
+====Highlights====
+=====HLTV.org=====
+* {{TeamIcon|fnc}} {{TeamIcon|g2e}} {{ExternalMediaLink
+|date=2017-01-22
+|link=https://www.youtube.com/watch?v=VNeo0jIOazo
+|title=twist and shox
+|by=proutounz
+|of=HLTV
+|player=twist
+|player2=shox
+|type=highlight
+}}
+* {{TeamIcon|optic}} {{ExternalMediaLink
+|date=2017-01-22
+|link=https://www.youtube.com/watch?v=gvm0A5esqgY
+|title=RUSH vs. Virtus.pro
+|by=MAKKU
+|of=HLTV
+|player=RUSH 
+|type=highlight
+}}
+* {{TeamIcon|liquid}} {{ExternalMediaLink
+|date=2017-01-22
+|link=https://www.youtube.com/watch?v=tMYnB7X8MZ8
+|title=jdm64 vs. EnVyUs
+|by=proutounz
+|of=HLTV
+|player=jdm64
+|type=highlight
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2017-01-23
+|link=https://www.youtube.com/watch?v=Bt8ZZezZhoI
+|title=NiKo vs. HellRaisers
+|by=proutounz
+|of=HLTV
+|player=NiKo 
+|type=highlight
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2017-01-24
+|link=https://www.youtube.com/watch?v=cH5xOJOu22c
+|title=dennis vs. North
+|by=MAKKU
+|of=HLTV
+|player=dennis 
+|type=highlight
+}}
+* {{TeamIcon|north}} {{ExternalMediaLink
+|date=2017-01-24
+|link=https://www.youtube.com/watch?v=eks9oEYqs3s
+|title=cajunb vs. fnatic
+|by=MAKKU
+|of=HLTV
+|player=cajunb 
+|type=highlight
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2017-01-25
+|link=https://www.youtube.com/watch?v=9VgVyz5_v7k
+|title=coldzera vs. FaZe
+|by=ERROR
+|of=HLTV
+|player=coldzera 
+|type=highlight
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-01-25
+|link=https://www.youtube.com/watch?v=9K6e1-ig5Io
+|title=gla1ve vs. G2
+|by=MAKKU
+|of=HLTV
+|player=gla1ve
+|type=highlight
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2017-01-25
+|link=https://www.youtube.com/watch?v=895gS6Cgk7A
+|title=bodyy vs. Virtus.pro
+|by=proutounz
+|of=HLTV
+|player=bodyy 
+|type=highlight
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2017-01-25
+|link=https://www.youtube.com/watch?v=O6XA8ocCa3Y
+|title=TaZ vs. Gambit
+|by=proutounz
+|of=HLTV
+|player=TaZ 
+|type=highlight
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2017-01-27
+|link=https://www.youtube.com/watch?v=ZfJVGCmjyig
+|title=KRIMZ vs. mousesports
+|by=Tobin
+|of=HLTV
+|player=KRIMZ 
+|type=highlight
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-01-27
+|link=https://www.youtube.com/watch?v=R2wKGi2Qbb4
+|title=device vs. Liquid
+|by=proutounz
+|of=HLTV
+|player=device 
+|type=highlight
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-01-27
+|link=https://www.youtube.com/watch?v=l947-9Igkds
+|title=device vs. Natus Vincere
+|by=proutounz
+|of=HLTV
+|player=device 
+|type=highlight
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2017-01-27
+|link=https://www.youtube.com/watch?v=i6yYQUM8b9g
+|title=Pimp vs. FaZe
+|by=ERROR
+|of=HLTV
+|player=Pimp  
+|type=highlight
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2017-01-27
+|link=https://www.youtube.com/watch?v=tS0xvHXKsr4
+|title=pashaBiceps vs. North
+|by=proutounz
+|of=HLTV
+|player=pasha
+|type=highlight
+}}
+* {{TeamIcon|north}} {{ExternalMediaLink
+|date=2017-01-27
+|link=https://www.youtube.com/watch?v=i_GGJho0D88
+|title=Magisk vs. Virtus.pro
+|by=MAKKU
+|of=HLTV
+|player=Magisk 
+|type=highlight
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2017-01-28
+|link=https://www.youtube.com/watch?v=ELUWS24opBE
+|title=kioShiMa vs. SK
+|by=proutounz
+|of=HLTV
+|player=kioShiMa
+|type=highlight
+}}
+* {{TeamIcon|eleague}} {{ExternalMediaLink
+|date=2017-01-29
+|link=https://www.youtube.com/watch?v=69dsT_u4wRg
+|title=ELEAGUE Major Grand Final opening show
+|by=
+|of=HLTV
+|player=
+|type=highlight
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-02-05
+|link=https://www.youtube.com/watch?v=uce7hTE94PM
+|title=Markus "Kjaerbye" Kjærbye - HLTV MVP by ZOWIE of ELEAGUE Major
+|by=MAKKU
+|of=HLTV
+|player=Kjaerbye
+|type=highlight
+}}
+
+=====Fragbite=====
+* {{TeamIcon|optic}} {{ExternalMediaLink
+|date=2017-01-22
+|link=http://fragbite.se/fragtv/video/3039/highlight-rush-vs-virtuspro
+|title=RUSH vs. Virtus.Pro
+|by=LINUSJ-
+|of=Fragbite
+|player=RUSH
+|type=highlight
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2017-01-23
+|link=http://fragbite.se/fragtv/video/3043/highlight-niko-vs-hellraisers
+|title=NiKo vs. HellRaisers
+|by=SammYw0w
+|of=Fragbite
+|player=NiKo 
+|type=highlight
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2017-01-23
+|link=http://fragbite.se/fragtv/video/3044/highlight-coldzera-vs-faze
+|title=coldzera vs. FaZe
+|by=SammYw0w
+|of=Fragbite
+|player=coldzera
+|type=highlight
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2017-01-23
+|link=http://fragbite.se/fragtv/video/3046/highlight-dennis-vs-north
+|title=dennis vs. North
+|by=flippoz
+|of=Fragbite
+|player=dennis
+|type=highlight
+}}
+* {{TeamIcon|north}} {{ExternalMediaLink
+|date=2017-01-23
+|link=http://fragbite.se/fragtv/video/3047/highlight-cajunb-vs-fnatic
+|title=cajunb vs. fnatic
+|by=flippoz
+|of=Fragbite
+|player=cajunb
+|type=highlight
+}}
+* {{TeamIcon|g2e}} {{ExternalMediaLink
+|date=2017-01-24
+|link=http://fragbite.se/fragtv/video/3052/highlight-bodyy-vs-virtuspro 
+|title=bodyy vs. Virtus.Pro
+|by=LINUSJ-
+|of=Fragbite
+|player=bodyy
+|type=highlight
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2017-01-24
+|link=http://fragbite.se/fragtv/video/3055/highlight-krimz-vs-mousesports
+|title=KRiMZ vs. mousesports
+|by=SammYw0w
+|of=Fragbite
+|player=KRiMZ
+|type=highlight
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2017-01-24
+|link=http://fragbite.se/fragtv/video/3054/highlight-niko-vs-fnatic
+|title=NiKo vs. fnatic
+|by=SammYw0w
+|of=Fragbite
+|player=NiKo 
+|type=highlight
+}}
+* {{TeamIcon|godsent}} {{ExternalMediaLink
+|date=2017-01-25
+|link=http://fragbite.se/fragtv/video/3059/highlight-znajder-vs-optic
+|title=znajder vs. OpTic
+|by=flippoz
+|of=Fragbite
+|player=znajder
+|type=highlight
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2017-01-27
+|link=http://fragbite.se/fragtv/video/3063/highlight-dev1ce-vs-navi
+|title=dev1ce vs. Na'Vi
+|by=SammYw0w
+|of=Fragbite
+|player=dev1ce
+|type=highlight
+}}
+
+=====Defining moments=====
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2017-01-24
+|link=https://www.youtube.com/watch?v=tzjZu5vufEs
+|title=Defining moments with FalleN - SK vs. FaZe - ELEAGUE Major
+|by=
+|of=HLTV
+|player=FalleN 
+|type=miscellaneous
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2017-01-26
+|link=https://www.youtube.com/watch?v=UKqMOnc4hqw
+|title=Defining moments with jdm64 - Liquid vs. EnVyUs - ELEAGUE Major
+|by=
+|of=HLTV
+|player=jdm64 
+|type=miscellaneous
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2017-01-26
+|link=https://www.youtube.com/watch?v=SvViy6LmloE
+|title=Defining moments with Hiko - Liquid vs. FlipSid3 - ELEAGUE Major
+|by=
+|of=HLTV
+|player=Hiko 
+|type=miscellaneous
+}}
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2017-01-28
+|link=https://www.youtube.com/watch?v=NbjG0Fg-Jeo
+|title=Defining moments with TACO - SK vs. Astralis - ELEAGUE Major
+|by=
+|of=HLTV
+|player=TACO 
+|type=miscellaneous
+}}
+
+====Player Spotlights====
+* {{TeamIcon|sk}} {{ExternalMediaLink
+|date=2017-01-23
+|link=https://www.youtube.com/watch?v=tXoC5ljb7HY
+|title=ELEAGUE - Player Profile - Coldzera - SK Gaming
+|by=Valve
+|of=
+|player=coldzera
+|type=playerspotlight 
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2017-01-24
+|link=https://www.youtube.com/watch?v=H8oxRH8vcGQ
+|title=ELEAGUE - Player Profile - Zeus - Gambit eSports
+|by=Valve
+|of=
+|player=Zeus
+|type=playerspotlight 
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2017-01-24
+|link=https://www.youtube.com/watch?v=vv84KG6PsXc
+|title=ELEAGUE - Player Profile - s1mple - Natus Vincere
+|by=Valve
+|of=
+|player=s1mple
+|type=playerspotlight 
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2017-01-28
+|link=https://www.youtube.com/watch?v=UAiU9MO2aVg
+|title=ELEAGUE - Player Profile - NEO - Virtus.pro
+|by=Valve
+|of=
+|player=NEO
+|type=playerspotlight 
+}}
+
+===Other Coverage===
+* {{Flag|usuk}} [https://www.hltv.org/?pageid=357&eventid=2471 HLTV.org]
+* {{Flag|usuk}} [http://www.gosugamers.net/counterstrike/events/605-eleague-major GosuGamers.net]
+* {{Flag|fr}} [http://www.vakarm.net/coverage/ELEAGUE-Major/338 VaKarM.net]
+* {{Flag|de}} [https://csgo.99damage.de/de/coverages/13653-eleague-major 99Damage.de]
+* {{Flag|se}} [http://fragbite.se/cs/tournament/11405/eleague-major-2017 Fragbite.se]
+* {{Flag|br}} [http://www.sitecs.net/cobertura-eleague-major-2017.htm/ SITECS.net]
+* {{Flag|br}} [https://tecnohardclan.com/eleague-atlanta-major-2017/ TecnoHardClan.com]
+* {{Flag|ru}} [https://starladder.com/ru/el_major/ Starladder.com]
+* {{Flag|cn}} [http://www.5eplay.com/event/eleague-major 5EPlay.com]
+* {{Flag|hu}} [http://esport1.hu/news/eleague Esport1.hu]
+</div>
+
+
+===Country Representation===
+{| class="sortable wikitable" style="text-align:left;"
+!class="unsortable"|#
+! Country/Region
+! #P
+! ΔPrev. Major
+!class="unsortable"| [[Majors/players|Players]]
+|-
+| 1
+| {{Flag|dk}} [[:Category:Denmark|Denmark]]
+| 12
+| +2
+|[[Pimp]], [[device]], [[dupreeh]], [[Xyp9x]], [[Kjaerbye]], [[gla1ve]], [[aizy]], [[karrigan]], [[MSL]], [[k0nfig]], [[cajunb]], [[Magisk]]
+|-
+| 2
+| {{Flag|fr}} [[:Category:France|France]]
+| 10
+| 0
+| [[kioShiMa]], [[Happy]], [[NBK-]], [[kennyS]], [[apEX]], [[SIXER]], [[shox]], [[RpK]], [[SmithZz]], [[bodyy]]
+|-
+| 2
+| {{Flag|se}} [[:Category:Sweden|Sweden]]
+| 10
+| -1
+| [[olofmeister]], [[dennis]], [[KRIMZ]], [[twist]], [[disco doplan]], [[pronax]], [[znajder]], [[flusha]], [[JW]], [[Lekr0]]
+|-
+| 4
+| {{Flag|ua}} [[:Category:Ukraine|Ukraine]]
+| 7
+| +1
+| [[Edward]], [[s1mple]], [[Zeus (Ukrainian player)|Zeus]], [[B1ad3]], [[markeloff]], [[bondik]], [[ANGE1]]
+|-
+| 5
+| {{Flag|us}} [[:Category:USA|USA]]
+| 6
+| -3
+| [[nitr0]], [[EliGE]], [[Hiko]], [[jdm64]], [[RUSH]], [[tarik]]
+|-
+| 6
+| {{Flag|pl}} [[:Category:Poland|Poland]]
+| 5
+| 0
+| [[TaZ]], [[NEO]], [[pashaBiceps]], [[Snax]], [[byali]]
+|-
+| 6
+| {{Flag|ru}} [[:Category:Russia|Russia]]
+| 5
+| -1
+| [[seized]], [[flamie]], [[Dosia]], [[WorldEdit]], [[electronic]]
+|-
+| 8
+| {{Flag|br}} [[:Category:Brazil|Brazil]]
+| 4
+| -1
+| [[FalleN]], [[fer]], [[coldzera]], [[TACO]]
+|-
+| 9
+| {{Flag|kz}} [[:Category:Kazakhstan|Kazakhstan]]
+| 3
+| +1
+| [[AdreN (Kazakh player)|AdreN]], [[mou]], [[HObbit]] 
+|-
+| 9
+| {{Flag|sk}} [[:Category:Slovakia|Slovakia]]
+| 3
+| +2
+| [[GuardiaN]], [[STYKO]], [[Zero]]
+|-
+| 11
+| {{Flag|ca}} [[:Category:Canada|Canada]]
+| 2
+| -1
+| [[NAF]], [[stanislaw]]
+|-
+| 11
+| {{Flag|fi}} [[:Category:Finland|Finland]]
+| 2
+| +1
+| [[allu]], [[wayLander]]
+|-
+| 11
+| {{Flag|de}} [[:Category:Germany|Germany]]
+| 2
+| -1
+| [[denis]], [[Spiidi]]
+|-
+| 11
+| {{Flag|no}} [[:Category:Norway|Norway]]
+| 2
+| -1
+| [[rain]], [[RUBINO]]
+|-
+| 11
+| {{Flag|es}} [[:Category:Spain|Spain]]
+| 2
+| +1
+| [[loWel]], [[mixwell]]
+|-
+| 16
+| {{Flag|be}} [[:Category:Belgium|Belgium]]
+| 1
+| 0
+| [[ScreaM (Belgian player)|ScreaM]]
+|-
+| 16
+| {{Flag|ba}} [[:Category:Bosnia_and_Herzegovina|Bosnia & Herzegovina]]
+| 1
+| 0
+| [[NiKo]]
+|-
+| 16
+| {{Flag|hu}} [[:Category:Hungary|Hungary]]
+| 1
+| +1
+| [[DeadFox]]
+|-
+| 16
+| {{Flag|nl}} [[:Category:Netherlands|Netherlands]]
+| 1
+| 0
+| [[chrisJ]]
+|-
+| 16
+| {{Flag|pt}} [[:Category:Portugal|Portugal]]
+| 1
+| 0
+| [[fox (Portuguese player)|fox]]
+|-
+|}
+
+==References==
+{{Reflist}}

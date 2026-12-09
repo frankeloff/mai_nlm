@@ -1,0 +1,129 @@
+{{Liquipedia links/M80}}
+{{Person Tabs|team=1}}
+{{Infobox team
+|name=M80
+|image=M80 2023 allmode.png
+|location=United States
+|region=North America
+|ceo={{Flag|us}} Marco Mereu
+|founders={{Flag|us}} Marco Mereu<br>{{Flag|us}} Nate Schanker
+|igl={{Flag|de}} [[s1n]]
+|coaches={{Flag|gb}} [[dephh]]<br>{{Flag|ro}} [[Munstur]]
+|analysts=
+|manager={{Flag|us}} Jack Vopat
+|csgo=y
+|cs2=y
+|website=https://www.m80.gg
+|instagram=m80gg_
+|twitter=M80gg
+|twitch=M80gg
+|youtube=@m80gg
+|esea=
+|faceit=a4e6474b-eb6a-4edd-a845-c7ce00bea0ed
+|privsteam=
+|created={{Org}}: 2022-12-08<br>{{CSGO}}: 2023-07-15
+|disbanded=
+}}
+
+
+'''M80''' is an [[:category:United_States|American]] esports organization.
+
+==Timeline==
+{{Tabs dynamic
+|name1=2023
+|name2=2024
+|name3=2025
+|name4=2026
+|This=4
+
+|content1=
+* July 15th - '''M80''' enter ''[[Counter-Strike: Global Offensive]]'' by signing a roster consisting of [[Swisher]], [[reck]], [[WolfY]], [[malbsMd]], and [[maNkz]], with the latter two being acquired from [[LOS + oNe]] and [[ECSTATIC]], respectively. Additionally, [[dephh]] is appointed as coach. <ref name="M80 CS">{{cite web|url=https://twitter.com/M80gg/status/1680276092609785857|title=NA Counter Strike has never looked better|date=2023-07-15|author='''M80'''}}</ref>
+* November 11th - '''M80''' part ways with [[WolfY]]. <ref name="-wolfy">{{cite web|url=https://twitter.com/M80gg/status/1723577904703869408|title=Thank you @IWolfyCS|date=2023-11-11|author='''M80'''}}</ref>
+* November 13th - '''M80''' acquire [[slaxz-]] from [[ALTERNATE aTTaX]]. <ref name="+slaxz-">{{cite web|url=https://twitter.com/M80gg/status/1724157311222944242|title=Welcome the newest addition to M80 Counter-Strike, @slaxzcs!|date=2023-11-13|author='''M80'''}}</ref>
+
+|content2=
+* January 28th - [[maNkz]] steps down from the active lineup due to personal reasons. <ref name="maNkz inactive">{{cite web|url=https://twitter.com/m80gg/status/1751621244720480482|title=M80 Counter-Strike Update|date=2024-01-28|author='''M80'''}}</ref>
+* February 29th - '''M80''' sign [[stamina]] as an analyst. <ref name="+stamina">{{cite web|url=https://twitter.com/M80gg/status/1763343936834138170|title=We are also excited to announce @stamjna will be supporting the team as an analyst through the RMR, IEM Chengdu, and EPL|date=2024-02-29|author='''M80'''}}</ref>
+* March 26th - '''M80''' acquire [[s1n]] from [[BIG]]. <ref name="+s1n">{{cite web|url=https://twitter.com/M80gg/status/1772672672616366175|title=We haven’t had an IGL in a while|date=2024-03-26|author='''M80'''}}</ref>
+* June 18th - '''M80''' part ways with [[malbsMd]] after he is acquired by an undisclosed organization, later revealed to be [[G2 Esports]]. <ref name="-malbsMd">{{cite web|url=https://twitter.com/m80gg/status/1803124426323665126|title=Don't cry because it's over. Smile because it happened|date=2024-06-18|author='''M80'''}}</ref>
+* June 25th - [[stamina]] steps down from '''M80'''. <ref name="-stamina">{{cite web|url=https://x.com/stamjna/status/1805635531218231737|title=As of today I am no longer with @M80gg|date=2024-06-25|author=[[stamina]]}}</ref>
+* July 9th - '''M80''' sign [[Lake]]. <ref name="m80 lake">{{cite web|url=https://x.com/M80gg/status/1810766096624144460|title=A young star is born|date=2024-07-09|author='''M80'''}}</ref>
+
+|content3=
+* May 7th - '''M80''' release [[maNkz]]. <ref name="-maNkz">{{cite web|url=https://x.com/mankzCS/status/1920177481224454491|title=Hello everyone!|date=2025-05-07|author=[[maNkz]]}}</ref>
+* July 7th - '''M80''' bench [[reck]] and acquire [[HexT]] from [[NRG]] as his replacement. <ref name="reck bench">{{cite web|url=https://x.com/M80gg/status/1942227434818212234|title=a 2 year long journey|date=2025-07-07|author='''M80'''}}</ref><ref name="+HexT">{{cite web|url=https://x.com/M80gg/status/1942282669267591304|title=we just got even louder|date=2025-07-07|author='''M80'''}}</ref>
+* August 15th - [[reck]] is acquired by [[SportsBetExpert]]. <ref name="-reck">{{cite web|url=https://x.com/SBETeam/status/1956491602794349027|title=SPORTS BET EXPERT CS2 IS HONORED AND THRILLED TO ANNOUNCE THE PICKUP OF @RECKFTP|date=2025-08-15|author=[[SportsBetExpert]]}}</ref>
+* December 15th - '''M80''' release [[HexT]] upon the expiration of his contract. <ref name="-HexT">{{cite web|url=https://x.com/M80gg/status/2000632125637427557|title=With the expiration of his contract we want to thank @HexTCSGO for being a part of M80|date=2025-12-15|author='''M80'''}}</ref>
+* December 16th - '''M80''' acquire [[JBa]] from [[Wildcard]]. <ref name="+JBa">{{cite web|url=https://x.com/M80gg/status/2000989438835319227|title=welcome @JBafps to M80!|date=2025-12-16|author='''M80'''}}</ref>
+
+|content4=
+* June 10th - '''M80''' sign [[Munstur]] as an analyst. <ref name="+munstur analyst">{{inside source|source=Munstur}}</ref>
+* August 11th - '''M80''' promote [[Munstur]] to an assistant coach role. <ref name="+munstur">{{cite web|url=https://x.com/M80gg/status/2087193879543988603|title=the last piece to our CS2 puzzle|date=2026-08-11|author='''M80'''}}</ref>
+}}
+
+==Player Roster==
+===Active===
+{{Squad|status=active
+|{{Person|flag=us|id=Swisher|name=Michael Schmid|joindate=2023-07-15 <ref name="M80 CS"/>}}
+|{{Person|flag=de|id=slaxz-|name=Fritz Dietrich|joindate=2023-11-13 <ref name="+slaxz-"/>}}
+|{{Person|flag=de|id=s1n|name=Elias Stein|igl=y|joindate=2024-03-26 <ref name="+s1n"/>}}
+|{{Person|flag=us|id=Lake|name=Mason Sanderson|joindate=2024-07-09 <ref name="m80 lake"/>}}
+|{{Person|flag=us|id=JBa|name=Joshua Barutt|joindate=2025-12-16 <ref name="+JBa"/>}}
+|{{Person|flag=gb|id=dephh|name=Rory Jackson|role=Coach|joindate=2023-07-15 <ref name="M80 CS"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=ca|id=HexT|name=Jadan Postma|joindate=2025-07-07 <ref name="+HexT"/>|leavedate=2025-12-15 <ref name="-HexT"/>|newteam=wildcard}}
+|{{Person|flag=us|id=reck|name=Ethan Serrano|joindate=2023-07-15 <ref name="M80 CS"/>|inactivedate=2025-07-07 <ref name="reck bench"/>|leavedate=2025-08-15 <ref name="-reck"/>|newteam=sportsbetexpert}}
+|{{Person|flag=dk|id=maNkz|name=Marcus Kjeldsen|igl=y|joindate=2023-07-15 <ref name="M80 CS"/>|inactivedate=2024-01-28 <ref name="maNkz inactive"/>|leavedate=2025-05-07 <ref name="-maNkz"/>|newteam=ecstatic|newrole=Trial Coach}}
+|{{Person|flag=gt|id=malbsMd|name=Mario Samayoa|joindate=2023-07-15 <ref name="M80 CS"/>|leavedate=2024-06-18 <ref name="-malbsMd"/>|newteam=G2}}
+|{{Person|flag=us|id=WolfY|name=Adam Andersson|joindate=2023-07-15 <ref name="M80 CS"/> |leavedate=2023-11-11 <ref name="-wolfy"/>|newteam=BOSS}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=ro|id=Munstur|team=m80|role=Coach|name=Luca Ioanițiu|forflag=uk|for=dephh|forname=Rory Jackson|tournament={{LeagueIconSmall/custom|Logitech G icon allmode.png|link=Logitech G Play Connect/2026}} [[Logitech G Play Connect/2026|Logitech G Play Connect 2026]]}}
+{{Stand-in|flag=de|id=k1to|name=Nils Gruhne|for=reck|forflag=us|forname=Ethan Serrano|tournament={{LeagueIconSmall/custom|ICE Invitational 2025 allmode.png|link=ICE Invitational/2025}} [[ICE Invitational/2025|ICE Invitational 2025]]<br>{{LeagueIconSmall/custom|BLAST Bounty icon allmode.png|link=BLAST/Bounty/2025/Spring/Qualifier}} [[BLAST/Bounty/2025/Spring/Qualifier|BLAST Bounty Spring 2025: Closed Qualifier]] <ref>{{cite web|url=https://www.dust2.us/news/56667/breaking-m80-set-to-start-2025-with-german-stand-in-due-to-broken-leg|title=Breaking: M80 set to start 2025 with German stand-in due to broken leg|date=2025-01-05|author=[[Mnmzzz]]|publisher=[[Dust2.us]]}}</ref>}}
+{{Stand-in|flag=uk|id=dephh|name=Rory Jackson|team=m80 orig|tournament={{LeagueIconSmall/custom|PGL Major Copenhagen 2024 Americas RMR icon allmode.png|link=PGL/2024/Copenhagen/Americas}} [[PGL/2024/Copenhagen/Americas|PGL Major Copenhagen 2024: American RMR]] <ref name="maNkz inactive"/><br>{{LeagueIconSmall/iem}} [[Intel Extreme Masters/2024/Katowice|IEM Katowice 2024]] <ref name="maNkz inactive"/>}}
+{{Stand-in|flag=us|id=SyykoNT|name=Donald Muir|team=m80 orig|role=Coach|forflag=uk|for=dephh|forname=Rory Jackson|tournament={{LeagueIconSmall/iem}} [[Intel Extreme Masters/2024/Katowice|IEM Katowice 2024]] <ref name="maNkz inactive"/>}}
+{{Stand-in|flag=uk|id=dephh|name=Rory Jackson|team=m80 orig|for=maNkz|forflag=dk|forname=Marcus Kjeldsen|tournament={{LeagueIconSmall/esl}} [[ESL/Challenger/2023/Atlanta|ESL Challenger Atlanta 2023]] <ref>{{cite web|url=https://twitter.com/M80gg/status/1735660741775020080|title=M80 Counter-Strike Update|date=2023-12-15|author='''M80'''}}</ref>}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=us|id=Marco|name=Marco Mereu|role=Co-Founder, Co-Owner, {{abbr|CEO|Chief Executive Officer}}|joindate=2022-12-08 <ref name="M80">{{cite web|url=https://twitter.com/M80gg/status/1600913108524232705|title=Spike planted|date=2022-12-08|author='''M80'''}}</ref>}}
+|{{Person|flag=us|id=SyykoNT|link=valorant:SyykoNT|name=Donald Muir|role=Vice President of Esports|joindate=2023-06-15 <ref>{{cite web|url=https://twitter.com/M80gg/status/1669359117998366721|title=The Wick has arrived|date=2023-06-15|author='''M80'''}}</ref>}}
+|{{Person|id=Daniil Medvedev|name=Daniil Medvedev|link=wikipedia:Daniil Medvedev|flag=ru|role=Investor & Co-Owner|joindate=2023-11-10 <ref>{{cite web|url=https://twitter.com/M80gg/status/1722977359203053992|date=2023-11-10|title=We are thrilled to announce that @DaniilMedwed, Global tennis star and the current world No. 3, has joined the M80 ownership group!|author='''M80'''}}</ref>}}
+|{{Person|flag=us|id=M0nstr|name=Jack Vopat|role=Manager|joindate=2025-10-11 <ref>{{inside source|source=SyykoNT}}</ref>}}
+|{{Person|flag=ro|id=Munstur|name=Luca Ioanițiu|role=Assistant Coach|joindate=2023-07-15 <ref name="+munstur"/>}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=ro|id=Munstur|name=Luca Ioanițiu|role=Analyst|joindate=2026-06-10 <ref name="+munstur analyst"/>|leavedate=2023-07-15 <ref name="+munstur"/>|newteam=m80|newrole=Assistant Coach}}
+|{{Person|flag=us|id=Nate|link=Nate Schanker|name=Nate Schanker|role=Co-Founder, Co-Owner|joindate=2022-12-08 <ref name="M80"/>|leavedate=2024-11-15 <ref>{{cite web|url=https://x.com/nateschanker/status/1857590833077432473|title=Little update from me. I am stepping away from M80, an organization that has been incredibly special to me|date=2024-11-15|author=[[Nate Schanker]]}}</ref>|newteam=}}
+|{{Person|flag=us|id=stamina|name=Bobby Eitrem|role=Analyst|joindate=2024-02-29 <ref name="+stamina"/>|leavedate=2024-06-25 <ref name="-stamina"/>|newteam=undefined (American team)}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=true
+|name1=Achievements|content1={{Team achievements table|team=M80}}
+|name2=Recent Matches|content2={{Team recent matches table|team=M80}}
+}}
+
+==Gallery==
+===Rosters===
+<gallery mode="packed-hover" heights="200px">
+M80 at Roman Imperium Cup VIII.jpg|M80 upon winning [[Roman Imperium Cup/8|Roman Imperium Cup VIII]]<br><small>From left to right:</small><br>[[Swisher]] · [[Lake]] · [[s1n]] · [[Munstur]] · [[slaxz-]] · [[JBa]]
+M80 at BLAST Open Fall 2025.jpg|M80 at [[BLAST/Open/2025/Fall|BLAST Open Fall 2025]]<br><small>From left to right:</small><br>[[HexT]] · [[Swisher]] · [[s1n]] · [[slaxz-]] · [[Lake]]
+M80 at Esports World Cup 2024.jpg|M80 at [[Esports World Cup/2024|Esports World Cup 2024]]<br><small>From left to right:</small><br>[[reck]] · [[Swisher]] · [[s1n]] · [[slaxz-]] · [[Lake]]
+</gallery>
+
+===Logos===
+{{TeamLogoGallery}}
+
+==References==
+{{Reflist}}
+<br>
+{{Team roster}}

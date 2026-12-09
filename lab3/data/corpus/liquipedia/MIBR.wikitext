@@ -1,0 +1,335 @@
+{{Liquipedia links/MIBR}}
+{{for|the original Counter-Strike team|mibr (Counter-Strike team)}}
+{{Tabs static
+|name1={{Team|mibr}}
+|name2={{Team|los}}
+|This=1
+}}
+{{Tabs static
+|name1={{Team|mibr}}
+|name2={{Team|mibr academy}}
+|name3={{Team|mibr female}}
+|This=1
+}}
+{{Person Tabs|team=1}}
+{{Infobox team
+|name=MIBR
+|image=MIBR 2018 lightmode.png
+|imagedark=MIBR 2018 darkmode.png
+|location=Brazil
+|region=sa
+|founders=
+|ceo={{Flag|br}} Roberta Coelho
+|manager={{Flag|br}} Augusto Nobre
+|igl={{Flag|se}} [[LNZ]]
+|coaches={{Flag|rs}} [[LETN1]]<br>{{Flag|br}} [[nak]]<br>{{Flag|br}} [[righi]]
+|analysts={{Flag|br}} [[nak]]
+|csgo=y
+|cs2=y
+|website=https://www.mibr.gg
+|twitter=mibr
+|facebook=mibrteam
+|instagram=mibrteam
+|youtube=c/mibr
+|twitch=mibrteam
+|faceit=36fa610b-2675-4a12-9886-69b3df90ed87
+|esea=8774414
+|gamersclub=291748
+|created={{Org}}: 2018-06-07<br>{{CSGO}}: 2018-06-23
+|disbanded=
+}}
+
+
+'''MIBR''' (also known as '''Made in Brazil''') is a [[:Category:Brazil|Brazilian]] professional esports organization owned by Spun Media.
+
+==Timeline==
+{{Tabs dynamic
+|name1=2018
+|name2=2019
+|name3=2020
+|name4=2021
+|name5=2022
+|name6=2023
+|name7=2024
+|name8=2025
+|name9=2026
+|This=9
+
+|content1=
+* June 7th - The '''MIBR''' brand is revived by [[Immortals]]. <ref>{{cite web|url=https://www.hltv.org/n/23872|title=Made in Brazil confirm return|date=2018-06-07|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+* June 23rd - '''MIBR''' acquire the roster of [[SK Gaming]] consisting of [[FalleN]], [[fer]], [[coldzera]], [[boltz]], [[Stewie2K]], and [[Swani]], the latter as an analyst. <ref name="SK">{{cite web|url=http://www.mibr.gg/post/immortals-acquires-iconic-brazilian-esports-brand-mibr|title=IMMORTALS ACQUIRES ICONIC BRAZILIAN ESPORTS BRAND MIBR|date=2018-06-23|author='''MIBR'''}}</ref><ref name="Swani">{{cite web|url=https://twitter.com/mibr_Swani/status/1010621147401072642|title=Thrilled to announce that I will be moving over to @mibr with the boys|date=2018-06-23|author=[[Swani]]}}</ref>
+* July 14th - '''MIBR''' bench [[boltz]] and sign [[tarik]] as his replacement. <ref name="tarik">{{cite web|url=https://www.mibr.gg/post/mibr-welcomes-tarik-tarik-celik|title=MIBR WELCOMES TARIK “TARIK” CELIK|date=2018-07-14|publisher='''MIBR'''}}</ref>
+* July 15th - '''MIBR''' parts ways with [[Swani]]. <ref name="-Swani">{{cite web|url=http://www.twitlonger.com/show/n_1sqjirh|title=Time for another chapter - leaving mibr and seeking new opportunities|date=2018-07-15|author=[[Swani]]}}</ref>
+* August 1st - '''MIBR''' sign [[YNk]] as coach. <ref name="YNk">{{cite web|url=https://www.mibr.gg/post/janko-ynk-paunovic-named-head-coach-of-mibr|title=JANKO “YNK” PAUNOVIC NAMED HEAD COACH OF MIBR|date=2018-08-01|publisher='''MIBR'''}}</ref>
+* November 30th - '''MIBR''' release [[boltz]]. <ref name="-boltz">{{cite web|url=https://www.mibr.gg/post/mibr-roster-transaction|date=2018-11-30|title=MIBR ROSTER TRANSACTION|publisher='''MIBR'''}}</ref>
+* December 21st - '''MIBR''' and [[Team Liquid]] trade [[Stewie2K]] for [[TACO]] and [[zews]] as [[YNk]] is benched. <ref name="+TACO">{{cite web|archiveurl=http://web.archive.org/web/20181221190931/https://twitter.com/mibr/status/1076190569284677632|archivedate=2018-12-21|url=https://twitter.com/mibr/status/1076190569284677632|title=Today we wish @Stewie the best of luck in Liquid and welcome back to the family @TACOCS & @zews!|date=2018-12-21|author='''MIBR'''}}</ref>
+* December 31st - '''MIBR''' release [[YNk]] following the expiration of his contract. <ref name="-YNk">{{cite web|url=https://twitter.com/YNk/status/1082366395474677763|title=My contract with Made in Brazil expired as of January 1st and I'm super excited to join @fazeclan as their new coach!|date=2019-01-07|author=[[YNk]]}}</ref>
+
+|content2=
+* January 12th - '''MIBR''' bench [[tarik]] and acquire [[felps]] from [[INTZ eSports]] as his replacement. <ref name="felps">{{cite web|url=https://twitter.com/mibr/status/1084132911320723456|title=The missing piece, welcome back home @felperaa!|date=2019-01-12|author='''MIBR'''}}</ref>
+* February 28th - [[tarik]] is acquired by [[NRG Esports]]. <ref name="-tarik">{{cite web|url=https://twitter.com/NRGgg/status/1101167466800140288|title=Welcome, Major Champion, @tarik to #NRGCSGO!|date=2019-02-28|author=[[NRG Esports]]}}</ref> 
+* June 25th - '''MIBR''' and [[Luminosity Gaming]] trade [[felps]] for [[LUCAS1]] on loan. <ref name="LUCAS">{{cite web|url=https://twitter.com/Luminosity/status/1143730937668296704|date=2019-06-25|title=CSGO ROSTER UPDATE|author=[[Luminosity Gaming]]}}</ref>
+* July 12th - '''MIBR''' bench [[coldzera]]. <ref name="cold bench">{{cite web|url=https://www.twitlonger.com/show/n_1squplb|date=2019-07-12|title=STATEMENT REGARDING MIBR AND PLANS FOR THE FUTURE|author=[[zews]]}}</ref>
+* September 5th - '''MIBR''' acquire [[kNgV-]] from [[INTZ eSports]]. <ref name="+kNg">{{cite web|url=https://twitter.com/mibr/status/1169740940254355456|date=2019-09-05|title=We have found our 5th, welcome to the MIBR family @kngvito|author='''MIBR'''}}</ref>
+* September 12th - '''MIBR''' sign [[LUCAS1]] on permanent basis as [[Luminosity Gaming]] release their team. <ref name="-LG">{{cite web|url=https://www.hltv.org/n/27854|date=2019-09-12|title=Official: Luminosity release roster|publisher=[[HLTV]]|author=[[Professeur]]}}</ref>
+* September 25th - [[coldzera]] is acquired by [[FaZe Clan]]. <ref name="-cold">{{cite web|url=https://twitter.com/FaZeClan/status/1177056138103283712|title=We have an Announcement to make..|date=2019-09-25|author=[[FaZe Clan]]}}</ref>
+* December 11th - '''MIBR''' part ways with [[LUCAS1]] and acquire [[meyern]] from [[Sharks Esports]] as his replacement. <ref name="-LUCAS">{{cite web|url=https://twitter.com/mibr/status/1204901224367017985|title=Today we say goodbye to the QueOta ambassador @LUCAS1 , thank you for all the friendship and hype!|date=2019-12-11|author='''MIBR'''}}</ref><ref name="meyern">{{cite web|url=https://twitter.com/mibr/status/1204914068718440448|title=Welcome to the MIBR family @nachomeyern|date=2019-12-11|author='''MIBR'''}}</ref>
+
+|content3=
+* January 6th - '''MIBR''' loan [[felps]] to [[Team oNe eSports]]. <ref name="felpsT1">{{cite web|url=https://www.hltv.org/n/28778|title=TeamOne confirm loan deal for felps|date=2020-01-06|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+* January 31st - [[felps]] returns to '''MIBR'''<nowiki>'</nowiki>s bench as his loan to [[Team oNe eSports]] is terminated. <ref name="felps-T1">{{cite web|url=https://www.hltv.org/n/28949|title=felps returns to MIBR bench as TeamOne loan is terminated|date=2020-01-31|publisher=[[HLTV]]|author=[[Nohte]]}}</ref>
+* February 24th - '''MIBR''' loan [[felps]] to [[BOOM Esports]]. <ref name="felpsBOOM">{{cite web|url=https://www.hltv.org/n/29116|date=2020-02-24|title=BOOM announce signing of ex-INTZ roster|author=[[Professeur]]|publisher=[[HLTV]]}}</ref>
+* March 25th - '''MIBR''' part ways with [[zews]]; [[dead]] takes over the coaching role. <ref name="-zews">{{cite web|url=https://www.hltv.org/n/29331|date=2020-03-25|title=MIBR part ways with zews|author=[[Nohte]]|publisher=[[HLTV]]}}</ref>
+* May 19th - '''MIBR''' bench [[meyern]] and acquire [[trk]] from [[Team oNe eSports]] as his replacement. <ref name="meyern bench">{{cite web|url=https://twitter.com/mibr/status/1262812808103813122|date=2020-05-19|title=Today we move our "manito" @meyern to the bench, we appreciate all he's given to us and wish him the best of luck in the future!|author='''MIBR'''}}</ref><ref name="trk">{{cite web|url=https://twitter.com/mibr/status/1262816559967371268|date=2020-05-19|title=Welcome to the MIBR family @trkcsgo!|author='''MIBR'''}}</ref>
+* June 28th - [[meyern]] is acquired by [[9z Team]]. <ref name="-meyern">{{cite web|url=https://www.hltv.org/n/29916|title=meyern joins 9z|author=[[MIRAA]]|publisher=[[HLTV]]|date=2020-06-28}}</ref>
+* August 6th - [[felps]] is acquired by [[BOOM Esports]]. <ref name="-felps">{{cite web|url=https://twitter.com/felperaa/status/1291375073417408515|title=Sou oficialmente da @boomesportsid agora|trans_title=I'm officially @boomesportsid now|language={{Flag|br}} Portuguese|date=2020-08-06|author=[[felps]]}}</ref>
+* August 31st - '''MIBR''' suspend [[dead]] pending an investigation following his ban from [[ESL]] and [[DreamHack]]. <ref name="dead ban">{{cite web|url=https://twitter.com/mibr/status/1300538377092173824|title=Within the last hour we were made aware of allegations against our team manager Ricardo Sinigaglia violating competitive integrity of ESL One: Road to Rio|date=2020-08-31|author='''MIBR'''}}</ref>
+* September 13th - '''MIBR''' bench [[fer]], [[TACO]], and [[dead]]. Due to that, [[FalleN]] also requests to be benched from the lineup. <ref name="SK trio bench">{{cite web|url=https://twitter.com/mibr/status/1305234859036729345|title=Obrigado @fer, @TACOCS & @ricsini|language={{Flag|br}} Portuguese|trans_title=Thank you @fer, @TACOCS & @ricsini|date=2020-09-13|author='''MIBR'''}}</ref><ref name="FalleN bench">{{cite web|url=https://twitter.com/FalleNCS/status/1305302752176807943|title=It is not gameover!|date=2020-09-13|author=[[FalleN]]}}</ref>
+* October 21st - '''MIBR''' sign [[cogu]] as the team's coach and manager. <ref name="+cogu">{{cite web|url=https://youtu.be/wQ_KscOFhGs|title=BEM-VINDO DE VOLTA, LENDA!|language={{Flag|br}} Portuguese|trans_title=WELCOME BACK, LEGEND!|date=2020-10-21|author='''MIBR'''}}</ref>
+* October 23rd - '''MIBR''' sign [[LUCAS1]], and acquire [[leo_drk]] and [[v$m]] on loan from [[Sharks Esports]] and [[DETONA Gaming]], respectively, until the end of the year. <ref name="MIBR 2020">{{cite web|url=https://twitter.com/mibr/status/1319727190188183552|title=Toda história tem um recomeço|language={{Flag|br}} Portuguese|trans_title=Every story has a new beginning|date=2020-10-23|author='''MIBR'''}}</ref>
+* October 28th - '''MIBR''' release [[dead]]. <ref name="-dead">{{cite web|url=https://twitter.com/ricsini/status/1321495426818736129|title=Today I am officially released from IGC/MIBR contract and obligations, and I would also like to inform that I am working on a new project with 6 other people, starting January|date=2020-10-28|author=[[dead]]}}</ref>
+* December 1st - '''MIBR''' release [[fer]] following the expiration of his contract. <ref name="-fer">{{cite web|url=https://globoesporte.globo.com/esports/csgo/noticia/csgo-sem-contrato-com-a-mibr-fer-treina-com-a-boom.ghtml|title=CS:GO: sem contrato com a MIBR, fer treina com a BOOM|trans_title=CS:GO: without a contract with MIBR, fer trains with BOOM|language={{Flag|br}} Portuguese|date=2020-12-01|author=[[Roque Marques]]|publisher=[[Globo Esporte]]}}</ref>
+* December 31st - '''MIBR''' part ways with [[cogu]], [[LUCAS1]], [[v$m]] and [[leo_drk]] as their contracts and loans expire. <ref name="-cogu">{{cite web|url=https://twitter.com/cogucs/status/1346590506537656324|title=Família, minhas atividades pelo @mibr estão encerradas|trans_title=Family, my activities on @mibr have ended|language={{Flag|br}} Portuguese|date=2021-01-05|author=[[cogu]]}}</ref><ref name="-vSm">{{cite web|url=https://twitter.com/vsmzin/status/1346609003158253572|title=obrigado @mibr|trans_title=thanks @mibr|language={{Flag|br}} Portuguese|date=2021-01-05|author=[[v$m]]}}</ref><ref name="-LUCAS1">{{cite web|url=https://twitter.com/LUCAS1/status/1346611833407500292|title=Não é bait|trans_title=Not bait|language={{Flag|br}} Portuguese|date=2021-01-05|author=[[LUCAS1]]}}</ref><ref name="-leo">{{cite web|url=https://twitter.com/leo_drunky/status/1346594526689980419|title=*Vídeo produzido durante meu empréstimo ao MIBR durante os meses de Outubro, Novembro e Dezembro de 2020|trans_title=*Video produced during my loan to MIBR during October, November and December of 2020|language={{Flag|br}} Portuguese|date=2021-01-05|author=[[leo_drk]]}}</ref>
+
+|content4=
+* January 8th - '''MIBR''' bench [[kNgV-]] and [[trk]] by mutual agreement. Additionally, they release [[TACO]] following the expiration of his contract. <ref name="kNg bench">{{cite web|url=https://twitter.com/kngvito/status/1347591850824257539|title=KNG/MIBR|date=2021-01-05|author=[[kNgV-]]}}</ref><ref name="trk bench">{{cite web|url=https://twitter.com/trkcsgo/status/1347627131216556033|title=COMUNICADO|trans_title=COMMUNICATION|language={{Flag|br}} Portuguese|date=2021-01-08|author=[[trkcsgo]]}}</ref><ref name="-TACO">{{cite web|url=https://twitter.com/TACOCS/status/1347605126396207104|title=A propósito essa semana consegui minha saída do contrato com a última org (muito obrigado @GuedesGroup por tudo) e tô READY pra assinar com a próxima!|trans_title=By the way this week I managed to get out of the contract with the last org (thank you very much @GuedesGroup for everything) and I'm READY to sign with the next one!|language={{Flag|br}} Portuguese|date=2021-01-08|author=[[TACO]]}}</ref>
+* January 9th - [[FalleN]] is acquired by [[Team Liquid]]. <ref name="-FalleN">{{cite web|url=https://twitter.com/TeamLiquidCS/status/1347966366737985539|title=A man who needs no intro|date=2021-01-09|author=[[Team Liquid]]}}</ref>
+* January 14th - '''MIBR''' sign [[nak]] as the team's strategic coach and a content creator. <ref name="nakano">{{cite web|url=https://twitter.com/mibr/status/1349831154581598209|title=nak has joined the server|date=2021-01-14|author='''MIBR'''}}</ref>
+* January 15th - '''MIBR''' sign [[danoco]] and acquire the roster of [[BOOM Esports]] consisting of [[boltz]], [[shz]], [[chelo]], [[yel]], and [[Apoka]] as coach. <ref name="MIBR 2021">{{cite web|url=https://twitter.com/mibr/status/1350095441619279874|title=2021. Contra todos|trans_title=2021. Against the world|language={{Flag|br}} Portuguese|date=2021-01-15|author='''MIBR'''}}</ref>
+* March 30th - '''MIBR''' acquire [[exit]] from [[Sharks Esports]]. <ref name="+exit">{{cite web|url=https://twitter.com/mibr/status/1376912195129335811|title=Today we add our 6th, welcome @exitfps!|date=2021-03-30|author='''MIBR'''}}</ref>
+* May 1st - '''MIBR''' part ways with [[kNgV-]] and [[trk]]. <ref name="-kNg">{{cite web|url=https://twitter.com/kngvito/status/1388328883662082048|title=A partir de hoje não faço mais parte do @mibr. Amanhã eu tenho um plano!|trans_title=As of today I am no longer part of @mibr. Tomorrow I have a plan!|language={{Flag|br}} Portuguese|date=2021-05-01|author=[[kNgV-]]}}</ref><ref name="-trk">{{cite web|url=https://twitter.com/trkcsgo/status/1388329552389234689|title=A partir de hoje não faço mais parte do @mibr|trans_title=As of today I am no longer part of @mibr|language={{Flag|br}} Portuguese|date=2021-05-01|author=[[trk]]}}</ref>
+* May 26th - '''MIBR''' add [[bokor]] as a content creator as she retires from competitive ''[[Counter-Strike: Global Offensive]]'' and leaves [[MIBR Female]]. <ref name="bokor retires">{{cite web|url=https://twitter.com/mibr/status/1397660338951163904|title=Hoje anunciamos que a @gabibokor deixará o CS:GO competitivo mas continua com a gente como criadora de conteúdo!|trans_title=Today we announce that @gabibokor will leave CS:GO competitive scene, but she'll remain with us as a content creator!|language={{Flag|br}} Portuguese|date=2021-05-26|author='''MIBR'''}}</ref>
+* June 16th - '''MIBR''' part ways with [[danoco]]. <ref name="-danoco">{{cite web|url=https://twitter.com/mibr/status/1416152752993017863|title=O @danoco demonstrou interesse em poder encontrar outras oportunidades e fizemos o nosso melhor para que a sua vontade seja realizada!|trans_title=@danoco showed interest in being able to find other opportunities and we did our best to make his wish come true!|language={{Flag|br}} Portuguese|date=2021-07-16|author='''MIBR'''}}</ref>
+* October 6th - '''MIBR''' bench [[yel]] and [[shz]], and acquire [[WOOD7]] and [[Tuurtle]] from [[Bravos Gaming]]. <ref name="Bravos duo">{{cite web|url=https://twitter.com/mibr/status/1445883752706629634|title=Em clima de mudança, o @ale_apoka chega com um recado importante para vocês, família!|trans_title=In a mood of change, @ale_apoka arrives with an important message for you, family!|language={{Flag|br}} Portuguese|date=2021-10-06|author='''MIBR'''}}</ref>
+* October 18th - '''MIBR''' sign [[JOTA]]. <ref name="+JOTA">{{cite web|url=https://twitter.com/mibr/status/1450138439286853632|title=Hoje anunciamos o @jotafps!|trans_title=Today we announce @jotafps!|language={{Flag|br}} Portuguese|date=2021-10-18|author='''MIBR'''}}</ref>
+
+|content5=
+* January 15th - '''MIBR''' bench [[boltz]] as he joins [[Last Dance]]. <ref name="boltz bench">{{cite web|url=https://twitter.com/FalleNCS/status/1482425172699271177|title=CONVOCAÇÃO LAST DANCE!|trans_title=LAST DANCE ASSEMBLE!|language={{Flag|br}} Portuguese|date=2022-01-15|author=[[FalleN]]}}</ref>
+* January 21st -  '''MIBR''' part ways with [[Apoka]]. <ref name="-Apoka">{{cite web|url=https://twitter.com/mibr/status/1484586643394805760|title=Hoje nos despedimos do @ale_apoka|trans_title=Today we say goodbye to @ale_apoka|language={{Flag|br}} Portuguese|date=2022-01-21|author='''MIBR'''}}</ref>
+* February 9th -  '''MIBR''' part ways with [[yel]] and [[shz]]. <ref name="-yel -shz">{{cite web|url=https://twitter.com/mibr/status/1491487146816987153|title=Hoje nos despedimos de @gustavoyel e @shz4tw|trans_title=Today we say goodbye to @gustavoyel and @shz4tw|language={{Flag|br}} Portuguese|date=2022-02-09|author='''MIBR'''}}</ref>
+* February 11th - '''MIBR''' release [[boltz]]. <ref name="-boltz 2022">{{cite web|url=https://twitter.com/mibr/status/1492197239787167745|title=Hoje nos despedimos de um dos players que mais vestiu a nossa camisa no CSGO|trans_title=Today we say goodbye to one of the players who wore our shirt the most in CSGO.|language={{Flag|br}} Portuguese|date=2022-02-11|author='''MIBR'''}}</ref>
+* April 2nd - '''MIBR''' sign [[BIT]] as head coach. <ref name="bit coach">{{cite web|url=https://twitter.com/mibr/status/1510286069530566658|title=Seja bem-vindo de volta pra casa, @bit1!|trans_title=Welcome back home, @bit1!|language={{Flag|br}} Portuguese|date=2022-04-02|author='''MIBR'''}}</ref>
+* April 28th - '''MIBR''' part ways with [[bokor]] after she decides to compete again in ''[[Counter-Strike: Global Offensive]]''. <ref name="-bokor">{{cite web|url=https://twitter.com/mibr/status/1519821261391765505|title=Hoje nos despedimos da @gabibokor|trans_title=Today we say goodbye for @gabibokor|language={{Flag|br}} Portuguese|date=2022-04-28|author='''MIBR'''}}</ref>
+* May 18th - '''MIBR''' bench [[WOOD7]]. <ref name="WOOD7 bench">{{cite web|url=https://twitter.com/mibr/status/1527001079061176320|title=Hoje anunciamos que o @woodyfps foi movido ao banco de reservas e não fará mais parte da nossa lineup titular de CS:GO|trans_title=Today we announce that @woodyfps has been moved to the bench and will no longer be part of our CS:GO starting lineup|language={{Flag|br}} Portuguese|date=2022-05-18|author='''MIBR'''}} </ref>
+* May 19th - '''MIBR''' promote [[brnz4n]] from [[MIBR Academy]]. <ref name="+brnz4n">{{cite web|url=https://twitter.com/mibr/status/1527310990030688257|title=Do Academy para a line principal de CS:GO|trans_title=From Academy to Mainline CS:GO|language={{Flag|br}} Portuguese|date=2022-05-19|author='''MIBR'''}}</ref>
+* July 1st - '''MIBR''' release [[WOOD7]]. <ref name="-WOOD7">{{cite web|url=https://twitter.com/mibr/status/1543021635963273216|title=Hoje nos despedimos do @woodyfps|trans_title=Today we say goodbye to @woodyfps|language={{Flag|br}} Portuguese|date=2022-07-01|author='''MIBR'''}}</ref>
+* August 9th - '''MIBR''' part ways with [[chelo]]. <ref name="-chelo">{{cite web|url=https://twitter.com/mibr/status/1557026416910278658|title=Hoje é dia de dizer tchau pro @chelok1ng|trans_title=Today is the day to say goodbye to @chelok1ng|language={{Flag|br}} Portuguese|date=2022-08-09|author='''MIBR'''}}</ref>
+* August 10th - '''MIBR''' sign [[HEN1]]. <ref name="+HEN1">{{cite web|url=https://twitter.com/mibr/status/1557411200069148673|title=O homem agora é MIBR! Seja muito bem-vindo, @HEN1!|trans_title=The man is now MIBR! Be very welcome, @HEN1!|language={{Flag|br}} Portuguese|date=2022-08-10|author='''MIBR'''}} </ref>
+
+|content6=
+* January 13th - [[JOTA]] is acquired by [[Imperial Esports]]. <ref name="-JOTA">{{cite web|url=https://twitter.com/MIBR/status/1613929303309172736|title=Hoje nos despedimos e desejamos toda sorte do mundo! Nos veremos em breve no server, J!|trans_title=Today we say goodbye and wish you all the luck in the world! See you soon on the server, J!|language={{Flag|br}} Portuguese|date=2023-01-13|author='''MIBR'''}}</ref>
+* January 17th - '''MIBR''' promote [[insani]] from their [[MIBR Academy|academy team]], and sign [[tacitus]] as a second strategic coach. <ref name="+insani; +tacitus">{{cite web|url=https://twitter.com/MIBR/status/1615485530262626304|title=20 anos de uma "História Viva"|trans_title=20 years of a "Living History"|language={{Flag|br}} Portuguese|date=2023-01-17|author='''MIBR'''}}</ref>
+* May 31st - '''MIBR''' bench [[Tuurtle]]. <ref name="Tuurtle benched">{{cite web|url=https://twitter.com/MIBR/status/1663945936400420864|title=Hoje a gente anuncia que o @tuurtlecs foi movido ao banco de reservas|trans_title=Today we announce that @tuurtlecs has been moved to the bench|language={{Flag|br}} Portuguese|date=2023-05-31|author='''MIBR'''}}</ref>
+* June 27th - '''MIBR''' bench [[HEN1]]. <ref name="HEN1 benched">{{cite web|url=https://twitter.com/MIBR/status/1673753118356434944|title=Mais um update no #MIBRCSGO e hoje anunciamos que o @HEN1 foi movido ao banco de reservas|trans_title=One more update on #MIBRCSGO and today we announce that @HEN1 has been moved to the bench|language={{Flag|br}} Portuguese|date=2023-06-27|author='''MIBR'''}}</ref>
+* June 30th - '''MIBR''' acquire [[drop]] and [[saffee]] from [[FURIA Esports]]. <ref name="+drop +saffee">{{cite web|url=https://twitter.com/MIBR/status/1674847712120827904|title=Sejam bem-vindos à família, @dropcsgo_ e @saffeecsgo!|trans_title=Welcome to the family, @dropcsgo_ and @saffeecsgo!|language={{Flag|br}} Portuguese|date=2023-06-30|author='''MIBR'''}}</ref>
+* July 10th - [[HEN1]] is acquired by [[Imperial Esports]]. <ref name="-HEN1">{{cite web|url=https://twitter.com/MIBR/status/1678427652602970112|title=Ciclos se renovam e hoje nos despedimos oficialmente do @HEN1|trans_title=Cycles are renewed and today we officially say goodbye to @HEN1|language={{Flag|br}} Portuguese|date=2023-07-10|author='''MIBR'''}}</ref>
+* July 20th - [[Tuurtle]] is acquired by [[ODDIK]]. <ref name="-Tuurtle">{{cite web|url=https://twitter.com/ODDIKgg/status/1682133280513040387|title=Está na hora de escrever mais um capítulo da nossa história|trans_title=It's time to write another chapter of our history|language={{Flag|br}} Portuguese|date=2023-07-20|author=[[ODDIK]]}}</ref>
+
+|content7=
+* March 27th - '''MIBR''' part ways with [[tacitus]]. <ref name="-tacitus">{{cite web|url=https://twitter.com/MIBR/status/1773092634854101481|title=Hoje a gente se despede do @tacitusfps|trans_title=Today we say goodbye to @tacitusfps|language={{Flag|br}} Portuguese|date=2024-03-27|author='''MIBR'''}}</ref>
+* April 18th - '''MIBR''' promote [[nak]] to head coach while [[BIT]] takes over as the team's strategic coach. <ref name="nak head coach">{{cite web|url=https://twitter.com/MIBR/status/1781042515254145241|title=Hoje anunciamos oficialmente que o @nakfps é o novo Head Coach do #MIBRCS!|trans_title=Today we officially announce that @nakfps is the new Head Coach of #MIBRCS!|language={{Flag|br}} Portuguese|date=2024-04-18|author='''MIBR'''}}</ref>
+* September 24th - '''MIBR''' bench [[brnz4n]] and sign [[Lucaozy]] as his replacement. <ref name="brnz4n bench">{{cite web|url=https://bsky.app/profile/mibr.gg/post/3l4vwn4br6q2y|title=Comunicamos que a partir dessa semana, o player brnz4n será o sub do nosso time de CS principal|trans_title=As of this week, player brnz4n will be the sub of our main CS team|language={{Flag|br}} Portuguese|date=2024-09-24|author='''MIBR'''}}</ref><ref name="+lucaozy">{{cite web|url=https://bsky.app/profile/mibr.gg/post/3l4vvpnsnww2o|title=O MAIOR PLOT TWIST DA HISTÓRIA|trans_title=THE GREATEST PLOT TWIST IN HISTORY|language={{Flag|br}} Portuguese|date=2024-09-24|author='''MIBR'''}}</ref>
+
+|content8=
+* January 8th - '''MIBR''' move [[nak]] to an assistant coach and analyst position while [[BIT]] is promoted to head coach. <ref name="BIT nak role swap 25">{{cite web|url=https://www.dust2.com.br/noticias/56741/nak-deixa-comando-do-mibr-estaremos-muito-bem-servidos-com-o-bit|title=nak deixa comando do MIBR: "Estaremos muito bem servidos com o bit"|trans_title=nak leaves MIBR command: "We will be very well served with bit"|language={{Flag|br}} Portuguese|date=2025-01-08|author=[[gabrielpumba]]|publisher=[[Dust2.com.br]]}}</ref>
+* February 19th - '''MIBR''' bench [[drop]], part ways with [[BIT]], and reinstate [[brnz4n]] to the starting lineup. <ref name="drop bench">{{cite web|url=https://x.com/MIBR/status/1892318247216631942|title=Hoje anunciamos que por motivos pessoais e a pedido do jogador, o @dropcsof foi movido ao banco|trans_title=Today we announce that for personal reasons and at the player's request, @dropcsof has been moved to the bench|language={{Flag|br}} Portuguese|date=2025-02-19|author='''MIBR'''}}</ref><ref name="-BIT">{{cite web|url=https://x.com/MIBR/status/1892303394158551452|title=Hoje nos despedimos de uma lenda da nossa história|trans_title=Today we say goodbye to a legend of our history|language={{Flag|br}} Portuguese|date=2025-02-19|author='''MIBR'''}}</ref><ref name="brnz4n back">{{cite web|url=https://x.com/MIBR/status/1892333349210824723|title=@brnz4n volta ao time titular e já vai jogar a Pro League S21|trans_title=@brnz4n returns to the starting lineup and will play in the Pro League S21|language={{Flag|br}} Portuguese|date=2025-02-19|author='''MIBR'''}}</ref>
+* March 7th - [[drop]] is acquired by [[RED Canids]]. <ref name="-drop">{{cite web|url=https://x.com/mibr/status/1898014891262304648|title=Hoje se encerra oficialmente o ciclo do @dropcsof no MIBR|trans_title=Today officially ends @dropcsof's cycle at MIBR|language={{Flag|br}} Portuguese|date=2025-03-07|author='''MIBR'''}}</ref><ref>{{cite web|url=https://x.com/REDCanids/status/1898018665397993721|title=Ready to hunt|language={{Flag|br}} Portuguese|date=2025-03-07|author=[[RED Canids]]}}</ref>
+* March 13th - '''MIBR''' acquire [[jnt]] from [[FURIA Female]] as their new coach. Additionally, they promote [[texxas]] from their [[MIBR Academy|academy]] and [[MIBR Female|female]] teams as an assistant coach. <ref name="+jnt">{{cite web|url=https://x.com/MIBR/status/1900215280552337497|title=Anunciamos oficialmente o nosso novo coach do CS2, @fpsjnt|trans_title=We officially announce our new CS2 coach, @fpsjnt|language={{Flag|br}} Portuguese|date=2025-03-13|author='''MIBR'''}}</ref><ref name="+texxas">{{cite web|url=https://x.com/MIBR/status/1900222825438286058|title=O @texxascs foi oficialmente movido a Assistant Coach da nossa line de CS2|trans_title=@texxascs has officially been promoted to Assistant Coach for our CS2 lineup|language={{Flag|br}} Portuguese|date=2025-03-13|author='''MIBR'''}}</ref>
+* June 13th - '''MIBR''' bench [[Lucaozy]]. <ref name="lucaozy bench">{{cite web|url=https://x.com/MIBR/status/1933570228807741808|title=Update no #MIBRCS|trans_title=Update on #MIBRCS|language={{Flag|br}} Portuguese|date=2025-06-13|author='''MIBR'''}}</ref>
+* July 10th - [[Lucaozy]] is acquired by [[Fluxo]]. <ref name="-Lucaozy">{{cite web|url=https://x.com/fluxogg/status/1943454279005561112|title=Reforços para o segundo semestre garantidos!|trans_title=Reinforcements for the second half of the year guaranteed!|language={{Flag|br}} Portuguese|date=2025-07-10|author=[[Fluxo]]}}</ref>
+* July 14th - '''MIBR''' acquire [[nicks]] from [[Fluxo]]. <ref name="+nicks">{{cite web|url=https://twitter.com/MIBR/status/1674847712120827904|title=Hoje anunciamos a chegada do @nicksfps no time de CS2|trans_title=Today we announce the arrival of @nicksfps to the CS2 team|language={{Flag|br}} Portuguese|date=2025-07-14|author='''MIBR'''}}</ref>
+* August 25th - '''MIBR''' bench [[saffee]]. <ref name="saffee bench">{{cite web|url=https://x.com/MIBR/status/1960079746123128847|title=Hoje movemos o atleta @saffeecsgo ao banco do #MIBRCS|trans_title=Today we moved the athlete @saffeecsgo to the #MIBRCS bench|language={{Flag|br}} Portuguese|date=2025-08-25|author='''MIBR'''}}</ref>
+* August 26th - '''MIBR''' acquire [[kl1m]] on loan from [[G2 Ares]]. <ref name="kl1m loan">{{cite web|url=https://x.com/MIBR/status/1960389261443657742|title=Hoje apresentamos o nosso novo awper do #MIBRCS!|trans_title=Today we present our new awper for #MIBRCS!|language={{Flag|br}} Portuguese|date=2025-08-26|author='''MIBR'''}}</ref>
+* September 8th - '''MIBR''' bench [[nicks]] and acquire [[Qikert]] on loan from [[PARIVISION]]. <ref name="nicks bench">{{cite web|url=https://x.com/MIBR/status/1965114399041225156|title=O jogador @Nicksfps foi movido, hoje, ao banco do #MIBRCS|trans_title=Player @Nicksfps was moved to the #MIBRCS bench today|language={{Flag|br}} Portuguese|date=2025-09-08|author='''MIBR'''}}</ref><ref name="qikert loan">{{cite web|url=https://x.com/MIBR/status/1965129658405638419|title=Pra fechar a nossa line do #MIBRCS para essa reta final da temporada 2025, damos as boas-vindas ao @Qikert!|trans_title=To close our #MIBRCS lineup for this final stretch of the 2025 season, we welcome @Qikert!|language={{Flag|br}} Portuguese|date=2025-09-08|author='''MIBR'''}}</ref>
+* October 27th - '''MIBR''' release [[nicks]]. <ref name="-nicks">{{cite web|url=https://x.com/Nicksfps/status/1982905125124657586|title=Eu e o mibr entramos em comum acordo e rescindimos o contrato|trans_title=mibr and I reached a mutual agreement and terminated the contract|language={{Flag|br}} Portuguese|date=2025-10-27|author=[[nicks]]}}</ref>
+* November 22nd - '''MIBR''' part ways with [[texxas]]. <ref name="-texxas">{{cite web|url=https://x.com/MIBR/status/1992291990885802308|title=UPDATE NO #MIBRCS|trans_title=UPDATE IN #MIBRCS|language={{Flag|br}} Portuguese|date=2025-11-22|author='''MIBR'''}}</ref>
+* December 30th - '''MIBR''' part ways with [[jnt]]. <ref name="-jnt">{{cite web|url=https://x.com/MIBR/status/2006145779753173152|title=Hoje nos despedimos do @jntCS2|trans_title=Today we bid farewell to @jntCS2|language={{Flag|br}} Portuguese|date=2025-12-30|author='''MIBR'''}}</ref>
+
+|content9=
+* January 1st - '''MIBR''' part ways with [[Qikert]] following the termination of his loan to the team. <ref name="-qikert">{{cite web|url=https://x.com/Qikert/status/2006772122698535399|title=After the Major, there were a lot of thoughts|date=2026-01-01|author=[[Qikert]]}}</ref>
+* January 4th - '''MIBR''' part ways with [[exit]] upon the expiration of his contract. <ref name="-exit">{{cite web|url=https://x.com/exitfps/status/2007869946517127628|title=Após quase 5 anos, anuncio hoje que não permanecerei no MIBR em 2026|trans_title=After almost 5 years, I announce today that I will not remain with MIBR in 2026|language={{Flag|br}} Portuguese|date=2026-01-04|author=[[exit]]}}</ref>
+* January 12th - '''MIBR''' acquire [[LNZ]] and [[venomzera]] from [[HEROIC]] and [[RED Canids]], respectively. <ref name="+LNZ; +venomzera">{{cite web|url=https://x.com/MIBR/status/2010850282880573560|title=O MIBR JOGA|trans_title=MIBR PLAYS|language={{Flag|br}} Portuguese|date=2026-01-12|author='''MIBR'''}}</ref>
+* January 21st - '''MIBR''' sign [[LETN1]] as their new coach. <ref name="+LETN1">{{cite web|url=https://x.com/mibr/status/2013989969933615516|title=Hoje anunciamos a chegada do novo coach da nossa line de CS2, o @LETN1CS|trans_title=Today we announce the arrival of the new coach for our CS2 team, @LETN1CS|language={{Flag|br}} Portuguese|date=2026-01-21|author='''MIBR'''}}</ref>
+* April 22nd - [[saffee]] is acquired by [[paiN Gaming]]. <ref name="-saffee">{{cite web|url=https://x.com/MIBR/status/2047072960809460023|title=Obrigado, @saffeecsgo, você marcou nossa história no CS|trans_title=Thank you, @saffeecsgo, you made our history in CS|language={{Flag|br}} Portuguese|date=2026-04-22|author='''MIBR'''}}</ref>
+* June 26th - '''MIBR''' acquire [[nqz]] from [[paiN Gaming]] as [[kl1m]]'s loan ends and he returns to [[G2 Ares]]. <ref name="+nqz">{{cite web|url=https://x.com/MIBR/status/2070537578458370151|title=NQZ É DO MIBR!|trans_title=NQZ IS ON MIBR!|language={{Flag|br}} Portuguese|date=2026-06-26|author='''MIBR'''}}</ref><ref name="-kl1m">{{cite web|url=https://x.com/MIBR/status/2070507380433932320|title=UPDATE NO #MIBRCS|trans_title=UPDATE ON #MIBRCS|language={{Flag|br}} Portuguese|date=2026-06-26|author='''MIBR'''}}</ref>
+* August 25th - '''MIBR''' bench [[brnz4n]]. <ref name="brnz4n bench 2026">{{cite web|url=https://x.com/MIBR/status/2092265752887705944|title=Comunicamos oficialmente que o player @brnz4n foi movido ao banco|trans_title=We officially announce that player @brnz4n has been moved to the bench|language={{Flag|br}} Portuguese|date=2026-08-25|author='''MIBR'''}}</ref>
+* August 28th - '''MIBR''' sign [[tomaszin]] to complete their lineup. <ref name="+tomaszin">{{cite web|url=https://x.com/MIBR/status/2093443503590437194|title=TOMASZIN AGORA É MIBR!|trans_title=TOMASZIN IS NOW MIBR!|language={{Flag|br}} Portuguese|date=2026-08-28|author='''MIBR'''}}</ref>
+* October 13th - '''MIBR''' part ways with [[brnz4n]]. <ref name="brnz4n released">{{cite web|url=https://x.com/mibr/status/2110098248837054740|title=Do academy até os palcos internacionais, vc foi importante na nossa história desde a base|trans_title=From the academy to the international stages, you were important in our story from the very beginning|language={{Flag|br}} Portuguese|date=2026-10-13|author='''MIBR'''}}</ref>
+}}
+
+==Player Roster==
+{{tabs dynamic
+|name1={{GameNoLink/cs2}} CS2
+|name2={{GameNoLink/csgo}} CS:GO
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=br|id=insani|name=Felipe Yuji|joindate=2023-01-17 <ref name="+insani; +tacitus"/>}}
+|{{Person|flag=se|id=LNZ|igl=y|name=Linus Holtäng|joindate=2026-01-12 <ref name="+LNZ; +venomzera"/>}}
+|{{Person|flag=br|id=venomzera|name=Carlos Eduardo|joindate=2026-01-12 <ref name="+LNZ; +venomzera"/>}}
+|{{Person|flag=br|id=nqz|name=Lucas Soares|joindate=2026-06-26 <ref name="+nqz"/>}}
+|{{Person|flag=ar|id=tomaszin|name=Martín Corna|joindate=2026-08-28 <ref name="+tomaszin"/>}}
+|{{Person|flag=rs|id=LETN1|role=Coach|name=Nestor Tanić|joindate=2026-01-21 <ref name="+LETN1"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=br|id=brnz4n|name=Breno Poletto|joindate={{abbr|2022-05-19|Was inactive from 2024-09-24 to 2025-02-19}} <ref name="+brnz4n"/><ref name="brnz4n bench"/><ref name="brnz4n back"/>|inactivedate=2026-08-25 <ref name="brnz4n bench 2026"/>|leavedate=2026-10-13 <ref name="brnz4n released"/>}}
+|{{Person|flag=ru|id=kl1m|name=Klimentiy Krivosheev|team=g2 ares|role=Loan|joindate=2025-08-26 <ref name="kl1m loan"/>|leavedate=2026-06-26 <ref name="-kl1m"/>|newteam=g2 ares|newrole=Inactive}}
+|{{Person|flag=br|id=saffee|name=Rafael Costa|joindate=2023-06-30 <ref name="+drop +saffee"/>|inactivedate=2025-08-25 <ref name="saffee bench"/>|leavedate=2026-04-22 <ref name="-saffee"/>|newteam=pain}}
+|{{Person|flag=br|id=exit|name=Raphael Lacerda|igl=y|joindate=2021-03-30 <ref name="+exit"/>|leavedate=2026-01-04 <ref name="-exit"/>|newteam=fluxo w7m}}
+|{{Person|flag=kz|id=Qikert|name=Aleksei Golubev|team=parivision|role=Loan|joindate=2025-09-08 <ref name="qikert loan"/>|leavedate=2026-01-01 <ref name="-qikert"/>|newteam=parivision|newrole=Inactive}}
+|{{Person|flag=br|id=jnt|name=Jhonatan Silva|role=Coach|joindate=2025-03-13 <ref name="+jnt"/>|leavedate=2025-12-30 <ref name="-jnt"/>}}
+|{{Person|flag=br|id=nicks|name=Nicollas Polonio|joindate=2025-07-14 <ref name="+nicks"/>|inactivedate=2025-09-08 <ref name="nicks bench"/>|leavedate=2025-10-27 <ref name="-nicks"/>|newteam=retired}}
+|{{Person|flag=br|id=Lucaozy|name=Lucas Neves|joindate=2024-09-24 <ref name="+lucaozy"/>|inactivedate=2025-06-13 <ref name="lucaozy bench"/>|leavedate=2025-07-10 <ref name="-Lucaozy"/>|newteam=fluxo}}
+|{{Person|flag=br|id=drop|name=André Abreu|igl=y|joindate=2023-06-30 <ref name="+drop +saffee"/>|inactivedate=2025-02-19 <ref name="drop bench"/>|leavedate=2025-03-07 <ref name="-drop"/>|newteam=red canids}}
+|{{Person|flag=br|id=BIT|name=Bruno Lima|role=Coach|joindate=2025-01-08 <ref name="BIT nak role swap 25"/>|leavedate=2025-02-19 <ref name="-BIT"/>|newteam=9z|newrole=Coach}}
+|{{Person|flag=br|id=nak|name=Renato Nakano|role=Coach|joindate=2024-04-18 <ref name="nak head coach"/>|leavedate=2025-01-08 <ref name="BIT nak role swap 25"/>|newteam=mibr|newrole=Assistant Coach/Analyst}}
+|{{Person|flag=br|id=BIT|name=Bruno Lima|role=Coach|joindate=2022-04-02 <ref name="bit coach"/>|leavedate=2024-04-18 <ref name="nak head coach"/>|newteam=MIBR|newrole=Strategic Coach}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=br|id=brn$|team=mibr.a|name=Bruno de Araújo|for=kl1m|forname=Klimentiy Krivosheev|forflag=ru|tournament={{LeagueIconSmall/custom|PGL Masters Bucharest 2025 icon allmode.png|link=PGL/2025/Masters}} [[PGL/2025/Masters|PGL Masters Bucharest 2025]] <ref>{{cite web|url=https://www.dust2.com.br/noticias/66899/mibr-tera-desfalque-na-pgl-masters-bucharest|title=MIBR terá desfalque na PGL Masters Bucharest|language={{Flag|br}} Portuguese|trans_title=MIBR will be without player at PGL Masters Bucharest|date=2025-10-22|author=[[vitoriavonb]]|publisher=[[Dust2.com.br]]}}</ref>}}
+{{Stand-in|flag=br|id=Geto|team=mibr|role=Coach|name=Augusto Nobre|tournament={{LeagueIconSmall/esl pro league}} [[ESL/Pro League/Season 21|ESL Pro League Season 21]] <ref>{{cite web|url=https://www.dust2.com.br/noticias/58561/mibr-inscreve-manager-como-coach-para-a-epl|title=MIBR inscreve manager como coach para a EPL|lagnuage={{Flag|br}}|trans_title=MIBR enlists manager as coach for EPL|language={{Flag|br}} Portuguese|date=2025-02-28|author=[[gabrielpumba]]|publisher=[[Dust2.com.br]]}}</ref>}}
+}}
+
+|content2=
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=br|id=Tuurtle|name=Matheus Anhaia|joindate=2021-10-06 <ref name="Bravos duo"/>|inactivedate=2023-05-31 <ref name="Tuurtle benched"/>|leavedate=2023-07-20 <ref name="-Tuurtle"/>|newteam=oddik}}
+|{{Person|flag=br|id=HEN1|name=Henrique Teles|joindate=2022-08-10 <ref name="+HEN1"/>|inactivedate=2023-06-27 <ref name="HEN1 benched"/>|leavedate=2023-07-10 <ref name="-HEN1"/>|newteam=imperial.br}}
+|{{Person|flag=br|id=JOTA|name=Jhonatan Wilian|joindate=2021-10-18 <ref name="+JOTA"/>|leavedate=2023-01-13 <ref name="-JOTA"/>|newteam=imperial.br}}
+|{{Person|flag=br|id=chelo|name=Marcelo Cespedes|igl=y|joindate=2021-01-15 <ref name="MIBR 2021"/>|leavedate=2022-08-09 <ref name="-chelo"/>|newteam=imperial esports}}
+|{{Person|flag=br|id=WOOD7|name=Adriano Cerato|igl=y|joindate=2021-10-06 <ref name="Bravos duo"/>|inactivedate=2022-05-18 <ref name="WOOD7 bench"/>|leavedate=2022-07-01 <ref name="-WOOD7"/>|newteam=fluxo}}
+|{{Person|flag=br|id=boltz|name=Ricardo Prass|team=Last Dance|joindate=2021-01-15 <ref name="MIBR 2021"/>|inactivedate=2022-01-15 <ref name="boltz bench"/>|leavedate=2022-02-11 <ref name="-boltz 2022"/>|newteam=Last Dance}}
+|{{Person|flag=br|id=yel|name=Gustavo Knittel|igl=y|joindate=2021-01-15 <ref name="MIBR 2021"/>|inactivedate=2021-10-06 <ref name="Bravos duo"/>|leavedate=2022-02-09 <ref name="-yel -shz"/>|newteam=O Plano}}
+|{{Person|flag=br|id=shz|name=Bruno Martinelli|joindate=2021-01-15 <ref name="MIBR 2021"/>|inactivedate=2021-10-06 <ref name="Bravos duo"/>|leavedate=2022-02-09 <ref name="-yel -shz"/>|newteam=Los Grandes}}
+|{{Person|flag=br|id=Apoka|name=Alessandro Marcucci|role=Coach|joindate=2021-01-15 <ref name="MIBR 2021"/>|leavedate=2022-01-21 <ref name="-Apoka"/>|newteam=retired}}
+|{{Person|flag=br|id=danoco|name=Daniel Morgado|joindate=2021-01-15 <ref name="MIBR 2021"/>|leavedate=2021-07-16 <ref name="-danoco"/>|newteam=Bravos Gaming}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=br|id=BIT|team=MIBR|name=Bruno Lima|for=brnz4n|forname=Breno Poletto|forflag=br|tournament={{LeagueIconSmall/intel extreme masters}} [[Intel_Extreme_Masters/Season_XVII/Dallas|IEM Dallas 2022]]}}
+{{Stand-in|flag=br|id=nak|role=Coach|team=MIBR|name=Renato Nakano|for=BIT |forname=Bruno Lima|forflag=br|tournament={{LeagueIconSmall/pgl}} [[PGL/2022/Antwerp/Americas|PGL Major Antwerp 2022: American RMR]]}}
+{{Stand-in|flag=br|id=rmn|role=Coach|link=rmn (Brazilian manager)|team=MIBR|name=Ramon Brandão|tournament={{LeagueIconSmall/blast premier}} [[BLAST/Premier/2022/Spring/Groups|BLAST Premier: Spring Groups 2022]]}}
+{{Stand-in|flag=br|id=brnz4n|team=MIBR Academy|name=Breno Poletto|forflag=br|for=chelo|forname=Marcelo Cespedes|tournament={{LeagueIconSmall/iem}} [[IEM Katowice 2022]]<br>{{LeagueIconSmall/blast premier}} [[BLAST/Premier/2022/Spring/Groups|BLAST Premier: Spring Groups 2022]] <ref>{{cite web|url=https://twitter.com/mibr/status/1486073891902554114|title=O @nakfps tem um recado para vocês, família!|trans_title=@nakfps have a message for you, family!|language={{Flag|br}} Portuguese|date=2022-01-25|author='''MIBR'''}}</ref><br>{{LeagueIconSmall/republeague}} [[REPUBLEAGUE/Season_2|REPUBLEAGUE Season 2]] <br>{{LeagueIconSmall/blast premier}} [[BLAST/Premier/2021/Fall/Showdown|BLAST Premier: Fall Showdown 2021]] <ref>{{cite web|url=https://twitter.com/mibr/status/1446882778902114304|title=O @chelok1ng infelizmente ainda não conseguiu vir e o @brnz4n vai jogar de novo!|trans_title=@chelok1ng unfortunately still couldn't come and @brnz4n will play again!|language={{Flag|br}} Portuguese|date=2021-10-09|author='''MIBR'''}}</ref>}}
+{{Stand-in|flag=br|id=nak|team=MIBR|name=Renato Nakano|forflag=br|for=chelo|forname=Marcelo Cespedes|tournament={{LeagueIconSmall/blast premier}} [[BLAST/Premier/2021/Fall/Groups|BLAST Premier: Fall Groups 2021]] <ref>{{cite web|url=https://twitter.com/mibr/status/1438545419206803460|title=A lenda vai pro server pra jogar a @BLASTPremier!|trans_title=The legend goes to the server to play at @BLASTPremier!|language={{Flag|br}} Portuguese|date=2021-09-16|author='''MIBR'''}}</ref>}}
+{{Stand-in|flag=br|id=brnz4n|team=MIBR Academy|name=Breno Poletto|forflag=br|for=boltz|forname=Ricardo Prass|tournament={{LeagueIconSmall/blast premier}} [[BLAST/Premier/2021/Fall/Groups|BLAST Premier: Fall Groups 2021]] <ref>{{cite web|url=https://twitter.com/mibr/status/1435390379373830144|title=Recado importante do Apokão pra vocês, família!|trans_title=Important message from Apokão to you, family!|language={{Flag|br}} Portuguese|date=2021-09-07|author='''MIBR'''}}</ref>}}
+}}
+
+
+{{Squad|status=former|inactive-dates=y
+|{{Person|flag=br|id=kNgV-|igl=y|name=Vito Giuseppe|joindate=2019-09-05 <ref name="+kNg"/>|inactivedate=2021-01-08 <ref name="kNg bench"/>|leavedate=2021-05-01 <ref name="-kNg"/>|newteam=O Plano}}
+|{{Person|flag=br|id=trk|name=Alencar Rossato|joindate=2020-05-19 <ref name="trk"/>|inactivedate=2021-01-08 <ref name="trk bench"/>|leavedate=2021-05-01 <ref name="-trk"/>|newteam=O Plano}}
+|{{Person|flag=br|id=LUCAS1|name=Lucas Teles|joindate=2020-10-23 <ref name="MIBR 2020"/>|leavedate=2020-12-31 <ref name="-LUCAS1"/>|newteam=O Plano}}
+|{{Person|flag=br|id=leo_drk|role=Loan|team=sharks esports|name=Leonardo de Oliveira|joindate=2020-10-23 <ref name="MIBR 2020"/>|leavedate=2020-12-31 <ref name="-leo"/>|newteam=Sharks Esports|newrole=Inactive}}
+|{{Person|flag=br|id=v$m|role=Loan|team=detona|name=Vinicius Moreira|joindate=2020-10-23 <ref name="MIBR 2020"/>|leavedate=2020-12-31 <ref name="-vSm"/>|newteam=DETONA|newrole=Inactive}}
+|{{Person|flag=br|id=cogu|role=Coach|name=Raphael Camargo|joindate=2020-10-21 <ref name="+cogu"/>|leavedate=2020-12-31 <ref name="-cogu"/>|newteam=O Plano|newrole=Coach}}
+}}
+
+{{Squad|status=former|title=Former Players|inactive-dates=y
+|{{Person|flag=br|id=FalleN|igl=y|name=Gabriel Toledo|joindate=2018-06-23 <ref name="SK"/>|inactivedate=2020-09-13 <ref name="FalleN bench"/>|leavedate=2021-01-09 <ref name="-FalleN"/>|newteam=TL}}
+|{{Person|flag=br|id=TACO|name=Epitácio de Melo|joindate=2018-12-21 <ref name="+TACO"/>|inactivedate=2020-09-13 <ref name="SK trio bench"/>|leavedate=2021-01-08 <ref name="-TACO"/>|newteam=godsent}}
+|{{Person|flag=br|id=fer|name=Fernando Alvarenga|joindate=2018-06-23 <ref name="SK"/>|inactivedate=2020-09-13 <ref name="SK trio bench"/>|leavedate=2020-12-01 <ref name="-fer"/>|newteam=imperial esports|newrole=Stand-in}}
+|{{Person|flag=br|id=dead|role=Coach|name=Ricardo Sinigaglia|joindate=2020-03-25 <ref name="-zews"/>|inactivedate={{abbr|2020-08-31|Suspended from 2020-08-31 to 2020-09-13}} <ref name="dead ban"/><ref name="SK trio bench"/>|leavedate=2020-10-28 <ref name="-dead"/>|newteam=godsent|newrole=Manager}}
+|{{Person|flag=br|id=felps|name=João Vasconcellos|joindate=2019-01-12 <ref name="felps"/>|inactivedate={{abbr|2019-06-25|Was on loan to Luminosity Gaming from 2019-06-25 to 2019-09-12, to Team One from 2020-01-06 to 2020-01-31 and to BOOM Esports from 2020-02-24 to 2020-08-06}} <ref name="LUCAS"/><ref name="-LG"/><ref name="felpsT1"/><ref name="felps-T1"/><ref name="felpsBOOM"/>|leavedate=2020-08-06 <ref name="-felps"/>|newteam=BOOM}}
+|{{Person|flag=ar|id=meyern|name=Ignacio Meyer|joindate=2019-12-11 <ref name="meyern"/>|inactivedate=2020-05-19 <ref name="meyern bench"/>|leavedate=2020-06-28 <ref name="-meyern"/>|newteam=9z}}
+|{{Person|flag=br|id=zews|role=Coach|name=Wilton Prado|joindate=2018-12-21 <ref name="+TACO"/>|leavedate=2020-03-25 <ref name="-zews"/>|newteam=EG|newrole=Coach}}
+|{{Person|flag=br|id=LUCAS1|name=Lucas Teles|joindate=2019-09-12 <ref name="-LG"/>|leavedate=2019-12-11 <ref name="-LUCAS1"/>|newteam=Imperial e-Sports}}
+|{{Person|flag=br|id=coldzera|name=Marcelo David|joindate=2018-06-23 <ref name="SK"/>|inactivedate=2019-07-12 <ref name="cold bench"/>|leavedate=2019-09-25 <ref name="-cold"/>|newteam=FaZe}}
+|{{Person|flag=br|id=LUCAS1|role=Loan|team=Luminosity Gaming|name=Lucas Teles|joindate=2019-06-25 <ref name="LUCAS"/>|leavedate=2019-09-12 <ref name="-LG"/>|newteam=MIBR}}
+|{{Person|flag=us|id=tarik|name=Tarik Celik|joindate=2018-07-14 <ref name="tarik"/>|inactivedate=2019-01-12 <ref name="felps"/>|leavedate=2019-02-28 <ref name="-tarik"/>|newteam=NRG}}
+|{{Person|flag=rs|id=YNk|role=Coach|name=Janko Paunovic|joindate=2018-08-01 <ref name="YNk"/>|inactivedate=2018-12-21 <ref name="+TACO"/>|leavedate=2018-12-31 <ref name="-YNk"/>|newteam=FaZe|newrole=Coach}}
+|{{Person|flag=us|id=Stewie2K|name=Jacky Yip|joindate=2018-06-23 <ref name="SK"/>|leavedate=2018-12-21 <ref name="+TACO"/>|newteam=TL}}
+|{{Person|flag=br|id=boltz|name=Ricardo Prass|joindate=2018-06-23 <ref name="SK"/>|inactivedate=2018-07-14 <ref name="tarik"/>|leavedate=2018-11-30 <ref name="-boltz"/>|newteam=LG}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=br|id=zews|team=MIBR|name=Wilton Prado|forflag=br|for=coldzera|forname=Marcelo David|tournament={{LeagueIconSmall/blast pro series}} [[BLAST/Pro_Series/2019/Los_Angeles|BLAST Pro Series: Los Angeles 2019]]<br>{{LeagueIconSmall/iem}} [[IEM Chicago 2019]] <ref>{{cite web|url=https://www.hltv.org/n/27323|title=zews to replace coldzera at BLAST Pro Series LA, IEM Chicago|date=2019-07-12|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>}}
+{{Stand-in|flag=us|id=swag|team=Swole Patrol|name=Braxton Pierce|forflag=br|for=fer|forname=Fernando Alvarenga|tournament={{LeagueIconSmall/blast pro series}} [[BLAST/Pro Series/2018/Lisbon|BLAST Pro Series: Lisbon 2018]]}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=br|id=|name=Roberta Coelho|role={{abbr|CEO|Chief Executive Officer}}|joindate=2021-09-29 <ref>{{cite web|url=https://www.dexerto.com/esports/mibr-hire-ceo-roberta-coelho-igc-1664539/|title=MIBR name Roberta Coelho as first-ever CEO amid IGC restructuring|date=2021-09-29|author=[[Adam Fitch]]|publisher=[[Dexerto]]}}</ref>}}
+|{{Person|flag=br|id=Fly|link=Fly (Brazilian player)|name=Yuri Uchiyama|role=President of the Advisory Council|joindate={{abbr|2021-01-11|Became the President of the Advisory Council on 2021-09-29}} <ref name="MIBR 2021 Organization">{{cite web|url=https://twitter.com/mibr/status/1348750823178821632|title=Um novo começo precisa de novos passos|trans_title=A new beginning needs new steps|language={{Flag|br}} Portuguese|date=2021-01-11|author='''MIBR'''}}</ref><ref>{{cite web|url=http://www.mibr.gg/press-releases|title=Roberta Coelho assume cargo de CEO do MIBR com foco em alta performance e experiência do fã|trans_title=Roberta Coelho takes over as CEO of MIBR with a focus on high performance and fan experience|date=2021-09-29|language={{Flag|br}} Portuguese|publisher='''MIBR'''}}</ref>}}
+|{{Person|flag=br|id=|name=Carla Sernaglia|role=Esports Director|joindate=2021-01-01 <ref>{{inside source|date=2023-05-31|source=Carla Sernaglia}}</ref>}}
+|{{Person|flag=br|id=rmn|link=rmn (Brazilian manager)|name=Ramon Castanheira|role=Esports Operations Coordinator|joindate=2023-01-01 <ref name="rmn promoted"/>}}
+|{{Person|flag=br|id=nandinnn|name=Fernando Serikawa|role=Performance Manager|joindate=2021-10-01 <ref>{{inside source|date=2023-05-30|source=nandinnn}}</ref>}}
+|{{Person|flag=br|id=goddess|name=Lara Baceiredo|role=Performance Manager|joindate=2025-07-10 <ref name="-goddess">{{cite web|url=https://x.com/larinhagoddess/status/1943338240762601786|title=Decidi me aposentar como jogadora profissional de CS|trans_title=I have decided to retire as a professional CS player.|language={{Flag|br}} Portuguese|date=2025-07-10|author=[[goddess]]}}</ref>}}
+|{{Person|flag=br|id=Geto|name=Augusto Nobre|role=Team Manager|joindate=2023-01-12 <ref>{{cite web|url=https://twitter.com/_Geto/status/1613635859609227278|title=Chegou a hora de uma nova história, em um time com muita história|trans_title=It's time for a new story, in a team with a lot of history|language={{Flag|br}} Portuguese|date=2023-01-12|author=[[Geto]]}}</ref>}}
+|{{Person|flag=br|id=|name=Anahy Couto|role=Sports Psychologist|joindate=2024-01-11 <ref>{{cite web|url=https://twitter.com/MIBR/status/1745455800527831257|title=Welcome, @anahycouto!|date=2024-01-11|author='''MIBR'''}}</ref>}}
+|{{Person|flag=br|id=nak|name=Renato Nakano|role=Assistant Coach, Analyst|joindate=2025-01-08 <ref name="BIT nak role swap 25"/>}}
+|{{Person|flag=br|id=righi|name=João Righi|role=Assistant Coach|joindate=2026-03-??}}
+|{{Person|flag=br|id=CarolzinhaSG|name=Carolina Salgueiro|role=Streamer, Content Creator|joindate=2022-10-13 <ref>{{cite web|url=https://twitter.com/MIBR/status/1580680804635648004|title=CHEGOU MAIS UMA INTEGRANTE PRA FAMÍLIA!|trans_title=ANOTHER FAMILY MEMBER ARRIVES!|date=2022-10-13|language={{Flag|br}} Portuguese|author='''MIBR'''}}</ref>}}
+|{{Person|flag=br|id=steel|link=steel (Lucas Lopes)|name=Lucas Lopes|role=Streamer, Content Creator|joindate=2024-05-28 <ref>{{cite web|url=https://x.com/MIBR/status/1795470082514067561|title=VCS ACHARAM MESMO QUE A GENTE FICARIA LONGE DO LOBBY DO ALASTRO?|trans_title=DID YOU REALLY THINK WE WOULD STAY AWAY FROM THE ALASTRO LOBBY?|date=2024-05-28|language={{Flag|br}} Portuguese|author='''MIBR'''}}</ref>}}
+|{{Person|flag=br|id=showliana|name=Juliana Maransaldi|role=Content Creator|joindate=2025-04-07 <ref>{{cite web|url=https://x.com/MIBR/status/1909320272173281583|title=SEJA MUITO BEM-VINDA, @showliana!|trans_title=YOU'RE VERY WELCOME, @showliana!|date=2025-04-07|language={{Flag|br}} Portuguese|author='''MIBR'''}}</ref>}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=br|id=texxas|name=Guilherme Mayworm|role=Assistant Coach|joindate=2025-03-13 <ref name="+texxas"/>|leavedate=2025-11-22 <ref name="-texxas"/>|newteam=}}
+|{{Person|flag=br|id=BIT|name=Bruno Lima|role=Strategic Coach|joindate=2024-04-18 <ref name="nak head coach"/>|leavedate=2025-01-08 <ref name="BIT nak role swap 25"/>|newteam=mibr|newrole=Coach}}
+|{{Person|flag=br|id=nak|name=Renato Nakano|role=Strategic Coach, Content Creator|joindate=2021-01-14 <ref name="nakano"/>|leavedate=2024-04-18 <ref name="nak head coach"/>|newteam=mibr|newrole=Coach}}
+|{{Person|flag=br|id=tacitus|name=Marcos Castilho|role=Strategic Coach|joindate=2023-01-17 <ref name="+insani; +tacitus"/>|leavedate=2024-03-27 <ref name="-tacitus"/>|newteam=fluxo|newrole=Coach}}
+|{{Person|flag=br|id=rmn|link=rmn (Brazilian manager)|name=Ramon Castanheira|role=Team Manager|joindate=2021-12-15 <ref>{{inside source|source=rmn}}</ref>|leavedate=2023-01-01 <ref name="rmn promoted">{{inside source|date=2023-02-14|source=rmn}}</ref>|newteam=mibr|newrole=Esports Operations Coordinator}}
+|{{Person|flag=br|id=GuizaO|name=Guilherme Kemen|role=Brand Ambassador|joindate=2019-09-17 <ref>{{cite web|url=https://twitter.com/mibr/status/1174058337421250560|title=Today we also announce our new MIBR brand ambassador, welcome @guizaokemen!|date=2019-09-17|author='''MIBR'''}}</ref>|leavedate=2022-12-31 <ref>{{inside source|date=2023-11-22|source=GuizaO}}</ref>|newteam=}}
+|{{Person|id=bokor|flag=br|name=Gabriela Bokor|role=Streamer, Content Creator|joindate=2021-05-26 <ref name="bokor retires"/>|leavedate=2022-04-28 <ref name="-bokor"/>|newteam=w7m female}}
+|{{Person|flag=br|id=cogu|manager=y|name=Raphael Camargo|role=Manager|joindate=2020-10-21 <ref name="+cogu"/>|leavedate=2021-01-05 <ref name="-cogu"/>|newteam=O Plano|newrole=Coach}}
+|{{Person|flag=br|id=dead|manager=y|name=Ricardo Sinigaglia|role=Manager|joindate={{abbr|2018-06-23|Suspended from 2020-08-31 to 2020-09-13; inactive from 2020-09-13 to 2020-10-28}} <ref name="SK"/><ref name="dead ban"/><ref name="SK trio bench"/>|leavedate=2020-10-28 <ref name="-dead"/>|newteam=godsent|newrole=Manager}}
+|{{Person|flag=br|id=|name=João Cozac|role=Sports Psychologist|joindate=2019-07-11 <ref name="psy">{{cite web|url=https://twitter.com/mibr/status/1149476117343981569|title=Welcome to the MIBR family Dr. @joaorcozac , sports psychologist with +30 years of exp in the field|date=2019-07-11|author='''MIBR'''}}</ref>|leavedate=2020-09-14 <ref name="psy2">{{cite web|url=https://twitter.com/joaorcozac/status/1305674618624192512|title=Estou free agent pessoal|language={{Flag|br}} Portuguese|trans_title=I'm a free agent|date=2020-09-14|author=[[João Cozac]]}}</ref>}}
+|{{Person|flag=br|id=fnx|name=Lincoln Lau|role=Brand Ambassador|joindate=2019-03-21 <ref>{{cite web|url=https://twitter.com/mibr/status/1108774573514940416|title=Welcome back home @linfnx as our newest brand ambassador!|date=2019-03-21|author='''MIBR'''}}</ref>|leavedate=2019-08-31 <ref>{{inside source|date=2023-11-22|source=GuizaO}}</ref>|newteam=RED Canids}}
+|{{Person|flag=fi|id=lurppis|name=Tomi Kovanen|role=General Manager|joindate=2018-02-21 <ref>{{cite web|url=https://www.immortals.gg/news/2018/02/21/immortals-adds-tomi-lurppis-kovanen-as-general-manager-of-csgo|title=Immortals add Tomi "lurppis" Kovanen as General Manager of CS:GO|date=2018-02-21|publisher=[[Immortals]]}}</ref>|leavedate=2018-12-??|newteam=Immortals|newrole=VP}}
+|{{Person|flag=de|id=Swani|name=Jan Müller|role=Analyst|joindate=2018-06-23 <ref name="Swani"/>|leavedate=2018-07-15 <ref name="-Swani"/>|newteam=NRG|newrole=Analyst}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=MIBR}}
+|name2=Recent Matches|content2={{Team recent matches table|team=MIBR}}
+}}
+
+==Trivia==
+*Was elected by public the best organization of [[Counter-Strike:_Global_Offensive|CS:GO]] in 2021 at [[Gamers Club]] Awards. <ref>{{cite web|url=https://twitter.com/GamersClubCS/status/1492643575368196096|title=A organização escolhida por vocês como a melhor de 2021 foi o @mibr|trans_title=The one chosen by you as the best organization 2021 was @mibr|language={{Flag|br}} Portuguese|date=2022-02-12|author=[[Gamers Club]]}}</ref><ref>{{cite web|url=https://twitter.com/mibr/status/1492643789063737349|title=Fomos escolhidos como a melhor org do Brasil!|trans_title=We were chosen as the best org in Brazil !|language={{Flag|br}} Portuguese|date=2022-01-12|author='''MIBR'''}}</ref>
+
+==Interviews==
+<div>
+*{{ExternalMediaLink
+|date=2019-02-06
+|link=https://www.hltv.org/n/26014
+|title=Best quotes from MIBR's AMA
+|by=LucasAM
+|of=HLTV
+|type=interview
+}}
+</div>
+
+==Gallery==
+===Rosters===
+====''Counter-Strike 2''====
+<gallery mode="packed-hover" heights="200px">
+MIBR at Esports World Cup 2026.jpg|MIBR at [[Esports World Cup/2026|Esports World Cup 2026]]<br><small>From left to right:</small><br>[[LNZ]] ∙ [[brnz4n]] ∙ [[venomzera]] ∙ [[insani]] ∙ [[nqz]]
+</gallery>
+
+====''Global Offensive''====
+<gallery mode="packed-hover" heights="200px">
+MIBR @ PGL Antwerp 2022 AME RMR.jpg|MIBR at [[PGL/2022/Antwerp/Americas|PGL Major Antwerp 2022: American RMR]]<br><small>From left to right:</small><br>Lucas Castanhari ∙ [[rmn (Brazilian manager)|rmn]] ∙ [[JOTA]] ∙ [[chelo]] ∙ [[BIT]] ∙ [[nak]] ∙ [[Tuurtle]] ∙ [[WOOD7]] ∙ [[exit]]
+MIBR_EPL_S10_Finals.jpg|MIBR at [[ESL/Pro_League/Season_10/Finals|ESL Pro League Season 10: Finals]]<br><small>From left to right:</small><br>[[fer]] ∙ [[TACO]] ∙ [[FalleN]] ∙ [[kNgV-]] ∙ [[LUCAS1]]
+MIBR IEM XIV Chicago.jpg|MIBR at [[IEM Chicago 2019]]<br><small>From left to right:</small><br>[[fer]] ∙ [[LUCAS1]] ∙ [[FalleN]] ∙ [[zews]] ∙ [[TACO]]
+MIBR ESL One Cologne 2019.jpg|MIBR at [[ESL/One/2019/Cologne|ESL One: Cologne 2019]]<br><small>From left to right:</small><br>[[fer]] ∙ [[LUCAS1]] ∙ [[FalleN]] ∙ [[coldzera]] ∙ [[TACO]]
+MIBR IEM Katowice 2019.jpg|MIBR at [[IEM Katowice 2019|IEM Katowice Major 2019]]<br><small>From left to right:</small><br>[[felps]] ∙ [[fer]] ∙ [[FalleN]] ∙ [[coldzera]] ∙ [[TACO]]
+MIBR_EPL.jpg|MIBR at [[ELEAGUE/2018/Premier|ELEAGUE CS:GO Premier 2018]]<br><small>From left to right:</small><br>[[FalleN]] ∙ [[tarik]] ∙ [[fer]] ∙ [[coldzera]] ∙ [[Stewie2K]]
+MIBR Cologne 2018.jpg|MIBR at [[ESL/One/2018/Cologne|ESL One: Cologne 2018]]<br><small>From left to right:</small><br>[[fer]] ∙ [[coldzera]] ∙ [[FalleN]] ∙ [[boltz]] ∙ [[Stewie2K]]
+</gallery>
+
+===Logos===
+<gallery mode="packed" heights="200px">
+MIBR.png|Alternate logo
+</gallery>
+
+==References==
+{{Reflist}}
+<br>
+{{Team roster}}

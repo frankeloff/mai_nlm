@@ -1,0 +1,319 @@
+{{Liquipedia links/FaZe Clan}}
+{{Tabs static
+|name1={{Team|faze clan}}
+|name2={{Team|faze up next}}
+|This=1
+}}
+{{Person Tabs|team=1}}
+{{Infobox team
+|name=FaZe Clan
+|image=FaZe Esports 2026 full lightmode.png
+|imagedark=FaZe Esports 2026 full darkmode.png
+|location=United States
+|location2=Europe
+|region=eu
+|founders={{Flag|ca}} Timid<br>{{Flag|us}} CLipZ<br>{{Flag|us}} Resistance
+|ceo={{Flag|us}} Justin Kenna
+|manager={{Flag|se}} [[RobbaN]]<br>{{Flag|gr}} [[THEO]]
+|igl={{Flag|ca}} [[Twistzz]]
+|coaches={{Flag|de}} [[enkay J]]
+|analysts={{Flag|pl}} [[GruBy]]
+|csgo=y
+|cs2=y
+|website=https://fazeclan.com
+|twitter=FaZeEsports
+|facebook=profile.php?id=100084928933937
+|instagram=fazeesports
+|youtube=channel/UCLtSNxtLXu61XvIa0TpwP2w
+|twitch=FaZe
+|tiktok=fazegaming
+|esea=
+|faceit=5086144a-69e4-4e7b-99cb-f724f0c6dc3e
+|privsteam=FaZe_Clan
+|created={{Org}}: 2010-05-30<br>{{CSGO}}: 2016-01-20
+}}
+
+
+'''FaZe Clan''' is an [[:Category:United States|American]] professional esports and entertainment organization founded in May 2010. They are the first international team to win a [[Majors|''Global Offensive'' Major]], doing so at [[PGL/2022/Antwerp|PGL Major Antwerp 2022]].
+
+==History==
+{{See also|FaZe Clan/History|l1=History of FaZe Clan}}
+
+===Timeline===
+{{Tabs dynamic
+|name1=2016
+|name2=2017
+|name3=2018
+|name4=2019
+|name5=2020
+|name6=2021
+|name7=2022
+|name8=2023
+|name9=2024
+|name10=2025
+|name11=2026
+|This=11
+
+|content1=
+*January 20th - '''FaZe Clan''' acquire the roster of [[G2 Esports]] consisting of [[Maikelele]], [[rain]], [[fox (Portuguese player)|fox]], [[jkaem]], and [[aizy]] for a reported amount of $700,000. <ref name="G2">{{cite web|url=http://www.g2esports.com/g2-csgo-team-acquired-by-faze/|date=2016-01-20|title=G2’s Counter-Strike team acquired by FaZe Clan|author=[[mymarioncobretti]]|publisher=[[G2 Esports]]}}</ref><ref>{{cite web|url=https://dotesports.com/counter-strike/news/faze-csgo-most-expensive-team-2821|date=2016-01-25|title=With $700,000 price tag, FaZe becomes the most expensive CS:GO team in history|author=[[Josh Raven]]|publisher=[[Dot Esports]]}}</ref>
+*February 9th - '''FaZe Clan''' sign [[RobbaN]] as the team's coach. <ref name="+RobbaN">{{cite web|url=https://www.facebook.com/TheFaZeClan/photos/a.205888742818530.51410.108212739252798/981576741916389|date=2016-02-09|title=Please join us in welcoming RobbaN as FaZe's 2016 coach|author='''FaZe Clan'''}}</ref>
+*April 3rd  - [[Maikelele]] steps down from '''FaZe Clan'''<nowiki>'</nowiki>s starting lineup. <ref name="Maikelele bench">{{cite web|url=https://www.hltv.org/n/17477|date=2016-04-03|title=Maikelele announces FaZe exit|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*April 10th - '''FaZe Clan''' acquire [[kioShiMa]] from [[Team EnVyUs]]. <ref name="+kio">{{cite web|url=https://www.hltv.org/n/17511|date=2016-04-10|title=kioShiMa joins up with FaZe|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>
+*August 16th - '''FaZe Clan''' acquire [[allu]] from [[ENCE eSports]] to replace [[fox (Portuguese player)|fox]], who is benched. <ref name="+allu">{{cite web|url=https://www.facebook.com/notes/faze-clan/1123842817689780|date=2016-08-16|title=FaZe CS:GO Acquires allu|author='''FaZe Clan'''}}</ref>
+*October 19th - '''FaZe Clan''' acquire [[karrigan]] from [[Astralis]] to replace [[kioShiMa]], who is benched. <ref name="+karrigan">{{cite web|url=https://www.hltv.org/n/18994|date=2016-10-19|title=karrigan joins FaZe|author=[[Professeur]]|publisher=[[HLTV]]}}</ref>
+*November 9th - '''FaZe Clan''' promote [[kioShiMa]] to the starting lineup to replace [[jkaem]], who is benched. <ref name="+kio2">{{cite web|url=https://www.hltv.org/n/19179|date=2016-11-09|title=kioShiMa returns to FaZe roster|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*December 22nd - '''FaZe Clan''' part ways with [[jkaem]]. <ref name="-jkaem">{{cite web|url=https://twitter.com/FaZeClan/status/811949421218951169|date=2016-12-22|title=A big THANK YOU goes out to jkaem for his time here with FaZe|author='''FaZe Clan'''}}</ref>
+
+|content2=
+*February 8th - [[aizy]] is acquired by [[North]]. <ref name="-aizy">{{cite web|url=https://www.facebook.com/notes/team-north/welcome-aizy/368530633528384|date=2017-02-08|title=Welcome aizy|author=[[North]]}}</ref>
+*February 9th - '''FaZe Clan''' acquire [[NiKo]] from [[mousesports]], effective after [[DreamHack/2017/Las_Vegas|DreamHack Masters Las Vegas 2017]]. <ref name="+NiKo">{{cite web|url=https://twitter.com/FaZeClan/status/829737118192824321|title=FAZE CS:GO TRANSFER NEWS: FaZe Clan have purchased @mouzNiKo from @mousesports|author='''FaZe Clan'''}}</ref>
+*August 3rd - '''FaZe Clan'''  acquire [[GuardiaN]] from [[Natus Vincere]] to replace [[allu]]. <ref name="+GuardiaN">{{cite web|url=https://www.facebook.com/notes/1563985890342135/|date=2017-08-03|title=FaZe Clan Acquire GuardiaN|author='''FaZe Clan'''}}</ref>
+*August 20th - '''FaZe Clan''' acquire [[olofmeister]] from [[Fnatic]] to replace [[kioShiMa]], who is benched. <ref name="+olof">{{cite web|url=https://www.facebook.com/notes/1583879301686127/|date=2017-08-20|title=FaZe Clan Acquire olofmeister|author='''FaZe Clan'''}}</ref>
+*August 21st - [[allu]] is acquired by [[OpTic Gaming]]. <ref name="-allu">{{cite web|url=https://twitter.com/OpTicGaming/status/899738193058291712|date=2017-08-21|title=Welcome Allu, Magisk and Friberg|author=[[OpTic Gaming]]}}</ref>
+
+|content3=
+*February 3rd - [[kioShiMa]] is acquired by [[Team EnVyUs]]. <ref name="-kio">{{cite web|url=https://www.hltv.org/n/22693|date=2018-02-03|title=Official: kioShiMa joins EnVyUs|author=[[Professeur]]|publisher=[[HLTV]]}}</ref>
+*April 1st - [[olofmeister]] takes a personal leave of absence from the starting lineup and '''FaZe Clan''' acquire [[Xizt]] from [[Ninjas in Pyjamas]] as a stand-in. <ref name="+Xizt">{{cite web|url=https://twitter.com/FaZeClan/status/980470823034081286|date=2018-04-01|title=An announcement from FaZe CS:GO: #FaZeUp|author='''FaZe Clan'''}}</ref>
+*May 25th - [[olofmeister]] returns to the starting lineup and [[Xizt]] is transferred to [[Fnatic]]. <ref name="olof back">{{cite web|url=https://twitter.com/FaZeClan/status/1000066717811277825|date=2018-05-25|title=He's baaaaaaaack|author='''FaZe Clan'''}}</ref><ref name="-Xizt">{{cite web|url=https://fnatic.com/articles/csgo-the-return-of-xizt|date=2018-05-25|title=The Return of Xizt|publisher=[[Fnatic]]}}</ref>
+*June 5th - [[olofmeister]] extends his personal leave of absence and '''FaZe Clan''' sign [[cromen]] as a stand-in. <ref name="olof issue">{{cite web|url=https://twitter.com/FaZeClan/status/1004091919285121024|date=2018-06-05|title=A statement from @olofmeister addressing his availability at the upcoming @ecs Season 5 Finals this weekend in London, England|author='''FaZe Clan'''}}</ref><ref name="+cromen">{{cite web|url=https://twitter.com/FaZeClan/status/1004104472031662080|date=2018-06-05|title=A WELCOME, to @cromencsgo|author='''FaZe Clan'''}}</ref>
+*July 10th - [[olofmeister]] returns to the starting lineup and '''FaZe Clan''' part ways with [[cromen]]. <ref name="olof back2">{{cite web|url=https://twitter.com/FaZeClan/status/1016768537027796992|date=2018-07-10|title=To @cromencsgo, who joined our roster one month ago to stand-in & in that time helped us reach 3 straight Semi-Finals, including the trophy at ESL One in Belo Horizonte|author='''FaZe Clan'''}}</ref>
+*December 16th - '''FaZe Clan''' bench [[karrigan]]. <ref name="karrigan bench">{{cite web|url=https://twitter.com/FaZeUpdate/status/1074247007408148480?s=19|title=CS:GO update: Today Karrigan is benched with immediate effect, more news to follow|date=2018-12-16|author='''FaZe Clan'''}}</ref>
+*December 31st - '''FaZe Clan''' loan [[karrigan]] to [[Team Envy]]. <ref name="karrigan loan">{{cite web|url=https://twitter.com/Envy/status/1079925151452549121|title=@karriganCSGO will be competing with us at the Americas Minor on loan from @FaZeClan|date=2018-12-31|author=[[Team Envy]]}}</ref>
+
+|content4=
+*January 5th - [[RobbaN]] transitions to a managerial role at '''FaZe Clan'''. <ref name="RobbaN TM">{{cite web|url=https://twitter.com/FaZeClan/status/1081676888500649984|date=2019-01-05|title=Today, RobbaN announces he is stepping down as Head Coach|author='''FaZe Clan'''}}</ref>
+*January 6th - '''FaZe Clan''' sign [[AdreN_(Kazakh_player)|AdreN]] as a stand-in through to the end of the [[Intel_Extreme_Masters/Season_XIII/World_Championship|IEM Katowice Major 2019]]. Additionally, [[YNk]] joins as the team's new coach. <ref name="+AdreN +YNk">{{cite web|url=https://twitter.com/FaZeClan/status/1082052349726646272|title=OFFICIAL: @AdreNcs will stand-in as FaZe CS:GO's 5th player through the Major, & @YNk has signed on to coach the team|date=2019-01-06|author='''FaZe Clan'''}}</ref>
+*February 7th - [[karrigan]]'s loan with [[Team Envy]] ends. <ref name="karrigan loan end">{{cite web|url=https://twitter.com/karriganCSGO/status/1093635583036002304|title=Out of Sydney qualifier and that means my loan with @Envy is over|date=2019-02-07|author=[[karrigan]]}}</ref>
+*March 14th - [[karrigan]] is acquired by [[mousesports]]. <ref name="-karrigan">{{cite web|url=http://mousesports.com/stories/mouz-csgo-2019|title=Announcing the 2019 CS:GO roster|date=2019-03-14|publisher=[[mousesports]]}}</ref>
+*May 13th - '''FaZe Clan''' part ways with [[AdreN_(Kazakh_player)|AdreN]] and sign [[NEO]] on trial. <ref name="+NEO">{{cite web|url=https://twitter.com/FaZeUpdate/status/1127928983780241410|title=#FaZeCSGO: Today we welcome Filip “Neo” Kubski, who begins his role as a substitute effective immediately|date=2019-05-13|author='''FaZe Clan'''}}</ref><ref>{{cite web|url=https://www.hltv.org/n/26791|title=NEO joins FaZe|date=2019-05-13|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>
+*September 11th - '''FaZe Clan''' part ways with [[NEO]]. <ref name="-NEO">{{cite web|url=https://twitter.com/FaZeUpdate/status/1171796740598640642|title=CS:GO Update: NEO will no longer be a substitute for our roster|date=2019-09-11|author='''FaZe Clan'''}}</ref>
+*September 20th - [[GuardiaN]] is acquired by [[Natus Vincere]]. <ref name="-GuardiaN">{{cite web|url=https://navi.gg/en/read/text/4613-new-natus-vincere-csgo-roster|title=New Natus Vincere CS:GO roster|date=2019-09-20|publisher=[[Natus Vincere]]}}</ref>
+*September 25th - '''FaZe Clan''' acquire [[coldzera]] from [[MIBR]]. <ref name="+cold">{{cite web|url=https://twitter.com/FaZeClan/status/1177056138103283712|title=We have an Announcement to make|date=2019-09-25|author='''FaZe Clan'''}}</ref>
+*September 26th - '''FaZe Clan''' sign [[broky]]. <ref name="+broky">{{cite web|url=https://twitter.com/FaZeUpdate/status/1177285863191076864|title=CS:GO Update: Please welcome @brokycs as our newest addition to the team|date=2019-09-26|author='''FaZe Clan'''}}</ref>
+
+|content5=
+*May 23rd - [[olofmeister]] steps down from '''FaZe Clan'''<nowiki>'</nowiki>s starting lineup. <ref name="olof bench">{{cite web|url=https://twitter.com/FaZeClan/status/1264305606535589889|title=A statement from @olofmeister|date=2020-05-23|author='''FaZe Clan'''}}</ref>
+*May 25th - '''FaZe Clan''' sign [[Bymas]] as a stand-in. <ref name="+Bymas">{{cite web|url=https://twitter.com/FaZeUpdate/status/1264898922335686661|title=Today we begin the DreamHack Masters Group Stage. We will be playing with Aurimas “Bymas” Pipiras as our stand-in|date=2020-05-25|author='''FaZe Clan'''}}</ref>
+*August 10th - [[Bymas]] is acquired by [[mousesports]]. <ref name="-Bymas">{{cite web|url=https://twitter.com/mousesports/status/1292847287102840833|title=Welcome @bymascs as our new development player and official 6th man on our CS:GO roster|date=2020-08-10|author=[[mousesports]]}}</ref>
+*August 11th - '''FaZe Clan''' sign [[Kjaerbye]]. <ref name="+Kjaerbye">{{cite web|url=https://twitter.com/FaZeClan/status/1293155292054802432|title=It's official|date=2020-08-11|author='''FaZe Clan'''}}</ref>
+*October 28th - [[NiKo]] is acquired by [[G2 Esports]] and '''FaZe Clan''' part ways with [[YNk]] while [[olofmeister]] returns to the starting lineup as a stand-in. <ref name="-NiKo">{{cite web|url=https://g2esports.com/2020/10/28/biggest-csgo-signing-in-history-welcome-niko/|title=Biggest CS:GO Signing in History – Welcome NiKo|date=2020-10-28|publisher=[[G2 Esports]]}}</ref><ref name="-YNk">{{cite web|url=https://twitter.com/FaZeUpdate/status/1321496910327406598|title=Today we also part ways with our CS:GO coach, @YNk.|date=2020-10-28|author='''FaZe Clan'''}}</ref><ref name="olof stand">{{cite web|url=https://twitter.com/FaZeClan/status/1321547633639493634|title=One legend steps away, another legend steps in|date=2020-10-28|author='''FaZe Clan'''}}</ref>
+
+|content6=
+*January 30th - '''FaZe Clan''' acquire [[Twistzz]] from [[Team Liquid]] to replace [[Kjaerbye]], who is benched. <ref name="+Twistzz">{{cite web|url=https://twitter.com/FaZeClan/status/1355561931889901580|title=Twistzz is here|author='''FaZe Clan'''|date=2021-01-30}}</ref><ref name="Kjaerbye bench">{{cite web|url=https://twitter.com/fazeupdate/status/1355576575178190855|title=Effective today, Kjaerbye has been benched from our starting CS:GO roster|author='''FaZe Clan'''|date=2021-01-30}}</ref>
+*February 14th - [[olofmeister]] is moved to '''FaZe Clan'''<nowiki>'</nowiki>s bench. <ref name="olof bench2">{{cite web|url=https://twitter.com/FaZeClan/status/1361080509422592003|title=A legend to the game of Counter Strike and a legend in the story of FaZe Clan|author='''FaZe Clan'''|date=2021-02-14}}</ref>
+*February 15th - '''FaZe Clan''' sign [[karrigan]]. <ref name="+karri">{{cite web|url=https://twitter.com/FaZeClan/status/1361261025278976000|title=He's back|author='''FaZe Clan'''|date=2021-02-15}}</ref>
+*March 13th - [[RobbaN]] resumes coaching '''FaZe Clan''' after transitioning back into the role following the expiration of his [[ESIC]] ban. <ref name="robban back">{{cite web|url=https://www.hltv.org/n/31141|title=RobbaN set to take over as FaZe coach|publisher=[[HLTV]]|author=[[Professeur]]|date=2021-02-04}}</ref>
+*April 2nd - '''FaZe Clan''' sign [[innersh1ne]] as analyst. <ref name="+innersh1ne">{{cite web|url=https://twitter.com/innersh1necsgo/status/1378014366881091589|title=So... I'm officially joining @FaZeClan as their analyst|author=[[innersh1ne]]|date=2021-04-02}}</ref>
+*June 1st - '''FaZe Clan''' bench [[coldzera]]. <ref name="coldzera bench">{{cite web|url=https://twitter.com/coldzera/status/1399754662052515842|title=After the bootcamp with all the results that we had recently and because my time on faze is expiring soon I move to the bench to analyse new options for the future|author=[[coldzera]]|date=2021-06-01}}</ref>
+*June 14th - '''FaZe Clan''' reinstate [[olofmeister]] to the starting lineup. <ref name="olof perm">{{cite web|url=https://dotesports.com/counter-strike/news/twistzz-says-faze-clans-csgo-team-will-use-olofmeister-on-a-more-permanent-basis|title=Twistzz says FaZe Clan’s CS:GO team will use olofmeister ‘on a more permanent basis’|publisher=[[Dot Esports]]|author=[[Scott Robertson]]|date=2021-06-14}}</ref>
+*September 9th - [[coldzera]] is acquired by [[Complexity Gaming]] as a stand-in on free transfer. <ref name="-cold">{{cite web|url=https://twitter.com/FaZeClan/status/1436043400495652864|title=Today we officially say goodbye to the Man, the Myth, the Beast - @coldzera|author='''FaZe Clan'''|date=2021-09-09}}</ref><ref>{{cite web|url=https://twitter.com/Complexity/status/1436043856433254406|title=Welcome @coldzera as our stand in for #BLASTPremier and beyond|author=[[Complexity Gaming]]|date=2021-09-09}}</ref>
+
+|content7=
+*January 3rd - '''FaZe Clan''' bench [[olofmeister]] and sign [[ropz]]. <ref name="+ropz">{{cite web|url=https://twitter.com/FaZeClan/status/1478048711318122499|date=2022-01-03|title=Dreams come true|author='''FaZe Clan'''}}</ref>
+*May 22nd - '''FaZe Clan''' win the [[PGL/2022/Antwerp|PGL Major]] in Antwerp, defeating [[Natus Vincere]] 2-0 in the grand final.
+
+|content8=
+*June 18th - '''FaZe Clan''' part ways with [[innersh1ne]]. <ref name="-inner">{{cite web|url=https://twitter.com/innersh1necsgo/status/1670402519355256834|date=2023-06-18|title=My time in FaZe Clan comes to an end|author=[[innersh1ne]]}}</ref>
+*July 13th - [[RobbaN]] steps down as '''FaZe Clan''''s coach and becomes the organization's Head of CS. <ref name="-RobaN">{{cite web|url=https://twitter.com/FaZeClan/status/1679606138164203520|date=2023-07-13|title=For the years of leadership|author='''FaZe Clan'''}}</ref>
+*July 27th - '''FaZe Clan''' sign [[NEO]] as an interim coach. <ref name="+neo interim coach">{{cite web|url=https://twitter.com/fazeclan/status/1684594654442852352|date=2023-07-27|title=Please welcome the new interim Head Coach of FaZe Clan Counter-Strike, @neo_fkubski!|author='''FaZe Clan'''}}</ref>
+*August 17th - '''FaZe Clan''' sign [[Lucid]] as an analyst. <ref name="+Lucid">{{cite web|url=https://twitter.com/FaZeEsports/status/1692175241135685873|date=2023-08-17|title=FaZe Clan CS has a new brain behind the scenes|author='''FaZe Clan'''}}</ref>
+*November 19th - '''FaZe Clan''' sign [[NEO]] on a permanent basis. <ref name="+neo full coach">{{cite web|url=https://twitter.com/FaZeClan/status/1726284286125551787|date=2023-11-19|title=After 3 straight tournament wins, we figured it’s time to drop the “interim” from his title|author='''FaZe Clan'''}}</ref>
+*December 1st - '''FaZe Clan''' part ways with [[Twistzz]]. <ref name="-twistzz">{{cite web|url=https://twitter.com/FaZeClan/status/1730635384168559034|date=2023-12-01|title=Lifelong memories created, historic championships celebrated, and unforgettable magic made|author='''FaZe Clan'''}}</ref>
+*December 4th - '''FaZe Clan''' acquire [[frozen]] from [[MOUZ]]. <ref name="+frozen">{{cite web|url=https://twitter.com/FaZeClan/status/1731751861286289415|date=2023-12-04|title=WELCOME TO FAZE @FROZENNcs|author='''FaZe Clan'''}}</ref>
+
+|content9=
+*April 1st - '''FaZe Clan''' part ways with [[Lucid]]. <ref name="-lucid">{{cite web|url=https://twitter.com/LucidCS2/status/1774826826939920791|title=My time with @FaZeClan has come to an end|date=2024-04-01|author=[[Lucid]]}}</ref>
+*December 31st - '''FaZe Clan''' part ways with [[ropz]]. <ref name="-ropz">{{cite web|url=https://x.com/FaZeEsports/status/1874216257538392208|title=Talk about a SUPERSTAR, talk about the ELITE...|date=2024-12-31|author='''FaZe Clan'''}}</ref>
+
+|content10=
+*January 10th - '''FaZe Clan''' acquire [[EliGE]] from [[Complexity]]. <ref name="+elige">{{cite web|url=https://x.com/FaZeEsports/status/1877553115852939708|title=No more curses. No more bad karma.|date=2025-01-09|author='''FaZe Clan'''}}</ref>
+*May 5th - '''FaZe Clan''' bench [[broky]] and acquire [[s1mple]] on loan from [[Natus Vincere]] until the end of the [[BLAST/Major/2025/Austin|Austin Major]]. <ref name="broky benched">{{cite web|url=https://x.com/fazeesports/status/1919331282124722453|title=FAZE COUNTER-STRIKE ROSTER UPDATE|date=2025-05-05|author='''FaZe Clan'''}}</ref><ref name="s1mple loan faze">{{cite_web|url=https://x.com/FaZeEsports/status/1919346358915309594|title=The CSGOAT is back - and he's on our side now|date=2025-05-05|author='''FaZe Clan'''}}</ref>
+*July 9th - '''FaZe Clan''' reinstate [[broky]] to the active roster as [[s1mple]] returns to [[Natus Vincere]]'s bench following the expiration of his loan. <ref name="broky reinstated">{{cite web|url=https://x.com/FaZeEsports/status/1942955935686627423|title=Recharged, refreshed, and readier than ever|date=2025-07-09|author='''FaZe Clan'''}}</ref>
+*August 22nd - '''FaZe Clan''' bench [[EliGE]] and acquire [[jcobbb]] from [[Betclic Apogee Esports]] as his replacement. <ref name="elige bench">{{cite web|url=https://x.com/FaZeEsports/status/1958835406364873084|title=FAZE COUNTER-STRIKE UPDATE:|date=2025-08-22|author='''FaZe Clan'''}}</ref><ref name="+jcobbb">{{cite web|url=https://x.com/FaZeEsports/status/1958846441369018414|title=Time for a new era|date=2025-08-22|author='''FaZe Clan'''}}</ref>
+*September 20th - '''FaZe Clan''' acquire [[Twistzz]] from [[Team Liquid]]. <ref name="+twistzz">{{cite web|url=https://x.com/FaZeEsports/status/1966992912505598338|title=HE’S COMING HOME|date=2025-09-14|author='''FaZe Clan'''}}</ref>
+*September 25th - [[EliGE]] is acquired by [[Team Liquid]]. <ref name="-elige">{{cite web|url=https://x.com/FaZeEsports/status/1971190513228447845|title=Today we say goodbye and thank you to @EliGE|date=2025-09-25|author='''FaZe Clan'''}}</ref>
+*September 29th - '''FaZe Clan''' bench [[rain]]. <ref name="rain bench">{{cite web|url=https://x.com/FaZeEsports/status/1972662717711347739|title=After 3541 days on our CS roster, we have made the very difficult decision to move rain to the bench|date=2025-09-29|author='''FaZe Clan'''}}</ref>
+*October 31st - '''FaZe Clan''' release [[rain]] following the expiration of his contract. <ref name="-rain">{{inside source|source=messioso}}</ref>
+
+|content11=
+*March 16th - '''FaZe Clan''' part ways with [[NEO]] while [[GruBy]] steps in as interim coach. <ref name="-neo coach">{{cite web|url=https://x.com/FaZeEsports/status/2033609372215992709|title=Today we're officially parting ways with our Counter-Strike Coach @neo_fkubski|date=2026-03-16|author='''FaZe Clan'''}}</ref><ref name="GruBy coach">{{cite web|url=https://x.com/FaZeEsports/status/2033609638579483046|title=Our analyst @GruByGG will be standing-in as Interim Head Coach as we evaluate our options for the future|date=2026-03-16|author='''FaZe Clan'''}}</ref>
+*April 16th - '''FaZe Clan''' acquire [[enkay J]] from [[ENCE]] as coach and move [[GruBy]] back to an analyst position. <ref name="+enkay j">{{cite web|url=https://x.com/FaZeEsports/status/2044808097147900253|title=The man with the plan|date=2026-04-16|author='''FaZe Clan'''}}</ref>
+*April 20th - [[karrigan]] is acquired by [[Team Falcons]]. <ref name="-karrigan 2026">{{cite web|url=https://x.com/FaZeEsports/status/2046242530178842632|title=Today we say a heartfelt goodbye to Counter-Strike's greatest showman|date=2026-04-20|author='''FaZe Clan'''}}</ref>
+*June 25th - '''FaZe Clan''' bench [[broky]] and acquire [[JBOEN]] on loan from [[BIG Academy]] until the end of the season as his replacement. <ref name="broky bench">{{cite web|url=https://x.com/FaZeEsports/status/2070190525626393021|title=Today we announce that we are moving broky to the bench and off of our active Counter-Strike roster|date=2026-06-25|author='''FaZe Clan'''}}</ref><ref name="+JBOEN loan">{{cite web|url=https://x.com/FaZeEsports/status/2070212974334079399|title=Say hello to our new AWPer|date=2026-06-25|author='''FaZe Clan'''}}</ref>
+*August 11th - '''FaZe Clan''' acquire [[Neityu]] from [[ENCE]]. <ref name="+neityu">{{cite web|url=https://x.com/fazeesports/status/2087245228553945214|title=No more standing in - @neityucsgo is here to stay|date=2026-08-11|author='''FaZe Clan'''}}</ref>
+}}
+
+==Player Roster==
+{{tabs dynamic
+|name1={{GameNoLink/cs2}}&nbsp;CS2
+|name2={{GameNoLink/csgo}}&nbsp;CS:GO
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=sk|id=frozen|name=David Čerňanský|joindate=2023-12-04 <ref name="+frozen/>}}
+|{{Person|flag=pl|id=jcobbb|name=Jakub Pietruszewski|joindate=2025-08-22 <ref name="+jcobbb"/>}}
+|{{Person|flag=ca|id=Twistzz|igl=y|name=Russel Van Dulken|joindate=2025-09-20 <ref name="+twistzz"/>}}
+|{{Person|flag=dk|id=JBOEN|role=Loan|team=big academy|name=Jason Nielsen|joindate=2026-06-25 <ref name="+JBOEN loan"/>}}
+|{{Person|flag=fr|id=Neityu|name=Ryan Aubry|joindate=2026-08-11 <ref name="+neityu"/>}}
+|{{Person|flag=de|id=enkay J|name=Niclas Krumhorn|role=Coach|joindate=2026-04-16 <ref name="+enkay j"/>}}
+}}
+
+===Inactive===
+{{Squad|status=inactive
+|{{Person|flag=lv|id=broky|name=Helvijs Saukants|joindate={{abbr|2019-09-26|Player was inactive from 2025-05-05 to 2025-07-09}} <ref name="+broky"/><ref name="broky benched"/><ref name="broky reinstated"/>|inactivedate=2026-06-25 <ref name="broky bench"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=dk|id=karrigan|igl=y|name=Finn Andersen|joindate=2021-02-15 <ref name="+karri"/>|leavedate=2026-04-20 <ref name="-karrigan 2026"/>|newteam=falcons}}
+|{{Person|flag=pl|id=GruBy|name=Dominik Świderski|role=Interim Coach|joindate=2026-03-16 <ref name="GruBy coach"/>|leavedate=2026-04-16 <ref name="+enkay j"/>|newteam=faze clan|newrole=Analyst}}
+|{{Person|flag=pl|id=NEO|name=Filip Kubski|role=Coach|joindate=2023-11-19 <ref name="+neo full coach"/>|leavedate=2026-03-16 <ref name="-neo coach"/>|newteam=astralis|newrole=Coach}}
+|{{Person|flag=no|id=rain|name=Håvard Nygaard|joindate=2016-01-20 <ref name="G2"/>|inactivedate=2025-09-29 <ref name="rain bench"/>|leavedate=2025-10-31 <ref name="-rain"/>|newteam=100 thieves}}
+|{{Person|flag=us|id=EliGE|name=Jonathan Jablonowski|joindate=2025-01-10 <ref name="+elige/>|inactivedate=2025-08-22 <ref name="elige bench"/>|leavedate=2025-09-25 <ref name="-elige"/>|newteam=tl}}
+|{{Person|flag=ua|id=s1mple|team=navi|role=Loan|name=Oleksandr Kostyliev|joindate=2025-05-05 <ref name="s1mple loan faze/>|leavedate=2025-07-09 <ref name="broky reinstated"/>|newteam=navi|newrole=Inactive}}
+|{{Person|flag=ee|id=ropz|name=Robin Kool|joindate=2022-01-03 <ref name="+ropz"/>|leavedate=2024-12-31 <ref name="-ropz"/>|newteam=vit}}
+|{{Person|flag=ca|id=Twistzz|name=Russel Van Dulken|joindate=2021-01-30 <ref name="+Twistzz"/>|leavedate=2023-12-01 <ref name="-twistzz"/>|newteam=tl}}
+|{{Person|flag=pl|id=NEO|name=Filip Kubski|role=Interim Coach|joindate=2023-07-27 <ref name="+neo interim coach"/>|leavedate=2023-11-19 <ref name="+neo full coach"/>|newteam=faze clan|newrole=Coach}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=fr|id=Neityu|team=ence|name=Ryan Aubry|tournament={{LeagueIconSmall/custom|BLAST Bounty icon allmode.png|link=BLAST/Bounty/2026/Summer}} [[BLAST/Bounty/2026/Summer|BLAST Bounty Summer 2026]]<br>{{LeagueIconSmall/custom|XSE Pro League icon allmode.png|link=XSE Pro League/2026}} [[XSE Pro League/2026|XSE Pro League 2026]]<br>{{LeagueIconSmall/stake ranked}} [[Stake Ranked/Episode 2|Stake Ranked Episode 2]] <ref name="Neityu stand-in">{{cite web|url=https://x.com/FaZeEsports/status/2047344812257366254|title=Introducing the newest member of FaZe Counter-Strike|date=2026-04-23|author='''FaZe Clan'''}}</ref><br>{{LeagueIconSmall/iem}} [[Intel Extreme Masters/2026/Atlanta|IEM Atlanta 2026]] <ref name="Neityu stand-in"/><br>{{LeagueIconSmall/blast rivals}} [[BLAST/Rivals/2026/Spring|BLAST Rivals Spring 2026]] <ref name="Neityu stand-in"/>}}
+{{Stand-in|flag=no|id=rain|name=Håvard Nygaard|team=faze|for=jcobbb|forflag=pl|forname=Jakub Pietruszewski|tournament={{LeagueIconSmall/epl}} [[ESL/Pro League/Season 22|ESL Pro League Season 22]] <ref>{{cite web|url=https://x.com/FaZeEsports/status/1974492381710791163|title=Well, that didn’t last too long|date=2025-10-04|author='''FaZe Clan'''}}</ref>}}
+{{Stand-in|flag=br|id=skullz|name=Felipe Medeiros|team=furia|for=rain|forflag=no|forname=Håvard Nygaard|tournament={{LeagueIconSmall/iem}} [[Intel Extreme Masters/2025/Dallas|IEM Dallas 2025]] <ref>{{cite web|url=https://x.com/FaZeEsports/status/1924217514092908604|title=@skullzcs will officially be standing in to begin IEM Dallas 2025 as @FaZe_rainCS awaits the birth of raindrop #2|date=2025-05-18|author='''FaZe Clan'''}}</ref>}}
+}}
+
+|content2=
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=se|id=RobbaN|role=Coach|name=Robert Dahlström|joindate=2021-03-13 <ref name="robban back"/>|leavedate=2023-07-13 <ref name="-RobaN"/>|newteam=faze clan|newrole=Head of CS}}
+|{{Person|flag=se|id=olofmeister|name=Olof Kajbjer|joindate={{abbr|2017-08-20|Player was inactive from 2018-04-01 to 2018-05-25, from 2018-06-05 to 2018-07-10, from 2020-05-23 to 2020-10-28, then was a stand-in from 2020-10-28 to 2021-02-14, and lastly was inactive from 2021-02-14 to 2021-06-14.}} <ref name="+olof"/><ref name="+Xizt"/><ref name="olof back"/><ref name="olof issue"/><ref name="olof back2"/><ref name="olof bench"/><ref name="olof stand"/><ref name="olof bench2"/><ref name="olof perm"/>|inactivedate=2022-01-03 <ref name="+ropz"/>|leavedate=2023-01-??|newteam=faze clan|newrole=Streamer}}
+|{{Person|flag=br|id=coldzera|name=Marcelo David|joindate=2019-09-25 <ref name="+cold"/>|inactivedate=2021-06-01 <ref name="coldzera bench"/>|leavedate=2021-09-09 <ref name="-cold"/>|newteam=COL|newrole=Stand-in}}
+|{{Person|flag=dk|id=Kjaerbye|name=Markus Kjærbye|joindate=2020-08-11 <ref name="+Kjaerbye"/>|inactivedate=2021-01-30 <ref name="Kjaerbye bench"/>|leavedate=2021-??-??|newteam=retired}}
+|{{Person|flag=rs|id=YNk|name=Janko Paunović|role=Coach|joindate=2019-01-06 <ref name="+AdreN +YNk"/>|leavedate=2020-10-28 <ref name="-YNk"/>|newteam=retired}}
+|{{Person|flag=ba|id=NiKo|igl=y|name=Nikola Kovač|joindate=2017-02-19 <ref name="+NiKo"/>|leavedate=2020-10-28 <ref name="-NiKo"/>|newteam=G2}}
+|{{Person|flag=lt|id=Bymas|role=Stand-in|name=Aurimas Pipiras|joindate=2020-05-25 <ref name="+Bymas"/>|leavedate=2020-08-10 <ref name="-Bymas"/>|newteam=mouz}}
+|{{Person|flag=sk|id=GuardiaN|name=Ladislav Kovács|joindate=2017-08-03 <ref name="+GuardiaN"/>|leavedate=2019-09-20 <ref name="-GuardiaN"/>|newteam=Na`Vi}}
+|{{Person|flag=pl|id=NEO|igl=y|role=Trial|name=Filip Kubski|joindate=2019-05-13 <ref name="+NEO"/>|leavedate=2019-09-11 <ref name="-NEO"/>|newteam=ARCY orig}}
+|{{Person|flag=kz|id=AdreN|link=AdreN (Kazakh player)|role=Stand-in|name=Däuren Qystaubaev|joindate=2019-01-06 <ref name="+AdreN +YNk"/>|inactivedate=|leavedate=2019-05-13 <ref name="+NEO"/>|newteam=AVANGAR}}
+|{{Person|flag=dk|id=karrigan|igl=y|name=Finn Andersen|joindate=2016-10-19 <ref name="+karrigan"/>|inactivedate={{abbr|2018-12-16|Was loaned to Team Envy from 2018-12-31 to 2019-02-07}} <ref name="karrigan bench"/><ref name="karrigan loan"/><ref name="karrigan loan end"/>|leavedate=2019-03-14 <ref name="-karrigan"/>|newteam=mouz}}
+|{{Person|flag=se|id=RobbaN|role=Coach|name=Robert Dahlström|joindate=2016-02-09 <ref name="+RobbaN"/>|leavedate=2019-01-05 <ref name="RobbaN TM"/>|newteam=FaZe|newrole=Team Manager}}
+|{{Person|flag=no|id=cromen|role=Stand-in|name=Jørgen Robertsen|joindate=2018-06-05 <ref name="+cromen"/>|leavedate=2018-07-10 <ref name="olof back2"/>|newteam=2019}}
+|{{Person|flag=se|id=Xizt|role=Stand-in|name=Richard Landström|joindate=2018-04-01 <ref name="+Xizt"/>|leavedate=2018-05-25 <ref name="-Xizt"/>|newteam=FNC}}
+|{{Person|flag=fr|id=kioShiMa|name=Fabien Fiey|joindate={{abbr|2016-04-10|Was benched from 2016-10-19 to 2016-11-09}} <ref name="+kio"/><ref name="+karrigan"/><ref name="+kio2"/>|inactivedate=2017-08-20 <ref name="+olof"/>|leavedate=2018-02-03 <ref name="-kio"/>|newteam=nV}}
+|{{Person|flag=fi|id=allu|name=Aleksi Jalli|joindate=2016-08-16 <ref name="+allu"/>|inactivedate=2017-08-03 <ref name="+GuardiaN"/>|leavedate=2017-08-21 <ref name="-allu"/>|newteam=OpTic}}
+|{{Person|flag=dk|id=aizy|name=Philip Aistrup|joindate=2016-01-20 <ref name="G2"/>|leavedate=2017-02-08 <ref name="-aizy"/>|newteam=North}}
+|{{Person|flag=no|id=jkaem|name=Joakim Myrbostad|joindate=2016-01-20 <ref name="G2"/>|inactivedate=2016-11-09 <ref name="+kio2"/>|leavedate=2016-12-22 <ref name="-jkaem"/>|newteam=DIG}}
+|{{Person|flag=pt|id=fox|link=fox (Portuguese player)|name=Ricardo Pacheco|joindate=2016-01-20 <ref name="G2"/>|inactivedate=2016-08-16 <ref name="+allu"/>|leavedate=2016-10-?? <ref>{{cite web|url=https://twitter.com/foxgringoCS/status/789611751558025216|date=2016-10-22|title=no|author=[[fox (Portuguese player)|fox]]}}</ref>|newteam=DIG}}
+|{{Person|flag=se|id=Maikelele|igl=y|name=Mikail Bill|joindate=2016-01-20 <ref name="G2"/>|inactivedate=2016-04-03 <ref name="Maikelele bench"/>|leavedate=2016-09-?? <ref>{{cite web|url=https://twitter.com/maikelele/status/781578120516268036|title=I have to thank @FaZeClan for giving me this @justinbieber tickets as a gift for part ways|date=2016-09-29|author=[[Maikelele]]}}</ref>|newteam=mixbanan}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=dk|id=es3tag|team=ninjas in pyjamas 2021|name=Patrick Hansen|forflag=no|for=rain|forname=Håvard Nygaard|tournament={{LeagueIconSmall/blast premier}} [[BLAST/Premier/2023/Spring/Groups|BLAST Premier: Spring Groups 2023]] <ref>{{cite web|url=https://twitter.com/FaZeClan/status/1615757287074967552|date=2023-01-18|title=FAZE CLAN CS:GO UPDATE|author='''FaZe Clan'''}}</ref><ref>{{cite web|url=https://twitter.com/FaZeClan/status/1616118323808288771|date=2023-01-19|title=The stand-in buff is back|author='''FaZe Clan'''}}</ref>}}
+{{Stand-in|flag=us|id=Eddie|team=FaZe Clan 2021|role=Coach|name=Edward Han|forflag=se|for=RobbaN|forname=Robert Dahlström|tournament={{LeagueIconSmall/blast premier}} [[BLAST/Premier/2023/Spring/Groups|BLAST Premier: Spring Groups 2023]] <ref>{{cite web|url=https://twitter.com/FaZeClan/status/1615757595427438592|date=2023-01-18|title=Due to a personal matter, @RobbaN will also be unable to attend BLAST Premier Spring Groups this weekend|author='''FaZe Clan'''}}</ref><ref>{{cite web|url=https://twitter.com/FaZeUpdate/status/1616124040342650880|date=2023-01-19|title=GUESS WHO'S BACK|author='''FaZe Clan'''}}</ref>}}
+{{Stand-in|flag=us|id=Eddie|team=FaZe Clan 2021|role=Coach|name=Edward Han|tournament={{LeagueIconSmall/pgl}} [[PGL/2022/Antwerp|PGL Major Antwerp 2022]]<br>{{LeagueIconSmall/pgl}} [[PGL/2022/Antwerp/Europe_A|PGL Major Antwerp 2022: European RMR A]]}}
+{{Stand-in|flag=au|id=jks|team=Complexity Gaming 2019|name=Justin Savage|forflag=no|for=rain|forname=Håvard Nygaard|tournament={{LeagueIconSmall/iem}} [[IEM Katowice 2022]] <small>''(Playoffs)''</small> <ref>{{cite web|url=https://twitter.com/FaZeUpdate/status/1497237450774700046|date=2022-02-25|title=Get well soon @FaZe_rainCS|author='''FaZe Clan'''}}</ref>}}
+{{Stand-in|flag=au|id=jks|team=Complexity Gaming 2019|name=Justin Savage|forflag=ee|for=ropz|forname=Robin Kool|tournament={{LeagueIconSmall/iem}} [[IEM Katowice 2022]] <small>''(Play-In & Group B vs. [[Team Liquid|TL]])''</small> <ref>{{cite web|url=https://twitter.com/ropzicle/status/1491503673452777477|date=2022-02-09|title=Today I unfortunately tested positive for COVID, having developed some symptoms too|author=[[ropz]]}}</ref><ref>{{cite web|url=https://twitter.com/FaZeClan/status/1491839768837201925|date=2022-02-10|title=Standing in as the 5th member of our professional CS:GO roster to begin IEM Katowice, please welcome @COL_jks!|author='''FaZe Clan'''}}</ref>}}
+{{Stand-in|flag=ru|id=innersh1ne|team=FaZe Clan 2021|role=Coach|name=Viacheslav Britvin|tournament={{LeagueIconSmall/pgl}} [[PGL Major Stockholm 2021]] <ref>{{cite web|url=https://twitter.com/fazeupdate/status/1451590584691564568|title=We're excited to officially announce the interim Coach of FaZe Clan CS:GO for the duration of PGL Major Stockholm|author='''FaZe Clan'''|date=2021-10-22}}</ref>}}
+{{Stand-in|flag=rs|id=YNk|team=FaZe Clan 2018|name=Janko Paunović|forflag=ba|for=NiKo|forname=Nikola Kovač|tournament={{LeagueIconSmall/intel extreme masters 2020}} [[IEM Sydney 2019]]}}
+{{Stand-in|flag=au|id=USTILO|team=ICON|name=Karlo Pivac|for=AdreN|forlink=AdreN (Kazakh player)|forflag=kz|forname=Däuren Qystaubaev|tournament={{LeagueIconSmall/intel extreme masters 2020}} [[IEM Sydney 2019]] <small>''(Day 1)''</small>}}
+{{Stand-in|flag=rs|id=YNk|team=FaZe Clan 2018|name=Janko Paunović|forflag=sk|for=GuardiaN|forname=Ladislav Kovács|tournament={{LeagueIconSmall/starseries i-league}} [[StarSeries i-League/Season 7|StarSeries & i-League CS:GO Season 7]] <small>''(vs. [[paiN Gaming|paiN]])''</small>}}
+{{Stand-in|flag=dk|id=tenzki|team=Rogue|name=Jesper Mikalski|forflag=fr|for=kioShiMa|forname=Fabien Fiey|tournament={{LeagueIconSmall/esl pro league 2016}} [[ESL/Pro League/Season 5/Europe/Week 1-4|EPL Season 5 - Europe]] <small>''(vs. [[mousesports|mouz]])''</small>}}
+{{Stand-in|flag=no|id=jkaem|team=FaZe Clan 2017|name=Joakim Myrbostad|tournament={{LeagueIconSmall/dreamhack masters}} [[DreamHack/2017/Las Vegas|DreamHack Masters Las Vegas 2017]] <ref>{{cite web|url=https://www.hltv.org/n/19830|date=2017-02-11|title=jkaem to play for FaZe in Vegas|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref><br>{{LeagueIconSmall/esl pro league 2016}} [[ESL/Pro League/Season 5/Europe/Week 1-4|EPL Season 5 - Europe]] <small>''(Week 1)''</small>}}
+{{Stand-in|flag=se|id=zbM|team=FaZe Clan 2017|name=Zebastian Molinder|forflag=no|for=jkaem|forname=Joakim Myrbostad|tournament={{LeagueIconSmall/esl pro league 2016}} [[ESL ESEA/Pro League/Season/III/Europe/Week 1-4|EPL Season 3 - Europe]] <small>''(vs. [[NiP]])''</small>}}
+{{Stand-in|flag=se|id=RobbaN|team=FaZe Clan 2017|name=Robert Dahlström|forflag=no|for=jkaem|forname=Joakim Myrbostad|tournament={{LeagueIconSmall/esl pro league 2016}} [[ESL ESEA/Pro League/Season/III/Europe/Week 1-4|EPL Season 3 - Europe]] <small>''(vs. [[NiP]])''</small>}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=us|id=|name=Justin Kenna|role={{abbr|CEO|Chief Executive Officer}}|joindate=2024-03-08 <ref>{{cite web|url=https://esportsadvocate.net/2024/03/gamesquare-completes-faze-clan-acquisition/|title=GameSquare acquire FaZe Clan|date=2024-03-08|author=The Esports Advocate}}</ref>}}
+|{{Person|flag=us|id=|name=Michael Munoz|role={{abbr|CFO|Chief Financial Officer}}|joindate=2024-03-08 <ref>{{cite web|url=https://esportsadvocate.net/2024/03/gamesquare-completes-faze-clan-acquisition/|title=GameSquare acquire FaZe Clan|date=2024-03-08|author=The Esports Advocate}}</ref>}}
+|{{Person|flag=us|id=|name=Amaree Tanawong|role={{abbr|COO|Chief Operating Officer}}|joindate=2026-02-02 <ref>{{cite web|url=https://www.theglobeandmail.com/investing/markets/stocks/GAME/pressreleases/90940/gamesquare-holdings-appoints-new-coo-and-updates-outlook/|title=GameSquare Holdings appoints new COO and updates outlook|date=2026-02-02|author=Thez Globe and Mail}}</ref>}}
+|{{Person|flag=no|id=budgetkeanu|name=Erik Anderson|role=President, Head of Esports|manager=y|joindate=2015-??-?? <ref name="pachler coo"/>}}
+|{{Person|flag=us|id=Eddie|name=Edward Han|role=Director of Esports Operations|manager=y|joindate=2021-??-??}}
+|{{Person|flag=se|id=RobbaN|name=Robert Dahlström|role=Head of CS|joindate=2023-07-13 <ref name="-RobaN"/>}}
+|{{Person|flag=gr|id=THEO|name=Theodoros Charalampidis |role=Team Manager|joindate=2026-01-12 <ref>{{cite web|url=https://x.com/sonqoxstill/status/2010855831588245599|title=Joined @FaZeEsports|date=2026-01-12|author=[[THEO]]}}</ref>}}
+|{{Person|flag=pl|id=GruBy|name=Dominik Świderski|role=Analyst|joindate=2026-04-16 <ref name="+enkay j"/>}}
+|{{Person|flag=se|id=olofmeister|name=Olof Kajbjer|role=Streamer|joindate=2023-01-??}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=pl|id=GruBy|name=Dominik Świderski|role=Analyst|joindate=2024-??-??|leavedate=2026-03-16 <ref name="GruBy coach"/>|newteam=faze|newrole=Interim Coach}}
+|{{Person|flag=us|id=Lucid|name=Hunter Tucker|role=Analyst|joindate=2023-08-17 <ref name="+Lucid"/>|leavedate=2024-04-01 <ref name="-lucid"/>|newteam=furia|newrole=Assistant Coach}}
+|{{Person|flag=us|id=|name=Christoph Pachler|role={{abbr|CFO|Chief Financial Officer}}, {{abbr|COO|Chief Operating Officer}}, Interim {{abbr|CEO|Chief Executive Officer}}|joindate=2022-10-03 <ref name="pachler ceo"/><ref>{{cite web|archiveurl=https://web.archive.org/web/20230914173016/https://investors.fazeclan.com/news-releases/news-release-details/faze-holdings-inc-appoints-new-chief-financial-officer|archivedate=2023-09-14|url=https://investors.fazeclan.com/news-releases/news-release-details/faze-holdings-inc-appoints-new-chief-financial-officer|title=FAZE HOLDINGS INC. APPOINTS NEW CHIEF FINANCIAL OFFICER|date=2022-08-25|publisher='''FaZe Clan'''}}</ref><ref name="pachler coo">{{cite web|archiveurl=https://web.archive.org/web/20240622035340/https://investors.fazeclan.com/news-releases/news-release-details/faze-holdings-announces-leadership-appointments|archivedate=2024-06-22|url=https://investors.fazeclan.com/news-releases/news-release-details/faze-holdings-announces-leadership-appointments|title=FAZE HOLDINGS ANNOUNCES LEADERSHIP APPOINTMENTS|date=2023-05-17|publisher='''FaZe Clan'''}}</ref> |leavedate=2024-03-08 <ref name="ceo, cfo and coo changes">{{cite web |url=https://esportsadvocate.net/2024/03/gamesquare-completes-faze-clan-acquisition/|title=GameSquare Completes Faze Clan Acquisition|author=[[James Fudge]]|date=2024-03-08|publisher=[[The Esports Advocate]]}}</ref>}}
+|{{Person|flag=us|id=|name=Lee Trink|role={{abbr|CEO|Chief Executive Officer}}, Owner|joindate=2018-09-??|leavedate=2023-09-09 <ref name="pachler ceo">{{cite web|url=https://www.prnewswire.com/news-releases/faze-clan-announces-leadership-transition-301922732.html|title=FAZE CLAN ANNOUNCES LEADERSHIP TRANSITION|date=2023-09-10|publisher=[[PR Newswire]]}}</ref>}}
+|{{Person|flag=ru|id=innersh1ne|name=Viacheslav Britvin|role=Analyst|joindate=2021-04-02 <ref name="+innersh1ne"/>|leavedate=2023-06-18 <ref name="-inner"/>|newteam=aurora gaming|newrole=Coach}}
+|{{Person|flag=us|id=|name=Zach Katz|role={{abbr|COO|Chief Operating Officer}}, President|joindate=2022-05-19 <ref>{{cite web|url=https://investors.fazeclan.com/news-releases/news-release-details/faze-clan-appoints-zach-katz-new-role-president-chief-operating|title=FAZE CLAN APPOINTS ZACH KATZ TO NEW ROLE OF PRESIDENT & CHIEF OPERATING OFFICER|date=2022-05-19|publisher='''FaZe Clan'''}}</ref>|leavedate=2023-05-31 <ref name="pachler coo"/>}}
+|{{Person|flag=se|id=RobbaN|name=Robert Dahlström|role=Team Manager|manager=y|joindate=2019-01-05 <ref name="RobbaN TM"/>|leavedate=2021-??-??|newteam=FaZe Clan 2021|newrole=Coach}}
+|{{Person|flag=us|id=Hoppin|name=Charles Clapper|role=Content Creator|joindate=2016-05-14|leavedate=2020-08-14 <ref>{{cite web|url=https://twitter.com/Luminosity/status/1294348062811475969|title=Luminosity Gaming welcomes @thi9f @Hoppin @fiziqsucks @st9llar and @officialaproto to our Competitive VALORANT team|date=2020-08-14|author=[[Luminosity Gaming]]}}</ref>}}
+|{{Person|flag=us|id=PreZ|link=wikipedia:Greg Selkoe|name=Greg Selkoe|role=President|joindate=2017-12-??|leavedate=2020-07-16 <ref>{{cite web|url=https://www.nytimes.com/2020/07/16/style/xset-gaming-lifestyle-company-faze-clan.html|title=FaZe Clan President Departs: ‘It’s Time for Gaming to Clean Up Its Act’|date=2020-07-16|author=[[Taylor Lorenz]]|author2=[[Kellen Browning]]|publisher=[[The New York Times]]}}</ref>|newteam=XSET|newrole=CEO}}
+|{{Person|flag=uk|id=iuKeEe|link=overwatch:iuKeEe|name=Luke Dainton|role=European Manager|joindate=2018-06-22|leavedate=2020-01-??|newteam=FaZe Clan|newrole=PUBG Manager}}
+|{{Person|flag=us|id=fRoD|name=Daniel Montaner|role=Esports Manager|joindate=2016-07-22|leavedate=2017-11-??|newteam=Swole Patrol|newrole=Trial Coach}}
+|{{Person|flag=se|id=zbM|name=Zebastian Molinder|role=Team Manager|joindate=2016-01-20 <ref>{{cite web|url=https://twitter.com/Maikelele/status/690307509672919040|title=Guys ya'll should give @FaZe_zbM a follow, great manager, big heart and a non-good-looking beard(face) ;)|date=2016-01-21|author=[[Maikelele]]}}</ref>|leavedate=2017-01-11 <ref>{{cite web|url=http://www.twitlonger.com/show/n_1sph6db|date=2017-01-11|title=I'm leaving Faze Clan & Manager role|author=[[zbM]]}}</ref>}}
+}}
+
+==Trivia==
+===Awards===
+*Won Team of the Year at the [[HLTV/Awards_Show|HLTV Awards Show 2022]]. <ref>{{cite web|url=https://www.hltv.org/news/35382/hltv-award-show-2022-recap-who-were-the-winners|title=HLTV Award Show 2022 recap: Who were the winners? |date=2023-01-16}}</ref>
+
+===Records===
+*'''FaZe Clan''' have won four big events with different stand-ins: [[IEM Sydney 2018]] with [[Xizt]], [[ESL/One/2018/Belo_Horizonte|ESL One: Belo Horizonte 2018]] with [[cromen]], [[BLAST/Pro_Series/2019/Miami|BLAST Pro Series: Miami 2019]] with [[AdreN (Kazakh player)|AdreN]], and [[IEM Katowice 2022]] with [[jks]].
+*Most [[Majors|Major]] finals lost at 4.
+**Tied with [[Ninjas in Pyjamas]] and [[Natus Vincere]].
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=FaZe Clan}}
+|name2=Recent Matches|content2={{Team recent matches table|team=FaZe Clan}}
+}}
+
+==Gallery==
+===Rosters===
+====''Counter-Strike 2''====
+<gallery mode="packed-hover" heights="200px">
+FaZe Clan at Esports World Cup 2026.jpg|FaZe Clan at [[Esports World Cup/2026|Esports World Cup 2026]]<br><small>From left to right:</small><br>[[JBOEN]] · [[Neityu]] · [[Twistzz]] · [[jcobbb]] · [[frozen]]
+FaZe Clan at Stake Ranked Episode 2.jpg|FaZe Clan at [[Stake Ranked/Episode 2|Stake Ranked Episode 2]]<br><small>From left to right:</small><br>[[jcobbb]] · [[frozen]] · [[broky]] · [[Twistzz]] · [[Neityu]]
+FaZe Clan at BLAST Open Fall 2025.jpg|FaZe Clan at [[BLAST/Open/2025/Fall|BLAST Open Fall 2025]]<br><small>From left to right:</small><br>[[broky]] ∙ [[rain]] ∙ [[karrigan]] ∙ [[jcobbb]] ∙ [[frozen]]
+FaZe Clan at Esports World Cup 2025.jpg|FaZe Clan at [[Esports World Cup/2025|Esports World Cup 2025]]<br><small>From left to right:</small><br>[[EliGE]] ∙ [[frozen]] ∙ [[broky]] ∙ [[rain]] ∙ [[karrigan]]
+FaZe Clan at IEM Chengdu 2024.jpg|FaZe Clan upon winning [[Intel Extreme Masters/2024/Chengdu|IEM Chengdu 2024]]<br><small>From left to right:</small><br>[[NEO]] ∙ [[rain]] ∙ [[karrigan]] ∙ [[frozen]] ∙ [[broky]] ∙ [[ropz]] ∙ [[Eddie]]
+FaZe Clan at IEM Sydney 2023.jpg|FaZe Clan upon winning [[Intel Extreme Masters/2023/Sydney|IEM Sydney 2023]]<br><small>From left to right:</small><br>[[Twistzz]] ∙ [[broky]] ∙ [[ropz]] ∙ [[karrigan]] ∙ [[rain]] ∙ [[NEO]]
+</gallery>
+
+====''Global Offensive''====
+<gallery mode="packed-hover" heights="200px">
+FaZe Clan @ PGL Major Antwerp 2022.jpg|FaZe Clan upon winning [[PGL/2022/Antwerp|PGL Major Antwerp 2022]]<br><small>From left to right:</small><br>[[Eddie]] ∙ [[karrigan]] ∙ [[ropz]] ∙ [[Twistzz]] ∙ [[broky]] ∙ [[rain]] ∙ Ivan Roichman
+FaZe Clan @ IEM Katowice 2022 PO.jpg|FaZe Clan upon winning [[IEM Katowice 2022]]<br><small>From left to right:</small><br>[[jks]] ∙ [[ropz]] ∙ [[Twistzz]] ∙ [[broky]] ∙ [[karrigan]] ∙ [[RobbaN]]
+FaZe Clan IEM Beijing 2019.jpg|FaZe Clan at [[Intel_Extreme_Masters/Season_XIV/Beijing|IEM Beijing 2019]]<br><small>From left to right:</small><br>[[rain]] ∙ [[olofmeister]] ∙ [[NiKo]] ∙ [[coldzera]] ∙ [[broky]]
+FaZe Clan ESL Pro League Season 9 Finals.jpg|FaZe Clan at [[ESL/Pro_League/Season_9/Europe|ESL Pro League Season 9 - Europe]]<br><small>From left to right:</small><br>[[GuardiaN]] ∙ [[olofmeister]] ∙ [[NEO]] ∙ [[rain]] ∙ [[NiKo]]
+FaZe IEM Sydney Day One.jpg|FaZe Clan at day one of [[Intel_Extreme_Masters/Season_XIV/Sydney|IEM Sydney 2019]]<br><small>From left to right:</small><br>[[GuardiaN]] ∙ [[olofmeister]] ∙ [[YNk]] ∙ [[USTILO]] ∙ [[rain]]
+FaZe Clan at ELEAGUE Invitational 2019.jpg|FaZe Clan upon winning [[ELEAGUE/2019/Invitational|ELEAGUE Invitational 2019]]<br><small>From left to right:</small><br>[[GuardiaN]] ∙ [[olofmeister]] ∙ [[AdreN (Kazakh player)|AdreN]] ∙ [[NiKo]] ∙ [[rain]] ∙ [[YNk]]
+FaZe Clan at ESL NY 2018.jpg|FaZe Clan at [[ESL/One/2018/New_York|ESL One: New York 2018]]<br><small>From left to right:</small><br>[[rain]] ∙ [[NiKo]] ∙ [[olofmeister]] ∙ [[GuardiaN]] ∙ [[karrigan]]
+FaZe @ ESL Cologne 2018.jpg|FaZe Clan at [[ESL/One/2018/Cologne|ESL One: Cologne 2018]]<br><small>From left to right:</small><br>[[rain]] ∙ [[NiKo]] ∙ [[GuardiaN]] ∙ [[cromen]] ∙ [[karrigan]]
+FaZe @ IEM Sydney 2018.jpg|FaZe Clan at [[Intel_Extreme_Masters/Season_XIII/Sydney|IEM Sydney 2018]]<br><small>From left to right:</small><br>[[karrigan]] ∙ [[NiKo]] ∙ [[Xizt]] ∙ [[GuardiaN]] ∙ [[rain]]
+FaZe @ EPICENTER 2017.jpg|FaZe Clan at [[EPICENTER/2017|EPICENTER 2017]]<br><small>From left to right:</small><br>[[karrigan]] ∙ [[NiKo]] ∙ [[GuardiaN]] ∙ [[olofmeister]] ∙ [[rain]]
+FaZeIEMKatowice2017.jpg|FaZe Clan at [[Intel_Extreme_Masters/Season_XI/World_Championship|IEM Katowice 2017]]<br><small>From left to right:</small><br>[[karrigan]] ∙ [[NiKo]] ∙ [[allu]] ∙ [[kioShiMa]] ∙ [[rain]]
+Fazeclan_eleaguemajor2017.jpeg|FaZe Clan at [[ELEAGUE/2017/Major|ELEAGUE Major: Atlanta 2017]]<br><small>From left to right:</small><br>[[rain]] ∙ [[kioShiMa]] ∙ [[karrigan]] ∙ [[allu]] ∙ [[aizy]]
+FaZe @ EPL S4 Finals.jpg|FaZe Clan at [[ESL/Pro League/Season 4/Finals|ESL Pro League Season 4 - Finals]]<br><small>From left to right:</small><br>[[allu]] ∙ [[aizy]] ∙ [[karrigan]] ∙ [[rain]] ∙ [[jkaem]]
+Faze Clan at DH Bucharest 2016.jpg|FaZe Clan at [[DreamHack/2016/Bucharest|DreamHack Open Bucharest 2016]]<br><small>From left to right:</small><br>[[jkaem]] ∙ [[kioShiMa]] ∙ [[allu]] ∙ [[aizy]] ∙ [[rain]]
+Faze Clan at DH Masters Malmo 2016.jpg|FaZe Clan at [[DreamHack/2016/Malmö|DreamHack Masters Malmö 2016]]<br><small>From left to right:</small><br>[[jkaem]] ∙ [[aizy]] ∙ [[Fox (Portuguese player)|fox]] ∙ [[kioShiMa]] ∙ [[rain]]
+FaZe Clan at DH Leipzig 2016.jpg|FaZe Clan at [[DreamHack/2016/Leipzig|DreamHack Open Leipzig 2016]]<br><small>From left to right:</small><br>[[rain]] ∙ [[Maikelele]] ∙ [[Fox (Portuguese player)|fox]] ∙ [[aizy]] ∙ [[jkaem]]
+</gallery>
+
+===Logos===
+{{Gallery|height=150
+|{{Json|lightmode=FaZe Clan 2016.png|darkmode=FaZe Clan 2016.png|caption=Original logo<br><small>(Jan 2016 – Mar 2016)</small>}}
+|{{Json|lightmode=FaZe Clan.png|darkmode=FaZe Clan.png|caption=Second logo<br><small>(Mar 2016 – Aug 2018)</small>}}
+|{{Json|lightmode=FaZe Clan 2018 lightmode.png|darkmode=FaZe Clan 2018 darkmode.png|caption=Third logo<br><small>(Aug 2018 – Jan 2021)</small>}}
+|{{Json|lightmode=FaZe Clan 2021 lightmode.png|darkmode=FaZe Clan 2021 darkmode.png|caption=Fourth logo<br><small>(Jan 2021 – Nov 2021)</small>}}
+|{{Json|lightmode=FaZe Clan November 2021 lightmode.png|darkmode=FaZe Clan November 2021 darkmode.png|caption=Fifth logo<br><small>(Nov 2021 – Nov 2024)</small>}}
+|{{Json|lightmode=FaZe Clan 2024 allmode.png|darkmode=FaZe Clan 2024 allmode.png|caption=Sixth logo<br><small>(Nov 2024 – Jan 2025)</small>}}
+|{{Json|lightmode=FaZe Clan 2025 allmode.png|darkmode=FaZe Clan 2025 allmode.png|caption=Seventh logo<br><small>(Jan 2025 - Oct 2025)</small>}}
+|{{Json|lightmode=FaZe Esports October 2025 lightmode.png|darkmode=FaZe Esports October 2025 darkmode.png|caption=Eighth logo<br><small>(Oct 2025 - Feb 2026)</small>}}
+}}
+
+==References==
+{{Reflist|2}}
+<br>
+{{Team roster}}

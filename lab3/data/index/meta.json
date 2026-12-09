@@ -1,0 +1,4 @@
+{
+  "fingerprint": "a0e94cdae3c4816860dc08f618c8f815b1842b22d9bfd5ee46b31cf391e9c327",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+}

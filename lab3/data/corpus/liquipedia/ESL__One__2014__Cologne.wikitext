@@ -1,0 +1,1608 @@
+{{DISPLAYTITLE:ESL One: Cologne 2014}}
+{{Majors Navbox}}<br>
+{{Tabs static
+|name1=Main&nbsp;Event
+|link1=ESL/One/2014/Cologne
+|name2=Europe&nbsp;Qualifier 
+|link2=ESL/One/2014/Cologne/Qualifier/Europe
+|name3=Indian&nbsp;Qualifier
+|link3=ESL/One/2014/Cologne/Qualifier/India
+|name4=Oceanic&nbsp;Qualifier
+|link4=ESL/One/2014/Cologne/Qualifier/Oceanic
+|name5=NA&nbsp;Qualifier
+|link5=ESL/One/2014/Cologne/Qualifier/North America
+|This=1
+}}
+{{Infobox league
+|publishertier=Major
+|liquipediatier=S-Tier
+|valvemajor=true
+|name=ESL One: Cologne 2014
+|series=ESL One
+|abbreviation=ESL One
+|shortname=Cologne 2014
+|image=ESL_One_Cologne_2014.jpg
+|organizer=ESL
+|sponsor=[http://www.raidcall.com/ RaidCall]<br>[http://www.benq.com/ BenQ]<br>[http://madcatz.com/ Mad Catz]
+|game=csgo
+|type=Offline
+|country=Germany
+|city=Cologne
+|venue=[http://www.koelnmesse.com/en/home/index.php Cologne Exhibition Centre]
+|rulebook=https://liquipedia.net/commons/images/b/b4/ESL_One_Cologne_2014_Rulebook.pdf
+|sdate=2014-08-14
+|edate=2014-08-17
+|web=http://www.esl-one.com/csgo/
+|prizepoolusd=250,000
+|map1=Nuke
+|map2=Dust II
+|map3=Cache
+|map4=Inferno
+|map5=Mirage
+|map6=Overpass
+|map7=Cobblestone
+|team_number=16
+|previous=ESL/Major_Series_One/2014/Katowice{{!}}EMS Katowice 2014
+|next=DreamHack/2014/Winter{{!}}DH Winter 2014
+}}
+
+==Overview==
+===Broadcast Talent===
+{{box|start|padding=1em}}
+{{BroadcasterCard
+|position=Host
+|b1=ReDeYe
+|b2=SirScoots
+}}
+{{BroadcasterCard
+|position=Analyst
+|b1=Richard Lewis
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Commentator
+|b1=Semmler
+|b2=Anders
+|b3=Pansy
+|b4=TosspoT
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Guest Analyst/Commentator
+|b1=topguN
+|b2=HeatoN
+|b3=NBK
+|b4=steel |b4link=steel (Joshua Nissan)
+|b5=FeTiSh
+|b6=seang@res
+}}
+{{box|end}}
+
+===Format===
+*'''Group Stage:'''
+** Four double-elimination format (GSL) groups
+*** Each group has 4 teams
+*** All matches are {{Abbr/Bo1}}
+** The top 2 teams from each group advance to the Playoffs
+
+*'''Playoffs:'''
+** Single-elimination bracket
+** All matches are {{Abbr/Bo3}}
+
+===Prize Pool===
+$250,000 {{Abbr/USD}} are spread among the teams as seen below:
+{{prize pool start |cutafter=8 |localcurrency=seed }}
+{{prize pool slot|place=1 |usdprize=100,000 |localprize=[[DreamHack/2014/Winter|DreamHack Winter 2014]] |nip |lastvs1=fnatic orig |lastscore1=2 |lastvsscore1=1}}
+{{prize pool slot|place=2 |usdprize=50,000 |localprize=[[DreamHack/2014/Winter|DreamHack Winter 2014]]  |fnatic orig |lastvs1=nip |lastscore1=1 |lastvsscore1=2}}
+{{prize pool slot|place=3-4 |usdprize=22,000 |localprize=[[DreamHack/2014/Winter|DreamHack Winter 2014]]
+|team-dignitas |lastvs1=fnatic orig |lastscore1=0 |lastvsscore1=2
+|team ldlc.com 2012 |lastvs2=nip |lastscore2=1 |lastvsscore2=2
+}}
+{{prize pool slot|place=5-8|usdprize=10,000 |localprize=[[DreamHack/2014/Winter|DreamHack Winter 2014]] |date=2014-08-16
+|navi |lastvs1=fnatic orig |lastscore1=1 |lastvsscore1=2
+|epsilon |lastvs2=team-dignitas |lastscore2=0 |lastvsscore2=2
+|vp |lastvs3=team ldlc.com 2012 |lastscore3=0 |lastvsscore3=2
+|c9 |lastvs4=nip |lastscore4=1 |lastvsscore4=2
+}}
+{{prize pool slot|place=9-12|usdprize=2,000 |date=2014-08-15
+|hr |lastvs1=nip |lastscore1=11 |lastvsscore1=16
+|cph wolves |lastvs2=navi |lastscore2=17 |lastvsscore2=19
+|ibp |lastvs3=vp |lastscore3=2 |lastvsscore3=16
+|titan |lastvs4=team-dignitas |lastscore4=1 |lastvsscore4=16
+}}
+{{prize pool slot|place=13-16|usdprize=2,000 |date=2014-08-14
+|wolf |lastvs1=hr |lastscore1=4 |lastvsscore1=16
+|london conspiracy |lastvs2=cph wolves |lastscore2=5 |lastvsscore2=16
+|dat |lastvs3=ibp |lastscore3=6 |lastvsscore3=16
+|vox |lastvs4=titan |lastscore4=1 |lastvsscore4=16
+}}
+{{Prize pool end}}
+
+==Participants==
+{{TeamCardToggleButton|playerinfo=true}}
+===Legends===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Virtus.pro
+|p1=TaZ
+|p2=NEO
+|p3=pashaBiceps
+|p4=Snax
+|p5=byali
+|qualifier=[[ESL/Major_Series_One/2014/Katowice|EMS One Katowice 2014]]
+}}
+{{TeamCard
+|team=Ninjas in Pyjamas
+|p1=f0rest
+|p2=GeT_RiGhT
+|p3=Xizt
+|p4=Fifflaren
+|p5=friberg
+|c=pita
+|qualifier=[[ESL/Major_Series_One/2014/Katowice|EMS One Katowice 2014]]
+}}
+{{TeamCard
+|team=Team Dignitas
+|p1=FeTiSh
+|p2=dupreeh
+|p3=Xyp9x
+|p4=device
+|p5=aizy
+|c=3k2
+|qualifier=[[ESL/Major_Series_One/2014/Katowice|EMS One Katowice 2014]]
+}}
+{{TeamCard
+|team=Cloud9
+|p1=Hiko
+|p2=SEMPHIS
+|p3=seang@res
+|p4=n0thing
+|p5=shroud
+|qualifier=[[ESL/Major_Series_One/2014/Katowice|EMS One Katowice 2014]]
+}}
+{{TeamCard
+|team=HellRaisers
+|p1=ANGE1
+|p2=Dosia
+|p3=AdreN |p3link=AdreN (Kazakh player)
+|p4=markeloff
+|p5=kUcheR
+|qualifier=[[ESL/Major_Series_One/2014/Katowice|EMS One Katowice 2014]]
+}}
+{{TeamCard
+|team=Team LDLC.com
+|p1=Happy
+|p2=Uzzziii
+|p3=Maniac
+|p4=KQLY
+|p5=apEX
+|c=MoMaN
+|qualifier=[[ESL/Major_Series_One/2014/Katowice|EMS One Katowice 2014]]
+}}
+{{TeamCard
+|team=Fnatic
+|p1=JW
+|p2=flusha
+|p3=pronax
+|p4=olofmeister
+|p5=KRIMZ
+|c=Devilwalk
+|qualifier=[[ESL/Major_Series_One/2014/Katowice|EMS One Katowice 2014]]
+}}
+{{TeamCard columns end}}
+
+===Challengers===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=London Conspiracy
+|p1=Polly
+|p2=Skurk
+|p3=RUBINO
+|p4=rain
+|p5=prb
+|qualifier=[[ESL/One/2014/Cologne/Qualifier/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=dAT Team
+|p1=B1ad3
+|p2=WorldEdit
+|p3=bondik
+|p4=ub1que
+|p5=flamie
+|qualifier=[[ESL/One/2014/Cologne/Qualifier/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=Epsilon eSports
+|p1=kioShiMa
+|p2=Sf
+|p3=GMX
+|p4=shox
+|p5=fxy0
+|qualifier=[[ESL/One/2014/Cologne/Qualifier/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=Titan
+|p1=Ex6TenZ
+|p2=NBK-
+|p3=SmithZz
+|p4=ScreaM |p4link=ScreaM (Belgian Player)
+|p5=kennyS
+|qualifier=[[ESL/One/2014/Cologne/Qualifier/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=Copenhagen Wolves
+|p1=gla1ve
+|p2=karrigan
+|p3=cajunb
+|p4=Pimp
+|p5=Nico
+|qualifier=[[ESL/One/2014/Cologne/Qualifier/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=Natus Vincere
+|p1=Zeus |p1link=Zeus (Ukrainian player)
+|p2=starix
+|p3=seized
+|p4=Edward
+|p5=GuardiaN
+|qualifier=[[ESL/One/2014/Cologne/Qualifier/Europe|European Qualifier]]
+}}
+{{TeamCard
+|team=Team iBUYPOWER
+|p1=Skadoodle
+|p2=AZK
+|p3=DaZeD
+|p4=steel |p4link=Steel (Joshua Nissan)
+|p5=swag
+|qualifier=[[ESL/One/2014/Cologne/Qualifier/North_America|North American Qualifier]]
+}}
+{{TeamCard
+|team=Vox Eminor
+|p1=SPUNJ
+|p2=AZR
+|p3=Havoc
+|p4=topguN
+|p5=jks
+|qualifier=[[ESL/One/2014/Cologne/Qualifier/Oceanic|Oceanic Qualifier]]
+}}
+{{TeamCard
+|team=Team Wolf
+|image=Team wolf.png
+|notes=1
+|p1=RiTz |p1flag=in
+|p2=RiX
+|p3=astaRR
+|p4=Ace
+|p5=MithilF |p5flag=in
+|c=kassad
+|qualifier=[[ESL/One/2014/Cologne/Qualifier/India|Indian Qualifier]]
+}}
+{{TeamCard columns end}}
+:<sup>1</sup> <small>'''[[LGB eSports]]''' disband, India will receive a Challenger slot.</small>
+
+==Results==
+===Group Stage===
+{{Toggle group start|state=show}}
+{{box|start|padding=2em}}
+====Group A====
+{{GroupTableStart| Group A |width=415px|show_p=true}}
+{{GroupTableSlot|{{Team|epsilon}}|place=1|win_m=2|lose_m=0|win_r=32|lose_r=7|bg=u}}
+{{GroupTableSlot|{{Team|nip}}|place=2|win_m=2|lose_m=1|win_r=38|lose_r=34|bg=u}}
+{{GroupTableSlot|{{Team|hr}}|place=3|win_m=1|lose_m=2|win_r=28|lose_r=36|bg=d}}
+{{GroupTableSlot|{{Team|wolf}}|place=4|win_m=0|lose_m=2|win_r=11|lose_r=32|bg=d}}
+{{GroupTableEnd}}
+{{Matchlist|id=BVN0TCCFJ5|width=415px|attached=true|collapsed=true|gsl=losersfirst|title=Group A Matches
+|{{Match
+	|opponent1={{TeamOpponent|nip}}|opponent2={{TeamOpponent|wolf}}
+	|date=August 14, 2014 - 09:00 {{Abbr/CEST}}|finished=true
+	|stream=kyan1te|vod=https://www.twitch.tv/kyan1te/b/557968347
+	|hltv=2292335
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=11|t1ct=5|t2t=3|t2ct=4
+		|stats=17523}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|epsilon}}|opponent2={{TeamOpponent|hr}}
+	|date=August 14, 2014 - 09:00 {{Abbr/CEST}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=cfbv5VK_N1w
+	|hltv=2292336
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=2|t1ct=14|t2t=1|t2ct=0
+		|stats=17524}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|hr}}|opponent2={{TeamOpponent|wolf}}
+	|date=August 14, 2014 - 10:30 {{Abbr/CEST}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=yyPmGqgjak4
+	|hltv=2292354
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=5|t1ct=11|t2t=4|t2ct=0
+		|stats=17525}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|nip}}|opponent2={{TeamOpponent|epsilon}}
+	|date=August 15, 2014 - 09:30 {{Abbr/CEST}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=0P9koEe1eqE
+	|hltv=2292355
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=0|t1ct=6|t2t=9|t2ct=7
+		|stats=17537}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|hr}}|opponent2={{TeamOpponent|nip}}
+	|date=August 15, 2014 - 10:50 {{Abbr/CEST}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=ZBgit-t5Gsc
+	|hltv=2292358
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=t|t1t=5|t1ct=6|t2t=6|t2ct=10
+		|stats=17538}}
+}}
+}}
+{{box|break|padding=2em}}
+
+====Group B====
+{{GroupTableStart| Group B |width=415px|show_p=true}}
+{{GroupTableSlot|{{Team|ldlc}}|place=1|win_m=2|lose_m=0|win_r=32|lose_r=14|bg=u}}
+{{GroupTableSlot|{{Team|navi}}|place=2|win_m=2|lose_m=1|win_r=47|lose_r=39|bg=u}}
+{{GroupTableSlot|{{Team|copenhagen wolves}}|place=3|win_m=1|lose_m=2|win_r=39|lose_r=40|bg=d}}
+{{GroupTableSlot|{{Team|lc}}|place=4|win_m=0|lose_m=2|win_r=7|lose_r=32|bg=d}}
+{{GroupTableEnd}}
+{{Matchlist|id=G85DA97L0S|width=415px|attached=true|collapsed=true|gsl=losersfirst|title=Group B Matches
+|{{Match
+	|opponent1={{TeamOpponent|ldlc}}|opponent2={{TeamOpponent|lc}}
+	|date=August 14, 2014 - 11:45 {{Abbr/CEST}}|finished=true
+	|stream=|vod=https://www.twitch.tv/kyan1te/b/557968347?t=193m0s
+	|hltv=2292337
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=3|t1ct=13|t2t=2|t2ct=0
+		|stats=17526}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|cw}}|opponent2={{TeamOpponent|navi}}
+	|date=August 14, 2014 - 12:00 {{Abbr/CEST}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=DF1N15w3i6o
+	|hltv=2292338
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=3|t1ct=3|t2t=4|t2ct=12
+		|stats=17527}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|lc}}|opponent2={{TeamOpponent|cw}}
+	|date=August 14, 2014 - 13:00 {{Abbr/CEST}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=m8H1-NmGN8g
+	|hltv=2292356
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=t|t1t=4|t1ct=1|t2t=5|t2ct=11
+		|stats=17528}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|ldlc}}|opponent2={{TeamOpponent|navi}}
+	|date=August 15, 2014 - 12:10 {{Abbr/CEST}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=n3Ye_c636og
+	|hltv=2292357
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=8|t1ct=8|t2t=7|t2ct=5
+		|stats=17539}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|cw}}|opponent2={{TeamOpponent|navi}}
+	|date=August 15, 2014 - 13:30 {{Abbr/CEST}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=uEgDx-KMCSQ
+	|hltv=2292359
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=10|t1ct=5|t2t=10|t2ct=5
+		|o1t1firstside=t|o1t1t=1|o1t1ct=1|o1t2t=2|o1t2ct=2
+		|stats=17540}}
+}}
+}}
+{{box|end}}
+
+{{box|start|padding=2em}}
+
+====Group C====
+{{GroupTableStart| Group C |width=415px|show_p=true}}
+{{GroupTableSlot|{{Team|fnc}}|place=1|win_m=2|lose_m=0|win_r=35|lose_r=23|bg=u}}
+{{GroupTableSlot|{{Team|vp}}|place=2|win_m=2|lose_m=1|win_r=48|lose_r=28|bg=u}}
+{{GroupTableSlot|{{Team|ibp}}|place=3|win_m=1|lose_m=2|win_r=25|lose_r=38|bg=d}}
+{{GroupTableSlot|{{Team|dat}}|place=4|win_m=0|lose_m=2|win_r=13|lose_r=32|bg=d}}
+{{GroupTableEnd}}
+{{Matchlist|id=33GTEIPZXF|width=415px|attached=true|collapsed=true|gsl=losersfirst|title=Group C Matches
+|{{Match
+	|opponent1={{TeamOpponent|vp}}|opponent2={{TeamOpponent|dat}}
+	|date=August 14, 2014 - 14:30 {{Abbr/CEST}}|finished=true
+	|stream=|vod=https://www.twitch.tv/kyan1te/b/557968347?t=367m0s
+	|hltv=2292339
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=ct|t1t=7|t1ct=9|t2t=6|t2ct=1
+		|stats=17529}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|fnatic}}|opponent2={{TeamOpponent|ibp}}
+	|date=August 14, 2014 - 15:10 {{Abbr/CEST}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=o0YOoV02i64
+	|hltv=2292340
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=7|t1ct=9|t2t=6|t2ct=1
+		|stats=17530}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|dat}}|opponent2={{TeamOpponent|ibp}}
+	|date=August 14, 2014 - 16:10 {{Abbr/CEST}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=c2hNUtgcVwY
+	|hltv=2292360
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=t|t1t=3|t1ct=3|t2t=4|t2ct=12
+		|stats=17531}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|vp}}|opponent2={{TeamOpponent|fnatic}}
+	|date=August 15, 2014 - 14:50 {{Abbr/CEST}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=RJfbcbr1H0M
+	|hltv=2292361
+	|map1={{Map|map=Overpass|finished=true
+		|t1firstside=ct|t1t=5|t1ct=10|t2t=5|t2ct=10
+		|o1t1firstside=t|o1t1t=1|o1t1ct=0|o1t2t=2|o1t2ct=2
+		|stats=17542}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|ibp}}|opponent2={{TeamOpponent|vp}}
+	|date=August 15, 2014 - 16:10 {{Abbr/CEST}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=W7Knp8ke3z4
+	|hltv=2292362
+	|map1={{Map|map=Cache|finished=true
+		|t1firstside=t|t1t=2|t1ct=0|t2t=3|t2ct=13
+		|stats=17544}}
+}}
+}}
+{{box|break|padding=2em}}
+
+====Group D====
+{{GroupTableStart| Group D |width=415px|show_p=true}}
+{{GroupTableSlot|{{Team|c9}}|place=1|win_m=2|lose_m=0|win_r=38|lose_r=32|bg=up}}
+{{GroupTableSlot|{{Team|dig}}|place=2|win_m=2|lose_m=1|win_r=46|lose_r=26|bg=u}}
+{{GroupTableSlot|{{Team|titan}}|place=3|win_m=1|lose_m=2|win_r=35|lose_r=39|bg=d}}
+{{GroupTableSlot|{{Team|vox}}|place=4|win_m=0|lose_m=2|win_r=10|lose_r=32|bg=d}}
+{{GroupTableEnd}}
+{{Matchlist|id=DJKW66A5VM|width=415px|attached=true|collapsed=true|gsl=losersfirst|title=Group D Matches
+|{{Match
+	|opponent1={{TeamOpponent|dig}}|opponent2={{TeamOpponent|vox}}
+	|date=August 14, 2014 - 17:30 {{Abbr/CEST}}|finished=true
+	|stream=|vod=https://www.twitch.tv/kyan1te/b/557968347?t=548m0s
+	|hltv=2292341
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=7|t1ct=9|t2t=6|t2ct=3
+		|stats=17532}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|titan}}|opponent2={{TeamOpponent|c9}}
+	|date=August 14, 2014 - 18:00 {{Abbr/CEST}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=7jSuGar_HKo
+	|hltv=2292342
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=11|t1ct=4|t2t=11|t2ct=4
+		|o1t1firstside=ct|o1t1t=2|o1t1ct=1|o1t2t=2|o1t2ct=1
+		|o2t1firstside=t|o2t1t=0|o2t1ct=0|o2t2t=1|o2t2ct=3
+		|stats=17533}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|vox}}|opponent2={{TeamOpponent|titan}}
+	|date=August 14, 2014 - 19:00 {{Abbr/CEST}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=Y1sVYmk33YQ
+	|hltv=2292363
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=t|t1t=1|t1ct=0|t2t=2|t2ct=14
+		|stats=17536}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|dig}}|opponent2={{TeamOpponent|c9}}
+	|date=August 15, 2014 - 17:30 {{Abbr/CEST}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=H9yDAq5uwqc
+	|hltv=2292364
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=4|t1ct=10|t2t=5|t2ct=11
+		|stats=17545}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|titan}}|opponent2={{TeamOpponent|dig}}
+	|date=August 15, 2014 - 18:50 {{Abbr/CEST}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=KcWR95t-SVk
+	|hltv=2292365
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=t|t1t=1|t1ct=0|t2t=2|t2ct=14
+		|stats=17546}}
+}}
+}}
+{{box|end}}
+{{Toggle group end}}
+<br/>
+
+===Playoffs===
+{{Bracket|Bracket/8|id=CZ0QBABBR7
+
+<!-- Quarterfinals -->
+|R1M1={{Match
+	|opponent1={{TeamOpponent|fnc|score=2}}|opponent2={{TeamOpponent|navi|score=1}}
+	|date=August 16, 2014 - 09:25 {{Abbr/CEST}}|finished=true
+	|stream=
+	|hltv=2292369
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=6|t1ct=10|t2t=2|t2ct=9
+		|stats=17547|vod=https://www.youtube.com/watch?v=lHKw1y0mkfs}}
+	|map2={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=3|t1ct=4|t2t=4|t2ct=12
+		|stats=17548|vod=https://www.youtube.com/watch?v=m2wSHV5L0DYf}}
+	|map3={{Map|map=Nuke|finished=true
+		|t1firstside=t|t1t=10|t1ct=6|t2t=9|t2ct=5
+		|stats=17549|vod=https://www.youtube.com/watch?v=fa7YkIamQYA}}
+}}
+|R1M2={{Match
+	|opponent1={{TeamOpponent|epsilon|score=0}}|opponent2={{TeamOpponent|dig|score=2}}
+	|date=August 16, 2014 - 13:25 {{Abbr/CEST}}|finished=true
+	|stream=
+	|hltv=2292370
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=4|t1ct=5|t2t=5|t2ct=11
+		|stats=17550|vod=https://www.youtube.com/watch?v=K6PaT3-5p1I}}
+	|map2={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=7|t1ct=1|t2t=14|t2ct=2
+		|stats=17551|vod=https://www.youtube.com/watch?v=cCVh22mDQoI}}
+	|map3={{Map|map=Overpass|finished=skip}}
+}}
+|R1M3={{Match
+	|opponent1={{TeamOpponent|ldlc|score=2}}|opponent2={{TeamOpponent|vp|score=0}}
+	|date=August 16, 2014 - 14:40 {{Abbr/CEST}}|finished=true
+	|stream=
+	|hltv=2292371
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=8|t1ct=8|t2t=7|t2ct=7
+		|stats=17552|vod=https://www.youtube.com/watch?v=7VRYJm7eTqA}}
+	|map2={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=6|t1ct=10|t2t=5|t2ct=7
+		|stats=17553|vod=https://www.youtube.com/watch?v=PnV88sB-mBE}}
+	|map3={{Map|map=Nuke|finished=skip}}
+}}
+|R1M4={{Match
+	|opponent1={{TeamOpponent|c9|score=1}}|opponent2={{TeamOpponent|nip|score=2}}
+	|date=August 16, 2014 - 17:30 {{Abbr/CEST}}|finished=true
+	|stream=
+	|hltv=2292372
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=8|t1ct=8|t2t=7|t2ct=1
+		|stats=17554|vod=https://www.youtube.com/watch?v=8dC4B9TfzBA}}
+	|map2={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=7|t1ct=7|t2t=8|t2ct=8
+		|stats=17555|vod=https://www.youtube.com/watch?v=--7sJVxvHw0}}
+	|map3={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=6|t1ct=8|t2t=7|t2ct=9
+		|stats=17556|vod=https://www.youtube.com/watch?v=06If0FVHTNQ}}
+}}
+
+<!-- Semifinals -->
+|R2M1={{Match
+	|opponent1={{TeamOpponent|fnc|score=2}}|opponent2={{TeamOpponent|dig|score=0}}
+	|date=August 17, 2014 - 09:00 {{Abbr/CEST}}|finished=true
+	|stream=
+	|hltv=2292374
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=7|t1ct=9|t2t=6|t2ct=5
+		|stats=17557|vod=https://www.youtube.com/watch?v=RyeFYUMTBFU}}
+	|map2={{Map|map=Overpass|finished=true
+		|t1firstside=t|t1t=4|t1ct=12|t2t=3|t2ct=11
+		|stats=17558|vod=https://www.youtube.com/watch?v=8A2LAUTvzP8}}
+	|map3={{Map|map=Inferno|finished=skip}}
+}}
+|R2M2={{Match
+	|opponent1={{TeamOpponent|ldlc|score=1}}|opponent2={{TeamOpponent|nip|score=2}}
+	|date=August 17, 2014 - 11:55 {{Abbr/CEST}}|finished=true
+	|stream=
+	|hltv=2292377
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=11|t1ct=5|t2t=6|t2ct=4
+		|stats=17559|vod=https://www.youtube.com/watch?v=pWihqouXiJw}}
+	|map2={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=0|t1ct=6|t2t=9|t2ct=7
+		|stats=17560|vod=https://www.youtube.com/watch?v=uryu7JIAiFI}}
+	|map3={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=6|t1ct=8|t2t=7|t2ct=9
+		|stats=17561|vod=https://www.youtube.com/watch?v=d50AyAqrBr0}}
+}}
+
+<!-- Grand Final -->
+|R3M1={{Match
+	|opponent1={{TeamOpponent|fnc|score=1}}|opponent2={{TeamOpponent|nip|score=2}}
+	|date=August 17, 2014 - 16:00 {{Abbr/CEST}}|finished=true
+	|stream=
+	|hltv=2292382
+	|map1={{Map|map=Cobblestone|finished=true
+		|t1firstside=ct|t1t=0|t1ct=11|t2t=4|t2ct=12
+		|stats=17562|vod=https://www.youtube.com/watch?v=J8wwiFLZ3_g}}
+	|map2={{Map|map=Cache|finished=true
+		|t1firstside=ct|t1t=5|t1ct=11|t2t=4|t2ct=4
+		|stats=17563|vod=https://www.youtube.com/watch?v=aE166jHEmP4}}
+	|map3={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=4|t1ct=9|t2t=6|t2ct=10
+		|stats=17564|vod=https://www.youtube.com/watch?v=Oz046VV8-jQ}}
+}}
+}}
+
+==Additional Content==
+<div>
+===Streams===
+* {{Flag|usuk}} [https://www.twitch.tv/esltv_cs/ ESL TV CS (Main Stream)]
+** {{Flag|usuk}} [https://www.twitch.tv/esltv_csb/ ESL TV CS B (Main Stream - 50 FPS)] 
+* {{Flag|uk}} [https://www.twitch.tv/kyan1te KYAN1TE - CSGOUnited - English 2nd Stream (Only on Thursday)]
+* {{Flag|de}} [https://www.twitch.tv/99damage 99Damage - German]
+* {{Flag|fr}} [https://www.twitch.tv/gaminglive_tv GamingLive - French]
+* {{Flag|ua}}/{{Flag|ru}} [https://www.twitch.tv/ceh9 ceh9 NaVi TV - Russian]
+* {{Flag|pl}} [https://www.twitch.tv/esltvpl_cs ESL TV Poland - Polish]
+* {{Flag|es}} [https://www.twitch.tv/eslspain_3 ESL TV Spain - Spanish]
+* {{Flag|se}} [https://www.twitch.tv/slop3_gaming Slop3 Gaming - Swedish]
+* {{Flag|dk}} [https://www.twitch.tv/cadianuz cadiaN - Danish]
+* {{Flag|tr}} [https://www.twitch.tv/baze Baze - Turkish]
+* {{Flag|br}} [https://www.twitch.tv/esltvbrasil ESLTV Brazil - Brazil]
+* {{Flag|ro}} [https://www.twitch.tv/nextpleasetv neXtPlease! - Romanian]
+* {{Flag|hu}} [https://www.twitch.tv/wildtv3 WiLD TV - Hungarian]
+* {{Flag|cz}} [https://www.twitch.tv/fearlesssharkstv Fearless Shark TV - Czech]
+* {{Flag|th}} [https://www.twitch.tv/trump3tz Trump3tz - Thai]
+* {{Flag|cn}} [http://v.17173.com/live/17397904/2173089304 ESL TV China - Chinese]
+* {{Flag|cn}} [http://yy.tv/82800941 Satan - Chinese]
+* {{Flag|cn}} [http://yy.tv/493210308 Jack Altman - Chinese]
+* {{Flag|cn}} [https://www.twitch.tv/justforcn Justforcn - Chinese] [http://www.5eplay.com/match/eslonecologne]
+
+:Source: [http://www.esl-one.com/csgo/news/the-partner-streams-for-esl-one-cologne/ The partner streams for ESL One Cologne - esl-one.com/csgo]
+
+===Previews===
+* {{ExternalMediaLink
+|date=2014-08-13
+|link=https://www.hltv.org/news/12988/esl-one-cologne-2014-preview
+|title=ESL One Cologne 2014 preview
+|by=lurppis
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2014-08-14
+|link=https://www.hltv.org/news/12972/esl-one-cologne-viewers-guide
+|title=ESL One Cologne viewer's guide
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=preview
+}}
+
+===Conclusions===
+* {{ExternalMediaLink
+|date=2014-08-19
+|link=https://www.hltv.org/news/13078/what-did-we-learn-from-esl-one
+|title=What did we learn from ESL One? 
+|by=lurppis
+|of=HLTV
+|type=conclusion
+}}
+
+===Interviews===
+====HLTV.org====
+*{{TeamIcon|c9}} {{ExternalMediaLink
+|date=2014-08-05
+|link=https://www.hltv.org/news/12933-hiko-you-are-in-for-a-treat
+|title=Hiko: "You are in for a treat"
+|by=lurppis
+|of=HLTV
+|player=Hiko
+|type=interview
+}}
+*{{TeamIcon|ibp}} {{ExternalMediaLink
+|date=2014-08-07
+|link=https://www.hltv.org/news/12960-ibuypower-too-many-mistakes
+|title=iBUYPOWER: "Too many mistakes"
+|by=lurppis
+|of=HLTV
+|player=
+|type=interview
+}}
+*{{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2014-08-08
+|link=https://www.hltv.org/news/12964-jw-we-can-surprise-a-lot-of-teams
+|title=jw: "We can surprise a lot of teams"
+|by=MIRAA
+|of=HLTV
+|player=JW
+|type=interview
+}}
+*{{TeamIcon|dig}} {{ExternalMediaLink
+|date=2014-08-08
+|link=https://www.hltv.org/news/12968-fetish-theres-no-i-in-team
+|title=FeTiSh: "There's no I in team"
+|by=lurppis
+|of=HLTV
+|player=FeTiSh
+|type=interview
+}}
+*{{TeamIcon|lc}} {{ExternalMediaLink
+|date=2014-08-09
+|link=https://www.hltv.org/news/12969-polly-we-are-here-to-stay
+|title=Polly: "We are here to stay"
+|by=lurppis
+|of=HLTV
+|player=Polly
+|type=interview
+}}
+*{{TeamIcon|vp}} {{ExternalMediaLink
+|date=2014-08-09
+|link=https://www.hltv.org/news/12970-taz-we-havent-reached-our-peak
+|title=TaZ: "We haven't reached our peak"
+|by=MIRAA
+|of=HLTV
+|player=TaZ
+|type=interview
+}}
+*{{TeamIcon|ldlc}} {{ExternalMediaLink
+|date=2014-08-10
+|link=https://www.hltv.org/news/12974-happy-tired-of-quarter-final-exits
+|title=Happy: "Tired of quarter-final exits"
+|by=MIRAA
+|of=HLTV
+|player=Happy
+|type=interview
+}}
+*{{TeamIcon|cw}} {{ExternalMediaLink
+|date=2014-08-11
+|link=https://www.hltv.org/news/12977-nico-our-a-game-can-beat-anyone
+|title=Nico: "Our A-game can beat anyone"
+|by=MIRAA
+|of=HLTV
+|player=Nico
+|type=interview
+}}
+*{{TeamIcon|hr}} {{ExternalMediaLink
+|date=2014-08-11
+|link=https://www.hltv.org/news/12980-ange1-i-like-the-new-maps-a-lot
+|title=ANGE1: "I like the <nowiki>[</nowiki>new<nowiki>]</nowiki> maps a lot"
+|by=lurppis
+|of=HLTV
+|player=ANGE1
+|type=interview
+}}
+*{{TeamIcon|nip}} {{ExternalMediaLink  
+|date=2014-08-12  
+|link=https://www.hltv.org/news/12982-get-right-time-to-win-a-major
+|title=GeT_RiGhT: "Time to win a major"
+|by=lurppis
+|of=HLTV
+|player=GeT_RiGhT
+|type=interview
+}}
+*{{TeamIcon|navi}} {{ExternalMediaLink  
+|date=2014-08-12  
+|link=https://www.hltv.org/news/12978-seized-weve-been-more-effective
+|title=seized: "We've been more effective" 
+|by=lurppis
+|of=HLTV
+|player=seized
+|type=interview
+}}
+*{{TeamIcon|epsilon}} {{ExternalMediaLink  
+|date=2014-08-12  
+|link=https://www.hltv.org/news/12979-shox-i-dont-fear-any-team
+|title=shox: "I don't fear any team"
+|by=lurppis
+|of=HLTV
+|player=shox
+|type=interview
+}}
+*{{TeamIcon|voxe}} {{ExternalMediaLink  
+|date=2014-08-12  
+|link=https://www.hltv.org/news/12989-spunj-not-just-there-to-fill-the-s
+|title=SPUNJ: "Not just there to fill the #s"
+|by=lurppis
+|of=HLTV
+|player=SPUNJ
+|type=interview
+}}
+*{{TeamIcon|titan}} {{ExternalMediaLink  
+|date=2014-08-13  
+|link=https://www.hltv.org/news/12991/kennys-g3-result-still-matters
+|title=kennyS: "<nowiki>[</nowiki>G3<nowiki>]</nowiki> result still <nowiki>[</nowiki>matters<nowiki>]</nowiki>"
+|by=lurppis
+|of=HLTV
+|player=kennyS
+|type=interview
+}}
+*{{TeamIcon|dat team}} {{ExternalMediaLink  
+|date=2014-08-13  
+|link=https://www.hltv.org/news/12996/ub1que-lets-just-wait-and-see
+|title=ub1que: "Let's just wait and see"
+|by=lurppis
+|of=HLTV
+|player=ub1que
+|type=interview
+}}
+*{{TeamIcon|nip}} {{TeamIcon|team wolf}} {{ExternalMediaLink  
+|date=2014-08-14  
+|link=https://www.hltv.org/news/13003-interview-with-kassad-and-pita
+|title=Interview with kassad and pita
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=kassad
+|player2=pita
+|type=interview
+}}
+*{{TeamIcon|navi}} {{ExternalMediaLink  
+|date=2014-08-14  
+|link=https://www.hltv.org/news/13009-guardian-new-maps-will-be-played
+|title=GuardiaN: "New maps will be played"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=GuardiaN
+|type=interview
+}}
+*{{TeamIcon|cw}} {{ExternalMediaLink  
+|date=2014-08-14  
+|link=https://www.hltv.org/news/13012-nico-i-feel-confident-with-awp
+|title=Nico: "I feel confident with AWP"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Nico
+|type=interview
+}}
+*{{TeamIcon|vp}} {{ExternalMediaLink  
+|date=2014-08-14  
+|link=https://www.hltv.org/news/13015-taz-we-feel-confident-on-overpass
+|title=TaZ: "We feel confident on overpass"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=TaZ
+|type=interview
+}}
+*{{TeamIcon|fnatic}} {{ExternalMediaLink  
+|date=2014-08-14  
+|link=https://www.hltv.org/news/13018-flusha-didnt-know-what-to-expect
+|title=flusha: "Didn't know what to expect"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=flusha
+|type=interview
+}}
+*{{TeamIcon|c9}} {{ExternalMediaLink  
+|date=2014-08-14  
+|link=https://www.hltv.org/news/13021-sgares-cobblestone-isnt-ready
+|title=sgares: "Cobblestone isn't ready"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=sgares
+|type=interview
+}}
+*{{TeamIcon|epsilon}} {{ExternalMediaLink  
+|date=2014-08-15  
+|link=https://www.hltv.org/news/13028-shox-we-are-efficient-versus-nip
+|title=shox: "We are efficient versus NiP"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=shox
+|type=interview
+}}
+*{{TeamIcon|nip}} {{ExternalMediaLink  
+|date=2014-08-15  
+|link=https://www.hltv.org/news/13031-f0rest-would-love-to-face-vp-early
+|title=f0rest: "Would love to face VP early"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=f0rest
+|type=interview
+}}
+*{{TeamIcon|ldlc}} {{ExternalMediaLink  
+|date=2014-08-15  
+|link=https://www.hltv.org/news/13034-apex-its-eight-really-good-teams
+|title=apEX: "It's eight really good teams"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=apEX
+|type=interview
+}}
+*{{TeamIcon|titan}} {{ExternalMediaLink  
+|date=2014-08-15  
+|link=https://www.hltv.org/news/13044-nbk-veto-system-not-viable
+|title=NBK: "<nowiki>[</nowiki>Veto system<nowiki>]</nowiki> not viable"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=NBK
+|type=interview
+}}
+*{{TeamIcon|fnatic}} {{ExternalMediaLink  
+|date=2014-08-16  
+|link=https://www.hltv.org/news/13053/devilwalk-nuke-was-so-random
+|title=Devilwalk: "<nowiki>[</nowiki>nuke<nowiki>]</nowiki> was so random"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Devilwalk
+|type=interview
+}}
+*{{TeamIcon|dignitas}} {{ExternalMediaLink  
+|date=2014-08-16  
+|link=https://www.hltv.org/news/13056-fetish-biggest-throw-in-my-career
+|title=FeTiSh: "Biggest throw in my career"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=FeTiSh
+|type=interview
+}}
+*{{TeamIcon|c9}} {{ExternalMediaLink  
+|date=2014-08-17  
+|link=https://www.hltv.org/news/13069-hiko-we-didnt-expect-to-win-nuke
+|title=Hiko: "We didn't expect to win nuke"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Hiko
+|type=interview
+}}
+*{{TeamIcon|nip}} {{ExternalMediaLink  
+|date=2014-08-18
+|link=https://www.hltv.org/news/13075/get-right-finally-play-like-a-team
+|title=GeT_RiGhT: "Finally play like a team"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=GeT_RiGhT
+|type=interview
+}}
+
+====ESL====
+*{{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2014-07-08
+|link=http://www.eslgaming.com/interview/devilwalk-spectator-i-would-see-new-maps-being-added
+|title=Devilwalk: "As a spectator I would like to see new maps being added"
+|by=Soodi
+|of=ESL
+|player=Devilwalk
+|type=interview
+}}
+*{{TeamIcon|ibp}} {{ExternalMediaLink
+|date=2014-07-23
+|link=https://www.eslgaming.com/interview/%E2%80%9Cour-esea-win-only-tip-iceberg%E2%80%9D-interview-joshua-%E2%80%9Csteel%E2%80%9D-nissan-1575
+|title=“Our ESEA win is only the tip of the iceberg”: an interview with Joshua “Steel” Nissan
+|by=Soodi
+|of=ESL
+|player=Steel_(Joshua_Nissan)
+|type=interview
+}}
+*{{TeamIcon|voxe}} {{ExternalMediaLink
+|date=2014-08-02
+|link=https://www.eslgaming.com/interview/%E2%80%9C-csgo-version-international-would-be-dream%E2%80%9D-interview-chad-spunj-burchill-1559
+|title=“A CS:GO version of The International would be the dream!”: an interview with Chad "Spunj" Burchill
+|by=Metabie
+|of=ESL
+|player=SPUNJ
+|type=interview
+}}
+*{{TeamIcon|vp}} {{ExternalMediaLink
+|date=2014-08-08
+|link=http://www.eslgaming.com/interview/our-young-guns-are-hungry-esl-trophy-interview-wiktor-taz-wojtas
+|title="Our young guns are hungry for that ESL trophy": an interview with Wiktor "TaZ" Wojtas
+|by=Fantasy
+|of=ESL
+|player=TaZ
+|type=interview
+}}
+*{{TeamIcon|cw}} {{ExternalMediaLink
+|date=2014-08-09
+|link=http://www.eslgaming.com/interview/cph-wolves-has-potential-become-top-three-world-interview-jacob-pimp-winneche
+|title="CPH Wolves has the potential to become top three in the world": an interview with Jacob "Pimp" Winneche
+|by=Soodi
+|of=ESL
+|player=Pimp
+|type=interview
+}}
+*{{TeamIcon|epsilon}} {{ExternalMediaLink
+|date=2014-08-10
+|link=http://www.eslgaming.com/interview/its-risk-could-be-worth-it-robin-gmx-stahmer-about-epsilon-esl-one
+|title="It's a risk that could be worth it!": Robin "GMX" Stahmer about Epsilon at ESL One
+|by=Fantasy
+|of=ESL
+|player=GMX
+|type=interview
+}}
+*{{TeamIcon|navi}} {{ExternalMediaLink
+|date=2014-08-11
+|link=https://www.eslgaming.com/interview/event-going-be-deciding-factor-ladislav-guardian-kov%C3%A1cs-talks-esl-one-1540
+|title="This event is going to be the deciding factor": Ladislav "GuardiaN" Kovács talks ESL One
+|by=Fantasy
+|of=ESL
+|player=GuardiaN
+|type=interview
+}}
+*{{TeamIcon|titan}} {{ExternalMediaLink
+|date=2014-08-12
+|link=http://www.eslgaming.com/interview/i-hope-we-will-be-able-deliver-adil-scream-benrlitom-about-esl-one
+|title="I hope we will be able to deliver": Adil "ScreaM" Benrlitom about ESL One
+|by=Fantasy
+|of=ESL
+|player=ScreaM (Belgian player)
+|type=interview
+}}
+*{{TeamIcon|c9}} {{ExternalMediaLink
+|date=2014-08-13
+|link=http://www.eslgaming.com/interview/we-need-be-smart-about-vetoing-maps-interview-jordan-n0thing-gilbert
+|title="We need to be smart about vetoing maps": an interview with Jordan "n0thing" Gilbert
+|by=Fantasy
+|of=ESL
+|player=n0thing
+|type=interview
+}}
+*{{TeamIcon|esl}} {{ExternalMediaLink
+|date=2014-08-13
+|link=https://www.eslgaming.com/interview/%E2%80%9Cit-no-longer-feels-esports-sideshow-games-convention%E2%80%9D-interview-richard-lewis-1522
+|title=“It no longer feels that eSports is a sideshow at a games convention”: an interview with Richard Lewis
+|by=Metabie
+|of=ESL
+|player=Richard_Lewis
+|type=interview
+}}
+*{{TeamIcon|esl}} {{ExternalMediaLink
+|date=2014-08-15
+|link=http://www.eslgaming.com/interview/i-am-not-big-burly-hosty-kinda-guy-interview-scott-sirscoots-smith
+|title="I am not a big, burly, hosty kinda guy": an interview with Scott "SirScoots" Smith
+|by=Fantasy
+|of=ESL
+|player=SirScoots
+|type=interview
+}}
+
+====ESEANEWS.com====
+*{{TeamIcon|nip}} {{ExternalMediaLink  
+|date=2014-08-14  
+|link=https://www.youtube.com/watch?v=I4hunRU5fys
+|title=NiP Fifflaren
+|by=Jack Westerman
+|of=ESEA
+|player=Fifflaren
+|type=interview
+}}
+*{{TeamIcon|team wolf}} {{ExternalMediaLink  
+|date=2014-08-14  
+|link=https://www.youtube.com/watch?v=QpdZ1PUppsA
+|title=MTS GameGod Wolf
+|by=Jack Westerman
+|of=ESEA
+|player=
+|type=interview
+}}
+*{{TeamIcon|cw}} {{ExternalMediaLink  
+|date=2014-08-14  
+|link=https://www.youtube.com/watch?v=q4LDMOoOgsM
+|title=CPH Wolves Pimp
+|by=Jack Westerman
+|of=ESEA
+|player=Pimp
+|type=interview
+}}
+*{{TeamIcon|fnatic}} {{ExternalMediaLink  
+|date=2014-08-14  
+|link=https://www.youtube.com/watch?v=DvZ5m7MkzS0
+|title=Fnatic's coach Devilwalk
+|by=Jack Westerman
+|of=ESEA
+|player=Devilwalk
+|type=interview
+}}
+*{{TeamIcon|ibp}} {{ExternalMediaLink  
+|date=2014-08-14  
+|link=https://www.youtube.com/watch?v=QRzVZX3RiyA
+|title=iBUYPOWER Steel Sings the Book of Mormon
+|by=Jack Westerman
+|of=ESEA
+|player=Steel_(Joshua_Nissan)
+|type=interview
+}}
+*{{TeamIcon|c9}} {{ExternalMediaLink  
+|date=2014-08-14  
+|link=https://www.youtube.com/watch?v=BDaQ0cfTHPE
+|title=Cloud9 n0thing & Hiko
+|by=Jack Westerman
+|of=ESEA
+|player=n0thing
+|player2=Hiko
+|type=interview
+}}
+*{{TeamIcon|voxe}} {{ExternalMediaLink  
+|date=2014-08-15  
+|link=https://www.youtube.com/watch?v=PQQSuxwJ7MA
+|title=VoxE Spunj at ESL One
+|by=Jack Westerman
+|of=ESEA
+|player=SPUNJ
+|type=interview
+}}
+*{{TeamIcon|ldlc}} {{ExternalMediaLink  
+|date=2014-08-15  
+|link=https://www.youtube.com/watch?v=B9yk0CZ7Do0
+|title=LDLC Maniac & Happy
+|by=Jack Westerman
+|of=ESEA
+|player=Maniac
+|player2=Happy
+|type=interview
+}}
+*{{TeamIcon|vp}} {{ExternalMediaLink  
+|date=2014-08-15  
+|link=https://www.youtube.com/watch?v=QFNLTpZIoo8
+|title=Virtus Pro neo
+|by=Jack Westerman
+|of=ESEA
+|player=NEO
+|type=interview
+}}
+*{{TeamIcon|c9}} {{ExternalMediaLink  
+|date=2014-08-15  
+|link=https://www.youtube.com/watch?v=1qbbb83G7bE
+|title=Cloud9 Hiko after Dignitas match
+|by=Jack Westerman
+|of=ESEA
+|player=Hiko
+|type=interview
+}}
+*{{TeamIcon|esl}} {{ExternalMediaLink  
+|date=2014-08-16  
+|link=https://www.youtube.com/watch?v=HgVV1sKxsNQ
+|title=Anders from RoomOnFire
+|by=Jack Westerman
+|of=ESEA
+|player=Anders_Blume
+|type=interview
+}}
+*{{TeamIcon|dignitas}} {{ExternalMediaLink  
+|date=2014-08-17  
+|link=https://www.youtube.com/watch?v=hcsrIuXdEoo
+|title=Dignitas Xyp9x after semi-final
+|by=Jack Westerman
+|of=ESEA
+|player=Xyp9x
+|type=interview
+}}
+
+====readmore.de====
+*{{TeamIcon|c9}} {{ExternalMediaLink  
+|date=2014-08-14  
+|link=http://www.readmore.de/news/22324-n0thing-csgo-as-popular-as-dota-in-a-year
+|title=n0thing: CS:GO as popular as Dota in a year
+|by=ScHniPPaH
+|of=readmore.de
+|player=n0thing
+|type=interview
+}}
+
+===Videos and Photos===
+====Galleries====
+* {{ExternalMediaLink
+|date=2014-08-14
+|link=https://www.hltv.org/gallery/6119/esl-one-cologne-2014-day-one
+|title=ESL One Cologne 2014 - Day 1
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2014-08-15
+|link=https://www.hltv.org/gallery/6121/esl-one-cologne-2014-day-two
+|title=ESL One Cologne 2014 - Day 2
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2014-08-16
+|link=https://www.hltv.org/gallery/6124/esl-one-cologne-2014-day-three
+|title=ESL One Cologne 2014 - Day 3
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2014-08-17
+|link=https://www.hltv.org/gallery/6125/esl-one-cologne-2014-day-four
+|title=ESL One Cologne 2014 - Day 4
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2014-08-17
+|link=https://www.flickr.com/photos/eslphotos/sets/72157646475069735/
+|title=Gamescom 2014 - CS:GO ESL One Photo gallery 
+|by=ESL
+|type=gallery
+}}
+
+====Highlights====
+* {{TeamIcon|epsilon}} {{ExternalMediaLink
+|date=2014-08-14
+|link=https://www.youtube.com/watch?v=VKpr88E73d0
+|title=Sf vs. HellRaisers
+|by=brcho
+|of=HLTV
+|player=Sf 
+|type=highlight
+}}
+* {{TeamIcon|hr}} {{ExternalMediaLink
+|date=2014-08-14
+|link=https://www.youtube.com/watch?v=zubmqZupTeo
+|title=Dosia vs. Wolf
+|by=brcho
+|of=HLTV
+|player=Dosia 
+|type=highlight
+}}
+* {{TeamIcon|epsilon}} {{ExternalMediaLink
+|date=2014-08-14
+|link=https://www.youtube.com/watch?v=VMoHl573Vf0
+|title=GMX vs. HellRaisers
+|by=kalabokk
+|of=HLTV
+|player=GMX 
+|type=highlight
+}}
+* {{TeamIcon|ibp}} {{ExternalMediaLink
+|date=2014-08-14
+|link=https://www.youtube.com/watch?v=1Gd_SsB2YH8
+|title=swag vs. fnatic
+|by=brcho
+|of=HLTV
+|player=swag 
+|type=highlight
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2014-08-14
+|link=https://www.youtube.com/watch?v=eAU8iWTSoW8
+|title=semphis vs. Titan
+|by=brcho
+|of=HLTV
+|player=SEMPHIS
+|type=highlight
+}}
+* {{TeamIcon|epsilon}} {{ExternalMediaLink
+|date=2014-08-15
+|link=https://www.youtube.com/watch?v=NXmPeJpdOd0
+|title=Sf vs. NiP
+|by=brcho
+|of=HLTV
+|player=Sf 
+|type=highlight
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2014-08-15
+|link=https://www.youtube.com/watch?v=9_4CF-5NUzQ
+|title=Edward vs. LDLC
+|by=PANIq
+|of=HLTV
+|player=Edward 
+|type=highlight
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2014-08-15
+|link=https://www.youtube.com/watch?v=xisjVQpw5QI
+|title=Cloud9's winning moment vs. dignitas
+|by=
+|of=HLTV
+|player=
+|type=highlight
+}}
+* {{TeamIcon|dig}} {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2014-08-15
+|link=https://www.youtube.com/watch?v=MNRNiTZvKuw
+|title=dupreeh and Hiko in the 29th round
+|by=brcho
+|of=HLTV
+|player=dupreeh 
+|player2=Hiko
+|type=highlight
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2014-08-15
+|link=https://www.youtube.com/watch?v=lIXpzszAV58
+|title=olofm vs. Virtus.pro
+|by=brcho
+|of=HLTV
+|player=olofmeister
+|type=highlight
+}}
+* {{TeamIcon|fnc}} {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2014-08-16
+|link=https://www.youtube.com/watch?v=nnJm1C6CcAw
+|title=fnatic vs. Na`Vi last moments
+|by=
+|of=HLTV
+|player=
+|type=highlight
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2014-08-16
+|link=https://www.youtube.com/watch?v=lDMF2LVSHgk
+|title=GuardiaN vs. fnatic
+|by=brcho
+|of=HLTV
+|player=GuardiaN 
+|type=highlight
+}}
+* {{TeamIcon|ldlc}} {{ExternalMediaLink
+|date=2014-08-16
+|link=https://www.youtube.com/watch?v=zwP92dNIzWo
+|title=LDLC's winning moment vs. Virtus.pro
+|by=
+|of=HLTV
+|player=
+|type=highlight
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2014-08-16
+|link=https://www.youtube.com/watch?v=KqfPotSO95I
+|title=NiP's winning moment vs. Cloud9
+|by=
+|of=HLTV
+|player=
+|type=highlight
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2014-08-16
+|link=https://www.youtube.com/watch?v=QzgYwTAHa84
+|title=pasha vs. LDLC
+|by=brcho
+|of=HLTV
+|player=pashaBiceps
+|type=highlight
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2014-08-16
+|link=https://www.youtube.com/watch?v=qiKrNB7tn2I
+|title=NiP vs. Cloud9 - The last round
+|by=brcho
+|of=HLTV
+|player=
+|type=highlight
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2014-08-17
+|link=https://www.youtube.com/watch?v=X-itKg0SaUc
+|title=JW vs. Na`Vi
+|by=twirl
+|of=HLTV
+|player=JW 
+|type=highlight
+}}
+* {{TeamIcon|titan}} {{ExternalMediaLink
+|date=2014-08-17
+|link=https://www.youtube.com/watch?v=IyCRfwgttIE
+|title=Ex6TenZ vs. Vox Eminor
+|by=brcho
+|of=HLTV
+|player=Ex6TenZ 
+|type=highlight
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2014-08-17
+|link=https://www.youtube.com/watch?v=bA-U2flMs3o
+|title=NiP's title winning moment
+|by=
+|of=HLTV
+|player=
+|type=highlight
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2014-08-18
+|link=https://www.youtube.com/watch?v=zqrSh-ULwiI
+|title=friberg vs. fnatic
+|by=brcho
+|of=HLTV
+|player=friberg 
+|type=highlight
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2014-08-18
+|link=https://www.youtube.com/watch?v=DD86OcgTh4s
+|title=GeT_RiGhT vs. fnatic
+|by=brcho
+|of=HLTV
+|player=GeT_RiGhT 
+|type=highlight
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2014-08-18
+|link=https://www.youtube.com/watch?v=qB_EMD00kfI
+|title=Fifflaren vs. fnatic
+|by=brcho
+|of=HLTV
+|player=Fifflaren 
+|type=highlight
+}}
+* {{TeamIcon|ldlc}} {{ExternalMediaLink
+|date=2014-08-19
+|link=https://www.youtube.com/watch?v=mM-VFntkdko
+|title=apEX vs. NiP
+|by=twirl
+|of=HLTV
+|player=apEX 
+|type=highlight
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2014-08-20
+|link=https://www.youtube.com/watch?v=Bnidfo_bj5c
+|title=JW vs. NiP
+|by=brcho
+|of=HLTV
+|player=JW 
+|type=highlight
+}}
+* {{TeamIcon|esl}} {{ExternalMediaLink
+|date=2014-08-27
+|link=https://www.youtube.com/watch?v=QkwJENjU4y4
+|title=ESL One Cologne 2014 highlights
+|by=brcho
+|of=HLTV
+|player=
+|type=highlight
+}}
+* {{TeamIcon|hltv}} {{ExternalMediaLink
+|date=2014-09-07
+|link=https://www.youtube.com/watch?v=tqJAqrrBb-o
+|title=ESL One Cologne through the lens
+|by=MAKKU
+|of=HLTV
+|player=
+|type=highlight
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2014-08-
+|link=
+|title=
+|by=
+|of=HLTV
+|player=
+|type=highlight
+}}
+-->
+
+===VODs===
+*{{Flag|usuk}} [https://www.youtube.com/playlist?list=PLhCH_nPE4JTqGhht3C5J3q6CCRCuknq2z ESLTV's ESL One 2014 Cologne - CS:GO playlist]
+
+===Other Coverage===
+* {{Flag|usuk}} [https://www.hltv.org/?pageid=82&eventid=1444 HLTV.org]
+** [https://www.hltv.org/news/12988-esl-one-cologne-2014-preview ESL One Cologne 2014 preview]
+** [https://www.hltv.org/news/13043-esl-one-cologne-playoffs-preview ESL One Cologne playoffs preview]
+* {{Flag|usuk}} [http://www.gosugamers.net/counterstrike/events/223-esl-one-cologne-2014 GosuGamers.net]
+** [http://www.gosugamers.net/counterstrike/features/3960-esl-one-preview ESL One Cologne preview and predictions]
+* {{Flag|usuk}} [http://www.esl-one.com/csgo/ esl-one.com/csgo]
+* {{Flag|de}} [http://csgo.99damage.de/de/coverages/7363-esl-one-cologne-2014 99damage.de]
+* {{Flag|fr}} [http://www.vakarm.net/coverage/ESL-One-Cologne/240 VaKarM.net]
+* {{Flag|fr}} [http://www.team-aaa.com/news-30550-0-1-_live_esl_one_titan_cloud9.html Team-aAa.com]
+* {{Flag|pl}} [http://cs.cybersport.pl/artykul,28033,esl-one-cologne-2014---pierwszy-dzien-za-nami.html Cybersport.pl]
+* {{Flag|se}} [http://fragbite.se/cs/tournament/11115/esl-one-cologne Fragbite.se]
+* {{Flag|us}} [http://news.esea.net/csgo/index.php?s=news&d=list&event_id=340 ESEA.net]
+* {{Flag|es}} [http://www.arenazero.net/noticias/esl-one-colonia-2014 ArenaZero.net]
+* {{Flag|es}} [http://www.mediavida.com/foro/counterstrike/esl-one-cologne-2014-csgo-preview-517002 MediaVida.com]
+* {{Flag|es}} [http://trasgo.net/node/8369 Trasgo.net]
+* {{Flag|pt}} [http://fraglider.pt/noticia-8931 Fraglíder.pt]
+* {{Flag|fi}} [http://www.sett.fi/uutinen/esl-one-cologne-katsojaopas SETT.fi]
+* {{Flag|usuk}} [http://www.sk-gaming.com/event/2288 SK Gaming.com]
+* {{Flag|de}} [http://www.readmore.de/coverages/981-esl-one-cologne/ readmore.de]
+* {{Flag|cn}} [http://www.5eplay.com/match/eslonecologne 5eplay.com]
+* {{Flag|ua}} [http://gameinside.ua/?p=68113 GameInside.ua]
+* {{Flag|ru}} [http://csgo.starladder.tv/news/5207 StarLadder.tv]
+* {{Flag|ru}} [http://proplay.ru/news/23025/ ProPlay.ru]
+
+===Country Representation===
+{| class="sortable wikitable" style="text-align:left;"
+!class="unsortable"|#
+! Country/Region
+! #P
+! ΔPrev. Major
+!class="unsortable"| [[Majors/players|Players]]
+|-
+| 1
+| {{Flag|fr}} [[:Category:France|France]]
+| 12
+| 0
+| [[Happy]], [[apEX]], [[KQLY]], [[Uzzziii]], [[shox]], [[kioShiMa]], [[Sf]], [[GMX]], [[fxy0]], [[NBK-]], [[SmithZz]], [[kennyS]]
+|-
+| 2
+| {{Flag|dk}} [[:Category:Denmark|Denmark]]
+| 10
+| -6
+| [[FeTiSh]], [[device]], [[dupreeh]], [[Xyp9x]], [[aizy]], [[gla1ve]], [[karrigan]], [[cajunb]], [[Pimp]], [[Nico]]
+|-
+| 2
+| {{Flag|se}} [[:Category:Sweden|Sweden]]
+| 10
+| -5
+| [[f0rest]], [[GeT_RiGhT]], [[Xizt]], [[friberg]], [[Fifflaren]], [[flusha]], [[JW]], [[pronax]], [[olofmeister]], [[KRiMZ]]
+|-
+| 4
+| {{Flag|ua}} [[:Category:Ukraine|Ukraine]]
+| 7
+| +2
+| [[ANGE1]], [[markeloff]], [[B1ad3]], [[bondik]], [[Zeus (Ukrainian player)|Zeus]], [[starix]], [[Edward]]
+|-
+| 5
+| {{Flag|ru}} [[:Category:Russia|Russia]]
+| 6
+| +3
+| [[kUcheR]], [[Dosia]], [[WorldEdit]], [[ub1que]], [[flamie]], [[seized]]
+|-
+| 5
+| {{Flag|us}} [[:Category:USA|USA]]
+| 6
+| -2
+| [[n0thing]], [[sgares]], [[Hiko]], [[DaZeD]], [[Skadoodle]], [[swag]]
+|-
+| 7
+| {{Flag|au}} [[:Category:Australia|Australia]]
+| 5
+| 0
+| [[SPUNJ]], [[AZR]], [[Havoc]], [[topguN]], [[jks]]
+|-
+| 7
+| {{Flag|in}} [[:Category:India|India]]
+| 5
+| +5
+| [[RiTz]], [[RiX]], [[astaRR]], [[Ace]], [[MithilF]]
+|-
+| 7
+| {{Flag|no}} [[:Category:Norway|Norway]]
+| 5
+| +5
+| [[Polly]], [[RUBINO]], [[rain]], [[Skurk]], [[prb]]
+|-
+| 7
+| {{Flag|pl}} [[:Category:Poland|Poland]]
+| 5
+| 0
+| [[TaZ]], [[NEO]], [[pashaBiceps]], [[Snax]], [[byali]]
+|-
+| 11
+| {{Flag|ca}} [[:Category:Canada|Canada]]
+| 4
+| +2
+| [[shroud]], [[SEMPHIS]], [[AZK]], [[steel_(Joshua_Nissan)|steel]]
+|-
+| 12
+| {{Flag|be}} [[:Category:Belgium|Belgium]]
+| 2
+| 0
+| [[Ex6TenZ]], [[ScreaM (Belgian player)|ScreaM]]
+|-
+| 13
+| {{Flag|kz}} [[:Category:Kazakhstan|Kazakhstan]]
+| 1
+| 0
+| [[AdreN (Kazakh player)|AdreN]]
+|-
+| 13
+| {{Flag|sk}} [[:Category:Slovakia|Slovakia]]
+| 1
+| 0
+| [[GuardiaN]]
+|-
+| 13
+| {{Flag|ch}} [[:Category:Switzerland|Switzerland]]
+| 1
+| 0
+| [[Maniac]]
+|-
+|}
+</div>
+
+==External Links==
+* [https://twitter.com/ESLCS ESLCS - Twitter]
+* [http://esl-one.com/csgo/news/esl-to-host-its-second-250000-csgo-tournament-this-year-as-esl-one-cologne-2014/ Official Announcement]
+
+==References==
+{{Reflist}}
+<br/>
+{{ESL One Navbox}}

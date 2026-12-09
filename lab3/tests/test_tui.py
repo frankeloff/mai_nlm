@@ -1,0 +1,122 @@
+"""Смоук-тесты TUI «Консоль агента» — тикет 06.
+
+Textual Pilot без сети: сессия с ScriptedModel и синтетическим индексом
+(HashEmbedder). Приложение принимает инъектированную сессию — это шов для
+тестов (тот же шов событий сессии, что и в остальных тестах). Сценарии
+LLM — общий модуль cs2agent.tui.demo (его же использует скрипт скриншотов).
+"""
+from __future__ import annotations
+
+from textual.widgets import RichLog, Static, TabbedContent
+
+from cs2agent.session import SessionEvent
+from cs2agent.tui.app import ConsoleApp
+from cs2agent.tui.demo import build_app, chat_model, submit_and_wait, veto_model
+
+
+async def test_send_message_shows_answer_and_trace() -> None:
+    """Вопрос → в диалоге ответ с источником, в трассировке — вызов RAG."""
+    app = build_app(chat_model())
+    async with app.run_test() as pilot:
+        await submit_and_wait(app, pilot, "кто выиграл мейджор в Кёльне?")
+        await pilot.pause()
+
+        chat = "\n".join(app.chat_transcript)
+        assert "кто выиграл мейджор в Кёльне?" in chat, "вопрос не попал в диалог"
+        assert "NiP" in chat and "Источник:" in chat, "ответ с цитатой не попал в диалог"
+
+        trace = "\n".join(app.trace_lines)
+        assert "rag_search" in trace, "вызов инструмента не попал в трассировку"
+
+
+async def test_status_bar_shows_model_tools_tokens_skill() -> None:
+    """Статус-строка: модель, счётчик токенов, инструменты сессии, скилл."""
+    app = build_app(chat_model())
+    async with app.run_test() as pilot:
+        status = str(app.query_one("#status", Static).content)
+        assert "демо-LLM" in status
+        assert "rag_search" in status and "start_veto" in status
+        assert "Токены" in status
+        assert "—" in status  # скилл не активен
+
+        await submit_and_wait(app, pilot, "кто выиграл мейджор в Кёльне?")
+        status = str(app.query_one("#status", Static).content)
+        # ScriptedModel отчитывается нулями — важен сам счётчик в статусе
+        assert "Токены: 0+0" in status
+
+
+async def test_token_counter_accumulates_usage_events() -> None:
+    """Счётчик суммирует usage-события (единица проверки — ненулевые числа)."""
+    app = build_app(chat_model())
+    async with app.run_test() as pilot:
+        app._handle(SessionEvent(type="usage", input_tokens=120, output_tokens=45))
+        app._handle(SessionEvent(type="usage", input_tokens=30, output_tokens=5))
+        await pilot.pause()
+        status = str(app.query_one("#status", Static).content)
+        assert "Токены: 150+50" in status
+
+
+async def test_skill_event_updates_status() -> None:
+    """Активация скилла меняет статус-строку (скилл приходит событием)."""
+    app = build_app(chat_model())
+    async with app.run_test() as pilot:
+        app._handle(SessionEvent(type="skill", skill="match-preview"))
+        await pilot.pause()
+        status = str(app.query_one("#status", Static).content)
+        assert "match-preview" in status
+
+
+async def test_chat_log_follows_new_events() -> None:
+    """Скролл следует за новыми событиями: после записи лог у дна."""
+    app = build_app(chat_model())
+    async with app.run_test() as pilot:
+        for i in range(60):
+            app._handle(SessionEvent(type="message", text=f"строка {i} " * 6))
+        await pilot.pause()
+        log = app.query_one("#chat-log", RichLog)
+        assert log.scroll_y == log.max_scroll_y, "лог не прокручен к новой записи"
+
+
+async def test_veto_screen_updates_and_switches_by_key() -> None:
+    """F2 переключает на экран veto; доска отражает пул, ходы и итог."""
+    app = build_app(veto_model())
+    async with app.run_test() as pilot:
+        board = app.query_one("#veto-board", Static)
+        assert "Veto не начато" in str(board.content)
+
+        for message in ("сыграем veto, бан мираж", "пик Nuke", "бан Ancient"):
+            await submit_and_wait(app, pilot, message)
+        await pilot.pause()
+
+        await pilot.press("f2")
+        await pilot.pause()
+        text = str(board.content)
+        assert "Mirage" in text, "пул карт не отображается"
+        assert "Тренер" in text, "ходы соперника не отображаются"
+        assert "Карты матча: Nuke, Overpass, Dust II" in text, "итог veto не отображается"
+
+        # F2 возвращает на экран диалога
+        await pilot.press("f2")
+        await pilot.pause()
+        assert app.query_one(TabbedContent).active == "chat"
+
+
+async def test_handoff_and_coach_moves_appear_in_trace() -> None:
+    """Трассировка показывает handoff к Тренеру и его ходы."""
+    app = build_app(veto_model())
+    async with app.run_test() as pilot:
+        await submit_and_wait(app, pilot, "сыграем veto, бан мираж")
+        trace = "\n".join(app.trace_lines)
+        assert "Trener" in trace, "handoff к Тренеру не попал в трассировку"
+        assert "coach_veto_move" in trace
+
+
+async def test_screenshot_export() -> None:
+    """export_screenshot отдаёт SVG — заготовка артефактов тикета 07."""
+    app = build_app(chat_model())
+    async with app.run_test(size=(100, 32)) as pilot:
+        await submit_and_wait(app, pilot, "кто выиграл мейджор в Кёльне?")
+        await pilot.pause()
+        svg = app.export_screenshot()
+        assert svg.lstrip().startswith("<"), "скриншот не похож на SVG"
+        assert "NiP" in svg, "текст диалога не попал в скриншот"

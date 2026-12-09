@@ -1,0 +1,2586 @@
+{{DISPLAYTITLE:FACEIT Major: London 2018}}
+{{Majors Navbox}}<br/>{{FACEIT Major 2018 Tabs}}
+{{Infobox league
+|name=FACEIT Major: London 2018
+|image=FACEIT Major 2018.png
+|icon=FACEIT Major icon.png
+|shortname=Major: London 2018
+|tickername=
+|organizer=FACEIT
+|series=FACEIT Major
+|type=Offline
+|publishertier=Major
+|liquipediatier=S-Tier
+|prizepoolusd=1,000,000
+|country=United Kingdom
+|city=London
+|venue=SSE Arena, Wembley
+|venuelink=https://ssearena.co.uk/
+|venuedesc=The New Champions Stage
+|venue2=Twickenham Stadium
+|venue2link=http://www.englandrugby.com/twickenham/
+|venue2desc=The New Challengers Stage)<br>(The New Legends Stage
+|format=
+|sdate=2018-09-05
+|edate=2018-09-23
+|web=http://www.faceitmajor.com/
+|sponsor=[https://www.hyperxgaming.com/en HyperX]<br>[https://esports.betway.com Betway]<br>[https://dreamteam.gg/ DreamTeam]<br>[https://steelseries.com/ SteelSeries]<br>[https://www.dxracer.com/us/en-us/? DXRacer]<br>[https://zowie.benq.com/en/index.html ZOWIE Global]<br>[https://epics.gg Epics.GG]<br>[http://www.alienware.com ALIENWARE]
+|twitch=faceittv
+|youtube=FACEIT
+|twitter=FACEIT
+|facebook=FaceitCommunity
+|instagram=faceitcom
+|game=csgo
+|map1=Cache
+|map2=Dust II
+|map3=Inferno
+|map4=Mirage
+|map5=Nuke
+|map6=Overpass
+|map7=Train
+|team_number=24
+|previous=ELEAGUE/2018/Major{{!}}EL Boston 2018
+|next=Intel Extreme Masters/Season XIII/World Championship{{!}}IEM Katowice 2019
+}}
+
+<p style="max-width:990px; padding-top:15px">'''FACEIT Major: London 2018''' is the 13th Valve-sponsored [[Majors|Counter-Strike: Global Offensive Major Championship]] and the second Major of 2018. The prize pool is once again $1,000,000 and the 24-team format introduced at the [[ELEAGUE/2018/Major|previous Major]] will be used again. This is the first Major to be held by [[FACEIT]].</p>
+
+==About==
+===Broadcast Talent===
+{{Tabs dynamic|name1=English Broadcast|name2=Russian Broadcast|This=1}}
+{{Tabs_dynamic/tab|1}}
+{{box|start|padding=1em}}
+{{BroadcasterCard
+|position=Desk Host|lang=English
+|b1=Machine
+}}
+{{BroadcasterCard
+|position=Stage Host|lang=English
+|b1=Freya
+}}
+{{BroadcasterCard
+|position=Interviewer|lang=English
+|b1=Pala
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Analyst|lang=English
+|b1=THREAT
+|b2=seang@res
+|b3=SPUNJ
+|b4=daps
+|b5=Pimp
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Commentator|lang=English
+|b1=ddk
+|b2=James Bardolph
+|b3=Anders
+|b4=moses
+|b5=HenryG
+|b6=Sadokist
+|b7=Vince
+}}
+{{box|break}}
+{{BroadcasterCard
+|position=Observer|lang=English
+|b1=Sliggy
+}}
+{{BroadcasterCard
+|position=Replays Observer|lang=English
+|b1=Keita
+}}
+{{BroadcasterCard
+|position=Content Host|lang=English
+|b1=Boaster
+}}
+{{box|end}}
+
+{{Tabs dynamic/tab|2}}
+{{broadcasterCard|lang=Russian
+|position=Desk Host
+|b1=Tonya
+}}
+{{broadcasterCard|lang=Russian
+|position=Analyst
+|b1=petr1k
+|b2=xaoc
+}}
+{{broadcasterCard|lang=Russian
+|position=Commentator
+|b1=HomeR
+|b2=KvaN
+|b3=LENINIW
+|b4=okrOha
+|b5=SL4M
+|b6=strike
+|b7=Tafa
+|b8=yXo
+}}
+{{box|end}}
+{{Tabs dynamic/end}}
+
+===Format===
+[[File:Swiss System Graphic.png|thumbnail|335px|A graphical explanation of the Swiss System format]]
+* '''The New Challengers Stage:''' ''September 5th - 9th, 2018''
+** 16 Team Swiss System Format
+*** Round 1 to 4 matches are {{Abbr/Bo1}}
+*** Round 5 matches are {{Abbr/Bo3}}
+*** The {{Abbr|Buchholz system|Ranking based on opponents' performance}} is used to seed matches from Rounds 3 to 5
+** Top 8 Teams proceed to ''The New Legends Stage''
+** Bottom 8 Teams are eliminated<!--
+
+--><br><br>
+* '''The New Legends Stage:''' ''September 12th - 16th, 2018''
+** 16 Team Swiss System Format
+*** Round 1 to 4 matches are {{Abbr/Bo1}}
+*** Round 5 matches are {{Abbr/Bo3}}
+*** The {{Abbr|Buchholz system|Ranking based on opponents' performance}} is used to seed matches from Rounds 3 to 5
+** Top 8 Teams proceed to ''The New Champions Stage''
+** Bottom 8 Teams are eliminated<!--
+
+--><br><br>
+* '''The New Champions Stage:''' ''September 20th - 23rd, 2018''
+** Single-Elimination Bracket
+** The {{Abbr|Buchholz system|Ranking based on opponents' performance}} is used to seed the Quarterfinals' matches
+** All matches ''(including the Grand Final)'' are {{Abbr/Bo3}}
+
+===Prize Pool===
+$1,000,000 {{Abbr/USD}} are spread among the teams as seen below:
+{{prize pool start |cutafter=8 |points=seed }}
+{{prize pool slot|place=1|usdprize=500,000|points=[[Intel Extreme Masters/Season XIII/World Championship|IEM Katowice Major 2019]]<br>{{Abbr/Legend}}|astralis|lastvs1=navi|lastscore1=2|lastvsscore1=0}}
+{{prize pool slot|place=2|usdprize=150,000|points=[[Intel Extreme Masters/Season XIII/World Championship|IEM Katowice Major 2019]]<br>{{Abbr/Legend}}|navi|lastvs1=astralis|lastscore1=0|lastvsscore1=2}}
+{{prize pool slot|place=3-4|usdprize=70,000|points=[[Intel Extreme Masters/Season XIII/World Championship|IEM Katowice Major 2019]]<br>{{Abbr/Legend}}|date=2018-09-22
+|mibr |lastvs1=navi|lastscore1=0|lastvsscore1=2
+|tl |lastvs2=astralis|lastscore2=0|lastvsscore2=2
+}}
+{{prize pool slot|place=5-8|usdprize=35,000|points=[[Intel Extreme Masters/Season XIII/World Championship|IEM Katowice Major 2019]]<br>{{Abbr/Legend}}
+|col |lastvs1=mibr|lastscore1=0|lastvsscore1=2|date1=2018-09-20
+|big |lastvs2=navi|lastscore2=0|lastvsscore2=2|date2=2018-09-20
+|hr |lastvs3=tl|lastscore3=1|lastvsscore3=2|date3=2018-09-21
+|faze |lastvs4=astralis|lastscore4=0|lastvsscore4=2|date4=2018-09-21
+}}
+{{prize pool slot|place=9-11|usdprize=8,750|points=[[Intel Extreme Masters/Season XIII/World Championship|IEM Katowice Major 2019]]<br>{{Abbr/Challenger}}|date=2018-09-16
+|nip |lastvs1=mibr|lastscore1=1|lastvsscore1=2
+|fnc |lastvs2=hr|lastscore2=1|lastvsscore2=2
+|g2 |lastvs3=faze|lastscore3=0|lastvsscore3=2
+}}
+{{prize pool slot|place=12-14|usdprize=8,750|points=[[Intel Extreme Masters/Season XIII/World Championship|IEM Katowice Major 2019]]<br>{{Abbr/Challenger}}|date=2018-09-15
+|vega |lastvs1=nip|lastscore1=11|lastvsscore1=16
+|c9 |lastvs2=g2|lastscore2=19|lastvsscore2=22
+|tyloo |lastvs3=faze|lastscore3=4|lastvsscore3=16
+}}
+{{prize pool slot|place=15-16|usdprize=8,750|points=<s>''[[Intel Extreme Masters/Season XIII/World Championship|IEM Katowice Major 2019]]<br>{{Abbr/Challenger}}''</s>|date=2018-09-14
+|winstrike |lastvs1=c9|lastscore1=16|lastvsscore1=19
+|mouz |lastvs2=faze|lastscore2=8|lastvsscore2=16
+}}
+{{prize pool slot|place=17-19|usdprize=0|date=2018-09-09
+|spirit |lastvs1=tyloo|lastscore1=0|lastvsscore1=2
+|optic |lastvs2=big|lastscore2=0|lastvsscore2=2
+|north |lastvs3=vega|lastscore3=0|lastvsscore3=2
+}}
+{{prize pool slot|place=20-22|usdprize=0|date=2018-09-08
+|rng |lastvs1=tyloo|lastscore1=10|lastvsscore1=16
+|gambit |lastvs2=big|lastscore2=8|lastvsscore2=16
+|rogue |lastvs3=north|lastscore3=23|lastvsscore3=25
+}}
+{{prize pool slot|place=23-24|usdprize=0|date=2018-09-07
+|ss |lastvs1=rng|lastscore1=15|lastvsscore1=19
+|vp |lastvs2=north|lastscore2=6|lastvsscore2=16
+}}
+{{Prize pool end}}
+<small>'''Note:''' No prize money is awarded to teams eliminated in the ''New Challengers Stage''.</small><br/>
+<small>'''Note:''' 15-16<sup>th</sup> place teams are no longer invited to the next Major Championship. <ref name="rip shit teams">{{cite web|url=http://blog.counter-strike.net/index.php/2018/08/20904/|title=Winning is Everything|date=2018-08-28|publisher=[[Valve]]}}</ref></small>
+
+==Participants==
+{{TeamCardToggleButton|playerinfo=true}}
+===The Legends===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Cloud9
+|p1=Skadoodle
+|p2=autimatic
+|p3=RUSH
+|p4=Golden
+|p5=STYKO
+|c=valens
+|qualifier=[[ELEAGUE/2018/Major|Boston Major 2018]]
+|inotes={{NoteBig
+|n1=March 30th - {{player|Skadoodle|flag=us}} announced his inactivity and stepped down from '''[[Cloud9]]'''. <ref name="Skadoodle inactive">{{cite web|url=https://twitter.com/C9Skadoodle/status/979778125499437056|date=2018-03-30|title=Currently inactive with csgo, the future is uncertain and that is all guys thank you |author=Tyler "[[Skadoodle]]" Latham}}</ref> He later announced on April 11th that he was returning to the active roster. <ref name="Skadoodle active">{{cite web|url=https://twitter.com/C9Skadoodle/status/984022818273812481|date=2018-04-11|title=Oh btw skadaddy is BACK BABY|author=Tyler "[[Skadoodle]]" Latham}}</ref>
+|n2=March 30th - {{player|Stewie2K|flag=us}} leaves '''[[Cloud9]]''' and joins '''[[SK Gaming]]'''. <ref name="Stewie2K joins"/>
+|n3=April 2nd - '''[[Cloud9]]''' sign {{player|FNS|flag=ca}}. <ref name="FNS joins C9">{{cite web|url=https://twitter.com/Cloud9/status/980958156384800769|date=2018-04-02|title=We would like to welcome our newest #C9CSGO memeber, @FNS !|publisher=[[Cloud9]]}}</ref>
+|n4=May 26th - '''[[Cloud9]]''' bench {{player|FNS|flag=ca}}. <ref name="C9 benches FNS">{{cite web|url=https://twitter.com/Cloud9/status/1000470334951247873|title=Cloud9 announces @FNS to inactive CSGO roster.|author=[[John Nomis]]|publisher=[[Cloud9]]}}</ref>
+|n5=July 13th - '''[[Cloud9]]''' and {{player|tarik|flag=us}} part ways. <ref name="tarik leaves C9">{{cite web|url=http://cloud9.gg/news/farewell-tarik |title=Cloud9 Bids Farewell to tarik|date=2018-07-12|author=John Nomis|publisher=[[Cloud9]]}}</ref>
+|n6=August 8th - '''[[Cloud9]]''' sign {{player|Golden|flag=se}}. <ref name="Golden joins C9">{{cite web|url=http://cloud9.gg/news/csgo-golden|title=Cloud9 Signs GOLDEN to CSGO Roster|date=2018-08-08|publisher=[[Cloud9]]|author=John Nomis}}</ref>
+|n7=August 9th - '''[[Cloud9]]''' announces that {{player|STYKO|flag=sk}} will be playing for them until end of September. <ref name="styko stand-in through september">{{cite web|url=https://twitter.com/Cloud9/status/1027725786625789953|date=2018-08-09|publisher=[[Cloud9]]|title=We are happy to announce that @STYKOcsgo will be staying on our #C9CSGO roster through September as a Stand-in!}}</ref>
+}}
+}}
+{{TeamCard
+|team=FaZe Clan
+|p1=rain
+|p2=karrigan
+|p3=NiKo
+|p4=GuardiaN
+|p5=olofmeister
+|c=RobbaN
+|qualifier=[[ELEAGUE/2018/Major|Boston Major 2018]]
+}}
+{{TeamCard
+|team=Natus Vincere
+|p1=Edward
+|p2=flamie
+|p3=s1mple
+|p4=Zeus |p4link=Zeus (Ukrainian player)
+|p5=electronic
+|c=kane
+|qualifier=[[ELEAGUE/2018/Major|Boston Major 2018]]
+}}
+{{TeamCard
+|team=MIBR
+|p1=FalleN
+|p2=fer
+|p3=coldzera
+|p4=Stewie2K
+|p5=tarik
+|c=YNk
+|qualifier=[[ELEAGUE/2018/Major|Boston Major 2018]]
+|inotes={{NoteBig
+|n1=March 22nd - {{player|TACO|flag=br}} steps down from '''[[SK Gaming]]'''. <ref name="taco steps down from SK">{{cite web|url=https://www.hltv.org/news/23112/taco-confirms-sk-exit|date=2018-03-22|title=TACO confirms SK exit|author=Luis "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref>
+|n2=March 30th - '''[[SK Gaming]]''' acquire {{player|Stewie2K|flag=us}} from '''[[Cloud9]]'''. <ref name="Stewie2K joins">{{cite web|url=https://www.hltv.org/news/23178/stewie2k-links-up-with-sk-squad|date=2018-03-30|title=Stewie2K links up with SK squad|author=Luis "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref>
+|n3=June 23rd - '''[[MIBR]]''' sign the former roster of '''[[SK Gaming]]'''. <ref name="MIBR sign ex-SK">{{cite web|url=https://www.mibr.gg/immortals-acquires-iconic-brazilian-esports-brand-mibr/|title=Immortals acquires iconic Brazilian esports brand MIBR|date=2018-06-23|publisher=[[MIBR]]}}</ref>
+|n4=July 14th - '''[[MIBR]]''' sign {{player|tarik|flag=us}} to replace {{player|boltz|flag=br}}. <ref>{{cite web|url=https://www.mibr.gg/mibr-welcomes-tarik-tarik-celik|title=MIBR Welcomes Tarik "tarik" Celik|date=2018-07-14|publisher=[[MIBR]]}}</ref>
+|n5=August 1st - '''[[MIBR]]''' sign {{player|YNk|flag=rs}} as their new coach. <ref name="YNk joins MIBR">{{cite web|url=https://www.mibr.gg/janko-ynk-paunovic-named-head-coach-of-mibr/|title=Janko "YNk" Paunovic Named Head Coach of MIBR|date=2018-08-01|publisher=[[MIBR]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=mousesports
+|p1=chrisJ
+|p2=oskar
+|p3=ropz
+|p4=suNny
+|p5=Snax
+|c=lmbt
+|qualifier=[[ELEAGUE/2018/Major|Boston Major 2018]]
+|inotes={{NoteBig
+|n1=June 27th - '''[[mousesports]]''' replace {{player|STYKO|flag=sk}} with {{player|Snax|flag=pl}}. <ref name="Snax replaces STYKO">{{cite web|url=http://www.mousesports.com/stories/snax-joins-mouz|date=2018-06-27 |title=Snax joins mousesports|publisher=[[mousesports]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=Winstrike Team
+|p1=balblna
+|p2=Kvik
+|p3=jmqa
+|p4=waterfaLLZ
+|p5=Boombl4
+|c=iksou |cflag=ru
+|qualifier=[[ELEAGUE/2018/Major|Boston Major 2018]]
+|inotes={{NoteBig
+|n1=June 20th - '''[[Winstrike Team]]''' acquire '''[[Quantum Bellator Fire]]'''<nowiki>'</nowiki>s roster. <ref name="winstike acquire qbf">{{cite web|url=https://twitter.com/AurisKvik/status/1009404228819996675|title=Winstrike Team|author=[[Kvik]]|date=2018-06-20}}</ref>
+}}
+}}
+{{TeamCard
+|team=G2 Esports
+|p1=shox
+|p2=bodyy
+|p3=kennyS
+|p4=SmithZz
+|p5=Ex6TenZ
+|c=NiaK
+|qualifier=[[ELEAGUE/2018/Major|Boston Major 2018]]
+|inotes={{NoteBig
+|n1=March 9th - '''[[G2 Esports]]''' announce the addition of {{player|mixwell|flag=es}}, who will be replacing {{player|shox|flag=fr}} on trial starting after his run in [[World_Electronic_Sports_Games/2017|WESG 2017]]. {{player|SmithZz|flag=fr}} also steps down as coach, after expressing his desire to return to playing, resulting in manager {{player|NiaK|flag=fr}} taking over. Both {{player|SmithZz|flag=fr}} and {{player|shox|flag=fr}} move to the bench. <ref name="mixwell replaces shox; SmithZz steps down as coach">{{cite web|url=http://www.g2esports.com/g2-csgo-shox-nbk/|title=CS:GO team update - NBK- to try out as in-game leader|date=2018-03-09|author=[[Karina]]|publisher=[[G2 Esports]]}}</ref>
+|n2=May 28th - '''[[G2 Esports]]''' bench {{player|mixwell|flag=es}}. <ref name="G2 benches mixwell">{{cite web|url=https://www.hltv.org/news/23750/mixwell-allowed-to-explore-options-as-g2-ponder-new-lineup|title=mixwell allowed to explore options as G2 ponder new lineup|publisher=[[HLTV]]|author=Milan "[[Striker (Czech journalist)|Striker]]" Švejda}}</ref>
+|n3=June 4th - {{player|shox|flag=fr}} and {{player|SmithZz|flag=fr}} return to the active roster, while {{player|NBK-|flag=fr}} and {{player|apEX|flag=fr}} are benched. <ref name="G2 June change">{{cite web|url=http://www.g2esports.com/g2-csgo-ecs-season5-finals/|date=2018-06-04|title=G2 Announces the CS:GO Lineup for ECS Season 5 Finals|publisher=[[G2 Esports]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=Fnatic
+|p1=KRIMZ
+|p2=JW
+|p3=flusha
+|p4=Xizt
+|p5=draken |p5link=draken (William Sundin)
+|c=Jumpy
+|qualifier=[[ELEAGUE/2018/Major|Boston Major 2018]]
+|inotes={{NoteBig
+|n1=May 25th - '''[[Fnatic]]''' sign {{player|Xizt|flag=se}} to replace {{player|Lekr0|flag=se}}. <ref name="Xizt joins Fnatic">{{cite web|url=https://fnatic.com/articles/csgo-the-return-of-xizt|date=2018-05-25|title=The Return of Xizt|publisher=[[Fnatic]]}}</ref>
+|n2=June 17th - '''[[Fnatic]]''' replace {{player|Golden|flag=se}} with {{player|draken|link=draken (William Sundin)|flag=se}}. <ref name="draken joins Fnatic">{{cite web|url=https://fnatic.com/articles/csgo-welcome-draken-thank-you-golden|date=2018-06-17|title=CSGO - Welcome Draken; Thank you Golden|publisher=[[Fnatic]]}}</ref>
+}}
+}}
+{{TeamCard columns end}}
+
+===The Returning Challengers===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Gambit Esports
+|p1=Dosia
+|p2=AdreN |p2link=AdreN (Kazakh player)
+|p3=mou
+|p4=Hobbit
+|p5=mir
+|c=B1ad3
+|qualifier=[[ELEAGUE/2018/Major|Boston Major 2018]]
+|inotes={{NoteBig
+|n1=February 6th - '''[[Gambit Esports]]''' sign {{player|seized|flag=ru}} on trial to replace {{player|fitch|flag=kz}}, who is benched. <ref name="seized in, fitch out">{{cite web|url=https://gambit.gg/news/official-statements/seized-joins-gambit-csgo|date=2019-02-06|title=seized joins Gambit CS:GO|publisher=[[Gambit Esports]]}}</ref>
+|n2=May 27th - '''[[Gambit Esports]]''' replace {{player|seized|flag=ru}} with {{player|mir|flag=ru}}. <ref name="mir seized">{{cite web|url=https://gambit.gg/news/official-statements/gambit-leases-nikolay-mir-bityukov-from-vega-squadron|title=GAMBIT LEASES NIKOLAY "MIR" BITYUKOV FROM VEGA SQUADRON|publisher=[[Gambit Esports]]}}</ref>
+|n3=June 10th - {{player|Andi|flag=ua}} resigns as head coach from '''[[Gambit Esports]]'''. <ref name="Andi leaves Gambit">{{cite web|url=https://gambit.gg/news/official-statements/andrey-andi-prokhorov-resigns-from-gambit-csgo-head-coach-position|title=Andrey "Andi" Prokhorov resigns from Gambit CS:GO head coach position|date=2018-06-10|publisher=[[Gambit Esports]]}}</ref>
+|n4=July 24th - {{player|B1ad3|flag=ua}} joins '''[[Gambit Esports]]''' as a coach on loan from '''[[FlipSid3 Tactics]]'''. <ref name="B1ad3 to Gambit">{{cite web|url=https://gambit.gg/news/official-statements/b1ad3-joins-gambit-csgo-as-coach-on-a-loan-from-flipsid3-tactics|title=B1ad3 joins Gambit CS:GO as coach on a loan from FlipSid3 Tactics|date=2018-07-24|publisher=[[Gambit Esports]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=Vega Squadron
+|p1=chopper
+|p2=jR
+|p3=hutji
+|p4=crush
+|p5=tonyblack
+|c=Fierce
+|qualifier=[[ELEAGUE/2018/Major|Boston Major 2018]]
+|inotes={{NoteBig
+|n1=April 9th - '''[[Vega Squadron]]''' bench {{player|mir|flag=ru}} and {{player|keshandr|flag=ru}} and are made available for transfer. <ref name="mir and keshandr benched">{{cite web|url=http://en.vega-squadron.com/node/61289|date=2018-04-09|title=Vega Squadron CS:GO roster update|author=German "[[Konservator]]" Gristel|publisher=[[Vega Squadron]]}}</ref>
+|n2=April 18th - '''[[Vega Squadron]]''' buyout {{player|crush|flag=ua}} from '''[[pro100]]'''. It is announced the next day that {{player|Fierce|flag=ru}} will be temporarily acting as their fifth player, taking over captaining from [[jR]]. <ref name="crush joins Vega, Fierce becomes captain">{{cite web|url=http://vega-squadron.com/news/predstavlyaem-obnovlennyy-sostav-po-csgo|title=Представляем обновленный состав по CS:GO|language=Russian |trans_title=Introducing the updated lineup for CS:GO|publisher=[[Vega Squadron]]|date=2018-04-19}}</ref>
+|n3=May 10th - '''[[Vega Squadron]]''' announce that {{player|kibaken|flag=ru}} has joined as their fifth player. {{player|Fierce|flag=ru}} returns to the coach role. <ref name="kibaken joins Vega">{{cite web|url=http://en.vega-squadron.com/news/vega-squadron-complete-csgo-roster|title=Vega Squadron complete CS:GO roster|publisher=[[Vega Squadron]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=Space Soldiers
+|p1=XANTARES
+|p2=paz
+|p3=MAJ3R
+|p4=Calyx
+|p5=hardstyle
+|qualifier=[[ELEAGUE/2018/Major|Boston Major 2018]]
+|inotes={{NoteBig
+|n1=September 4th - {{player|ngiN|flag=tr}} will miss the Major, '''[[Space Soldiers|Space Soldiers']]''' coach {{player|hardstyle|flag=tr}} will stand-in. <ref name="no ngiN">{{cite web|url=https://twitter.com/ngiNcs/status/1037004987942010880|date=2018-09-04|title=I will not be able to attend the major because my passport is still in London because of the visa process and he will not come back to me in time.|author=Engin "[[ngiN]]" Kor}}</ref>
+}}
+}}
+{{TeamCard
+|team=Team Liquid
+|p1=nitr0
+|p2=EliGE
+|p3=Twistzz
+|p4=NAF
+|p5=TACO
+|c=zews
+|qualifier=[[ELEAGUE/2018/Major|Boston Major 2018]]
+|inotes={{NoteBig
+|n1=February 5th - '''[[Team Liquid]]''' sign {{player|NAF|flag=ca}} to replace {{player|jdm64|flag=us}}. <ref name="NAF joins Liquid">{{cite web|url=https://www.teamliquid.com/news/2018/02/05/csgo-roster-update-liquidnaf|date=2018-02-05|title=CSGO Roster Update: Liquid`NAF|publisher=[[Team Liquid]]}}</ref>
+|n2=April 6th - '''[[Team Liquid]]''' sign {{player|TACO|flag=br}} as {{player|steel|link=steel (Brazilian player)|flag=br}} steps down. <ref name="TACO joins and steel leaves">{{cite web|url=https://www.teamliquid.com/news/2018/04/06/welcome-taco|title=Welcome, TACO!|date=2018-04-06|publisher=[[Team Liquid]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=BIG
+|p1=gob b
+|p2=tabseN
+|p3=nex
+|p4=tiziaN
+|p5=smooya
+|c=LEGIJA
+|qualifier=[[ELEAGUE/2018/Major|Boston Major 2018]]
+|inotes={{NoteBig
+|n1=February 5th - '''[[BIG]]''' bench {{player|keev|flag=de}} and move {{player|LEGIJA|flag=de}} to the position of Head of CS:GO. <ref name="LEGIJA and keev out">{{cite web|url=https://twitter.com/BIGCLANgg/status/960607727365042176|date=2018-02-05|title=+++ CS:GO ROSTER UPDATE +++|publisher=[[BIG]]}}</ref>
+|n2=February 11th - '''[[BIG]]''' sign {{player|tiziaN|flag=de}}. <ref name="tiziaN joins BIG">{{cite web|url=https://news.unikrn.com/article/tiziaN-joins-big-most-expensive-player-germany-csgo|date=2018-02-11|title=tiziaN Joins BIG, Becomes Most Expensive Player in German CS|author=[[Dustin Steiner]]|publisher=[[Unikrn]]}}</ref>
+|n3=April 21st - '''[[BIG]]''' sign {{player|smooya|flag=uk}}. <ref name="smooya joins BIG">{{cite web|url=http://bigclan.gg/bigsmooya/|date=2018-04-21|title=BIG joins forces with smooya|publisher=[[BIG]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=Astralis
+|p1=device
+|p2=dupreeh
+|p3=Xyp9x
+|p4=gla1ve
+|p5=Magisk
+|c=zonic
+|qualifier=[[ELEAGUE/2018/Major|Boston Major 2018]]
+|inotes={{NoteBig
+|n1=February 2nd - {{player|Kjaerbye|flag=dk}} departs for '''[[North]]'''. <ref name="Kjaerbye leaves">{{cite web|url=https://www.hltv.org/news/22681/kjaerbye-confirms-north-move|date=2018-02-02|title=Kjaerbye confirms North move|author=Luis "[[MIRAA]]" Mira|publisher=[[HLTV]]}}</ref>
+|n2=February 7th - '''[[Astralis]]''' sign {{player|Magisk|flag=dk}}. <ref name="Magisk joins">{{cite web|url=http://astralis.gg/astralis-sign-magisk/|date=2018-02-07|title=Astralis sign Magisk|publisher=[[Astralis]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=North
+|p1=MSL
+|p2=aizy
+|p3=valde
+|p4=Kjaerbye
+|p5=niko |p5link=niko (Danish player)
+|c=ave
+|qualifier=[[ELEAGUE/2018/Major|Boston Major 2018]]
+|inotes={{NoteBig
+|n1=January 26th - '''[[North]]''' part ways with {{player|ruggah|flag=dk}} and promote {{player|ave|flag=dk}} to coach the main squad. <ref name="ruggah out, ave promoted">{{cite web|url=https://www.hltv.org/news/22618/ave-takes-over-as-norths-coach|date=2018-01-26|title=ave takes over as North's coach|author=Zvonimir "[[Professeur]]" Burazin|publisher=[[HLTV]]}}</ref>
+|n2=January 29th - '''[[North]]''' promotes {{player|mertz|flag=dk}} to the main roster, replacing {{player|cajunb|flag=dk}}. <ref name="mertz joins North">{{cite web|url=https://www.facebook.com/notes/team-north/mertz-replaces-cajunb-on-team-north/542452206136225/|title=Mertz replaces CajunB on Team North|date=2018-01-29|publisher=[[North]]}}</ref>
+|n3=February 2nd - {{player|Kjaerbye|flag=dk}} transfers from '''[[Astralis]]''' to '''[[North]]''', {{player|k0nfig|flag=dk}} leaves the active '''[[North]]''' lineup. <ref name="Kjaerbye leaves"/><ref name="k0nfig benched">{{cite web|url=https://twitter.com/TheNorthIsHere/status/959382078163947520|date=2018-02-02|title=The lineup of North now looks like this:- Kjaerbye- aizy- Mertz- valde- MSL|publisher=[[North]]}}</ref>
+|n4=August 8th - '''[[North]]''' sign {{player|niko|link=niko (Danish player)|flag=dk}} as a stand-in, replacing {{player|mertz|flag=dk}}. <ref name="North niko">{{cite web|url=https://www.north.gg/news/north-announces-niko-as-stand-in|date=2018-08-08|title=North announces niko as stand-in|publisher=[[North]]}}</ref>
+}}
+}}
+{{TeamCard
+|team=Virtus.pro
+|p1=NEO
+|p2=pashaBiceps
+|p3=byali
+|p4=MICHU
+|p5=snatchie
+|c=kuben
+|qualifier=[[ELEAGUE/2018/Major|Boston Major 2018]]
+|inotes={{NoteBig
+|n1=February 6th - '''[[Virtus.pro]]''' bench {{player|TaZ|flag=pl}}. <ref name="MICHU loan, TaZ benched">{{cite web|url=https://virtus.pro/en/articles/taz-has-been-benched|title=TaZ has been benched|date=2018-02-06|publisher=[[Virtus.pro]]}}</ref>
+|n2=March 22nd - '''[[Virtus.pro]]''' officially sign {{player|MICHU|flag=pl}}. <ref name="MICHU joins VP">{{cite web|url=https://virtus.pro/en/articles/michu-joins-virtus-pro|date=2018-03-22|title=MICHU joins Virtus.pro|publisher=[[Virtus.pro]]}}</ref>
+|n3=June 27th - {{player|Snax|flag=pl}} leaves '''[[Virtus.pro]]''' to join '''[[mousesports]]'''. <ref name="Snax replaces STYKO">{{cite web|url=http://www.mousesports.com/stories/snax-joins-mouz|date=2018-06-27 |title=Snax joins mousesports|publisher=[[mousesports]]}}</ref>
+|n4=August 6th - '''[[Virtus.pro]]''' sign {{player|snatchie|flag=pl}}. <ref name="snatchie joins VP">{{cite web|url=https://virtus.pro/en/articles/snatchie-transfer|title=Virtus.pro welcomes Snatchie|date=2018-08-02 |publisher=[[Virtus.pro]]}}</ref>
+}}
+}}
+{{TeamCard columns end}}
+
+===The Minor Challengers===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Ninjas in Pyjamas
+|p1=f0rest
+|p2=GeT_RiGhT
+|p3=REZ
+|p4=dennis
+|p5=Lekr0
+|c=pita
+|qualifier=[[Minor Championship/2018/London/Europe|Europe Minor #1]]
+}}
+{{TeamCard
+|team=compLexity Gaming
+|p1=dephh
+|p2=ANDROID
+|p3=yay
+|p4=stanislaw
+|p5=ShahZaM
+|c=Rambo
+|qualifier=[[Minor Championship/2018/London/Americas|Americas Minor #1]]
+}}
+{{TeamCard
+|team=HellRaisers
+|p1=ANGE1
+|p2=bondik
+|p3=DeadFox
+|p4=woxic
+|p5=ISSAA
+|c=Johnta
+|qualifier=[[Minor Championship/2018/London/CIS|CIS Minor #1]]
+}}
+{{TeamCard
+|team=Renegades
+|p1=AZR
+|p2=jks
+|p3=USTILO
+|p4=Nifty
+|p5=jkaem
+|c=Ryu
+|qualifier=[[Minor Championship/2018/London/Asia|Asia Minor #1]]
+}}
+{{TeamCard
+|team=OpTic Gaming
+|p1=k0nfig
+|p2=cajunb
+|p3=gade
+|p4=Snappi
+|p5=JUGi
+|c=ruggah
+|qualifier=[[Minor Championship/2018/London/Europe|Europe Minor #2]]
+}}
+{{TeamCard
+|team=Rogue
+|p1=vice
+|p2=Hiko
+|p3=cadiaN
+|p4=SicK
+|p5=Rickeh
+|c=mCe
+|qualifier=[[Minor Championship/2018/London/Americas|Americas Minor #2]]
+}}
+{{TeamCard
+|team=Team Spirit
+|p1=COLDY
+|p2=S0tF1k
+|p3=DavCost 
+|p4=Dima
+|p5=somedieyoung
+|c=Certus
+|qualifier=[[Minor Championship/2018/London/CIS|CIS Minor #2]]
+}}
+{{TeamCard
+|team=TYLOO
+|p1=captainMo
+|p2=DD
+|p3=somebody
+|p4=BnTeT
+|p5=xccurate
+|c=CruSad3 |cflag=cn
+|qualifier=[[Minor Championship/2018/London/Asia|Asia Minor #2]]
+}}
+{{TeamCard columns end}}
+
+==Results==
+===New Challengers Stage===
+{{#section:FACEIT/2018/Major/Challengers Stage|Results}}
+&nbsp;''[[FACEIT/2018/Major/Challengers Stage|Click here for detailed results of '''The New Challengers Stage''' matches]]''
+
+===New Legends Stage===
+{{#section:FACEIT/2018/Major/Legends Stage|Results}}
+&nbsp;''[[FACEIT/2018/Major/Legends Stage|Click here for detailed results of '''The New Legends Stage''' matches]]''
+
+===New Champions Stage===
+{{ShowBracket|id=SSP7JUSKH0}}
+
+==Showmatch==
+===Participants===
+{{show match|date=2018-09-23|prizepoolusd=0|name=FACEIT Major: London 2018 - Showmatch}}
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Team smooya
+|image=Team smooya.png
+|p1=smooya |p1team=big
+|p2=THREAT
+|p3=olofmeister |p3team=faze
+|p4=JZFB |p4team=faceit
+|p5=Sliggy
+|c=NeiL_M |cteam=the imperial
+}}
+{{TeamCard
+|team=Team rain
+|image=Team rain.png
+|p1=rain |p1team=faze
+|p2=ShahZaM |p2team=complexity
+|p3=ZywOo |p3team=against all authority
+|p4=ddk |p4team=faceit
+|p5=SPUNJ
+|c=
+}}
+{{TeamCard columns end}}
+
+{{box|start|padding=2em}}
+
+===Broadcast Talent===
+{{box|start|padding=1em}}
+{{broadcasterCard|position=Commentator
+|b1=HenryG
+|b2=Sadokist
+|b3=moses
+}}
+{{box|break}}
+{{broadcasterCard|position=Interviewer
+|b1=Pala
+|b2=Freya
+}}
+{{broadcasterCard|position=Observer
+|b1=Keita
+}}
+{{box|end}}
+{{box|break|padding=2em}}
+
+===Format===
+* '''Showmatch:'''
+* {{Abbr/Bo1}} Showmatch
+* Teams chosen by FACEIT
+* Map veto is used
+
+{{box|end}}
+
+{{box|start|padding=2em}}
+===Results===
+{{SingleMatch|id=P5IYI0LUZG
+|{{Match
+	|opponent1={{TeamOpponent|team smooya}}|opponent2={{TeamOpponent|team rain}}
+	|date=September 23, 2018 - 15:00 {{Abbr/BST}}|finished=true
+	|twitch=FACEIT|youtube=FACEIT|vod=https://www.youtube.com/watch?v=JharDNKWFuk
+	|hltv=2326927
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=8|t1ct=7|t2t=8|t2ct=7
+		|o1t1firstside=t|o1t1t=0|o1t1ct=0|o1t2t=1|o1t2ct=3
+		|stats=74089}}
+}}
+}}
+{{box|break}}
+
+===Prize Pool===
+{{prize pool start|noprize=y|tournament name=FACEIT Major: London 2018 - Showmatch|lpdb_prefix=showmatch}}
+{{prize pool slot|place=w |team rain |lastvs1=team smooya |lastscore1=19 |lastvsscore1=15 }}
+{{prize pool slot|place=l |team smooya |lastvs1=team rain |lastscore1=15 |lastvsscore1=19 }}
+{{prize pool end}}
+{{box|end}}
+
+==Additional Content==
+<div>
+===Streams===
+<section begin="Streams"/>{{Streams
+|lang1=usuk |twitch1=faceittv |youtube1=faceit
+|lang2=ru |twitch2=starladder5
+|lang3=fr |twitch3=1pvcs
+|lang4=de |twitch4=99damage
+|lang5=pl |twitch5=izakooo
+|lang6=ptbr |twitch6=rtparenacsgo
+|lang7=cz |twitch7=hitpointcz
+|lang8=ro |twitch8=gamertv_ro
+|lang9=bg |twitch9=gamertv_bg
+|lang10=hu |twitch10=gamerhutv
+|lang11=cn |douyu11=t/FACEITLONDONMAJOR
+}}<section end="Streams"/>
+
+=====SteamTV=====
+* {{Flag|usuk}} [https://steam.tv/csgo/ SteamTV]
+
+===Articles===
+=====Previews=====
+* {{ExternalMediaLink
+|date=2018-07-07
+|link=https://www.hltv.org/news/24168/road-to-the-faceit-major-the-minors
+|title=Road to the FACEIT Major: the Minors
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=Preview
+}}
+* {{ExternalMediaLink
+|date=2018-08-08
+|link=https://www.youtube.com/watch?v=JjSaanWR5j8
+|title=Asian Teams At the Majors
+|by=FACEIT
+|type=Preview
+}}
+* {{ExternalMediaLink
+|date=2018-08-10
+|link=https://www.youtube.com/watch?v=EPFglp_yqQA
+|title=Americas Teams at the Majors
+|by=FACEIT
+|type=Preview
+}}
+* {{ExternalMediaLink
+|date=2018-08-12
+|link=https://www.youtube.com/watch?v=fyAJNurauD8
+|title=CIS Teams at the Majors
+|by=FACEIT
+|type=Preview
+}}
+* {{ExternalMediaLink
+|date=2018-08-14
+|link=https://www.youtube.com/watch?v=OBolkQOrLNw
+|title=Europe Teams at the Majors
+|by=FACEIT
+|type=Preview
+}}
+
+======New Challengers Stage======
+* {{ExternalMediaLink
+|date=2018-09-03
+|link=https://www.hltv.org/news/24621/faceit-major-new-challengers-stage-viewers-guide
+|title=FACEIT Major New Challengers Stage viewer's guide
+|by=BenjaCS
+|of=HLTV
+|type=Preview
+}}
+* {{ExternalMediaLink
+|date=2018-09-03
+|link=https://www.hltv.org/news/24623/faceit-major-new-challengers-stage-preview-minor-challengers
+|title=FACEIT Major New Challengers Stage preview: Minor Challengers
+|by=Yossarian
+|of=HLTV
+|type=Preview
+}}
+* {{ExternalMediaLink
+|date=2018-09-04
+|link=https://www.hltv.org/news/24626/faceit-major-new-challengers-stage-preview-returning-challengers
+|title=FACEIT Major New Challengers Stage preview: Returning Challengers
+|by=Professeur
+|of=HLTV
+|type=Preview
+}}
+
+======New Legends Stage======
+* {{ExternalMediaLink
+|date=2018-09-10
+|link=https://www.hltv.org/news/24737/faceit-majors-new-challengers-what-now
+|title=FACEIT Major's new Challengers: What now?
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=Preview
+}}
+* {{ExternalMediaLink
+|date=2018-09-11
+|link=https://www.hltv.org/news/24743/faceit-major-2018-viewers-guide
+|title=FACEIT Major 2018 viewer's guide
+|by=LucasAM
+|of=HLTV
+|type=Preview
+}}
+* {{ExternalMediaLink
+|date=2018-09-11
+|link=https://www.hltv.org/news/24735/faceit-major-new-legends-stage-preview-returning-legends
+|title=FACEIT Major New Legends Stage preview: Returning Legends
+|by=MIRAA
+|of=HLTV
+|type=Preview
+}}
+
+======New Champions Stage======
+* {{ExternalMediaLink
+|date=2018-09-19
+|link=https://www.hltv.org/news/24832/can-liquid-go-all-the-way-in-london
+|title=Can Liquid go all the way in London?
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=Preview
+}}
+* {{ExternalMediaLink
+|date=2018-09-19
+|link=https://www.hltv.org/news/24830/faceit-major-quarter-finals-preview-part-1
+|title=FACEIT Major quarter-finals preview - part 1
+|by=Professeur
+|of=HLTV
+|type=Preview
+}}
+* {{ExternalMediaLink
+|date=2018-09-20
+|link=https://www.hltv.org/news/24844/faceit-major-new-champions-stage-viewers-guide
+|title=FACEIT Major New Champions Stage viewer's guide
+|by=Yossarian
+|of=HLTV
+|type=Preview
+}}
+* {{ExternalMediaLink
+|date=2018-09-20
+|link=https://www.hltv.org/news/24837/faceit-major-quarter-finals-preview-part-2
+|title=FACEIT Major quarter-finals preview - part 2
+|by=Professeur
+|of=HLTV
+|type=Preview
+}}
+<!--
+* {{ExternalMediaLink
+|date=
+|link=
+|title=
+|by=
+|of=HLTV
+|type=
+}}
+-->
+
+=====Conclusions=====
+* {{ExternalMediaLink
+|date=2018-09-23
+|link=https://www.hltv.org/news/24871/device-claims-faceit-major-mvp-award
+|title=device claims FACEIT Major MVP award
+|by=MIRAA
+|of=HLTV
+|type=Conclusion
+}}
+* {{ExternalMediaLink
+|date=2018-09-25
+|link=https://www.hltv.org/news/24876/winners-and-losers-of-the-faceit-major
+|title=Winners and losers of the FACEIT Major
+|by=MIRAA
+|of=HLTV
+|type=Conclusion
+}}
+* {{ExternalMediaLink
+|date=2018-09-28
+|link=https://www.hltv.org/news/24936/faceit-major-the-evps
+|title=FACEIT Major: the EVPs
+|by=MIRAA
+|of=HLTV
+|type=Conclusion
+}}
+
+===Interviews===
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-02-22
+|link=https://www.hltv.org/news/22869/faceits-michele-attisani-major-is-a-huge-milestone-for-us-csgo-is-in-our-dna
+|title=FACEIT's Michele Attisani: "Major is a huge milestone for us; CS:GO is in our DNA"
+|by=MIRAA
+|of=HLTV
+|type=Interview
+}}
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-05-11
+|link=https://www.hltv.org/news/23554/faceits-michele-attisani-we-want-to-bring-new-life-to-the-minors
+|title=FACEIT's Michele Attisani: "We want to bring new life to the Minors"
+|by=MIRAA
+|of=HLTV
+|type=Interview
+}}
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-08-01
+|link=https://www.hltv.org/news/24428/faceits-michele-attisani-there-was-an-article-on-hltv-about-buchholz-and-we-thought-it-was-a-great-improvement
+|title=FACEIT's Michele Attisani: "There was an article on HLTV about Buchholz and we thought it was a great improvement"
+|by=MIRAA
+|of=HLTV
+|type=Interview
+}}
+
+=====New Challengers Stage=====
+* {{TeamIcon|rogue}} {{ExternalMediaLink
+|date=2018-09-03
+|link=https://www.hltv.org/news/24459/leaving-home-to-stage-a-comeback-cadians-return-to-the-major
+|title=Leaving home to stage a comeback: cadiaN's return to the Major
+|by=Yossarian
+|of=HLTV
+|player=cadiaN
+|type=Interview
+}}
+* {{TeamIcon|spirit}} {{ExternalMediaLink
+|date=2018-09-04
+|link=https://www.hltv.org/news/24634/davcost-the-main-goal-is-to-show-who-we-are
+|title=DavCost: "The main goal is to show who we are"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=DavCost
+|type=Interview
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2018-09-04
+|link=https://www.hltv.org/news/24636/neo-byali-wanted-changes-even-before-snax-told-us-he-was-leaving
+|title=NEO: "byali wanted changes even before Snax told us (he was leaving)"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=NEO
+|type=Interview
+}}
+* {{TeamIcon|rogue}} {{ExternalMediaLink
+|date=2018-09-04
+|link=https://www.hltv.org/news/24639/hiko-american-teams-are-dependent-on-the-momentum-they-gain
+|title=Hiko: "American teams are dependent on the momentum they gain"
+|by=LucasAM
+|of=HLTV
+|player=Hiko
+|type=Interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2018-09-04
+|link=https://cybersport.com/post/magisk-faceit-major-interview
+|title=Magisk: "I don't think that any team should be guaranteed a spot at the Major for being top 8."
+|by=Aleksei.L
+|of=Cybersport
+|player=Magisk
+|type=Interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2018-09-04
+|link=https://cybersport.com/post/lekr0-nip-faceit-major-interview
+|title=Lekr0: "We can't underestimate VP even though they had a bad streak."
+|by=Aleksei.L
+|of=Cybersport
+|player=Lekr0
+|type=Interview
+}}
+* {{TeamIcon|rogue}} {{ExternalMediaLink
+|date=2018-09-04
+|link=https://www.dust2.us/News/1894-vice-quotthereaposs-been-rumors-that-space-soldiers-havenapost-been-preparing-super-hard-for-the-majorquot
+|title=vice: "There's been rumors that (Space Soldiers) haven't been preparing super hard for the Major"
+|by=Duck
+|of=Dust2.us
+|player=vice
+|type=Interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2018-09-05
+|link=https://www.dust2.us/News/1897-twistzz-quotstanislaw-had-a-positive-impact-on-my-performancequot
+|title=Twistzz: "stanislaw had a positive impact on my performance"
+|by=Duck
+|of=Dust2.us
+|player=Twistzz
+|type=Interview
+}}
+* {{TeamIcon|vega}} {{ExternalMediaLink
+|date=2018-09-05
+|link=https://www.hltv.org/news/24635/crush-we-didnt-play-much-because-we-wanted-to-find-our-game
+|title=crush: "We didn't play much (officially) because we wanted to find our game"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=crush
+|type=Interview
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2018-09-05
+|link=https://www.hltv.org/news/24645/b1ad3-we-still-didnt-find-the-perfect-in-game-leader
+|title=B1ad3: "We still haven't found the perfect in-game leader"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=B1ad3
+|type=Interview
+}}
+* {{TeamIcon|complexity gaming}} {{ExternalMediaLink
+|date=2018-09-05
+|link=https://www.hltv.org/news/24646/stanislaw-we-have-all-the-pieces-to-really-do-some-damage
+|title=stanislaw: "We have all the pieces to really do some damage"
+|by=Yossarian
+|of=HLTV
+|player=stanislaw
+|type=Interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2018-09-05
+|link=https://www.hltv.org/news/24649/lekr0-i-think-i-learned-the-most-about-in-game-leading-from-pronax-back-in-the-day
+|title=Lekr0: "I think I learned the most (about in-game leading) from pronax back in the day"
+|by=Professeur
+|of=HLTV
+|player=Lekr0
+|type=Interview
+}}
+* {{TeamIcon|tyloo}} {{ExternalMediaLink
+|date=2018-09-05
+|link=https://www.hltv.org/news/24650/bntet-were-confident-in-our-skill-but-im-not-sure-were-confident-in-our-team-play
+|title=BnTeT:"We're confident in our skill but im not sure were confident in our teamplay"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=BnTeT
+|type=Interview
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2018-09-05
+|link=https://www.hltv.org/news/24653/tizian-ive-actually-practiced-it-3-or-4-times-but-i-wasnt-planning-on-doing-that-shot
+|title=tiziaN: "I've actually practiced it 3 or 4 times, but I wasn't planning on doing that shot"
+|by=Professeur
+|of=HLTV
+|player=tiziaN
+|type=Interview
+}}
+* {{TeamIcon|complexity gaming}} {{ExternalMediaLink
+|date=2018-09-05
+|link=https://www.dust2.us/News/1898-yay-quoti-think-we-could-take-the-game-against-astralisquot
+|title=yay: "I think we could take the game against (Astralis)"
+|by=Duck
+|of=Dust2.us
+|player=yay
+|type=Interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2018-09-05
+|link=https://www.hltv.org/news/24658/twistzz-we-knew-that-bootcamping-was-the-way-better-option
+|title=Twistzz: "We knew that bootcamping was the way better option"
+|by=Professeur
+|of=HLTV
+|player=Twistzz
+|type=Interview
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2018-09-05
+|link=https://cybersport.com/post/dosia-gambit-gaming-interview-faceit-major
+|title=Dosia: "B1ad3 is rearranging our in-game approach entirely, on all maps."
+|by=Aleksei.L
+|of=Cybersport
+|player=Dosia
+|type=Interview
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2018-09-05
+|link=https://cybersport.com/post/neo-virtuspro-faceit-major-interview
+|title=NEO: "I've been nothing but happy and surprised how good snatchie is."
+|by=Aleksei.L
+|of=Cybersport
+|player=NEO
+|type=Interview
+}}
+* {{TeamIcon|hr}} {{ExternalMediaLink
+|date=2018-09-06
+|link=https://cybersport.com/post/ange1-hellraisers-interview-woxic-issaa-navi-eg
+|title=ANGE1: "Woxic and ISSAA are quite hard to work with, but it’s worth it."
+|by=OverDrive
+|of=Cybersport
+|player=ANGE1
+|type=Interview
+}}
+* {{TeamIcon|vega}} {{ExternalMediaLink
+|date=2018-09-06
+|link=https://www.hltv.org/news/24667/hutji-during-his-1v1-chopper-said-no-worries-guys-im-going-to-punch-him
+|title=hutji: "During his 1v1, chopper said 'no worries, guys, I'm going to punch him'"
+|by=Professeur
+|of=HLTV
+|player=hutji
+|type=Interview
+}}
+* {{TeamIcon|hr}} {{ExternalMediaLink
+|date=2018-09-06
+|link=https://cybersport.com/post/bondik-interview-faceit-major
+|title=Bondik: "The main goal is to proceed into the next stage, the rest is irrelevant."
+|by=Aleksei.L
+|of=Cybersport
+|player=bondik
+|type=Interview
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2018-09-06
+|link=https://www.hltv.org/news/24672/adren-its-me-and-hobbit-who-are-trying-to-make-the-mid-round-calls
+|title=AdreN: "It's me and Hobbit who are trying to make the mid-round calls"
+|by=Professeur
+|of=HLTV
+|player=AdreN (Kazakh player)
+|type=Interview
+}}
+* {{TeamIcon|spirit}} {{ExternalMediaLink
+|date=2018-09-06
+|link=https://www.hltv.org/news/24674/somedieyoung-we-pretty-much-knew-everything-north-were-going-to-do
+|title=somedieyoung: "We pretty much knew everything North were going to do"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=somedieyoung
+|type=Interview
+}}
+* {{TeamIcon|optic}} {{ExternalMediaLink
+|date=2018-09-06
+|link=https://www.hltv.org/news/24679/cajunb-i-really-want-to-win-a-major-thats-when-i-can-retire-and-be-happy#r30368883
+|title=cajunb: "I really want to win a Major, that's when I can retire and be happy"
+|by=Professeur
+|of=HLTV
+|player=cajunb
+|type=Interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2018-09-07
+|link=https://www.dust2.us/News/1912-naf-quotfor-this-stage-i-just-expect-we-3-0-itquot
+|title=NAF: "For this stage I just expect we 3-0 it."
+|by=Duck
+|of=Dust2.us
+|player=NAF
+|type=Interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2018-09-07
+|link=https://cybersport.com/post/dupreeh-astralis-interview-rogue-vega-squadron-faceit-major
+|title=dupreeh talks the Rogue match: "We maybe prepared a little bit too much."
+|by=Aleksei.L
+|of=Cybersport
+|player=dupreeh
+|type=Interview
+}}
+*{{TeamIcon|tl}} {{ExternalMediaLink
+|date=2018-09-07
+|link=https://www.hltv.org/news/24687/taco-we-knew-vega-have-a-really-aggressive-style-but-it-was-still-hard-to-play-against
+|title=TACO: "We knew vega have a really aggressive style but it was still hard to play against"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=TACO
+|type=Interview
+}}
+* {{TeamIcon|complexity gaming}} {{ExternalMediaLink
+|date=2018-09-07
+|link=https://www.dust2.us/News/1915-shahzam-quotrogue-is-the-best-possible-matchup-for-usquot
+|title=ShahZaM: "Rogue is the best possible matchup for us"
+|by=Duck
+|of=Dust2.us
+|player=ShahZaM
+|type=Interview
+}}
+*{{TeamIcon|nip}} {{ExternalMediaLink
+|date=2018-09-07
+|link=https://www.hltv.org/news/24689/f0rest-im-not-satisfied-at-all-i-believe-that-we-can-go-so-much-further
+|title=f0rest: "I'm not satisfied at all; I believe that we can go so much further"
+|by=Professeur
+|of=HLTV
+|player=f0rest
+|type=Interview
+}}
+* {{TeamIcon|gambit}} {{ExternalMediaLink
+|date=2018-09-07
+|link=https://cybersport.com/post/adren-interview-faceit-new-challengers
+|title=AdreN: "We recognise that is it absolutely crucial for us to be a more structured team."
+|by=Aleksei.L
+|of=Cybersport
+|player=AdreN (Kazakh player)
+|type=Interview
+}}
+*{{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2018-09-08
+|link=https://www.hltv.org/news/24702/gla1ve-as-an-igl-cadian-is-really-good-at-the-same-things-as-fallen
+|title=gla1ve: "(As an IGL,) cadiaN is really good at the same things as FalleN"
+|by=Professeur
+|of=HLTV
+|player=gla1ve
+|type=Interview
+}}
+*{{TeamIcon|tyloo}} {{ExternalMediaLink
+|date=2018-09-08
+|link=https://www.hltv.org/news/24704/xccurate-we-changed-so-much-on-the-t-side-of-inferno-after-playing-optic
+|title=xccurate: "We changed so much on the T side of Inferno (after playing OpTic)"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=xccurate
+|type=Interview
+}}
+* {{TeamIcon|hr}} {{ExternalMediaLink
+|date=2018-09-08
+|link=https://cybersport.com/post/ange1-interview-faceit-new-challengers
+|title=ANGE1 on OpTic: "They haven't yet found a style of play that fits both Snappi and the rest of the players."
+|by=Aleksei.L
+|of=Cybersport
+|player=ANGE1
+|type=Interview
+}}
+*{{TeamIcon|hr}} {{ExternalMediaLink
+|date=2018-09-08
+|link=https://www.hltv.org/news/24707/bondik-i-enjoy-when-someone-is-showing-emotions-and-i-like-to-do-the-same
+|title=bondik: "I enjoy when someone is showing emotions and I like to do the same"
+|by=Professeur
+|of=HLTV
+|player=bondik
+|type=Interview
+}}
+*{{TeamIcon|big}} {{ExternalMediaLink
+|date=2018-09-08
+|link=https://www.hltv.org/news/24708/gob-b-im-looking-forward-to-the-fifth-round-now-we-can-show-were-a-really-good-team-in-the-bo3s
+|title=gob b: "I'm looking forward to the fifth round, now we can show we're a really good team in the BO3s"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=gob b
+|type=Interview
+}}
+*{{TeamIcon|col}} {{ExternalMediaLink
+|date=2018-09-08
+|link=https://www.hltv.org/news/24712/shahzam-im-speechless-i-cant-believe-it-i-wont-lie-i-went-outside-and-cried
+|title=ShahZaM: "I'm speechless, I can't believe it; I won't lie, I went outside and cried"
+|by=Professeur
+|of=HLTV
+|player=ShahZaM
+|type=Interview
+}}
+*{{TeamIcon|tyloo}} {{ExternalMediaLink
+|date=2018-09-09
+|link=https://www.hltv.org/news/24717/captainmo-the-major-has-been-the-main-goal-since-we-started-playing-csgo
+|title=captainMo: "The Major has been the main goal since we started playing CS:GO"
+|by=Professeur
+|of=HLTV
+|player=captainMo
+|player2=somebody
+|type=Interview
+}}
+*{{TeamIcon|big}} {{ExternalMediaLink
+|date=2018-09-09
+|link=https://www.hltv.org/news/24723/smooya-im-excited-to-play-the-next-stage-because-those-are-the-teams-we-practiced-against
+|title=smooya: "I'm excited to play the next stage because those are the teams we practiced against"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=smooya
+|type=Interview
+}}
+* {{TeamIcon|complexity gaming}} {{ExternalMediaLink
+|date=2018-09-09
+|link=https://www.dust2.us/News/1926-dephh-were-not-going-to-stop-until-weve-proved-ourselves
+|title=dephh: "We're not going to stop until we've proved ourselves"
+|by=Duck
+|of=Dust2.us
+|player=dephh
+|type=Interview
+}}
+* {{TeamIcon|vega}} {{ExternalMediaLink
+|date=2018-09-09
+|link=https://www.hltv.org/news/24726/jr-i-believe-people-were-tired-of-playing-with-each-other-tonyblack-and-crush-brought-synergy-to-the-team
+|title=jR: "I believe people were tired of playing with each other; tonyblack and crush brought synergy to the team"
+|by=Professeur
+|of=HLTV
+|player=jR
+|type=Interview
+}}
+* {{TeamIcon|complexity gaming}} {{ExternalMediaLink
+|date=2018-09-09
+|link=https://cybersport.com/post/stanislaw-interview-faceit-major
+|title=Stanislaw on the series vs. Vega: "The T side really just confused the hell out of me, honestly."
+|by=Aleksei.L
+|of=Cybersport
+|player=stanislaw 
+|type=Interview
+}}
+* {{TeamIcon|vp}} {{ExternalMediaLink
+|date=2018-09-11
+|link=https://cybersport.com/post/snatchie-interview-new-challengers
+|title=Snatchie on FACEIT Major ousting: "We were the least prepared team of all."
+|by=Aleksei.L
+|of=Cybersport
+|player=snatchie
+|type=Interview
+}}
+* {{TeamIcon|vega}} {{ExternalMediaLink
+|date=2018-09-12
+|link=https://cybersport.com/post/jr-interview-faceit-new-challengers
+|title=JR: "Psychologically, it's a lot easier for us. We have nothing to lose."
+|by=Aleksei.L
+|of=Cybersport
+|player=jR
+|type=Interview
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2018-09-13
+|link=https://cybersport.com/post/gob-b-interview-faceit-new-challengers
+|title=Gob b: "The next stage would be to win tournaments, but we're not there yet."
+|by=Aleksei.L
+|of=Cybersport
+|player=gob b
+|type=Interview
+}}
+
+=====New Legends Stage=====
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-09-11
+|link=https://www.hltv.org/news/24744/rush-hopefully-after-the-major-our-ranking-will-reflect-how-we-actually-are-as-a-team
+|title=RUSH: "Hopefully, after the Major, our ranking will reflect how we actually are as a team"
+|by=Professeur
+|of=HLTV
+|player=RUSH
+|type=Interview
+}}
+* {{TeamIcon|g2e}} {{ExternalMediaLink
+|date=2018-09-11
+|link=https://www.hltv.org/news/24747/smithzz-we-arent-completely-ready-at-the-moment-but-we-are-getting-there
+|title=SmithZz: "We aren't completely ready at the moment, but we are getting there"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=SmithZz
+|type=Interview
+}}
+* {{TeamIcon|winstrike}} {{ExternalMediaLink
+|date=2018-09-11
+|link=https://www.hltv.org/news/24748/jmqa-after-the-last-major-our-practice-wasnt-great-we-didnt-have-good-conditions
+|title=jmqa: "After the last Major, our practice wasn't great, we didn't have good conditions"
+|by=Professeur
+|of=HLTV
+|player=jmqa
+|type=Interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-09-11
+|link=https://www.hltv.org/news/24745/flamie-we-still-want-to-play-dust2-because-no-one-is-playing-it-well
+|title=flamie: "We still want to play Dust2 because no one is playing it well"
+|by=Professeur
+|of=HLTV
+|player=flamie
+|type=Interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-09-11
+|link=https://www.dust2.us/News/1940-styko-quotwe-found-our-game-here-in-europequot
+|title=STYKO: "We found our game here in Europe"
+|by=Duck
+|of=Dust2.us
+|player=STYKO
+|type=Interview
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2018-09-11
+|link=https://www.hltv.org/news/24749/jw-we-considered-twist-after-the-early-starladder-exit-he-wasnt-really-interested
+|title=JW: "We considered twist after the early StarLadder exit; he wasn't really interested"
+|by=Professeur
+|of=HLTV
+|player=JW
+|type=Interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2018-09-12
+|link=https://www.dust2.us/News/1944-stewie2k-quotenglish-is-starting-to-become-the-brazilians-first-languagequot
+|title=Stewie2k: "English (...) is starting to become the Brazilians first language"
+|by=Duck
+|of=Dust2.us
+|player=Stewie2k
+|type=Interview
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2018-09-12
+|link=https://www.hltv.org/news/24758/rez-to-not-play-the-minor-means-a-lot-to-me-i-played-so-many
+|title=REZ: "Not playing the Minor means a lot to me, I have played so many"
+|by=Professeur
+|of=HLTV
+|player=REZ
+|type=Interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2018-09-12
+|link=https://www.hltv.org/news/24760/xyp9x-against-navi-and-especially-on-inferno-its-all-mind-games
+|title=Xyp9x: "Against Na'Vi and especially on Inferno, it's all mind games"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=Xyp9x
+|type=Interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2018-09-12
+|link=https://www.dust2.us/News/1946-elige-quotweaposre-ready-to-win-this-whole-thingquot
+|title=EliGE: "We're ready to win this whole thing"
+|by=Duck
+|of=Dust2.us
+|player=EliGE
+|type=Interview
+}}
+* {{TeamIcon|complexity gaming}} {{ExternalMediaLink
+|date=2018-09-12
+|link=https://www.dust2.us/News/1948-stanislaw-quotweaposre-prepared-for-any-single-veto-possiblequot
+|title=stanislaw: "We're prepared for any single veto possible"
+|by=Duck
+|of=Dust2.us
+|player=stanislaw
+|type=Interview
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2018-09-13
+|link=https://www.hltv.org/news/24765/legija-before-the-major-we-said-we-will-not-practice-to-make-legends-were-here-to-f-win
+|title=LEGIJA: "Before the Major, we said 'We will not practice to make Legends, we're here to f******* win'"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=LEGIJA
+|type=Interview
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2018-09-13
+|link=https://www.hltv.org/news/24769/xizt-every-loss-is-going-to-take-a-toll-on-your-confidence-we-had-to-slowly-build-it-up-again
+|title=Xizt: "Every loss is going to take a toll on your confidence, we had to slowly build it up again"
+|by=Professeur
+|of=HLTV
+|player=Xizt
+|type=Interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2018-09-13
+|link=https://www.hltv.org/news/24775/nitr0-im-hoping-we-get-astralis-we-can-definitely-put-up-a-good-show-and-a-good-fight
+|title=nitr0: "I'm hoping we get Astralis, we can definitely put up a good show and a good fight"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=nitr0
+|type=Interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-09-13
+|link=https://www.hltv.org/news/24778/edward-if-you-feel-calm-during-the-whole-game-the-comeback-is-real-always
+|title=Edward: "If you feel calm during the whole game, the comeback is real, always"
+|by=Professeur
+|of=HLTV
+|player=Edward
+|type=Interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2018-09-13
+|link=https://www.hltv.org/news/24779/ynk-this-game-was-just-so-hard-because-mousesports-saved-so-much
+|title=YNK: "This game was just so hard because mousesports saved so much"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=YNk
+|type=Interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-09-14
+|link=https://www.hltv.org/news/24785/styko-my-new-role-feels-like-im-going-to-school-every-day-trying-to-understand-a-new-subject
+|title=STYKO: "(My new role) feels like I'm going to school every day, trying to understand a new subject"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=STYKO
+|type=Interview
+}}
+* {{TeamIcon|col}} {{ExternalMediaLink
+|date=2018-09-14
+|link=https://www.hltv.org/news/24786/dephh-we-proved-we-cant-just-play-inferno-we-have-other-maps-up-our-sleeves
+|title=dephh: "We proved we can't just play Inferno, we have other maps up our sleeves"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=dephh
+|type=Interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-09-14
+|link=https://cybersport.com/post/golden-interview-faceit-new-legends
+|title=Golden: "Autimatic is a very smart player and I let him do whatever he wants."
+|by=Aleksei.L
+|of=Cybersport
+|player=Golden
+|type=Interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2018-09-14
+|link=https://www.hltv.org/news/24791/naf-when-we-got-into-overtime-i-was-so-pissed-off-im-like-f-this-im-going-to-buy-an-awp
+|title=NAF: "When we got into overtime I was so pissed off; I'm like 'F*** this, I'm going to buy an AWP'"
+|by=Professeur
+|of=HLTV
+|player=NAF
+|type=Interview
+}}
+* {{TeamIcon|c9}}{{ExternalMediaLink
+|date=2018-09-14
+|link=https://youtu.be/IWhQsYB-GAU
+|title=RUSH: “Golden is the best IGL we’ve had”
+|by=Rob4
+|of=betway esports
+|player=RUSH
+|type=Interview
+}}
+* {{TeamIcon|complexity gaming}} {{ExternalMediaLink
+|date=2018-09-15
+|link=https://www.dust2.us/News/1963-android-quotiaposve-been-dreaming-of-this-moment-for-so-longquot
+|title=ANDROID: "I've been dreaming of this moment for so long"
+|by=Duck
+|of=Dust2.us
+|player=ANDROID
+|type=Interview
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-09-15
+|link=https://www.dust2.us/News/1962-autimatic-quotwe-were-0-2-at-the-last-major-and-we-came-through-i-think-we-can-do-it-againquot
+|title=autimatic: "We were 0-2 at the last Major, and we came through. I think we can do it again."
+|by=Duck
+|of=Dust2.us
+|player=autimatic
+|type=Interview
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2018-09-15
+|link=https://www.hltv.org/news/24798/tabsen-i-feel-like-we-can-100-win-this-tournament
+|title=tabseN: "I feel like we can 100% win this tournament"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=tabseN
+|type=Interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2018-09-15
+|link=https://www.dust2.us/News/1966-tarik-quotiaposd-rather-play-a-stronger-opponent-just-to-show-everyone-that-weaposre-going-to-win-this-majorquot
+|title=tarik: "I'd rather play a stronger opponent just to show everyone that we're going to win this Major"
+|by=Duck
+|of=Dust2.us
+|player=tarik
+|type=Interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2018-09-15
+|link=https://www.dust2.us/News/1965-nitr0-quoti-was-really-thankful-to-even-get-to-the-overtimequot
+|title=nitr0: "I was really thankful to even get to the overtime"
+|by=Duck
+|of=Dust2.us
+|player=nitr0
+|type=Interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2018-09-15
+|link=https://cybersport.com/post/gla1ve-interview-faceit-major
+|title=gla1ve: "I don't think we have played this good since before the break."
+|by=Aleksei.L
+|of=Cybersport
+|player=gla1ve
+|type=Interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-09-15
+|link=https://www.hltv.org/news/24802/s1mple-i-dont-want-to-be-a-bad-guy-there-is-no-point
+|title=s1mple: "I don't want to be a bad guy, there is no point"
+|by=Professeur
+|of=HLTV
+|player=s1mple
+|type=Interview
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2018-09-15
+|link=https://www.hltv.org/news/24806/shox-weve-got-three-to-four-maps-were-definitely-okay-with-playing
+|title=shox: "We've got three to four maps we're definitely okay with playing"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=shox
+|type=Interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2018-09-15
+|link=https://www.hltv.org/news/24805/magisk-making-history-is-always-fun
+|title=Magisk: "Making history is always fun"
+|by=Professeur
+|of=HLTV
+|player=Magisk
+|type=Interview
+}}
+* {{TeamIcon|complexity gaming}} {{ExternalMediaLink
+|date=2018-09-16
+|link=https://cybersport.com/post/dephh-faceit-major-interview
+|title=dephh: "It would be nice to play smooya again."
+|by=Aleksei.L
+|of=Cybersport
+|player=dephh 
+|type=Interview
+}}
+* {{TeamIcon|hr}} {{ExternalMediaLink
+|date=2018-09-16
+|link=https://www.hltv.org/news/24809/woxic-after-dust2-we-understood-fnatic-were-already-tilted
+|title=woxic: "After Dust2, we understood fnatic were already tilted"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=woxic
+|type=Interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-09-16
+|link=https://cybersport.com/post/niko-faceit-major-interview
+|title=NiKo: "I think strategy is what (G2 Esports) lacked the most."
+|by=Aleksei.L
+|of=Cybersport
+|player=NiKo
+|type=Interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-09-16
+|link=https://www.hltv.org/news/24810/niko-i-took-the-igl-role-after-going-0-2-most-likely-just-for-now
+|title=NiKo: "I took the IGL role after going 0-2; most likely just for now"
+|by=Professeur
+|of=HLTV
+|player=NiKo
+|type=Interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2018-09-16
+|link=https://www.hltv.org/news/24813/coldzera-complexity-is-a-good-team-to-study-its-hard-to-play-against-teams-you-dont-know-much-about
+|title=coldzera: "compLexity is a good team to study; it's hard to play against (teams) you don't know much about"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=coldzera
+|type=Interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-09-19
+|link=https://cybersport.com/post/zeus-faceit-major-interview-navi-gambit-cis
+|title=Zeus: "We're deservedly a top 2 team in the world, and we have the chance to become No. 1."
+|by=Aleksei.L
+|of=Cybersport
+|player=Zeus (Ukrainian player)
+|type=Interview
+}}
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-09-19
+|link=https://www.dust2.us/News/1990-moses-quotcloud9-have-to-do-some-intense-soul-searchingquot
+|title=moses: "(Cloud9) have to do some intense soul-searching"
+|by=Duck
+|of=Dust2.us
+|player=moses
+|type=Interview
+}}
+
+=====New Champions Stage=====
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-09-20
+|link=https://cybersport.com/post/navi-electronic-interview-faceit-major
+|title=electronic: "You never know if you're ready to win the Major. (...) It's all about the moment."
+|by=Aleksei.L
+|of=Cybersport
+|player=electronic
+|type=Interview
+}}
+* {{TeamIcon|col}} {{ExternalMediaLink
+|date=2018-09-20
+|link=https://cybersport.com/post/android-at-faceit-major-i-think-we-can-go-further
+|title=ANDROID: "I think we can go further."
+|by=Aleksei.L
+|of=Cybersport
+|player=ANDROID
+|type=Interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-09-20
+|link=https://www.hltv.org/news/24849/flamie-were-playing-well-as-a-team-but-its-more-about-the-individual-plays
+|title=flamie: "We're playing well as a team, but it's more about the individual plays"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=flamie
+|type=Interview
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2018-09-20
+|link=https://www.hltv.org/news/24852/fer-we-are-still-confident-in-our-dust2
+|title=fer: "We are still confident in our Dust2"
+|by=Professeur
+|of=HLTV
+|player=fer
+|type=Interview
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2018-09-21
+|link=https://www.hltv.org/news/24860/taco-we-didnt-play-our-a-game-but-well-have-to-play-it-tomorrow
+|title=TACO: "We didn't play our A-game, but we'll have to play it tomorrow"
+|by=Professeur
+|of=HLTV
+|player=TACO
+|type=Interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-09-21
+|link=https://cybersport.com/post/edward-navi-interview-faceit-major-big-victory
+|title=Edward: "We were well prepared for them (BIG). We knew the full arsenal of their rounds."
+|by=Aleksei.L
+|of=Cybersport
+|player=Edward
+|type=Interview
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-09-21
+|link=https://cybersport.com/post/guardian-faze-interview-faceit-major
+|title=GuardiaN: "(After the 0:2), we came to a conclusion to put NiKo as an IGL for now."
+|by=Aleksei.L
+|of=Cybersport
+|player=GuardiaN
+|type=Interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2018-09-21
+|link=https://www.hltv.org/news/24861/dupreeh-i-think-our-semi-final-against-liquid-is-going-to-be-the-best-match-of-the-major
+|title=dupreeh: "I think our semi-final against Liquid is going to be the best match of the Major"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=dupreeh
+|type=Interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2018-09-21
+|link=https://esportskingdom.gg/counter-strike/2018-09-dupreeh-interview
+|title=dupreeh: "It was kind of unreal in a way having won 16-0"
+|by=Grady Hooker
+|of=Esports Kingdom
+|player=dupreeh
+|type=Interview
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-09-22
+|link=https://www.hltv.org/news/24864/electronic-its-too-early-to-feel-emotions
+|title=electronic: "It's too early to feel emotions"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=electronic
+|type=Interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2018-09-22
+|link=https://www.hltv.org/news/24867/xyp9x-we-just-outprepared-liquid-today
+|title=Xyp9x: "We just outprepared Liquid today"
+|by=Professeur
+|of=HLTV
+|player=Xyp9x
+|type=Interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2018-09-23
+|link=https://cybersport.com/post/dupreeh-faceit-major-victory-interview
+|title=dupreeh: "I'm proud of the way we've approached the tournament."
+|by=Aleksei.L
+|of=Cybersport
+|player=dupreeh
+|type=Interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2018-09-23
+|link=https://www.hltv.org/news/24872/device-i-thought-it-was-going-to-be-a-rough-year-it-turned-out-to-be-the-best-one-of-my-life
+|title=device: "I thought it was going to be a rough year, it turned out to be the best one of my life"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|player=device
+|type=Interview
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2018-09-25
+|link=https://esportskingdom.gg/counter-strike/2018-09-zonic-interview
+|title=zonic: "We are heavily inspired by some of the things from traditional sports"
+|by=Grady Hooker
+|of=Esports Kingdom
+|player=zonic
+|type=Interview
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=
+|link=
+|title=
+|by=
+|of=HLTV
+|player=
+|type=
+}}
+-->
+
+===Videos and Photos===
+====Galleries====
+=====New Challengers Stage=====
+* {{ExternalMediaLink
+|date=2018-09-05
+|link=https://www.hltv.org/gallery/11467/faceit-major-2018-main-qualifier-day-1
+|title=FACEIT Major 2018 Main Qualifier - Day 1
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2018-09-06
+|link=https://www.hltv.org/gallery/11469/faceit-major-2018-main-qualifier-day-2
+|title=FACEIT Major 2018 Main Qualifier - Day 2
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2018-09-07
+|link=https://www.hltv.org/gallery/11470/faceit-major-2018-main-qualifier-day-3
+|title=FACEIT Major 2018 Main Qualifier - Day 3
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2018-09-08
+|link=https://www.hltv.org/gallery/11471/faceit-major-2018-main-qualifier-day-4
+|title=FACEIT Major 2018 Main Qualifier - Day 4
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2018-09-09
+|link=https://www.hltv.org/gallery/11472/faceit-major-2018-main-qualifier-day-5
+|title=FACEIT Major 2018 Main Qualifier - Day 5
+|by=HLTV
+|type=Gallery
+}}
+
+=====New Legends Stage=====
+* {{ExternalMediaLink
+|date=2018-09-12
+|link=https://www.hltv.org/gallery/11475/faceit-major-2018-day-1
+|title=FACEIT Major 2018 - Day 1
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2018-09-13
+|link=https://www.hltv.org/gallery/11476/faceit-major-2018-day-2
+|title=FACEIT Major 2018 - Day 2
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2018-09-14
+|link=https://www.hltv.org/gallery/11477/faceit-major-2018-day-3
+|title=FACEIT Major 2018 - Day 3
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2018-09-15
+|link=https://www.hltv.org/gallery/11478/faceit-major-2018-day-4
+|title=FACEIT Major 2018 - Day 4
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2018-09-16
+|link=https://www.hltv.org/gallery/11480/faceit-major-2018-day-5
+|title=FACEIT Major 2018 - Day 5
+|by=HLTV
+|type=Gallery
+}}
+
+=====New Champions Stage=====
+* {{ExternalMediaLink
+|date=2018-09-20
+|link=https://www.hltv.org/gallery/11481/faceit-major-2018-day-6
+|title=FACEIT Major 2018 - Day 6
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2018-09-21
+|link=https://www.hltv.org/gallery/11482/faceit-major-2018-day-7
+|title=FACEIT Major 2018 - Day 7
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2018-09-22
+|link=https://www.hltv.org/gallery/11483/faceit-major-2018-day-8
+|title=FACEIT Major 2018 - Day 8
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2018-09-23
+|link=https://www.hltv.org/gallery/11484/faceit-major-2018-day-9
+|title=FACEIT Major 2018 - Day 9
+|by=HLTV
+|type=Gallery
+}}
+* {{ExternalMediaLink
+|date=2018-10-12
+|link=https://www.flickr.com/photos/kingofesports/albums/72157700798733561
+|title=FACEIT Major London 2018
+|by=Esports Kingdom
+|type=Gallery
+}}
+<!--
+* {{ExternalMediaLink
+|date=2018-09-XX
+|link=
+|title=
+|by=HLTV
+|type=
+}}
+-->
+
+====Highlights====
+* {{TeamIcon|tyloo}} {{ExternalMediaLink
+|date=2018-09-05
+|link=https://www.youtube.com/watch?v=hjybZIJi8zI
+|title=Xccurate Awp ACE vs Gambit
+|by=FACEIT
+|type=Highlight
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2018-09-05
+|link=https://www.youtube.com/watch?v=eCnowVoq4zg
+|title=tiziaN insane 1 click vs Renegades
+|by=FACEIT
+|type=Highlight
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2018-09-07
+|link=https://www.youtube.com/watch?v=VdN380TJ2ZA
+|title=Smooya ACE vs Complexity
+|by=FACEIT
+|type=Highlight
+}}
+* {{TeamIcon|col}} {{ExternalMediaLink
+|date=2018-09-07
+|link=https://www.youtube.com/watch?v=X08mV3MRv7c
+|title=yay quad kill clutch vs BIG
+|by=FACEIT
+|type=Highlight
+}}
+* {{TeamIcon|optic}} {{ExternalMediaLink
+|date=2018-09-07
+|link=https://www.youtube.com/watch?v=sCMUOvAcg4E
+|title=GADE taps down TyLoo
+|by=FACEIT
+|type=Highlight
+}}
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-09-10
+|link=https://www.youtube.com/watch?v=9h4a7YqaMQ0
+|title=TOP 10 Plays of Challengers Stage feat. smooya, yay, xccurate! 
+|by=FACEIT
+|type=Highlight
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-09-15
+|link=https://www.youtube.com/watch?v=46vlZnv094I
+|title=Defining Moments: Natus Vincere vs. FaZe
+|by=HLTV
+|type=Highlight
+}}
+* {{TeamIcon|fnatic}} {{ExternalMediaLink
+|date=2018-09-16
+|link=https://www.youtube.com/watch?v=a77EljErhIY
+|title=fnatic vs Vega Squadron (JW)
+|by=HLTV
+|type=Highlight
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2018-09-17
+|link=https://www.youtube.com/watch?v=oCEBY1Na4Ic
+|title=f0rest vs. MIBR
+|by=Djuhana
+|of=HLTV
+|type=Highlight
+}}
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-09-17
+|link=https://www.youtube.com/watch?v=v0qfinG1N6M
+|title=TOP 10 Plays of Legends Stage feat. NiKo, JW, ISSAA!
+|by=FACEIT
+|type=Highlight
+}}
+* {{TeamIcon|g2e}} {{ExternalMediaLink
+|date=2018-09-19
+|link=https://www.youtube.com/watch?v=N8JoooA0q20
+|title=shox vs. ISSAA
+|by=Molen
+|of=HLTV
+|type=Highlight
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-09-21
+|link=https://www.youtube.com/watch?v=9WTh-diTTME
+|title=Electronic ACE vs BIG
+|by=FACEIT
+|type=Highlight
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2018-09-21
+|link=https://www.youtube.com/watch?v=Pk-McijzD2o
+|title=Fallen ACE vs Complexity
+|by=FACEIT
+|type=Highlight
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-09-21
+|link=https://www.youtube.com/watch?v=9XPPQ55wJNc
+|title=Olofmeister Tribute
+|by=FACEIT
+|type=Highlight
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2018-09-23
+|link=https://www.youtube.com/watch?v=MnWknuxdYsM
+|title=FalleN vs. compLexity
+|by=HLTV
+|type=Highlight
+}}
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-09-24
+|link=https://www.youtube.com/watch?v=i7OUS2o-IC4
+|title=TOP 10 Plays of Champions Stage feat. s1mple, Twistzz, Fallen!
+|by=FACEIT
+|type=Highlight
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2018-09-28
+|link=https://www.youtube.com/watch?v=5gZV3qOZTks
+|title=Magisk vs. Liquid
+|by=filq
+|of=HLTV
+|type=Highlight
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2018-10-01
+|link=https://www.youtube.com/watch?v=YoYIMwY3Yhs
+|title=device - HLTV MVP by Betway of FACEIT Major 2018
+|by=djuhana
+|of=HLTV
+|type=Highlight
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=2018-XX-XX
+|link=
+|title=
+|by=
+|of=HLTV.org
+|type=
+}}
+-->
+
+====Player Spotlights====
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2018-09-17
+|link=https://www.youtube.com/watch?v=6ydxhBuUo-I
+|title=Stewie2K - MIBR
+|by=FACEIT
+|type=playerspotlight
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2018-09-18
+|link=https://www.youtube.com/watch?v=Kenktg1_dCc
+|title=ropz - Mousesports
+|by=FACEIT
+|type=playerspotlight
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2018-09-19
+|link=https://www.youtube.com/watch?v=R8yroeHw1l4
+|title=shox - G2
+|by=FACEIT
+|type=playerspotlight
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=
+|link=
+|title=
+|by=FACEIT
+|type=
+}}
+-->
+
+===VODs===
+* {{TeamIcon|rogue}} {{ExternalMediaLink
+|date=2018-09-08
+|link=https://www.youtube.com/watch?v=bPWwyqmeqdU
+|title=Minor Moments - Cadian
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2018-09-11
+|link=https://www.youtube.com/watch?v=p9osvO6BouE
+|title=Minor Moments - Get_Right
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|team uk}} {{ExternalMediaLink
+|date=2018-09-23
+|link=https://www.youtube.com/watch?v=JG2xiEEF0PM
+|title=Dephh & Smooya
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-09-25
+|link=https://www.youtube.com/watch?v=6a5qzKMMCFU
+|title=The Most Iconic Major Moments on Inferno
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-09-26
+|link=https://www.youtube.com/watch?v=5HY1F0vGMEY
+|title=The Most Iconic Major Moments on Mirage
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-09-27
+|link=https://www.youtube.com/watch?v=cujFzl3EIsI
+|title=The Most Iconic Major Moments on Train
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-09-28
+|link=https://www.youtube.com/watch?v=LTJ11Dumoyk
+|title=The Most Iconic Major Moments on Cache
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-09-29
+|link=https://www.youtube.com/watch?v=xUh4jFQuxhA
+|title=The Most Iconic Major Moments on Overpass
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-09-30
+|link=https://www.youtube.com/watch?v=kroKLsdoILY
+|title=The Most Iconic Major Moments on Dust 2
+|by=FACEIT
+|type=miscellaneous
+}}
+
+=====New Challengers Stage=====
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-09-07
+|link=https://www.youtube.com/watch?v=-4_sdX0VydY
+|title=FRIDAY OPENER
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|vega}} {{ExternalMediaLink
+|date=2018-09-07
+|link=https://www.youtube.com/watch?v=diPb2_atB1w
+|title=Vega Squadron Team Intro
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2018-09-07
+|link=https://www.youtube.com/watch?v=fCFxctO_5CY
+|title=Liquid Team Intro
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2018-09-07
+|link=https://www.youtube.com/watch?v=fhMBhQD6Ggs
+|title=Astralis Team Intro
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2018-09-07
+|link=https://www.youtube.com/watch?v=wZEj4w_SroM
+|title=NiP Team Intro
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-09-08
+|link=https://www.youtube.com/watch?v=9cfzKmMTuMs
+|title=SATURDAY OPENER
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|spirit}} {{ExternalMediaLink
+|date=2018-09-08
+|link=https://www.youtube.com/watch?v=_a2-r3M-OHI
+|title=Team Spirit Intro
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|hr}} {{ExternalMediaLink
+|date=2018-09-08
+|link=https://www.youtube.com/watch?v=nF0p_6krAnI
+|title=HellRaisers Intro
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|optic}} {{ExternalMediaLink
+|date=2018-09-08
+|link=https://www.youtube.com/watch?v=3p6B6v9wXuU
+|title=OpTic Gaming Intro
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|tyloo}} {{ExternalMediaLink
+|date=2018-09-09
+|link=https://www.youtube.com/watch?v=9tOCkAIdv0w
+|title=Tyloo Team Intro
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2018-09-09
+|link=https://www.youtube.com/watch?v=HJhv9IOJ-m8
+|title=BIG Team Intro
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|north}} {{ExternalMediaLink
+|date=2018-09-09
+|link=https://www.youtube.com/watch?v=a9wbG2u8p9Y
+|title=North Team Intro
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-09-09
+|link=https://www.youtube.com/watch?v=A2cvwH9ceEc
+|title=The Challenger Stage After Movie
+|by=FACEIT
+|type=miscellaneous
+}}
+
+=====New Legends Stage=====
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2018-08-20
+|link=https://www.youtube.com/watch?v=dfCPIYWtbus
+|title=The Legends MIBR
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-08-22
+|link=https://www.youtube.com/watch?v=bNKFwsg7etI
+|title=The Legends FaZe
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-08-24
+|link=https://www.youtube.com/watch?v=5D3W0wcAWIg
+|title=The Legends NaVi
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|winstrike}} {{ExternalMediaLink
+|date=2018-08-26
+|link=https://www.youtube.com/watch?v=S1a-v8glP-c
+|title=The Legends Winstrike
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|c9}} {{ExternalMediaLink
+|date=2018-08-28
+|link=https://www.youtube.com/watch?v=pRcp7qK80BI&t=1s
+|title=The Legends Cloud9
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2018-08-30
+|link=https://www.youtube.com/watch?v=GsWitSlYvA8
+|title=The Legends Fnatic
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|mouz}} {{ExternalMediaLink
+|date=2018-09-01
+|link=https://www.youtube.com/watch?v=D2qrJnbNdMY
+|title=The Legends Mousesports
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|g2}} {{ExternalMediaLink
+|date=2018-09-03
+|link=https://www.youtube.com/watch?v=1-yF3x4ddH4
+|title=The Legends G2
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2018-09-14
+|link=https://www.youtube.com/watch?v=qN8cEXWOAq0
+|title=Legends Stage: BIG
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|complexity gaming}} {{ExternalMediaLink
+|date=2018-09-14
+|link=https://www.youtube.com/watch?v=7X0c0Uk_BdQ
+|title=Legends Stage: Complexity
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2018-09-14
+|link=https://www.youtube.com/watch?v=sSZRi6M-aAo
+|title=Legends Stage: Team Liquid
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2018-09-14
+|link=https://www.youtube.com/watch?v=e0DF6cWoTvY
+|title=Legends Stage: Astralis
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|hr}} {{ExternalMediaLink
+|date=2018-09-15
+|link=https://www.youtube.com/watch?v=71YaUkfHJIk
+|title=Legends Stage: HellRaisers
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-09-15
+|link=https://www.youtube.com/watch?v=4L3Z9ioAthU
+|title=Legends Stage: NaVi
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|fnc}} {{ExternalMediaLink
+|date=2018-09-15
+|link=https://www.youtube.com/watch?v=edvKHCQqBSg
+|title=Legends Stage: FNATIC
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2018-09-15
+|link=https://www.youtube.com/watch?v=PPiT9KE2XzU
+|title=Legends Stage: MIBR
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|faze}} {{ExternalMediaLink
+|date=2018-09-16
+|link=https://www.youtube.com/watch?v=yq0Lzf5os7U
+|title=Legends Stage: FaZe
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|g2e}} {{ExternalMediaLink
+|date=2018-09-16
+|link=https://www.youtube.com/watch?v=mok-0MOq2dA
+|title=Legends Stage: G2
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|nip}} {{ExternalMediaLink
+|date=2018-09-16
+|link=https://www.youtube.com/watch?v=8wxw_SHmQA4
+|title=Legends Stage: NiP
+|by=FACEIT
+|type=miscellaneous
+}}
+
+=====New Champions Stage=====
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-09-20
+|link=https://www.youtube.com/watch?v=0P6tfXHAZ2U
+|title=BIG vs NaVi - Quarter Final #1
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|big}} {{ExternalMediaLink
+|date=2018-09-20
+|link=https://www.youtube.com/watch?v=lxslHU2G8nk
+|title=Road To Wembley - BIG
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2018-09-20
+|link=https://www.youtube.com/watch?v=nOBORBbJ6ro
+|title=Road To Wembley - NaVi
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-09-20
+|link=https://www.youtube.com/watch?v=lkH5v8Vufgk
+|title=MIBR vs Complexity - Quarter Final #2
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|complexity gaming}} {{ExternalMediaLink
+|date=2018-09-20
+|link=https://www.youtube.com/watch?v=McqtaGBHJcQ
+|title=Road To Wembley - Complexity
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|mibr}} {{ExternalMediaLink
+|date=2018-09-20
+|link=https://www.youtube.com/watch?v=BvZ0QdP7pZk
+|title=Road To Wembley - MIBR
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|tl}} {{ExternalMediaLink
+|date=2018-09-21
+|link=https://www.youtube.com/watch?v=leSnUXY9560
+|title=Road To Wembley - Liquid
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|hr}} {{ExternalMediaLink
+|date=2018-09-21
+|link=https://www.youtube.com/watch?v=G96ZvfGEXpQ
+|title=Road To Wembley - Hellraisers
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-09-21
+|link=https://www.youtube.com/watch?v=yalmHyUy9Dc
+|title=Liquid vs Hellraisers - Quarter Final #2
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-09-22
+|link=https://www.youtube.com/watch?v=CWZyTrvGsCw
+|title=MIBR vs NaVi - Semi-Final #1
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|astralis}} {{ExternalMediaLink
+|date=2019-09-23
+|link=https://www.youtube.com/watch?v=j_g_0Gv8VII
+|title=Road To Finals - Astralis
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|navi}} {{ExternalMediaLink
+|date=2019-09-23
+|link=https://www.youtube.com/watch?v=ea7HrMynpTI
+|title=Road To Finals - NaVi
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-09-23
+|link=https://www.youtube.com/watch?v=o7KNpCwSHeg
+|title=USUAL 2EGGS SUSPECT
+|by=FACEIT
+|type=miscellaneous
+}}
+* {{TeamIcon|faceit}} {{ExternalMediaLink
+|date=2018-09-24
+|link=https://www.youtube.com/watch?v=aQsIjxiPWuA
+|title=FACEIT London Major Aftermovie
+|by=FACEIT
+|type=miscellaneous
+}}
+<!--
+* {{TeamIcon|}} {{ExternalMediaLink
+|date=
+|link=
+|title=
+|by=FACEIT
+|type=
+}}
+-->
+
+===Country Representation===
+{| class="sortable wikitable" style="text-align:left;"
+!class="unsortable" |#
+! Country/Region
+! #P
+! ΔPrev. Major
+!class="unsortable"| [[Majors/players|Players]]
+|-
+| 1
+| {{Flag|dk}} [[:Category:Denmark|Denmark]]
+| 17
+| +6
+| [[karrigan]], [[device]], [[dupreeh]], [[Xyp9x]], [[gla1ve]], [[Magisk]], [[MSL]], [[aizy]], [[valde]], [[Kjaerbye]], [[niko (Danish player)|niko]], [[k0nfig]], [[cajunb]], [[gade]], [[Snappi]], [[JUGi]], [[cadiaN]]
+|-
+| 2
+| {{Flag|ru}} [[:Category:Russia|Russia]]
+| 14
+| 0
+| [[flamie]], [[electronic]], [[balblna]], [[jmqa]], [[waterfaLLZ]], [[Boombl4]], [[Dosia]], [[mir]], [[chopper]], [[hutji]], [[tonyblack]], [[S0tF1k]], [[DavCost]], [[Dima]]
+|-
+| 3
+| {{Flag|us}} [[:Category:USA|USA]]
+| 13
+| +1
+| [[Skadoodle]], [[autimatic]], [[RUSH]], [[Stewie2K]], [[tarik]], [[nitr0]], [[EliGE]], [[yay]], [[ShahZaM]], [[vice]], [[Hiko]], [[SicK]], [[Nifty]]
+|-
+| 4
+| {{Flag|se}} [[:Category:Sweden|Sweden]]
+| 12
+| +6
+| [[Golden]], [[olofmeister]], [[KRIMZ]], [[JW]], [[flusha]], [[Xizt]], [[draken (William Sundin)|draken]], [[f0rest]], [[GeT_RiGhT]], [[REZ]], [[dennis]], [[Lekr0]]
+|-
+| 5
+| {{Flag|ua}} [[:Category:Ukraine|Ukraine]]
+| 9
+| +3
+| [[Edward]], [[s1mple]], [[Zeus (Ukrainian player)|Zeus]], [[jR]], [[crush]], [[ANGE1]], [[bondik]], [[COLDY]], [[somedieyoung]]
+|-
+| 6
+| {{Flag|pl}} [[:Category:Poland|Poland]]
+| 6
+| 0
+| [[Snax]], [[NEO]], [[pashaBiceps]], [[byali]], [[MICHU]], [[snatchie]]
+|-
+| 6
+| {{Flag|tr}} [[:Category:Turkey|Turkey]]
+| 6
+| +1
+| [[XANTARES]], [[paz]], [[MAJ3R]], [[Calyx]], [[hardstyle]], [[woxic]]
+|-
+| 8
+| {{Flag|au}} [[:Category:Australia|Australia]]
+| 4
+| +1
+| [[AZR]], [[jks]], [[USTILO]], [[Rickeh]]
+|-
+| 8
+| {{Flag|br}} [[:Category:Brazil|Brazil]]
+| 4
+| -2
+| [[FalleN]], [[fer]], [[coldzera]], [[TACO]]
+|-
+| 8
+| {{Flag|ca}} [[:Category:Canada|Canada]]
+| 4
+| +2
+| [[Twistzz]], [[NAF]], [[ANDROID]], [[stanislaw]]
+|-
+| 8
+| {{Flag|fr}} [[:Category:France|France]]
+| 4
+| -7
+| [[shox]], [[bodyy]], [[kennyS]], [[SmithZz]]
+|-
+| 8
+| {{Flag|de}} [[:Category:Germany|Germany]]
+| 4
+| -3
+| [[gob b]], [[tabseN]], [[nex]], [[tiziaN]]
+|-
+| 13
+| {{Flag|cn}} [[:Category:China|China]]
+| 3
+| -1
+| [[captainMo]], [[DD]], [[somebody]]
+|-
+| 13
+| {{Flag|kz}} [[:Category:Kazakhstan|Kazakhstan]]
+| 3
+| -5
+| [[AdreN (Kazakh player)|AdreN]], [[mou]], [[Hobbit]]
+|-
+| 15
+| {{Flag|id}} [[:Category:Indonesia|Indonesia]]
+| 2
+| +2
+| [[BnTeT]], [[xccurate]]
+|-
+| 15
+| {{Flag|no}} [[:Category:Norway|Norway]]
+| 2
+| +1
+| [[rain]], [[jkaem]]
+|-
+| 15
+| {{Flag|sk}} [[:Category:Slovakia|Slovakia]]
+| 2
+| 0
+| [[STYKO]], [[GuardiaN]]
+|-
+| 15
+| {{Flag|uk}} [[:Category:United_Kingdom|United Kingdom]]
+| 2
+| +2
+| [[smooya]], [[dephh]]
+|-
+| 19
+| {{Flag|be}} [[:Category:Belgium|Belgium]]
+| 1
+| 0
+| [[Ex6TenZ]]
+|-
+| 19
+| {{Flag|ba}} [[:Category:Bosnia_and_Herzegovina|Bosnia and Herzegovina]]
+| 1
+| 0
+| [[NiKo]]
+|-
+| 19
+| {{Flag|cz}} [[:Category:Czech_Republic|Czech Republic]]
+| 1
+| 0
+| [[oskar]]
+|-
+| 19
+| {{Flag|ee}} [[:Category:Estonia|Estonia]]
+| 1
+| 0
+| [[ropz]]
+|-
+| 19
+| {{Flag|fi}} [[:Category:Finland|Finland]]
+| 1
+| -2
+| [[suNny]]
+|-
+| 19
+| {{Flag|hu}} [[:Category:Hungary|Hungary]]
+| 1
+| +1
+| [[DeadFox]]
+|-
+| 19
+| {{Flag|jo}} [[:Category:Jordan|Jordan]]
+| 1
+| +1
+| [[ISSAA]]
+|-
+| 19
+| {{Flag|lt}} [[:Category:Lithuania|Lithuania]]
+| 1
+| 0
+| [[Kvik]]
+|-
+| 19
+| {{Flag|nl}} [[:Category:Netherlands|Netherlands]]
+| 1
+| 0
+| [[chrisJ]]
+|}
+
+==References==
+{{Reflist}}

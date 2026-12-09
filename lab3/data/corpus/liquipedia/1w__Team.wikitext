@@ -1,0 +1,220 @@
+{{Liquipedia links/1win Team}}
+{{Tabs static
+|name1={{Team|1w Team}}
+|name2={{Team|1win academy}}
+|This=1
+}}
+{{Tabs static
+|name1=Overview|link1=1w Team
+|name2=Results|link2=1w Team/Results
+|name3=Matches|link3=1w Team/Matches
+}}
+{{Infobox team
+|name=1w Team
+|location=Russia
+|region=cis
+|image=1win Team 2024 allmode.png
+|manager={{Flag|ru}} Aleksandr Shcherbakov<br>{{Flag|ru}} Aleksandr Borisov
+|igl={{Flag|ru}} [[nafany]]
+|coaches={{Flag|ru}} [[groove]]
+|analysts=
+|sponsor=
+|csgo=y
+|cs2=y
+|twitter=1win_cs2
+|telegram=onewin_cs2
+|vk=1w_team
+|instagram=1win_esports
+|youtube=channel/UCRQMdD33ua7JqziJukcTN1g
+|esea=
+|faceit=
+|privsteam=
+|created={{Org}}: 2020-01-30<br>{{CSGO}}: 2020-01-30
+|disbanded=
+}}
+
+
+'''1w Team''' (formerly known as '''1win Team''' and '''1win''') is a [[:Category:Russia|Russian]] esports organization founded in 2020.
+
+==Timeline==
+{{tabs dynamic
+|name1=2020
+|name2=2021
+|name3=2022
+|name4=2023
+|name5=2024
+|name6=2025
+|name7=2026
+|This=7
+
+|content1=
+*January 30th - '''1win''' announce their entry into ''[[Counter-Strike: Global Offensive]]'' with the signing of [[Melbet Team]], a roster consisting of [[starix]], [[DavCost]], [[tonyblack]], [[propleh]], [[TRAVIS]] and [[MSE]] as head coach. <ref name="1win">{{inside source}}</ref>
+*June 20th - '''1win''' bench [[starix]]. <ref name="starix bench">{{cite web|url=https://vk.com/wall-191749011_37923|date=2020-06-20|title=Изменения в составе команды|trans_title=Team changes|language={{Flag|ru}} Russian|author='''1win'''}}</ref>
+*July 8th - '''1win''' sign [[reN]]. <ref name="+ren">{{cite web|url=https://vk.com/wall-191749011_42916|date=2020-07-08|title=Сегодня мы рады представить нашего нового члена команды|trans_title=Today we are pleased to introduce our new team member|language={{Flag|ru}} Russian|author='''1win'''}}</ref>
+*August 19th - [[starix]] leaves '''1win''' as his contract expires. <ref name="-starix">{{cite web|url=https://twitter.com/starixCS/status/1284800278408105984|date=2020-07-19|title=My contract ends in a month|author=[[starix]]}}</ref>
+*August 25th - '''1win''' part ways with [[reN]]. <ref name="-ren">{{cite web|url=https://vk.com/wall-188499972_300|date=2020-08-25|title=Всем привет|trans_title=Hello everyone|language={{Flag|ru}} Russian|author=[[reN]]}}</ref>
+*November 10th - '''1win''' part ways with [[floweaN]] and bench [[tonyblack]]. <ref name="-flowean">{{cite web|url=https://vk.com/wall-191749011_55836|date=2020-11-10|title=Важные изменения в составе по CS:GO|trans_title=Important changes in the CS:GO roster|language={{Flag|ru}} Russian|author='''1win'''}}</ref>
+
+|content2=
+*January 18th - '''1win''' sign [[Polt]] and [[deko]]. <ref name="+deko +polt">{{cite web|url=https://vk.com/wall-191749011_59071|date=2021-01-18|title=Встречаем пополнение в нашем составе|trans_title=We meet the replacement in our roster|language={{Flag|ru}} Russian|author='''1win'''}}</ref>
+*March 29th - [[tonyblack]] retires from [[Counter-Strike: Global Offensive]] and leaves the team. <ref name="-tonyblack">{{cite web|url=https://twitter.com/tonyblackCS/status/1376528457472090116|date=2021-03-29|title=transition to valorant|author=[[tonyblack]]}}</ref>
+*June 3rd - '''1win''' part ways with [[DavCost]] while [[Ravenlot]] joins on trial. <ref name="-DavCost +Ravenlot (trial)">{{cite web|url=https://vk.com/1wingm?w=wall-191749011_61693|date=2021-06-02|title=Изменения в составе: Вадим «DavCost» Васильев становится свободным агентом|trans_title=Line-up changes: Vadim "DavCost" Vasilyev becomes a free agent|language={{Flag|ru}} Russian|author='''1win'''}}</ref>
+*June 26th - '''1win''' part ways with [[propleh]] and acquire [[glowiing]] on loan from [[Trident Clan]]. [[Ravenlot]] completes his trial successfully and joins '''1win''' on a permanent basis. <ref name="-propleh +glowiing (loan)">{{cite web|url=https://vk.com/wall-191749011_61956|date=2021-06-26|title=Изменения в составе: Дмитрий «propleh» Сенигов становится свободным агентом; к команде присоединяются Данил «ravenlot» Бикваидзе и Александр «glowiing» Мациевич в качестве стендина|trans_title=Line-up changes: Dmitriy "propleh" Senigov becomes a free agent; Danil "ravenlot" Bikvaidze and Alexander "glowiing" Matsievich are joining the team as standin|language={{Flag|ru}} Russian|author='''1win'''}}</ref>
+*June 29th - '''1win''' sign [[glowiing]] from [[Trident Clan]]. <ref name="+glowiing">{{cite web|url=https://vk.com/wall-201558962_4473|date=2021-06-29|title=glowiing переходит в 1WIN|trans_title=glowiing goes to 1WIN|language={{Flag|ru}} Russian|author=[[Trident Clan]]}}</ref>
+
+|content3=
+*January 6th - '''1win''' bench [[Polt]] and [[Ravenlot]]. <ref name="Ravenlot Polt bench">{{cite web|url=https://vk.com/1wingm?w=wall-191749011_63570|date=2022-01-06|title=Вадим «Polt» Циров выставляется на трансфер; Данил «ravenlot» Бикваидзе отправляется на скамейку запасных|trans_title=Vadim "Polt" Tsirov is put up for transfer; Danil "ravenlot" Bikvaidze goes to the bench|language={{Flag|ru}} Russian|author='''1win'''}}</ref>
+*January 10th - '''1win''' sign [[flamie]]. <ref name="+flamie">{{cite web|url=https://vk.com/wall-191749011_63587|date=2022-01-10|title=Начинаем 2022 с новой главы в истории нашей организации: к нам присоединяется Егор «flamie» Васильев!|trans_title=We start 2022 with a new chapter in the history of our organization: Egor "flamie" Vasilyev is joining us!|language={{Flag|ru}} Russian|author='''1win'''}}</ref>
+*January 11th - '''1win''' add [[fostar]] from [[Trasko Esports]] on a trial basis. <ref name="+fostar">{{cite web|url=https://vk.com/wall-191749011_63638|date=2022-01-11|title=Анонсы не закончились: встречаем Станислава «fostar» Осташевского, который присоединится к нам на тестовый период!|trans_title=The announcements are not over yet: we meet Stanislav "fostar" Ostashevsky, who will join us for a test period!|language={{Flag|ru}} Russian|author='''1win'''}}</ref>
+*March 1st - '''1win''' release [[Ravenlot]].  <ref name="-Ravenlot">{{inside source|source=1win}}</ref>
+*March 29th - [[Polt]] announces his free agency and leaves the team. <ref name="-Polt">{{cite web|url=https://vk.com/wall-167259529_1329|date=2022-03-29|title=finally free agent|author=[[Polt]]}}</ref>
+*June 3rd - '''1win''' part ways with [[fostar]] and sign [[lollipop21k]]. <ref name="+lollipop21k">{{cite web|url=https://vk.com/wall-191749011_65370|date=2022-06-03|title=Важные изменения в нашем составе|trans_title=Important changes to our line-up|language={{Flag|ru}} Russian|author='''1win'''}}</ref><ref name="-fostar">{{cite web|url=https://vk.com/wall-198047021_601|date=2022-06-03|title=Вот и закончился мой путь в 1WIN|trans_title=So my journey with 1WIN ended|language={{Flag|ru}} Russian|author=[[fostar]]}}</ref>
+*December 19th - '''1win''' part ways with [[lollipop21k]]. <ref name="-lollipop21k">{{cite web|url=https://twitter.com/lollipop21k/status/1604935215193133056|date=2022-12-19|title=My ways part with 1 win from today|author=[[lollipop21k]]}}</ref>
+
+|content4=
+*February 10th - '''1win''' part ways with [[flamie]] and acquire [[Forester]] from [[Entropiq]]. <ref name="-flamie">{{cite web|url=https://twitter.com/1winesports/status/1624046702188544000|date=2023-02-10|title=Today @flamieCS is leaving our organization|author='''1win'''}}</ref><ref name="+Forester">{{cite web|url=https://twitter.com/1winesports/status/1624050396338573315|date=2023-02-10|title=Welcome an update in the roster: @Forester_cs joins our team!|author='''1win'''}}</ref>
+*February 13th - '''1win''' part ways with [[glowiing]] by mutual agreement. <ref name="-glowiing">{{cite web|url=https://twitter.com/1winesports/status/1624908719623483393|date=2023-02-13|title=Today our paths diverge with Aleksandr 'glowiing' Matsiyevich: we ended cooperation by mutual agreement|author='''1win'''}}</ref>
+*February 15th - '''1win''' sign [[Boombl4]], [[NickelBack]], and [[hooch]] as head coach, with [[MSE]] becoming the assistant coach. <ref name="+Boombl4 +NickelBack +hooch">{{cite web|url=https://twitter.com/1winesports/status/1625882950192582657|date=2023-02-15|title=Welcome the long-awaited roster update: @Boombl4CS, @nickelbackcsgo and @hoochR today are joining the coaching staff!|author='''1win'''}}</ref>
+*June 5th - '''1win''' part ways with [[MSE]]. <ref name="-MSE">{{inside source|source=Kayos}}</ref>
+*June 15th - '''1win''' sign [[brain]] as an analyst. <ref name="+brain">{{cite web|url=https://vk.com/wall-191749011_65508|title=Рады приветствовать пополнение в наших рядах — к команде присоединяется аналитик команды, Степан «brain» Сиворонов!|language={{Flag|ru}} Russian|trans_title=We are glad to welcome a new addition to our ranks - team analyst Stepan “brain” Sivoronov is joining the team!|date=2023-06-15|author='''1win'''}}</ref>
+*October 19th - '''1win''' part ways with [[hooch]]. <ref name="-hooch">{{cite web|url=https://twitter.com/1winesports/status/1714994389003407516|title=Today, we part ways with coach @hoochR|date=2023-10-19|author='''1win'''}}</ref>
+*November 2nd - [[Boombl4]] is acquired by [[Cloud9]]. <ref name="-Boombl4">{{cite web|url=https://twitter.com/1winesports/status/1720109408846266822|title=Today @Boombl4CS is leaving out team|date=2023-11-02|author='''1win'''}}</ref>
+*November 8th - [[deko]] is acquired by [[Aurora Gaming]]. <ref name="-deko">{{cite web|url=https://twitter.com/1winesports/status/1722283259122667816|title=It's been a long and wonderful journey, but it's time for us to go our separate ways|date=2023-11-08|author='''1win'''}}</ref>
+*November 30th - [[brain]] is acquired by [[Aurora Gaming]]. <ref name="-brain">{{cite web|url=https://twitter.com/TheAurora_GG/status/1730201451022946673|date=2023-11-30|title=Stepan Sivoronov becomes the new assistant coach of our CS2 lineup!|author=[[Aurora Gaming]]}}</ref>
+*December 28th - [[TRAVIS]], [[Forester]], and [[NickelBack]] are acquired by [[AMKAL ESPORTS]]. <ref name="amkal">{{cite web|url=https://twitter.com/amkalesports/status/1740442057313780199|title=Meet AMKAL ESPORTS|date=2023-12-28|author=[[AMKAL ESPORTS]]}}</ref>
+
+|content5=
+*April 5th - '''1win''' return with the signing of [[buster]], [[lattykk]], [[neaLaN]], [[Ryujin]], [[Jyo]], [[Solaar]] as the team's coach, and [[Pradiggg]] as the team's analyst. <ref name="1win 2024">{{cite web|url=https://twitter.com/1winesports/status/1776234331498762414|title=The jokes are over|date=2024-04-05|author='''1win'''}}</ref>
+*April 21st - '''1win''' part ways with [[Pradiggg]]. <ref name="-pradiggg">{{inside source|source=Maker}}</ref>
+*July 12th - '''1win''' part ways with [[Jyo]] and acquire [[HObbit]] from [[Cloud9]]. <ref name="-Jyo">{{inside source|date=2024-07-13|source=Jyo}}</ref><ref name="+HObbit">{{cite web|url=https://x.com/1winesports/status/1811809562082603044|title=Guess what?|date=2024-07-12|author='''1win'''}}</ref>
+*September 7th - '''1win Team''' bench [[buster]], [[neaLaN]] and [[Ryujin]] and part ways with [[Solaar]]. <ref name="bench 3, -Solaar">{{cite web|url=https://telegra.ph/1w-Team-obyavlyaet-ob-izmenenii-sostava-po-CS-2-09-07|title=1w Team объявляет об изменении состава по CS 2|language={{Flag|ru}} Russian|trans_title=1w Team announces changes to CS 2 roster|date=2024-09-07|author='''1win Team'''}}</ref>
+*October 22nd - '''1win Team''' promote [[oz1k]] and [[cronuss]] from [[1win Academy]], and sign [[Jyo]]. <ref name="+enjoy">{{cite web|url=https://x.com/1winesports/status/1848742190681358769|title=We've been waiting for this! Introducing the updated #CS2 roster of 1win Team|date=2024-10-22|author='''1win Team'''}}</ref>
+*November 27th - '''1win Team''' release [[buster]], [[neaLaN]], and [[Ryujin]]. <ref name="-trio">{{cite web|url=https://x.com/1winesports/status/1861836303123251680|title=Roster changes in our #CS2 lineup: today we part ways with Timur "buster" Tulepov, Boris "Ryujin" Kim, and Sanzhar "neaLaN" Iskhakov|date=2024-11-27|author='''1win Team'''}}</ref>
+
+|content6=
+*January 5th - '''1win Team''' part ways with [[Jyo]]. <ref name="-jyo">{{cite web|url=https://x.com/1winesports/status/1875867339729883472|title=Today, we say goodbye to Rasim Jyo Valiev, who has become a free agent|date=2025-01-05|author='''1win Team'''}}</ref>
+*January 20th - '''1win Team''' acquire [[sh1geo]] from [[Aurora Young Blud]] and sign [[SANJI]] as coach. <ref name="+sh1geo +SANJI">{{cite web|url=https://x.com/1winesports/status/1881280749417988331|title=A new addition to our #CS2 family!|date=2025-01-20|author='''1win Team'''}}</ref>
+*January 22nd - '''1win Team''' bench [[lattykk]]. <ref name="lattykk bench">{{cite web|url=https://x.com/1winesports/status/1882028666118603025|title=Vladislav lattykk Vydrin moves to the bench|date=2025-01-22|author='''1win Team'''}}</ref>
+*March 24rd - '''1win Team''' part ways with [[sh1geo]] and sign [[Goody]] as his replacement. <ref name="-sh1geo +goody">{{cite web|url=https://x.com/1winesports/status/1904166490682638758|title=#CS2 roster update!|date=2025-03-24|author='''1win Team'''}}</ref>
+*April 1st - '''1win Team''' sign [[klain]] to complete their lineup. <ref name="+klain">{{cite web|url=https://x.com/1winesports/status/1907010286608859470|title=Congratulations to Stepan klain Mukhin on completing his trial and joining the main 1win Team roster!|date=2025-04-01|author='''1win Team'''}}</ref>
+*May 3rd - '''1win Team''' part ways with [[klain]] and reinstate [[lattykk]] to the starting lineup. <ref name="-klain">{{cite web|url=https://x.com/1winesports/status/1918661437267771490|title=Stepan klain Mukhin is leaving the CS2 roster of 1win Team|date=2025-05-03|author='''1win Team'''}}</ref>
+*July 21st - '''1win Team''' part ways with [[SANJI]] and sign [[cau]] as their new coach. <ref name="+cau">{{cite web|url=https://x.com/1winesports/status/1947250485787869263|title=Our CS team is parting ways with coach Sanjar SANJI Kuliev|date=2025-07-21|author='''1win Team'''}}</ref>
+*August 7th - '''1win Team''' bench [[Goody]]. <ref name="Goody bench">{{cite web|url=https://x.com/1winesports/status/1953405213362020760|title=#CS2 roster player Simon Goody Chayka moves to the bench|date=2025-08-07|author='''1win Team'''}}</ref>
+*August 8th - '''1win Team''' sign [[interz]]. <ref name="+interz">{{cite web|url=https://x.com/1winesports/status/1953803554977693981|title=WELCOME INTERZ|date=2025-08-08|author='''1win Team'''}}</ref>
+*October 6th - '''1win Team''' release [[Goody]]. <ref name="-Goody">{{cite web|url=https://x.com/GoodiniCS/status/1975154075936149792|title=FREE Agent|date=2025-10-06|author=[[Goody]]}}</ref>
+
+|content7=
+*February 18th - '''1w Team''' part ways with [[interz]], bench [[HObbit]], and acquire [[Qikert]] and [[reyoz]] from [[PARIVISION]] and [[Enjoy]], respectively. <ref name="-interz bench HObbit">{{cite web|url=https://x.com/1winesports/status/2024057031917740129|title=Today we say goodbye to Timofey interz and move Abay HObbit to the bench|date=2026-02-18|author='''1w Team'''}}</ref><ref name="+Qikert, reyoz">{{cite web|url=https://x.com/1winesports/status/2024153250455314718|title=WELCOME Qikert and reyoz|date=2026-02-18|author='''1w Team'''}}</ref>
+*May 1st - '''1w Team''' release [[HObbit]]. <ref name="-HObbit">{{cite web|url=https://t.me/es1win/6121|title=Сегодня мы прощаемся сразу с двумя легендами наших составов|language={{Flag|ru}} Russian|trans_title=Today we say goodbye to two legends of our teams|date=2026-05-01|author='''1w Team'''}}</ref>
+*July 31st - '''1w Team''' bench their lineup. <ref name="bench roster 2026">{{cite web|url=https://x.com/1winesports/status/2083191559210627581|title=Another chapter has come to an end|date=2026-07-31|author='''1w Team'''}}</ref>
+*August 1st - '''1w Team''' sign [[TDK]], a roster consisting of [[nafany]], [[Ax1Le]], [[ArtFr0st]], [[fame]], [[BELCHONOKK]], and [[groove]]. the latter as the team's coach. <ref name="tdk">{{Cite web|url=https://x.com/1winesports/status/2083494320670400842|title=A new chapter begins for 1win in CS2|date=2026-08-01|author='''1w Team'''}}</ref>
+*August 11th - '''1w Team''' release their former lineup. <ref name="-roster 2026">{{cite web|url=https://x.com/1win_cs2/status/2087182895870030022|title=Today, we say goodbye to oz1k, lattykk, cronuss, Qikert and reyoz|date=2026-08-11|author='''1w Team'''}}</ref>
+*October 23rd - '''1w Team''' acquire [[BELCHONOKK]] from [[PARIVISION]] on a permanent basis. <ref name="+BELCHONOKK">{{cite web|url=https://x.com/1win_cs2/status/2113602618740121885|title=Loan over|date=2026-10-23|author='''1w Team'''}}</ref>
+*November 7th - [[cau]] is acquired by [[HOTU]]. <ref name="hotu cau">{{cite web|url=https://t.me/hotu_esports/5104|trans_title=We are pleased to announce that HOTU has joined Ilnar "cau" Galeev as a second coach-analyst|language={{flag|ru}} Russian|title=Рады объявить, что к HOTU присоединяется Ильнар «cau» Галеев на позиции второго тренера-аналитика|date=2026-11-07|author=[[HOTU]]}}</ref>
+}}
+
+==Player Roster==
+{{Tabs dynamic
+|name1={{GameNoLink/cs2}}&nbsp;CS2
+|name2={{GameNoLink/csgo}}&nbsp;CS:GO
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=ru|id=nafany|igl=y|name=Vladislav Gorshkov|joindate=2026-08-01 <ref name="tdk"/>}}
+|{{Person|flag=ru|id=Ax1Le|name=Sergey Rykhtorov|joindate=2026-08-01 <ref name="tdk"/>}}
+|{{Person|flag=ru|id=ArtFr0st|team=betboom|role=Loan|name=Artem Kharitonov|joindate=2026-08-01 <ref name="tdk"/>}}
+|{{Person|flag=ru|id=fame|name=Petr Bolyshev|joindate=2026-08-01 <ref name="tdk"/>}}
+|{{Person|flag=ru|id=BELCHONOKK|name=Andrey Yasinskiy|joindate={{abbr|2026-08-01|Was on loan from PARIVISION until 2026-10-23}} <ref name="tdk"/><ref name="+BELCHONOKK/>}}
+|{{Person|flag=ru|id=groove|role=Coach|name=Konstantin Pikiner|joindate=2026-08-01 <ref name="tdk"/>}}
+}}
+
+===Former===
+{{Squad|status=former
+|{{Person|flag=kz|id=cau|role=Coach|name=İlnar Galeev|joindate=2025-07-21 <ref name="+cau"/>|leavedate=2026-11-07 <ref name="hotu cau"/>|newteam=hotu|newrole=Assistant Coach/Analyst}}
+|{{Person|flag=ru|id=lattykk|name=Vladislav Vydrin|joindate={{Abbr|2024-04-05|Was inactive from 2025-01-22 to 2025-05-03}} <ref name="1win 2024"/><ref name="lattykk bench"/><ref name="-klain"/>|inactivedate=2026-07-31 <ref name="bench roster 2026/>|leavedate=2026-08-11 <ref name="-roster 2026"/>|newteam=color}}
+|{{Person|flag=ru|id=oz1k|name=Alexandr Sevastyanov|joindate=2024-10-22 <ref name="+enjoy"/>|inactivedate=2026-07-31 <ref name="bench roster 2026/>|leavedate=2026-08-11 <ref name="-roster 2026"/>|newteam=color}}
+|{{Person|flag=ru|id=cronuss|name=Kirill Savin|igl=y|joindate=2024-10-22 <ref name="+enjoy"/>|inactivedate=2026-07-31 <ref name="bench roster 2026/>|leavedate=2026-08-11 <ref name="-roster 2026"/>|newteam=color}}
+|{{Person|flag=kz|id=Qikert|name=Aleksei Golubev|joindate=2026-02-18 <ref name="+Qikert, reyoz"/>|inactivedate=2026-07-31 <ref name="bench roster 2026/>|leavedate=2026-08-11 <ref name="-roster 2026"/>|newteam=color}}
+|{{Person|flag=ru|id=reyoz|name=Nikita Rolzing|joindate=2026-02-18 <ref name="+Qikert, reyoz"/>|inactivedate=2026-07-31 <ref name="bench roster 2026/>|leavedate=2026-08-11 <ref name="-roster 2026"/>|newteam=color}}
+}}
+
+{{Squad|status=former|title=Former Players
+|{{Person|flag=kz|id=HObbit|name=Abay Khassenov|joindate=2024-07-12 <ref name="+HObbit"/>|inactivedate=2026-02-18 <ref name="-interz bench HObbit"/>|leavedate=2026-05-01 <ref name="-HObbit"/>|newteam=parivision|newrole=Stand-in}}
+|{{Person|flag=ru|id=interz|name=Timofey Yakushin|joindate=2025-08-08 <ref name="+interz"/>|leavedate=2026-02-18 <ref name="-interz bench HObbit"/>|newteam=}}
+|{{Person|flag=ru|id=Goody|name=Semyon Chayka|joindate=2025-03-24 <ref name="-sh1geo +goody"/>|inactivedate=2025-08-07 <ref name="Goody bench/>|leavedate=2025-10-06 <ref name="-Goody"/>|newteam=Atreides}}
+|{{Person|flag=uz|id=SANJI|role=Coach|name=Sanjar Kuliev|joindate=2025-01-20 <ref name="+sh1geo +SANJI"/>|leavedate=2025-07-21 <ref name="+cau"/>|newteam=RUSTEC|newrole=Coach}}
+|{{Person|flag=ru|id=klain|name=Stepan Mukhin|joindate=2025-04-01 <ref name="+klain"/>|leavedate=2025-05-03 <ref name="-klain"/>|newteam=}}
+|{{Person|flag=ru|id=sh1geo|name=Oleg Stasenko|igl=y|joindate=2025-01-20 <ref name="+sh1geo +SANJI"/>|leavedate=2025-03-24 <ref name="-sh1geo +goody"/>|newteam=project telstar}}
+|{{Person|flag=ee|id=Jyo|igl=y|name=Rassim Valijev|joindate=2024-10-22 <ref name="+enjoy"/>|leavedate=2025-01-05 <ref name="-jyo"/>|newteam=ruby|newteamrole=Coach}}
+|{{Person|flag=kz|id=buster|name=Timur Tulepov|joindate=2024-04-05 <ref name="1win 2024"/>|inactivedate=2024-09-07 <ref name="bench 3, -Solaar"/>|leavedate=2024-11-27 <ref name="-trio"/>|newteam=novaq|newteamdate=2025-06-03}}
+|{{Person|flag=kz|id=neaLaN|igl=y|name=Sanjar Ishakov|joindate=2024-04-05 <ref name="1win 2024"/>|inactivedate=2024-09-07 <ref name="bench 3, -Solaar"/>|leavedate=2024-11-27 <ref name="-trio"/>|newteam=team novaq}}
+|{{Person|flag=uz|id=Ryujin|name=Boris Kim|joindate=2024-04-05 <ref name="1win 2024"/>|inactivedate=2024-09-07 <ref name="bench 3, -Solaar"/>|leavedate=2024-11-27 <ref name="-trio/>|newteam=arcred}}
+|{{Person|flag=kz|id=Solaar|role=Coach|name=Äset Sembiev|joindate=2024-04-05 <ref name="1win 2024"/>|leavedate=2024-09-07 <ref name="bench 3, -Solaar"/>|newteam=team orda|newrole=Coach}}
+|{{Person|flag=ee|id=Jyo|name=Rassim Valijev|joindate=2024-04-05 <ref name="1win 2024"/>|leavedate=2024-07-12 <ref name="-Jyo"/>|newteam=1win|newteamdate=2024-10-22}}
+}}
+
+
+{{Squad|status=former
+|{{Person|flag=ru|id=TRAVIS|name=Aleksandr Timkiv|joindate=2020-01-30 <ref name="1win"/>|leavedate=2023-12-28 <ref name="amkal"/>|newteam=amkal esports}}
+|{{Person|flag=ru|id=Forester|name=Igor Bezotecheskiy|joindate=2023-02-10 <ref name="+Forester"/>|leavedate=2023-12-28 <ref name="amkal"/>|newteam=amkal esports}}
+|{{Person|flag=ru|id=NickelBack|name=Aleksey Trofimov |joindate=2023-02-15 <ref name="+Boombl4 +NickelBack +hooch"/>|leavedate=2023-12-28 <ref name="amkal"/>|newteam=amkal esports}}
+}}
+
+{{Squad|status=former|title=Former Players
+|{{Person|flag=ru|id=deko|name=Denis Zhukov|joindate=2021-01-18 <ref name="+deko +polt"/>|leavedate=2023-11-08 <ref name="-deko"/>|newteam=aurora gaming}}
+|{{Person|flag=ru|id=Boombl4|igl=y|name=Kirill Mikhaylov|joindate=2023-02-15 <ref name="+Boombl4 +NickelBack +hooch"/>|leavedate=2023-11-02 <ref name="-Boombl4"/>|newteam=c9}}
+|{{Person|flag=ru|id=hooch|role=Coach|name=Dmitriy Bogdanov|joindate=2023-02-15 <ref name="+Boombl4 +NickelBack +hooch"/>|leavedate=2023-10-19 <ref name="-hooch"/>|newteam=aurora gaming|newrole=Coach}}
+}}
+
+|content2=
+===Former===
+{{Squad|status=former|title=Former Players|inactive-dates=y
+|{{Person|flag=ru|id=MSE|role=Coach|name=Vadim Zimin|joindate=2020-01-30 <ref name="1win"/> |leavedate=2023-02-15 <ref name="+Boombl4 +NickelBack +hooch"/>|newteam=1win |newrole=Assistant Coach}}
+|{{Person|flag=ru|id=glowiing|name=Aleksandr Matsiyevich|joindate=2021-06-29 <ref name="+glowiing"/>|leavedate=2023-02-13 <ref name="-glowiing"/>|newteam=9Pandas}}
+|{{Person|flag=ru|id=flamie|name=Egor Vasilyev|joindate=2022-01-10 <ref name="+flamie"/>|leavedate=2023-02-10 <ref name="-flamie"/>|newteam=cybershoke esports}}
+|{{Person|flag=by|id=lollipop21k|igl=y|name=Ihor Sołodkov|joindate=2022-06-03 <ref name="+lollipop21k"/> |leavedate=2022-12-19 <ref name="-lollipop21k"/>|newteam=Websterz}}
+|{{Person|flag=ua|id=fostar|role=Trial|name=Stanislav Ostashevskyi|joindate=2022-01-11 <ref name="+fostar"/>|leavedate=2022-06-03 <ref name="+lollipop21k"/><ref name="-fostar"/>|newteam=Cossacks}}
+|{{Person|flag=ru|id=Polt|name=Vadim Tsirov|joindate=2021-01-18 <ref name="+deko +polt"/>|inactivedate=2022-01-06 <ref name="Ravenlot Polt bench"/>|leavedate=2022-03-29 <ref name="-Polt"/>|newteam=insilio}}
+|{{Person|flag=ru|id=Ravenlot|name=Danil Bikvaidze|joindate={{Abbr|2021-06-03|Was on trial until 2021-06-26}} <ref name="-DavCost +Ravenlot (trial)"/><ref name="-propleh +glowiing (loan)"/>|inactivedate=2022-01-06 <ref name="Ravenlot Polt bench"/>|leavedate=2022-03-01 <ref name="-Ravenlot"/>|newteam=}}
+|{{Person|flag=ru|id=glowiing|role=Loan|team=Trident Clan|name=Aleksandr Matsiyevich|joindate=2021-06-26 <ref name="-propleh +glowiing (loan)"/>|leavedate=2021-06-29 <ref name="+glowiing"/>|newteam=1win}}
+|{{Person|flag=ru|id=propleh|name=Dmitriy Senigov|joindate=2020-01-30 <ref name="1win"/>|leavedate=2021-06-26 <ref name="-propleh +glowiing (loan)"/>|newteam=trident clan}}
+|{{Person|flag=ru|id=DavCost|name=Vadim Vasilyev|joindate=2020-01-30 <ref name="1win"/>|leavedate=2021-06-03 <ref name="-DavCost +Ravenlot (trial)"/>|newteam=inde irae esports}}
+|{{Person|flag=ru|id=tonyblack|name=Anton Kolesnikov|joindate=2020-01-30 <ref name="1win"/>|inactivedate=2020-11-10 <ref name="-flowean"/>|leavedate=2021-03-29 <ref name="-tonyblack"/>|newteam=retired}}
+|{{Person|flag=ru|id=floweaN|role=Substitute|name=Vasiliy Osinov|joindate=2020-08-??|leavedate=2020-11-10 <ref name="-flowean"/>|newteam=unique}}
+|{{Person|flag=lv|id=reN|name=Renārs Grodskis|joindate=2020-07-08 <ref name="+ren"/>|leavedate=2020-08-25 <ref name="-ren"/>|newteam=}}
+|{{Person|flag=ua|id=starix|igl=y|name=Serhii Ishchuk|joindate=2020-01-30 <ref name="1win"/>|inactivedate=2020-06-20 <ref name="starix bench"/>|leavedate=2020-08-19 <ref name="-starix"/>|newteam=hard legion|newrole=Coach}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=ru|id=Sweetypotz|name=Aleksandr Shcherbakov|role=Sports Director|joindate=2026-06-01 <ref>{{inside source|source=Sweetypotz}}</ref>}}
+|{{Person|flag=ru|id=ebun1|name=Aleksandr Borisov|role=Manager|joindate=2026-08-18 <ref>{{inside source|source=Sweetypotz}}</ref>}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=ru|id=Kayos|name=Vladimir Ivanov|role=Head Manager|joindate=2022-11-17 <ref name="+kayos">{{cite web|url=https://vk.com/wall-191749011_67915|date=2022-11-17|title=Обновление в нашей организации!|trans_title=Update in our organization!|language={{Flag|ru}} Russian|author='''1win'''}}</ref><ref>{{inside source|source=Maker|note=Changed from Manager to Operations Manager on 2023-12-01}}</ref>|leavedate=2026-??-??}}
+|{{Person|flag=kz|id=Maker|name=Kadyrov Nurbakyt|role=Manager|joindate=2024-01-12 <ref>{{inside source|source=Maker}}</ref>|leavedate=2026-??-??}}
+|{{Person|flag=xx|id=Pradiggg|name=Vsevolod Plotnikov|role=Analyst|joindate=2024-04-05 <ref name="1win 2024"/>|leavedate=2024-04-21 <ref name="-pradiggg"/>|newteam=ruby|newrole=Analyst/Coach}}
+|{{Person|flag=ru|id=mouseTT|name=Artem Karyagin|role=Content Creator|joindate=2022-11-17 <ref name="+kayos"/>|leavedate=2024-03-16 <ref>{{inside source|source=Maker}}</ref>}}
+|{{Person|flag=ru|id=brain|name=Stepan Sivoronov|role=Analyst|joindate=2023-06-15 <ref name="+brain"/>|leavedate=2023-10-30 <ref name="-brain"/>|newteam=aurora gaming|newrole=Assistant Coach}}
+|{{Person|flag=ru|id=MSE|name=Vadim Zimin|role=Assistant Coach|joindate=2023-02-15 <ref name="+Boombl4 +NickelBack +hooch"/>|leavedate=2023-06-05 <ref name="-MSE"/>|newteam=flame sharks |newrole=Coach}}
+|{{Person|flag=ru|id=mouseTT|name=Artem Karyagin|role=Manager|joindate=2020-08-06 <ref>{{cite web|url=https://vk.com/wall-65999750_31858|date=2020-08-06|title=Всем доброго времени суток|trans_title=Good day|language={{Flag|ru}} Russian|author=[[mouseTT]]}}</ref>|leavedate=2022-11-17 <ref name="+kayos"/>|newteam=1win|newrole=Content Creator}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=1win Team}}
+|name2=Recent Matches|content2={{Team recent matches table|team=1win Team}}
+}}
+
+==Gallery==
+===Logos===
+{{TeamLogoGallery}}
+
+==References==
+{{Reflist}}
+<br>
+{{Team roster}}

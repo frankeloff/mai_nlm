@@ -1,0 +1,1011 @@
+{{DISPLAYTITLE:ESL Major Series One Katowice 2014}}
+{{Majors Navbox}}<br>
+{{EMSOneKatowice2014Tabs}}
+{{Infobox league
+|publishertier=Major
+|liquipediatier=S-Tier
+|name=ESL Major Series One Katowice 2014
+|shortname=Katowice 2014
+|series=ESL Major Series One
+|image=EMS One Katowice.jpg
+|organizer=ESL
+|sponsor=[http://www.intel.com/ Intel]<br /> [http://www.asus.com/ ASUS]
+|game=csgo
+|type=Offline
+|country=Poland
+|city=Katowice
+|venue=[http://www.spodekkatowice.pl/en/ Spodek]
+|sdate=2014-03-13
+|edate=2014-03-16
+|web=http://csgo-emsone.com/katowice-2014/
+|rulebook=https://gfx.esl.eu//media/pl/esl/EMS_ONE_KATOWICE_RULEBOOK.pdf
+|youtube=esl
+|facebook=esltv
+|twitter=esl
+|prizepoolusd=250,000
+|map1=Nuke
+|map2=Dust II
+|map3=Train
+|map4=Inferno
+|map5=Mirage
+|team_number=16
+|previous=DreamHack/2013/Winter{{!}}DH Winter 2013
+|next=ESL/One/2014/Cologne{{!}}ESL Cologne 2014
+}}
+
+==About==
+===Broadcast Talent===
+{{box|start|padding=1em}}
+{{BroadcasterCard
+|position=Host
+|b1=Sean Charles |b1flag=uk |b1name=Sean Charles
+}}
+{{BroadcasterCard
+|position=Analyst
+|b1=SirScoots
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Commentator
+|b1=Pansy
+|b2=JKaplan |b2flag=us
+|b3=TosspoT |b3flag=uk |b3name=Stuart Saw
+|b4=NBK-
+}}
+{{box|break|padding=1em}}
+{{BroadcasterCard
+|position=Observer
+|b1=steel |b1link=steel (Joshua Nissan)
+}}
+{{box|end}}
+
+===Format===
+*'''Group Stage:'''
+** Four double-elimination format (GSL) groups
+*** Each group has 4 teams
+*** All matches are {{Abbr/Bo1}}
+** The top 2 teams from each group advance to the Playoffs
+
+*'''Playoffs:'''
+** Single-elimination bracket
+** All matches are {{Abbr/Bo3}}
+
+===Prize Pool===
+$250,000 {{Abbr/USD}} are spread among the teams as seen below:
+{{prize pool start |cutafter=8 |points=seed}}
+{{prize pool slot|place=1 |usdprize=100,000 |points=[[ESL/One/2014/Cologne|ESL One Cologne 2014]] |vp |lastvs1=nip |lastscore1=2 |lastvsscore1=0}}
+{{prize pool slot|place=2 |usdprize=50,000 |points=[[ESL/One/2014/Cologne|ESL One Cologne 2014]]  |nip |lastvs1=vp |lastscore1=0 |lastvsscore1=2}}
+{{prize pool slot|place=3-4 |usdprize=22,000 |points=[[ESL/One/2014/Cologne|ESL One Cologne 2014]]
+|dig |lastvs1=nip |lastscore1=0 |lastvsscore1=2
+|lgb |lastvs2=vp |lastscore2=1 |lastvsscore2=2
+}}
+{{prize pool slot|place=5-8|usdprize=10,000 |points=[[ESL/One/2014/Cologne|ESL One Cologne 2014]]
+|col |lastvs1=nip |lastscore1=1 |lastvsscore1=2
+|hr |lastvs2=dig |lastscore2=0 |lastvsscore2=2
+|ldlc |lastvs3=vp |lastscore3=0 |lastvsscore3=2
+|fnc |lastvs4=lgb |lastscore4=1 |lastvsscore4=2
+}}
+{{prize pool slot|place=9-12|usdprize=2,000
+|titan |lastvs1=hr |lastscore1=14 |lastvsscore1=16
+|3dmax |lastvs2=ldlc |lastscore2=13 |lastvsscore2=16
+|reason |lastvs3=fnc |lastscore3=6 |lastvsscore3=16
+|mystik |lastvs4=col |lastscore4=12 |lastvsscore4=16
+}}
+{{prize pool slot|place=13-16|usdprize=2,000
+|mouz |lastvs1=titan |lastscore1=9 |lastvsscore1=16
+|vox |lastvs2=3dmax |lastscore2=7 |lastvsscore2=16
+|ibp |lastvs3=fnatic |lastscore3=13 |lastvsscore3=16
+|navi |lastvs4=mystik |lastscore4=13 |lastvsscore4=16
+}}
+{{Prize pool end}}
+
+==Participants==
+{{TeamCardToggleButton|playerinfo=true}}
+===Legends===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Fnatic
+|p1=JW
+|p2=flusha
+|p3=schneider
+|p4=Devilwalk
+|p5=pronax
+|c=cArn
+|qualifier=[[DreamHack/2013/Winter|DreamHack Winter 2013]]
+}}
+{{TeamCard
+|team=Ninjas in Pyjamas
+|p1=f0rest
+|p2=GeT_RiGhT
+|p3=Xizt
+|p4=Fifflaren
+|p5=friberg
+|qualifier=[[DreamHack/2013/Winter|DreamHack Winter 2013]]
+}}
+{{TeamCard
+|team=compLexity Gaming
+|p1=Hiko
+|p2=Semphis
+|p3=seang@res
+|p4=swag
+|p5=n0thing
+|qualifier=[[DreamHack/2013/Winter|DreamHack Winter 2013]]
+}}
+{{TeamCard
+|team=Titan
+|p1=Ex6TenZ
+|p2=NBK-
+|p3=SmithZz
+|p4=ScreaM |p4link=ScreaM (Belgian Player)
+|p5=shox
+|qualifier=[[DreamHack/2013/Winter|DreamHack Winter 2013]]
+}}
+{{TeamCard
+|team=LGB eSports
+|p1=KRiMZ
+|p2=dennis
+|p3=olofm |p3link=olofmeister
+|p4=twist
+|p5=cype
+|qualifier=[[DreamHack/2013/Winter|DreamHack Winter 2013]]
+}}
+{{TeamCard
+|team=Team Dignitas
+|p1=FeTiSh
+|p2=dupreeh
+|p3=Xyp9x
+|p4=device
+|p5=cajunb
+|c=3k2
+|qualifier=[[DreamHack/2013/Winter|DreamHack Winter 2013]]
+}}
+{{TeamCard
+|team=Team LDLC.com
+|p1=Happy
+|p2=Uzzziii
+|p3=Maniac
+|p4=KQLY
+|p5=apEX
+|c=MoMaN
+|qualifier=[[DreamHack/2013/Winter|DreamHack Winter 2013]]
+}}
+{{TeamCard
+|team=HellRaisers
+|p1=ANGE1
+|p2=Dosia
+|p3=AdreN |p3link=AdreN (Kazakh player)
+|p4=markeloff 
+|p5=kUcheR
+|qualifier=[[DreamHack/2013/Winter|DreamHack Winter 2013]]
+}}
+{{TeamCard columns end}}
+
+===Challengers===
+{{TeamCard columns start|cols=4}}
+{{TeamCard
+|team=Natus Vincere
+|p1=Zeus |p1link=Zeus (Ukrainian player)
+|p2=starix
+|p3=seized
+|p4=Edward
+|p5=GuardiaN
+|qualifier=[[/Qualifier|Closed Qualifier]]
+}}
+{{TeamCard
+|team=Virtus.pro
+|p1=TaZ
+|p2=NEO
+|p3=pashaBiceps
+|p4=Snax
+|p5=byali
+|qualifier=[[/Qualifier|Closed Qualifier]]
+}}
+{{TeamCard
+|team=Reason Gaming
+|p1=EXR
+|p2=LOMME
+|p3=Friis
+|p4=karrigan
+|p5=smF
+|qualifier=[[/Qualifier|Closed Qualifier]]
+}}
+{{TeamCard
+|team=Clan-Mystik
+|p1=HaRts
+|p2=kioShiMa
+|p3=Sf
+|p4=GMX
+|p5=kennyS
+|qualifier=[[/Qualifier|Closed Qualifier]]
+}}
+{{TeamCard
+|team= 3DMAX
+|p1=gla1ve
+|p2=Pimp
+|p3=raalz
+|p4=MSL
+|p5=aizy
+|qualifier=[[/Qualifier|Closed Qualifier]]
+}}
+{{TeamCard
+|team=mousesports
+|p1=chrisJ
+|p2=LEGIJA
+|p3=tiziaN
+|p4=cadiaN
+|p5=tabseN
+|qualifier=[[/Qualifier|Closed Qualifier]]
+}}
+{{TeamCard
+|team=Team iBUYPOWER
+|p1=anger
+|p2=Skadoodle
+|p3=adreN |p3link=AdreN (American player)
+|p4=AZK
+|p5=DaZeD
+|qualifier=Invite Application
+}}
+{{TeamCard
+|team=Vox Eminor
+|p1=SPUNJ
+|p2=AZR
+|p3=Havoc
+|p4=SnypeR
+|p5=TopguN
+|qualifier=Invite Application
+}}
+{{TeamCard columns end}}
+
+==Results==
+===Group Stage===
+{{Toggle group start|state=show}}
+{{box|start|padding=2em|max-width=1000px}}
+===={{HiddenSort|Group A}}====
+{{GroupTableStart| Group A |width=415px|show_p=false}}
+{{GroupTableSlot|{{Team|virtus.pro}}|place=1|win_m=2|lose_m=0|win_r=35|lose_r=23|diff=+12|bg=up}}
+{{GroupTableSlot|{{Team|hellraisers}}|place=2|win_m=2|lose_m=1|win_r=48|lose_r=42|diff=+6|bg=up}}
+{{GroupTableSlot|{{Team|titan esports}}|place=3|win_m=1|lose_m=2|win_r=37|lose_r=37|diff=+-0|bg=down}}
+{{GroupTableSlot|{{Team|mousesports}}|place=4|win_m=0|lose_m=2|win_r=14|lose_r=32|diff=-18|bg=down}}
+{{GroupTableEnd}}
+{{Matchlist|id=T2A4SYWVM6|width=415px|attached=true|collapsed=true|gsl=winnersfirst|title=Group A Matches
+|{{Match
+	|opponent1={{TeamOpponent|titan}}|opponent2={{TeamOpponent|mouz}}
+	|date=March 13, 2014 - 13:00 {{Abbr/CET}}|finished=true
+	|stream=|vod=
+	|hltv=2290714
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=6|t1ct=10|t2t=5|t2ct=0
+		|stats=16483}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|hr}}|opponent2={{TeamOpponent|vp}}
+	|date=March 13, 2014 - 14:00 {{Abbr/CET}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=TZMXs-I6xJk
+	|hltv=2290716
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=5|t1ct=10|t2t=5|t2ct=10
+		|o1t1firstside=ct|o1t1t=0|o1t1ct=1|o1t2t=2|o1t2ct=2
+		|stats=16481}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|titan}}|opponent2={{TeamOpponent|vp}}
+	|date=March 13, 2014 - 15:45 {{Abbr/CET}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=OO8klpBJTaI
+	|hltv=2290742
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=1|t1ct=6|t2t=9|t2ct=7
+		|stats=16485}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|mouz}}|opponent2={{TeamOpponent|hr}}
+	|date=March 13, 2014 - 17:00 {{Abbr/CET}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=ro3BSL9MXFY
+	|hltv=2290743
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=5|t1ct=4|t2t=6|t2ct=10
+		|stats=16487}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|titan}}|opponent2={{TeamOpponent|hr}}
+	|date=March 13, 2014 - 18:00 {{Abbr/CET}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=r30PaIBr8DM
+	|hltv=2290746
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=6|t1ct=8|t2t=7|t2ct=9
+		|stats=16489}}
+}}
+}}
+{{box|break|padding=2em}}
+
+===={{HiddenSort|Group B}}====
+{{GroupTableStart| Group B |width=415px|show_p=false}}
+{{GroupTableSlot|{{Team|ninjas in pyjamas}}|place=1|win_m=2|lose_m=0|win_r=32|lose_r=12|diff=+20|bg=up}}
+{{GroupTableSlot|{{Team|ldlc.com}}|place=2|win_m=2|lose_m=1|win_r=39|lose_r=42|diff=-3|bg=up}}
+{{GroupTableSlot|{{Team|3dmax}}|place=3|win_m=1|lose_m=2|win_r=34|lose_r=39|diff=-5|bg=down}}
+{{GroupTableSlot|{{Team|vox eminor}}|place=4|win_m=0|lose_m=2|win_r=20|lose_r=32|diff=-12|bg=down}}
+{{GroupTableEnd}}
+{{Matchlist|id=VD98GFDUHU|width=415px|attached=true|collapsed=true|gsl=winnersfirst|title=Group B Matches
+|{{Match
+	|opponent1={{TeamOpponent|nip}}|opponent2={{TeamOpponent|3dmax}}
+	|date=March 13, 2014 - 13:00 {{Abbr/CET}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=I82q4AMgc-0
+	|hltv=2290715
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=4|t1ct=12|t2t=3|t2ct=2
+		|stats=16480}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|ldlc}}|opponent2={{TeamOpponent|vox}}
+	|date=March 13, 2014 - 15:00 {{Abbr/CET}}|finished=true
+	|stream=|vod=
+	|hltv=2290717
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=8|t1ct=8|t2t=7|t2ct=6
+		|stats=16484}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|nip}}|opponent2={{TeamOpponent|ldlc}}
+	|date=March 13, 2014 - 16:10 {{Abbr/CET}}|finished=true
+	|stream=|vod=
+	|hltv=2290744
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=6|t1ct=10|t2t=5|t2ct=2
+		|stats=16486}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|3dmax}}|opponent2={{TeamOpponent|vox}}
+	|date=March 13, 2014 - 17:20 {{Abbr/CET}}|finished=true
+	|stream=|vod=
+	|hltv=2290745
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=9|t1ct=7|t2t=1|t2ct=6
+		|stats=16488}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|ldlc}}|opponent2={{TeamOpponent|3dmax}}
+	|date=March 13, 2014 - 18:50 {{Abbr/CET}}|finished=true
+	|stream=|vod=
+	|hltv=2290747
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=10|t1ct=6|t2t=9|t2ct=4
+		|stats=16490}}
+}}
+}}
+{{box|break|padding=2em}}
+
+===={{HiddenSort|Group C}}====
+{{GroupTableStart| Group C |width=415px|show_p=false}}
+{{GroupTableSlot|{{Team|team-dignitas}}|place=1|win_m=2|lose_m=0|win_r=32|lose_r=16|diff=+16|bg=up}}
+{{GroupTableSlot|{{Team|fnatic}}|place=2|win_m=2|lose_m=1|win_r=44|lose_r=35|diff=+9|bg=up}}
+{{GroupTableSlot|{{Team|reason gaming}}|place=3|win_m=1|lose_m=2|win_r=30|lose_r=44|diff=-14|bg=down}}
+{{GroupTableSlot|{{Team|ibuypower}}|place=4|win_m=0|lose_m=2|win_r=21|lose_r=32|diff=-11|bg=down}}
+{{GroupTableEnd}}
+{{Matchlist|id=5V3O51RM8Z|width=415px|attached=true|collapsed=true|gsl=winnersfirst|title=Group C Matches
+|{{Match
+	|opponent1={{TeamOpponent|fnatic}}|opponent2={{TeamOpponent|reason}}
+	|date=March 13, 2014 - 21:30 {{Abbr/CET}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=7cLX0P6gM-8&index=27&list=PLhCH_nPE4JTq97HwEPCG2k3ClzxyrFYba
+	|hltv=2290718
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=4|t1ct=8|t2t=5|t2ct=11
+		|stats=16492}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|dig}}|opponent2={{TeamOpponent|ibp}}
+	|date=March 13, 2014 - 22:15 {{Abbr/CET}}|finished=true
+	|stream=|vod=
+	|hltv=2290720
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=2|t1ct=14|t2t=1|t2ct=7
+		|stats=16493}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|reason}}|opponent2={{TeamOpponent|dig}}
+	|date=March 13, 2014 - 23:40 {{Abbr/CET}}|finished=true
+	|stream=|vod=
+	|hltv=2290750
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=5|t1ct=3|t2t=6|t2ct=10
+		|stats=16498}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|fnatic}}|opponent2={{TeamOpponent|ibp}}
+	|date=March 13, 2014 - 23:40 {{Abbr/CET}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=oTa7IVWJBm0
+	|hltv=2290751
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=9|t1ct=7|t2t=7|t2ct=6
+		|stats=16496}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|reason}}|opponent2={{TeamOpponent|fnatic}}
+	|date=March 14, 2014 - 00:40 {{Abbr/CET}}|finished=true
+	|stream=|vod=
+	|hltv=2290752
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=0|t1ct=6|t2t=9|t2ct=7
+		|stats=16497}}
+}}
+}}
+{{box|break|padding=2em}}
+
+===={{HiddenSort|Group D}}====
+{{GroupTableStart| Group D |width=415px|show_p=false}}
+{{GroupTableSlot|{{Team|lgb esports}}|place=1|win_m=2|lose_m=0|win_r=32|lose_r=19|diff=+13|bg=up}}
+{{GroupTableSlot|{{Team|complexity}}|place=2|win_m=2|lose_m=1|win_r=43|lose_r=34|diff=+5|bg=up}}
+{{GroupTableSlot|{{Team|clan-mystik}}|place=3|win_m=1|lose_m=2|win_r=34|lose_r=45|diff=-10|bg=down}}
+{{GroupTableSlot|{{Team|na`vi}}|place=4|win_m=0|lose_m=2|win_r=21|lose_r=32|diff=-11|bg=down}}
+{{GroupTableEnd}}
+{{Matchlist|id=M0P790KFD7|width=415px|attached=true|collapsed=true|gsl=winnersfirst|title=Group D Matches
+|{{Match
+	|opponent1={{TeamOpponent|col}}|opponent2={{TeamOpponent|mystik}}
+	|date=March 13, 2014 - 22:15 {{Abbr/CET}}|finished=true
+	|stream=|vod=https://www.youtube.com/watch?v=O1zER5cgHuI&index=29&list=PLhCH_nPE4JTq97HwEPCG2k3ClzxyrFYba
+	|hltv=2290719
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=12|t1ct=4|t2t=3|t2ct=3
+		|stats=16494}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|lgb}}|opponent2={{TeamOpponent|navi}}
+	|date=March 13, 2014 - 22:15 {{Abbr/CET}}|finished=true
+	|stream=|vod=
+	|hltv=2290721
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=6|t1ct=10|t2t=5|t2ct=3
+		|stats=16491}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|col}}|opponent2={{TeamOpponent|lgb}}
+	|date=March 13, 2014 - 23:30 {{Abbr/CET}}|finished=true
+	|stream=|vod=
+	|hltv=2290748
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=7|t1ct=4|t2t=11|t2ct=5
+		|stats=16495}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|mystik}}|opponent2={{TeamOpponent|navi}}
+	|date=March 13, 2014 - 23:30 {{Abbr/CET}}|finished=true
+	|stream=|vod=
+	|hltv=2290749
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=t|t1t=10|t1ct=6|t2t=8|t2ct=5
+		|stats=16500}}
+}}
+|{{Match
+	|opponent1={{TeamOpponent|col}}|opponent2={{TeamOpponent|mystik}}
+	|date=March 14, 2014 - 00:40 {{Abbr/CET}}|finished=true
+	|stream=|vod=
+	|hltv=2290753
+	|map1={{Map|map=Nuke|finished=true
+		|t1firstside=ct|t1t=5|t1ct=11|t2t=4|t2ct=8
+		|stats=16499}}
+}}
+}}
+{{box|end}}
+{{Toggle group end}}
+<br/>
+
+===Playoffs===
+{{Bracket|Bracket/8|id=2S5GFQ82LA
+<!-- Quarterfinals -->
+|R1M1={{Match
+	|opponent1={{TeamOpponent|nip|score=2}}|opponent2={{TeamOpponent|col|score=1}}
+	|date=March 14, 2014 - 18:55 {{Abbr/CET}}|finished=true
+	|stream=
+	|hltv=2290758
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=8|t1ct=4|t2t=11|t2ct=5
+		|stats=16505|vod=https://www.youtube.com/watch?v=xbb658EV5uo}}
+	|map2={{Map|map=Nuke|finished=true
+		|t1firstside=t|t1t=13|t1ct=3|t2t=0|t2ct=2
+		|stats=16506|vod=https://www.youtube.com/watch?v=DwaYcLIYdRY}}
+	|map3={{Map|map=Train|finished=true
+		|t1firstside=ct|t1t=7|t1ct=9|t2t=6|t2ct=5
+		|stats=16507|vod=https://www.youtube.com/watch?v=DwaYcLIYdRY}}
+}}
+|R1M2={{Match
+	|opponent1={{TeamOpponent|dig|score=2}}|opponent2={{TeamOpponent|hr|score=0}}
+	|date=March 14, 2014 - 13:00 {{Abbr/CET}}|finished=true
+	|stream=
+	|hltv=2290755
+	|map1={{Map|map=Dust II|finished=true
+		|t1firstside=ct|t1t=6|t1ct=10|t2t=5|t2ct=2
+		|stats=16501|vod=https://www.youtube.com/watch?v=EzG1QZ2OaQA}}
+	|map2={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=10|t1ct=6|t2t=9|t2ct=2
+		|stats=16502|vod=https://www.youtube.com/watch?v=1-T137qVPRA}}
+	|map3={{Map|map=Inferno|finished=skip}}
+}}
+|R1M3={{Match
+	|opponent1={{TeamOpponent|vp|score=2}}|opponent2={{TeamOpponent|ldlc|score=0}}
+	|date=March 14, 2014 - 16:00 {{Abbr/CET}}|finished=true
+	|stream=
+	|hltv=2290757
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=15|t1ct=1|t2t=3|t2ct=0
+		|stats=16503|vod=https://www.youtube.com/watch?v=mA_07N1iZ7U}}
+	|map2={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=3|t1ct=13|t2t=2|t2ct=6
+		|stats=16504|vod=https://www.youtube.com/watch?v=vvgphSVVLTE}}
+	|map3={{Map|map=Train|finished=skip}}
+}}
+|R1M4={{Match
+	|opponent1={{TeamOpponent|fnatic|score=1}}|opponent2={{TeamOpponent|lgb|score=2}}
+	|date=March 15, 2014 - 13:00 {{Abbr/CET}}|finished=true
+	|stream=
+	|hltv=2290759
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=7|t1ct=9|t2t=3|t2ct=8
+		|stats=16508|vod=https://www.youtube.com/watch?v=elUQh0JFF6g}}
+	|map2={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=3|t1ct=9|t2t=6|t2ct=10
+		|stats=16510|vod=https://www.youtube.com/watch?v=JDTmepTKq5Q}}
+	|map3={{Map|map=Train|finished=true
+		|t1firstside=ct|t1t=6|t1ct=8|t2t=7|t2ct=9
+		|stats=16511|vod=https://www.youtube.com/watch?v=fd6m62JaJA8}}
+}}
+
+<!-- Semifinals -->
+|R2M1={{Match
+	|opponent1={{TeamOpponent|nip|score=2}}|opponent2={{TeamOpponent|dig|score=0}}
+	|date=March 15, 2014 - 17:05 {{Abbr/CET}}|finished=true
+	|stream=
+	|hltv=2290760
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=3|t1ct=13|t2t=2|t2ct=4
+		|stats=16512|vod=https://www.youtube.com/watch?v=gR0J6rmyEUs}}
+	|map2={{Map|map=Nuke|finished=true
+		|t1firstside=t|t1t=11|t1ct=5|t2t=1|t2ct=4
+		|stats=16513|vod=https://www.youtube.com/watch?v=-eedskUehm0}}
+	|map3={{Map|map=Unknown|finished=skip}}
+}}
+|R2M2={{Match
+	|opponent1={{TeamOpponent|vp|score=2}}|opponent2={{TeamOpponent|lgb|score=1}}
+	|date=March 15, 2014 - 19:00 {{Abbr/CET}}|finished=true
+	|stream=
+	|hltv=2290761
+	|map1={{Map|map=Inferno|finished=true
+		|t1firstside=ct|t1t=5|t1ct=11|t2t=4|t2ct=4
+		|stats=16514|vod=https://www.youtube.com/watch?v=c823JFcXsN4}}
+	|map2={{Map|map=Mirage|finished=true
+		|t1firstside=t|t1t=4|t1ct=11|t2t=4|t2ct=11
+		|o1t1firstside=ct|o1t1t=1|o1t1ct=1|o1t2t=2|o1t2ct=2
+		|stats=16515|vod=https://www.youtube.com/watch?v=45W88eQHkMo}}
+	|map3={{Map|map=Train|finished=true
+		|t1firstside=t|t1t=8|t1ct=8|t2t=0|t2ct=7
+		|stats=16518|vod=https://www.youtube.com/watch?v=GNEd__79-0U}}
+}}
+
+<!-- Grand Final -->
+|R3M1={{Match
+	|opponent1={{TeamOpponent|nip|score=0}}|opponent2={{TeamOpponent|vp|score=2}}
+	|date=March 16, 2014 - 13:00 {{Abbr/CET}}|finished=true
+	|stream=
+	|hltv=2290762
+	|map1={{Map|map=Mirage|finished=true
+		|t1firstside=ct|t1t=5|t1ct=4|t2t=11|t2ct=5
+		|stats=16519|vod=https://www.youtube.com/watch?v=do4FUYUHmUM}}
+	|map2={{Map|map=Inferno|finished=true
+		|t1firstside=t|t1t=4|t1ct=6|t2t=5|t2ct=11
+		|stats=16520|vod=https://www.youtube.com/watch?v=do4FUYUHmUM}}
+	|map3={{Map|map=Dust II|finished=skip}}
+}}
+}}
+
+==Additional Content==
+===Streams===
+{{box|start|padding=2em}}
+{{Streams|title=Primary
+|lang1=usuk |twitch1=ESL_CSGO 
+|lang2=pl |twitch2=esl_poland
+|lang3=es |twitch3=ESLspain
+|lang4=de |twitch4=99damage
+|lang5=ru |twitch5=ceh9
+|lang6=fr |twitch6=redacvakarm
+|lang7=pt |twitch7=Fraglider
+}}
+{{box|break}}
+{{Streams|title=Secondary
+|lang1=usuk |twitch1=nipgamingtv 
+|lang2=fr |twitch2=cndetmanu
+}}
+{{box|end}}
+
+===Previews===
+* {{ExternalMediaLink
+|date=2014-03-09
+|link=https://www.hltv.org/news/12125/ems-one-katowice-group-a-preview
+|title=EMS One Katowice: Group A preview
+|by=lurppis
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2014-03-10
+|link=https://www.hltv.org/news/12139/ems-one-katowice-group-b-preview
+|title=EMS One Katowice: Group B preview
+|by=lurppis
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2014-03-11
+|link=https://www.hltv.org/news/12161/ems-one-katowice-viewers-guide
+|title=EMS One Katowice viewer's guide
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2014-03-11
+|link=https://www.hltv.org/news/12151/ems-one-katowice-group-c-preview
+|title=EMS One Katowice: Group C preview
+|by=lurppis
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2014-03-12
+|link=https://www.hltv.org/news/12153/ems-one-katowice-group-d-preview
+|title=EMS One Katowice: Group D preview
+|by=lurppis
+|of=HLTV
+|type=preview
+}}
+* {{ExternalMediaLink
+|date=2014-03-16
+|link=https://www.hltv.org/news/12171/ems-one-nip-vs-virtuspro-preview
+|title=EMS One: NiP vs. Virtus.pro preview
+|by=lurppis
+|of=HLTV
+|type=preview
+}}
+
+===Conclusions===
+* {{ExternalMediaLink
+|date=2014-03-18
+|link=https://www.hltv.org/news/12226/what-did-we-learn-from-ems-one
+|title=What did we learn from EMS One?
+|by=lurppis
+|of=HLTV
+|type=conclusion
+}}
+
+===Interviews===
+* {{TeamIcon|vp}}{{ExternalMediaLink
+|date=2014-03-31
+|link=https://www.hltv.org/news/12252/virtuspro-hard-practice-pays-off
+|title=Virtus.pro: "Hard practice pays off"
+|by=lurppis
+|of=HLTV
+|player=Virtus.pro
+|type=interview
+}}
+
+===Videos and Photos===
+====Galleries====
+* {{ExternalMediaLink
+|date=2014-03-13
+|link=https://www.hltv.org/gallery/5944/ems-one-katowice-2014-day-1
+|title=EMS One Katowice 2014 - Day 1
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2014-03-14
+|link=https://www.hltv.org/gallery/5947/ems-one-katowice-2014-day-2
+|title=EMS One Katowice 2014 - Day 2
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2014-03-15
+|link=https://www.hltv.org/gallery/5950/ems-one-katowice-2014-day-3
+|title=EMS One Katowice 2014 - Day 3
+|by=HLTV
+|type=gallery
+}}
+* {{ExternalMediaLink
+|date=2014-03-16
+|link=https://www.hltv.org/gallery/5953/ems-one-katowice-2014-day-4
+|title=EMS One Katowice 2014 - Day 4
+|by=HLTV
+|type=gallery
+}}
+
+====Highlights====
+* {{TeamIcon|vox eminor}}{{ExternalMediaLink
+|date=2014-03-13
+|link=https://www.youtube.com/watch?v=OqY7nsTOSds
+|title=Havoc vs. LDLC.com
+|by=dakine
+|of=HLTV
+|player=Havoc
+|type=highlight
+}}
+* {{TeamIcon|hr}}{{ExternalMediaLink
+|date=2014-03-13
+|link=https://www.youtube.com/watch?v=drJsfz9-4b4
+|title=HellRaiser's winning moment against Titan
+|by=HLTV
+|type=highlight
+}}
+* {{TeamIcon|nip}}{{ExternalMediaLink
+|date=2014-03-13
+|link=https://www.youtube.com/watch?v=4fT1uai8xC4
+|title=GeT_RiGhT vs. LDLC.com
+|by=dakine
+|of=HLTV
+|player=GeT_RiGhT
+|type=highlight
+}}
+* {{TeamIcon|hr}}{{ExternalMediaLink
+|date=2014-03-13
+|link=https://www.youtube.com/watch?v=NVgfh7fG4Lg
+|title=kucher vs. Virtus.pro
+|by=exii
+|of=HLTV
+|player=kucher
+|type=highlight
+}}
+* {{TeamIcon|titan}}{{ExternalMediaLink
+|date=2014-03-13
+|link=https://www.youtube.com/watch?v=XKgDE0aQ1Ps
+|title=Maniac vs. NiP
+|by=dakine
+|of=HLTV
+|player=Maniac
+|type=highlight
+}}
+* {{TeamIcon|titan}}{{ExternalMediaLink
+|date=2014-03-14
+|link=https://www.youtube.com/watch?v=KUI6cg72a5s
+|title=ScreaM vs. HellRaisers
+|by=dakine
+|of=HLTV
+|player=ScreaM (Belgian player)
+|type=highlight
+}}
+* {{TeamIcon|titan}}{{ExternalMediaLink
+|date=2014-03-14
+|link=https://www.youtube.com/watch?v=dt4xy0mFPpg
+|title=shox vs. Virtus.pro
+|by=dakine
+|of=HLTV
+|player=shox
+|type=highlight
+}}
+* {{TeamIcon|vp}}{{ExternalMediaLink
+|date=2014-03-14
+|link=https://www.youtube.com/watch?v=_9j5nFz61k8
+|title=byali vs. Titan
+|by=dakine
+|of=HLTV
+|player=byali
+|type=highlight
+}}
+* {{TeamIcon|navi}}{{ExternalMediaLink
+|date=2014-03-14
+|link=https://www.youtube.com/watch?v=Sojr3KNhbCk
+|title=GuardiaN vs. Clan-Mystik
+|by=dakine
+|of=HLTV
+|player=GuardiaN
+|type=highlight
+}}
+* {{TeamIcon|col}}{{ExternalMediaLink
+|date=2014-03-14
+|link=https://www.youtube.com/watch?v=FFczkdCaiks
+|title=swag vs. NiP
+|by=dakine
+|of=HLTV
+|player=swag
+|type=highlight
+}}
+* {{TeamIcon|dig}}{{ExternalMediaLink
+|date=2014-03-15
+|link=https://www.youtube.com/watch?v=q67B6RLHuhI
+|title=cajunb vs HellRaisers
+|by=exii
+|of=HLTV
+|player=cajunb
+|type=highlight
+}}
+* {{TeamIcon|fnc}}{{ExternalMediaLink
+|date=2014-03-15
+|link=https://www.youtube.com/watch?v=jUWzQvxHoZI
+|title=flusha vs. LGB
+|by=dakine
+|of=HLTV
+|player=flusha
+|type=highlight
+}}
+* {{TeamIcon|hr}}{{ExternalMediaLink
+|date=2014-03-15
+|link=https://www.youtube.com/watch?v=FFfV09-AuB0
+|title=markeloff vs dignitas
+|by=exii
+|of=HLTV
+|player=markeloff
+|type=highlight
+}}
+* {{TeamIcon|lgb}}{{ExternalMediaLink
+|date=2014-03-15
+|link=https://www.youtube.com/watch?v=N9FWXfkbzGo
+|title=olofm vs. fnatic
+|by=dakine
+|of=HLTV
+|player=olofmeister
+|type=highlight
+}}
+* {{TeamIcon|vp}}/{{TeamIcon|nip}}{{ExternalMediaLink
+|date=2014-03-16
+|link=https://www.youtube.com/watch?v=7KGj5nzYqRw
+|title=Grand Final - Here we go!
+|by=HLTV
+|type=highlight
+}}
+* {{TeamIcon|vp}}{{ExternalMediaLink
+|date=2014-03-16
+|link=https://www.youtube.com/watch?v=OOa7aU78Ass
+|title=neo vs Ninjas in Pyjamas
+|by=exii
+|of=HLTV
+|player=NEO
+|type=highlight
+}}
+* {{TeamIcon|fnc}}{{ExternalMediaLink
+|date=2014-03-16
+|link=https://www.youtube.com/watch?v=WpOrdSL4E4w
+|title=flusha vs. LGB eSports
+|by=dakine
+|of=HLTV
+|player=flusha
+|type=highlight
+}}
+* {{TeamIcon|vp}}{{ExternalMediaLink
+|date=2014-03-19
+|link=https://www.youtube.com/watch?v=YQbkfpqkH4Q
+|title=pasha vs NiP
+|by=bboysmoke100
+|of=HLTV
+|player=pasha
+|type=highlight
+}}
+* {{TeamIcon|fnc}}{{ExternalMediaLink
+|date=2014-03-20
+|link=https://www.youtube.com/watch?v=elFjqlSoF1w
+|title=schneider vs. iBUYPOWER
+|by=MAKKU
+|of=HLTV
+|player=schneider
+|type=highlight
+}}
+* {{TeamIcon|esl}}{{ExternalMediaLink
+|date=2014-03-30
+|link=https://www.youtube.com/watch?v=b2QNAs5SAiQ
+|title=EMS One Katowice 2014 highlights
+|by=MAKKU
+|of=HLTV
+|type=highlight
+}}
+* {{TeamIcon|hltv}}{{ExternalMediaLink
+|date=2014-04-13
+|link=https://www.youtube.com/watch?v=ixyoXta_o9g
+|title=EMS One Katowice 2014 through the lens
+|by=MAKKU
+|of=HLTV
+|type=highlight
+}}
+
+===Country Representation===
+{| class="sortable wikitable" style="text-align:left;"
+!class="unsortable"|#
+! Country/Region
+! #P
+! ΔPrev. Major
+!class="unsortable"| [[Majors/players|Players]]
+|-
+| 1
+| {{Flag|dk}} [[:Category:Denmark|Denmark]]
+| 16
+| -1
+| [[FeTiSh]], [[Xyp9x]], [[device]], [[dupreeh]], [[cajunb]], [[EXR]], [[LOMME]], [[Friis]], [[karrigan]], [[smF]], [[aizy]], [[gla1ve]], [[Pimp]], [[raalz]], [[MSL]], [[cadiaN]]
+|-
+| 2
+| {{Flag|se}} [[:Category:Sweden|Sweden]]
+| 15
+| -6
+| [[JW]], [[flusha]], [[schneider]], [[Devilwalk]], [[pronax]], [[f0rest]], [[GeT_RiGhT]], [[Xizt]], [[friberg]], [[Fifflaren]], [[olofmeister]], [[KRiMZ]], [[dennis]], [[twist]], [[cype]]
+|-
+| 3
+| {{Flag|fr}} [[:Category:France|France]]
+| 12
+| 0
+| [[NBK-]], [[SmithZz]], [[shox]], [[Happy]], [[Uzzziii]], [[KQLY]], [[apEX]], [[kioShiMa]], [[HaRts]], [[Sf]], [[GMX]], [[kennyS]]
+|-
+| 4
+| {{Flag|us}} [[:Category:USA|USA]]
+| 8
+| 0
+| [[Hiko]], [[n0thing]], [[swag]], [[sgares]], [[adreN (American player)|adreN]], [[Skadoodle]], [[DaZeD]], [[anger]]
+|-
+| 5
+| {{Flag|au}} [[:Category:Australia|Australia]]
+| 5
+| +5
+| [[SPUNJ]], [[AZR]], [[Havoc]], [[SnypeR]], [[TopguN]]
+|-
+| 5
+| {{Flag|pl}} [[:Category:Poland|Poland]]
+| 5
+| 0
+| [[TaZ]], [[NEO]], [[pashaBiceps]], [[Snax]], [[byali]]
+|-
+| 5
+| {{Flag|ua}} [[:Category:Ukraine|Ukraine]]
+| 5
+| 0
+| [[ANGE1]], [[markeloff]], [[Zeus (Ukrainian player)|Zeus]], [[Starix]], [[Edward]]
+|-
+| 8
+| {{Flag|ru}} [[:Category:Russia|Russia]]
+| 3
+| -1
+| [[Dosia]], [[kUcheR]], [[seized]]
+|-
+| 9
+| {{Flag|be}} [[:Category:Belgium|Belgium]]
+| 2
+| 0
+| [[Ex6TenZ]], [[ScreaM (Belgian player)|ScreaM]]
+|-
+| 9
+| {{Flag|ca}} [[:Category:Canada|Canada]]
+| 2
+| 0
+| [[SEMPHIS]], [[AZK]]
+|-
+| 9
+| {{Flag|de}} [[:Category:Germany|Germany]]
+| 2
+| +2
+| [[tiziaN]], [[tabseN]]
+|-
+| 12
+| {{Flag|kz}} [[:Category:Kazakhstan|Kazakhstan]]
+| 1
+| 0
+| [[AdreN (Kazakh player)|AdreN]]
+|-
+| 12
+| {{Flag|nl}} [[:Category:Netherlands|Netherlands]]
+| 1
+| +1
+| [[chrisJ]]
+|-
+| 12
+| {{Flag|rs}} [[:Category:Serbia|Serbia]]
+| 1
+| +1
+| [[LEGIJA]]
+|-
+| 12
+| {{Flag|sk}} [[:Category:Slovakia|Slovakia]]
+| 1
+| +1
+| [[GuardiaN]]
+|-
+| 12
+| {{Flag|ch}} [[:Category:Switzerland|Switzerland]]
+| 1
+| 0
+| [[Maniac]]
+|-
+|}
+
+==References==
+{{Reflist}}

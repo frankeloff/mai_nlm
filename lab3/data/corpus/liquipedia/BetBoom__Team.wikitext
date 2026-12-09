@@ -1,0 +1,138 @@
+{{Liquipedia links/BetBoom Team}}
+{{Person Tabs|team=1}}
+{{Infobox Team
+|name=BetBoom Team
+|image=BetBoom Team 2024 allmode.png
+|location=Russia
+|region=CIS
+|manager={{Flag|ru}}  Pavel Chuvashev
+|igl={{Flag|ru}} [[Boombl4]]
+|coaches={{Flag|ru}} [[Fierce]]
+|analysts={{Flag|ru}} [[dmrr]]
+|csgo=y
+|cs2=y
+|website=https://betboom.team/
+|twitter=BetBoomTeam
+|facebook=betboom.team
+|instagram=betboom_team
+|youtube=@BBTEAMCS2
+|twitch=
+|vk=betboomteam
+|telegram=betboomteamcs2
+|esea=
+|faceit=9d74574f-b739-466f-a261-1db5ae5cf2a7
+|created={{Org}}: 2022-04-18<br>{{CSGO}}: 2023-07-31
+|disbanded=
+}}
+
+
+'''BetBoom Team''' is a [[:Category:Russia|Russian]] professional esports organization.
+
+==Timeline==
+{{Tabs dynamic
+|name1=2023
+|name2=2024
+|name3=2025
+|name4=2026
+|This=4
+
+|content1=
+*July 31st - '''BetBoom Team''' enter ''[[Counter-Strike: Global Offensive]]'' with the acquisition of [[nafany]], [[s1ren]], and [[zorte]] from [[Cloud9]], [[Team Spirit]], and [[FORZE Esports]], respectively, and the signing of [[KaiR0N-]] and [[danistzz]]. <ref name="CS">{{cite web|url=https://twitter.com/BetBoomTeam/status/1685938094459998208|title=NEW ROSTER|date=2023-07-31|author='''BetBoom Team'''}}</ref>
+*October 5th - '''BetBoom Team''' sign [[innersh1ne]] as coach and acquire [[Dart]] from [[9Pandas]] as team manager. <ref name="+innersh1ne +Dart">{{cite web|url=https://twitter.com/BetBoomTeam/status/1710002647858585676|title=News about CS roster expansion!|date=2023-10-05|author='''BetBoom Team'''}}</ref>
+
+|content2=
+*February 24th - '''BetBoom Team''' bench [[innersh1ne]]. <ref name="innersh1ne bench">{{cite web|url=https://twitter.com/BetBoomTeam/status/1761377892087328878|title=Coach of Betboom Team Slava «innersh1ne» Britvin leaving the CS 2 team|date=2024-02-24|author='''BetBoom Team'''}}</ref>
+*March 21st - '''BetBoom Team''' bench [[danistzz]] and acquire [[Magnojez]] from [[Team Spirit Academy]] while signing [[RAiLWAY]] as the team's head coach. <ref name="bb20240321">{{cite web|url=https://twitter.com/BetBoomTeam/status/1770760058256728267|title=CS-roster update – we have moved danistzz to the bench|date=2024-03-21|author='''BetBoom Team'''}}</ref><ref name="+RAiLWAY">{{cite web|url=https://twitter.com/BetBoomTeam/status/1770805495659397341|title=And second CS2-roster update is new main coach – RAiLWAY|date=2024-03-21|author='''BetBoom Team'''}}</ref>
+*March 28th - [[danistzz]] is acquired by [[Team Space]]. <ref name="dani team space">{{cite web|url=https://twitter.com/BetBoomTeam/status/1773364509907837407|title=Danil «danistzz» Roslyakov is leaving our CS2 roster|date=2024-03-28|author='''BetBoom Team'''}}</ref>
+*March 31st - '''BetBoom Team''' part ways with [[innersh1ne]]. <ref name="-innersh1ne">{{cite web|url=https://twitter.com/BetBoomTeam/status/1774062981371879609|title=Viacheslav «Innersh1ne» Britvin is leaving the BetBoom Team and as of April 1st, will become a free agent|date=2024-03-30|author='''BetBoom Team'''}}</ref>
+*November 26th - '''BetBoom Team''' bench [[nafany]] and [[KaiR0N-]]. <ref name="nafany KaiR0N- bench">{{cite web|url=https://x.com/BetBoomTeam/status/1861314472003920149|title=Vladislav «nafany» Gorshkov and Alexander «KaiR0N-» Anashkin have been benched and placed on the transfer list|date=2024-11-26|author='''BetBoom Team'''}}</ref>
+
+|content3=
+*January 10th - '''BetBoom Team''' acquire [[Ax1Le]] and [[Boombl4]] from [[Cloud9]]. <ref name="+Ax1Le +Boombl4">{{cite_web|url=https://t.me/betboom_esports_cs/2642|title=Ax1le и Boombl4 в BetBoom Team!|trans_title=Ax1le and Boombl4 in BetBoom Team!|language={{Flag|ru}} Russian|date=2025-01-10|author='''BetBoom Team'''}}</ref>
+*March 19th - '''BetBoom Team''' acquire [[dmrr]] from [[Insilio]] as their analyst. <ref name="+dmrr">{{cite web|url=https://vk.com/wall-183767481_27521|title=Дамир, наш любимый Дамир - уходит на повышение|language={{Flag|ru}} Russian|trans_title=Damir, our beloved Damir, is getting promoted|date=2025-03-19|author=[[Insilio]]}}</ref>
+*July 7th - '''BetBoom Team''' bench [[zorte]]. <ref name="zorte bench">{{cite web|url=https://t.me/betboomteamcs2/728|title=Александр «zorte» Загодыренко переходит в запас|trans_title=Alexander “zorte” Zagodyrenko moves to the reserves|language={{Flag|ru}} Russian|date=2025-07-07|author='''BetBoom Team'''}}</ref>
+*July 28th - '''BetBoom Team''' bench [[Ax1Le]] and acquire [[ArtFr0st]] and [[d1Ledez]] from [[PARIVISION]] and [[9Pandas]], respectively. <ref name="Ax1Le bench">{{cite web|url=https://t.me/betboomteamcs2/818|title=Сергей «Ax1Le» Рыхторов переходит в запас|trans_title=Sergey “Ax1Le” Rykhtorov moves to the reserves|language={{Flag|ru}} Russian|date=2025-07-28|author='''BetBoom Team'''}}</ref><ref name="+ArtFr0st +d1Ledez">{{cite web|url=https://t.me/betboomteamcs2/819|title=ЗАГРУЗКА ЗАВЕРШЕНА|trans_title=LOADING IS COMPLETE|language={{Flag|ru}} Russian|date=2025-07-28|author='''BetBoom Team'''}}</ref>
+*August 9th - [[nafany]] and [[KaiR0N-]] are acquired by [[AMKAL ESPORTS]]. <ref name="-nafany -KaiR0N-">{{cite web|url=https://t.me/betboomteamcs2/819|title=Владислав «nafany» Горшков и Александр «KaiR0N-» Анашкин покидают BetBoom Team|trans_title=Vladislav “nafany” Gorshkov and Alexander “KaiR0N-” Anashkin are leaving BetBoom Team|language={{Flag|ru}} Russian|date=2025-08-09|author='''BetBoom Team'''}}</ref>
+
+|content4=
+*January 6th - '''BetBoom Team''' bench [[RAiLWAY]] and acquire [[Fierce]] from [[9Pandas]] as his replacement. <ref name="RAiLWAY bench">{{cite_web|url=https://x.com/betboomteam/status/2008463838560035168|title=CS roster coach Artem “RAiLWAY” Gradovich moves to the inactive roster|date=2026-01-06|author='''BetBoom Team'''}}</ref><ref name="+fierce">{{cite_web|url=https://x.com/BetBoomTeam/status/2008478854491361430|title=Artem “Fierce” Ivanov joins BetBoom Team as the new CS coach|date=2026-01-06|author='''BetBoom Team'''}}</ref>
+*April 9th - '''BetBoom Team''' bench [[ArtFr0st]] and reinstate [[zorte]] to the starting lineup. <ref name="ArtFr0st bench">{{cite web|url=https://t.me/betboomteamcs2/2158|title=Мы выходим на финишную прямую перед Мажором, и я думаю, что будет честно поделиться с вами последними новостями нашего CS-ростера|trans_title=We're entering the final stretch before the Major, and I think it's only fair to share with you the latest news from our CS roster|language={{Flag|ru}} Russian|date=2026-04-09|author=[[Pioneer]]}}</ref>
+*April 27th - '''BetBoom Team''' acquire [[FL4MUS]] on loan from [[Virtus.pro]]. <ref name="+FL4MUS loan">{{cite web|url=https://virtus.pro/news/fl4mus-joins-bb-team-on-loan|date=2026-04-27|title=FL4MUS joins BB Team on loan|publisher=[[Virtus.pro]]}}</ref>
+*July 2nd - '''BetBoom Team''' part ways with [[FL4MUS]] upon the expiration of his loan. <ref name="-FL4MUS loan">{{cite web|url=https://x.com/fl4mus92/status/2072720989771661687|title=Hey everybody my loan deal with Betboom has come to an end and I’m back to Virtus Pro|date=2026-07-02|author=[[FL4MUS]]}}</ref>
+*August 1st - [[Ax1Le]] and [[ArtFr0st]] are acquired by [[1w Team]], the latter on loan. <ref name="1w art ax1">{{cite web|url=https://x.com/BetBoomTeam/status/2083496139488195000|title=Sergey "Ax1Le" Rykhtorov is leaving the team and will continue his career with 1W|date=2026-08-01|author='''BetBoom Team'''}}</ref>
+* November 2nd - [[RAiLWAY]] is acquired by [[Nuclear TigeRES]]. <ref name="-RAiLWAY">{{cite web|url=https://vk.ru/wall-227371401_1254|title=Сегодня мы прощаемся с Вадимом — тренером, который направлял и академический, и основной состав|language={{Flag|ru}} Russian|trans_title=Today we say goodbye to Vadim — a coach who guided both our academy and main rosters|date=2026-11-02|author=[[Nuclear TigeRES]]}}</ref>
+}}
+
+==Player Roster==
+===Active===
+{{Squad|status=active
+|{{Person|flag=ru|id=s1ren|name=Pavel Ogloblin|joindate=2023-07-31 <ref name="CS"/>}}
+|{{Person|flag=ru|id=zorte|name=Aleksandr Zagodyrenko|joindate={{abbr|2023-07-31|Was inactive from 2025-07-07 to 2026-04-09}} <ref name="CS"/><ref name="zorte bench"/><ref name="ArtFr0st bench"/>}}
+|{{Person|flag=ru|id=Magnojez|name=Kirill Rodnov|joindate=2024-03-21 <ref name="bb20240321"/>}}
+|{{Person|flag=ru|id=Boombl4|igl=y|name=Kirill Mikhaylov|joindate=2025-01-10 <ref name="+Ax1Le +Boombl4"/>}}
+|{{Person|flag=ru|id=d1Ledez|name=Daniil Kustov|joindate=2025-07-28 <ref name="+ArtFr0st +d1Ledez"/>}}
+|{{Person|flag=ru|id=Fierce|role=Coach|name=Artem Ivanov|joindate=2026-01-06 <ref name="+fierce"/>}}
+}}
+
+===Inactive===
+{{Squad|status=inactive
+|{{Person|flag=ru|id=ArtFr0st|team=1w|role=On Loan|name=Artem Kharitonov|joindate=2025-07-28 <ref name="+ArtFr0st +d1Ledez"/>|inactivedate=2026-04-09 <ref name="ArtFr0st bench"/><ref name="1w art ax1"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=ru|id=RAiLWAY|role=Coach|name=Artyom Gradovich|joindate=2024-03-21 <ref name="+RAiLWAY"/>|inactivedate=2026-01-06 <ref name="RAiLWAY bench"/>|leavedate=2026-11-02 <ref name="-RAiLWAY"/>|newteam=nuclear tigeres|newrole=Coach}}
+|{{Person|flag=ru|id=Ax1Le|team=tdk|name=Sergey Rykhtorov|joindate=2025-01-10 <ref name="+Ax1Le +Boombl4"/>|inactivedate=2025-07-28 <ref name="Ax1Le bench"/>|leavedate=2026-08-01 <ref name="1w art ax1"/>|newteam=1w}}
+|{{Person|flag=ru|id=FL4MUS|team=vp|role=Loan|name=Timur Maryev|joindate=2026-04-27 <ref name="+FL4MUS loan"/>|leavedate=2026-07-02 <ref name="-FL4MUS loan"/>|newteam=vp|newrole=Inactive}}
+|{{Person|flag=ru|id=nafany|igl=y|name=Vladislav Gorshkov|joindate=2023-07-31 <ref name="CS"/>|inactivedate=2024-11-26 <ref name="nafany KaiR0N- bench"/>|leavedate=2025-08-09 <ref name="-nafany -KaiR0N-"/>|newteam=amkal}}
+|{{Person|flag=ru|id=KaiR0N-|name=Aleksandr Anashkin|joindate=2023-07-31 <ref name="CS"/>|inactivedate=2024-11-26 <ref name="nafany KaiR0N- bench"/>|leavedate=2025-08-09 <ref name="-nafany -KaiR0N-"/>|newteam=amkal}}
+|{{Person|flag=ru|id=innersh1ne|name=Viacheslav Britvin|role=Coach|joindate=2023-10-05 <ref name="+innersh1ne +Dart"/>|inactivedate=2024-02-24 <ref name="innersh1ne bench"/>|leavedate=2024-03-31 <ref name="-innersh1ne"/>|newteam=furia|newrole=Assistant Coach}}
+|{{Person|flag=ru|id=danistzz|name=Danil Roslyakov|joindate=2023-07-31 <ref name="CS"/>|inactivedate=2024-03-21 <ref name="bb20240321"/>|leavedate=2024-03-28 <ref name="dani team space"/> |newteam=team space}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=ru|id=FL4MUS|name=Timur Maryev|team=og|forflag=ru|for=d1Ledez|forname=Daniil Kustov|tournament={{LeagueIconSmall/stake ranked}} [[Stake Ranked/Episode 1|Stake Ranked Episode 1]] <ref name="fl4mus zorte stand-in">{{cite web|url=https://x.com/BetBoomTeam/status/2036168514789052630|title=d1Ledez and ArtFr0st will miss upcoming tournaments due to visa issues|date=2026-03-23|author='''BetBoom Team'''}}</ref><br>{{LeagueIconSmall/roman imperium cup 2026}} [[Roman Imperium Cup/7|Roman Imperium Cup VII]] <ref name="fl4mus zorte stand-in"/><br>{{LeagueIconSmall/bc.game masters}} [[BC.Game Masters Championship/1|BC.Game Masters Championship #1]] <ref name="fl4mus zorte stand-in"/>}}
+{{Stand-in|flag=ru|id=zorte|name=Aleksandr Zagodyrenko|team=betboom|forflag=ru|for=ArtFr0st|forname=Artem Kharitonov|tournament={{LeagueIconSmall/stake ranked}} [[Stake Ranked/Episode 1|Stake Ranked Episode 1]] <ref name="fl4mus zorte stand-in"/><br>{{LeagueIconSmall/roman imperium cup 2026}} [[Roman Imperium Cup/7|Roman Imperium Cup VII]] <ref name="fl4mus zorte stand-in"/><br>{{LeagueIconSmall/bc.game masters}} [[BC.Game Masters Championship/1|BC.Game Masters Championship #1]] <ref name="fl4mus zorte stand-in"/>}}
+{{Stand-in|flag=ru|id=ArtFr0st|name=Artem Kharitonov|team=parivision|tournament={{LeagueIconSmall/fissure}} [[FISSURE/Playground/1|FISSURE Playground #1]] <ref>{{cite web|url=https://t.me/betboomteamcs2/729|title=FISSURE Playground #1 сыграем вместе с Артёмом «ArtFr0st» Харитоновым, который выступит с нами на правах аренды|trans_title=FISSURE Playground #1 will be played together with Artem “ArtFr0st” Kharitonov, who will perform with us on a rental basis|language={{Flag|ru}} Russian|date=2025-07-07|author='''BetBoom Team'''}}</ref>}}
+{{Stand-in|flag=ru|id=KaiR0N-|name=Aleksandr Anashkin|team=betboom|forflag=ru|for=zorte|forname=Aleksandr Zagodyrenko|tournament={{LeagueIconSmall/custom|BLAST Bounty icon allmode.png|link=BLAST/Bounty/2025/Spring}} [[BLAST/Bounty/2025/Spring|BLAST Bounty Spring 2025]] <ref name="bounty stand-ins">{{cite web|url=https://x.com/BetBoomTeam/status/1881057706943066466|title=Due to visa issues, we're flying to Denmark with stand-ins|date=2025-01-19|author='''BetBoom Team'''}}</ref>}}
+{{Stand-in|flag=ru|id=nafany|name=Vladislav Gorshkov|team=betboom|forflag=ru|for=Boombl4|forname=Kirill Mikhaylov|tournament={{LeagueIconSmall/custom|BLAST Bounty icon allmode.png|link=BLAST/Bounty/2025/Spring/Qualifier}} [[BLAST/Bounty/2025/Spring|BLAST Bounty Spring 2025]] <ref name="bounty stand-ins"/>}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=ru|id=Pioneer|name=Artem Saveliev|role=CEO|joindate=2025-12-29 <ref>{{cite web|url=https://x.com/BetBoomTeam/status/2005625007754334224|title=Meet the new CEO of BetBoom Team – Artem “Pioneer” Saveliev|date=2025-12-29|author='''BetBoom Team'''}}</ref> }}
+|{{Person|flag=ru|id=cenra|link=dota2:cenra|name=Gleb Antokhin|role={{abbr|COO|Chief Operating Officer}}|joindate=2022-12-08 <ref>{{cite web|url=https://vk.com/wall-212749417_9831|title=Долгожданный анонс нового ростера!|trans_title=The long-awaited announcement of the new roster!|language={{Flag|ru}} Russian|date=2022-12-08|author='''BetBoom Team'''}}</ref>}}
+|{{Person|flag=ru|id=Nokeepeesh|name=Aleksandr Kuznetsov|role=Sports Psychologist|joindate=2026-01-16 <ref>{{cite web|url=https://t.me/betboomteam/5792|title=Александр «nokeepeesh» Кузнецов присоединяется к BetBoom Team в роли психолога|trans_title=Alexander «nokeepeesh» Kuznetsov joins the BetBoom Team as a psychologist|language={{Flag|ru}} Russian|date=2026-01-16|author='''BetBoom Team'''}}</ref>}}
+|{{Person|flag=ru|id=Dart|name=Pavel Chuvashev|role=Team Manager|joindate=2023-10-05 <ref name="+innersh1ne +Dart"/>}}
+|{{Person|id=dmrr|flag=ru|name=Damir Abulkasimov|role=Analyst|joindate=2025-03-19 <ref name="+dmrr"/>}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=ru|id=Dyrem|link=pubg:Dyrem|name=Alexander Sevirinov|role=CEO|joindate=2023-06-04|leavedate=2025-12-29 <ref>{{cite web|url=https://x.com/BetBoomTeam/status/2005564518915551449|title=Alexander “Dyrem” Sevirinov steps down as CEO of BetBoom Team|date=2025-12-29|author='''BetBoom Team'''}}</ref> }}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=BetBoom Team}}
+|name2=Recent Matches|content2={{Team recent matches table|team=BetBoom Team}}
+}}
+
+==Gallery==
+===Rosters===
+<gallery mode="packed-hover" heights="200px">
+BetBoom Team at Thunderpick World Championship 2026.jpg|BetBoom Team at [[Thunderpick/World Championship/2026|Thunderpick World Championship 2026]]<br><small>From left to right:</small><br>[[s1ren]] · [[zorte]] · [[Boombl4]] · [[Magnojez]] · [[d1Ledez]]
+BetBoom Team at IEM Cologne 2026.jpg|BetBoom Team at [[Intel Extreme Masters/2026/Cologne|IEM Cologne Major 2026]]<br><small>From left to right:</small><br>[[FL4MUS]] · [[zorte]] · [[Boombl4]] · [[Magnojez]] · [[d1Ledez]]
+BetBoom Team at Stake Ranked Episode 1.jpg|BetBoom Team at [[Stake Ranked/Episode 1|Stake Ranked Episode 1]]<br><small>From left to right:</small><br>[[Fierce]] · [[FL4MUS]] · [[Boombl4]] · [[Magnojez]] · [[zorte]] · [[s1ren]]
+BetBoom Team at LanDaLan 3.jpg|BetBoom Team at [[LanDaLan/3|LanDaLan #3]]<br><small>From left to right:</small><br>[[RAiLWAY]] · [[ArtFr0st]] · [[d1Ledez]] · [[Magnojez]] · [[s1ren]] · [[Boombl4]]
+BetBoom Team at IEM Sydney 2023.jpg|BetBoom Team at [[Intel Extreme Masters/2023/Sydney|IEM Sydney 2023]]<br><small>From left to right:</small><br>[[danistzz]] · [[KaiR0N-]] · [[nafany]] · [[zorte]] · [[s1ren]]
+</gallery>
+
+===Logos===
+{{TeamLogoGallery}}
+
+==References==
+{{Reflist}}
+<br>
+{{Team roster}}

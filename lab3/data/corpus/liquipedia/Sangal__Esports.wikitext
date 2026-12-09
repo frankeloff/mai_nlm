@@ -1,0 +1,316 @@
+{{Liquipedia links/Sangal Esports}}
+{{Tabs static
+|name1={{Team|Sangal Esports}}
+|name2={{Team|sangal alters}}
+|This=1
+}}
+{{Tabs static
+|name1=Overview|link1=Sangal Esports
+|name2=Results|link2=Sangal Esports/Results
+|name3=Matches|link3=Sangal Esports/Matches
+}}
+{{Infobox team
+|name=Sangal Esports
+|image=Sangal Esports 2020 allmode.png
+|location=Netherlands
+|location2=Turkey
+|region=Europe
+|founders={{Flag|tr}} Emre Ergül<br>{{Flag|tr}} Hamza Sönmez
+|manager=
+|igl={{Flag|fi}} [[puuha]]
+|coaches={{Flag|se}} [[Jumpy]]<br>{{Flag|de}} [[TuGuX]]
+|analysts=
+|csgo=y
+|cs2=y
+|website=https://sangal.gg/
+|instagram=sangalgg
+|twitter=sangalgg
+|facebook=sangalgg
+|telegram=sangalgg
+|youtube=sangalesports
+|twitch=sangalgg
+|esea=
+|faceit=
+|privsteam=
+|pubsteam=
+|created={{Org}}: 2017-06-13<br>{{CSGO}}: 2018-01-31
+}}
+
+
+'''Sangal Esports''' is a [[:Category:Turkey|Turkish]] esports organization that was founded in 2017. The organization moved its headquarters to the [[:Category:Netherlands|Netherlands]] on July 28, 2021.
+
+==Timeline==
+{{Tabs dynamic
+|name1=2018
+|name2=2019
+|name3=2020
+|name4=2021
+|name5=2022
+|name6=2023
+|name7=2024
+|name8=2025
+|name9=2026
+|This=9
+
+|content1=
+*January 31st - '''Sangal Esports''' enter ''[[Counter-Strike: Global Offensive]]'' with a roster consisting of [[kocak]], [[shagless]], [[Mavera]], [[Toronto]], and [[monst3r]]. <ref name="1st 18">{{cite web|url=https://www.facebook.com/sangalgg/photos/a.1450192088361989/1669789469735582/|title=CS:GO Takımımız tüm ihtişamıyla karşınızda|trans_title=Our CS:GO Team is here in all its glory|language={{Flag|tr}} Turkish|author='''Sangal Esports'''|date=2018-01-31}}</ref>
+*June 30th - '''Sangal Esports''' part ways with their lineup. <ref name="-1st 18">{{cite web|url=https://www.facebook.com/sangalgg/posts/1829361807111680|title=Kasım 2017'den beri takımımızın CS:GO bünyesinde bulunan çok değerli oyuncularımız|trans_title=Our valuable players in our CS:GO team since November 2017...|language={{Flag|tr}} Turkish|author='''Sangal Esports'''|date=2018-06-30}}</ref>
+*July 4th - '''Sangal Esports''' sign a new lineup consisting of [[bishop (Turkish player)|bishop]], [[CANKU7]], [[l0gicman]], [[sterben]], and [[KEY]]. <ref name="2nd 18">{{cite web|url=https://twitter.com/esporkolik/status/1014500649663418368|title=Sangal Esports, yeni CS:GO kadrosunu duyurdu!|trans_title=Sangal Esports announces its new CS:GO roster!|language={{Flag|tr}} Turkish|author=[[Esporkolik]]|date=2018-07-04}}</ref>
+*August 11th - '''Sangal Esports''' sign [[W1SE]]. <ref name="W1SE">{{cite web|url=https://twitter.com/sangalgg/status/1028384422029152256|title=HOŞGELDİN W1SE!|trans_title=WELCOME W1SE!|language={{Flag|tr}} Turkish|author='''Sangal Esports'''|date=2018-08-11}}</ref>
+*August 19th - '''Sangal Esports''' sign [[Fabre]] as [[bishop (Turkish player)|bishop]] transitions into being the team's coach. <ref name="Fabre">{{cite web|url=https://twitter.com/sangalgg/status/1031300288764936198|title=Geçtiğimiz sezon X'it Esports'da gördüğümüz tecrübeli ve başarılı oyuncu Sezgin "Fabre" Kalaycı|trans_title=Experienced and successful player Sezgin "Fabre" Kalaycı|language={{Flag|tr}} Turkish|author='''Sangal Esports'''|date=2018-08-19}}</ref>
+*September 1st - '''Sangal Esports''' release their lineup. <ref name="-2nd 18">{{cite web|url=https://twitter.com/sangalgg/status/1035818916327632897|title=Sangal e-Sports olarak dün akşam saatlerinde CS:GO ekibimizle çift taraflı yollarımızı ayırdık|trans_title=As Sangal e-Sports, we parted our double-sided ways with our CS:GO team yesterday evening|language={{Flag|tr}} Turkish|author='''Sangal Esports'''|date=2018-09-01}}</ref>
+*October 27th - '''Sangal Esports''' sign a new roster consisting of [[sencerEZ]], [[ELQEW]], [[burAKyoL]], [[re1sxd]], and [[Turko]]. <ref name="3rd 18">{{cite web|url=https://twitter.com/sangalgg/status/1056255716577677312|title=Karşınızda yeni CS:GO ekibimiz!|trans_title=Introducing our new CS:GO team!|language={{Flag|tr}} Turkish|author='''Sangal Esports'''|date=2018-10-27}}</ref>
+
+|content2=
+*February 27th - '''Sangal Esports''' sign a new lineup consisting of [[xfl0ud]], [[Izzy]], [[QutionerX]], [[CyderX]], and [[MYTH]]. <ref name="1st 19">{{cite web|url=https://twitter.com/sangalgg/status/1100780778328391681|title=We are happy to announce you our CS:GO Roster|author='''Sangal Esports'''|date=2019-02-27}}</ref>
+*July 11th - [[xfl0ud]] is acquired by [[Arena Bulls]]. <ref name="-xfl0ud">{{cite web|url=https://twitter.com/arenabullsgg/status/1149273180042907648|title=TRANSFER: Daha önce Sangal Esports kadrosunda bulunan Yasin "xfl0ud" Koç artık Arena Bulls forması altında ter dökecek!|trans_title=TRANSFER: Yasin "xfl0ud" Coach, who was on the Sangal Esports squad before, will now sweat under the Arena Bulls shirt!|language={{Flag|tr}} Turkish|author=[[Arena Bulls]]|date=2019-07-11}}</ref>
+*September 1st - '''Sangal Esports''' replace [[CyderX]], [[QutionerX]], and [[MYTH]] with [[Glovee]], [[qRaxs]], [[andrEX]], and [[m1tez]] after the latter trio left [[Imaginative Esports]] due to contractual breaches. <ref name="new trio">{{cite web|url=https://twitter.com/BerkeKanturk/status/1168189077482590208|title=Imaginative Esports CS:GO kadrosu organizasyondan ayrılarak Sangal Esports ile anlaşma sağladı|trans_title=Imaginative Esports CS:GO staff left the organization and signed a deal with Sangal Esports|language={{Flag|tr}} Turkish|author=[[Berke Kantürk]]|date=2019-09-01}}</ref>
+*November 8th - [[CyderX]] rejoins '''Sangal Esports''' as [[andrEX]] transitions into being the team's coach. <ref name="+Cyder">{{cite web|url=https://twitter.com/sangalgg/status/1192819104484352000|title=Son ESL şampiyonu CS:GO takımımızla 2 sezon daha birlikteyiz!|trans_title=We are with our last ESL champion CS: GO team for 2 more seasons!|language={{Flag|tr}} Turkish|author='''Sangal Esports'''|date=2019-11-08}}</ref>
+
+|content3=
+*April 26th - '''Sangal Esports''' sign [[Turkey5]], a roster consisting of: [[MAJ3R]], [[paz]], [[ngiN]], [[FURIOUSSS]], [[l0gicman]], [[beyAz]] as backup, and [[hardstyle]] as the coach. <ref name="Sangal 2020">{{cite web|url=https://www.hltv.org/n/29530|title=Turkey5 join Sangal|publisher=[[HLTV]]|author=[[MIRAA]]|date=2020-04-16}}</ref>
+*August 19th - '''Sangal Esports''' replace [[FURIOUSSS]] with [[imoRR]]. <ref name="imoRR">{{cite web|url=https://www.hltv.org/n/30150|title=Sangal replace FURIOUSS with imoRR|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]|date=2020-08-19}}</ref>
+*October 6th - [[beyAz]] retires from ''[[Counter-Strike: Global Offensive]]'' and transitions to '''Sangal Esports'''<nowiki>'</nowiki> [[:valorant:Sangal_Esports|''VALORANT'']] team. <ref name="beyAz">{{cite web|url=https://twitter.com/sangalgg/status/1313448956781789191|title=Channel switched|author='''Sangal Esports'''|date=2020-10-06}}</ref>
+
+|content4=
+*April 20th - [[imoRR]] steps down from '''Sangal Esports''''s lineup and is replaced by [[S3NSEY]] from [[Peak Esports]]. <ref name="S3NSEY">{{cite web|url=https://twitter.com/sangalgg_en/status/1384586649405952001|title=Information about our CS:GO team|author='''Sangal Esports'''|date=2021-04-20}}</ref>
+*May 21st - '''Sangal Esports''' sign [[FrosTy]] as analyst. <ref name="+frosty">{{cite web|url=https://twitter.com/sangalgg/status/1395688617071218688|title=FrosTy bugünden itibaren CS:GO ekibimizde Analist pozisyonunda görev alacak|language={{Flag|tr}} Turkish|trans_title=FrosTy will work as an Analyst in our CS:GO team from today|author='''Sangal Esports'''|date=2021-05-21}}</ref>
+*June 4th - '''Sangal Esports''' part ways with [[l0gicman]] and [[imoRR]] rejoins the starting lineup. <ref name="-l0gicman">{{cite web|url=https://sangal.gg/haber/tesekkurler-l0gicman/|title=Teşekkürler l0gicman|language={{Flag|tr}} Turkish|trans_title=Thank you l0gicman|publisher='''Sangal Esports'''|date=2021-06-04}}</ref><ref name="imoRR rejoins">{{cite web|url=https://www.hltv.org/n/31871|title=Sangal part ways with l0gicman|publisher=[[HLTV]]|author=[[Striker (Czech journalist)|Striker]]|date=2021-06-04}}</ref>
+*August 13th - [[imoRR]] is released from his contract and signed by [[Eternal Fire]]. <ref name="-imoRR">{{cite web|url=https://twitter.com/sangalgg_en/status/1426193995617738752|title=Much thanks to imoRR|date=2021-08-13|author='''Sangal Esports'''}}</ref><ref name="EF">{{cite web|url=https://twitter.com/eternalfiregg/status/1426255659683794955|title=Hulk gerçek!|author=[[Eternal Fire]]|trans_title=Hulk is real!|language={{Flag|tr}} Turkish|date=2021-08-13}}</ref>
+*September 1st - '''Sangal Esports''' acquire [[Soulfly]] from [[Şahangiller Espor]]. <ref name="+Soulfly">{{cite web|url=https://twitter.com/sangalgg/status/1433006704917204995|title=CS:GO ekibimizin yeni üyesini tanıtmaktan mutluluk duyarız|language={{Flag|tr}} Turkish|trans_title=We are happy to introduce the new member of our CS:GO team|date=2021-09-01|author='''Sangal Esports'''}}</ref>
+*October 29th - '''Sangal Esports''' part ways with [[MAJ3R]], [[paz]], [[ngiN]], and [[hardstyle]] as they retire to pursue careers in ''VALORANT''. <ref name="quartet retires">{{cite web|url=https://www.hltv.org/news/32680/sangal-release-turkish-core|title=Sangal release Turkish core|date=2021-10-29|publisher=[[HLTV]]|author=[[Rizzolini]]}}</ref>
+
+|content5=
+*January 17th - '''Sangal Esports''' sign [[ScrunK]], [[kory]], [[kyuubii]], and [[TuGuX]] as coach. <ref name="Sangal 2022">{{cite web|url=https://twitter.com/sangalgg_en/status/1483108311104995330|title=Welcome to Sangal Esports!|author='''Sangal Esports'''|date=2022-01-17}}</ref>
+*April 15th - [[FrosTy]] leaves '''Sangal Esports'''. <ref name="-FrosTy">{{cite web|url=https://twitter.com/FrosTylein/status/1515000085284892678|title=I leave Sangal|date=2022-04-15|author=[[FrosTy]]}}</ref>
+*August 1st - [[S3NSEY]] steps down from '''Sangal Esports'''' starting lineup to complete his compulsory civil service. <ref name="s3nsey benched">{{cite web|url=https://twitter.com/sangalgg_en/status/1554133762107211777|title=Update about our CS:GO player S3NSEY|date=2022-08-01|author='''Sangal Esports'''}}</ref>
+*August 6th - '''Sangal Esports''' hire [[Cube (Israeli manager)|Cube]] as their manager. <ref name="+Cube">{{cite web|url=https://twitter.com/sangalgg_en/status/1555947258084003840|title=Our new CS:GO team manager David "Cube" Hahiashvili, welcome to the family!|date=2022-08-06|author='''Sangal Esports'''}}</ref>
+*August 13th - '''Sangal Esports''' acquire [[phzy]] on loan from [[Young Ninjas]]. <ref name="+phzy">{{cite web|url=https://twitter.com/sangalgg/status/1558483636030263299|title=Time is up|date=2022-08-13|author='''Sangal Esports'''}}</ref>
+
+|content6=
+*January 8th - [[ScrunK]], [[kory]], and [[kyuubii]] sign one-year contract extensions with '''Sangal Esports''', keeping them tied to the organization until the end of 2023. <ref>{{cite web|url=https://twitter.com/sangalgg_en/status/1612110516700184576|title=We will have successes together again in the new season|date=2023-01-08|author='''Sangal Esports'''}}</ref>
+*January 10th - '''Sangal Esports''' part ways with [[TuGuX]]. <ref name="-TuGuX">{{cite web|url=https://twitter.com/sangalgg_en/status/1612841612857511941|title=We parted ways with our coach Tugay "TuGuX" Keskin in terms of mutual agreement|date=2023-01-10|author='''Sangal Esports'''}}</ref>
+*January 28th - '''Sangal Esports''' sign [[stikle-]] as their new coach. <ref name="+stikle">{{cite web|url=https://twitter.com/sangalgg_en/status/1619365059515518977?s=20|title=Klesti "stikle-" Kola will be the new coach of our CS:GO team as of today|date=2023-01-28|author='''Sangal Esports'''}}</ref>
+*March 10th - [[S3NSEY]] is acquired by [[BIG Academy]]. <ref name="-s3nsey">{{cite web|url=https://twitter.com/BIGCLANgg/status/1634147129345077248|title=Standing in for the BIG @OMENbyHP_de Academy the past few weeks, we are delighted to announce @S3NSEY as a permanent addition to the team!|date=2023-03-10|author=[[BIG]]}}</ref>
+*April 16th - '''Sangal Esports''' bench [[phzy]] and sign [[PANIX]]. <ref name="phzy benched">{{cite web|url=https://twitter.com/sangalgg_en/status/1647646216283365379|title=Update about our CS:GO player Love "phzy" Smidebrant|date=2023-04-16|author='''Sangal Esports'''}}</ref><ref name="+PANIX">{{cite web|url=https://twitter.com/sangalgg_en/status/1647661329241591814|title=A new adventure begins!|date=2023-04-16|author='''Sangal Esports'''}}</ref>
+*June 27th - '''Sangal Esports''' bench [[ScrunK]] and part ways with [[kory]]. <ref name="ScrunK bench -kory">{{cite web|url=https://sangal.gg/farewell-scrunk-kory/|title=Farewell, ScrunK & kory|date=2023-06-27|publisher='''Sangal Esports'''}}</ref>
+*July 25th - '''Sangal Esports''' sign [[LNZ]]. <ref name="+LNZ">{{cite web|url=https://sangal.gg/lnz-joins-legacy/|title=LNZ joins legacy|date=2023-07-25|publisher='''Sangal Esports'''}}</ref>
+*August 2nd - '''Sangal Esports''' acquire [[yxngstxr]] from [[Metizport]]. <ref name="+yxngstxr">{{cite web|url=https://sangal.gg/welcome-yxngstxr/|title=Welcome Yxngstxr|date=2023-08-02|publisher='''Sangal Esports'''}}</ref>
+*September 2nd - '''Sangal Esports''' part ways with [[Soulfly]]. <ref name="-soulfly">{{cite web|url=https://twitter.com/sangalgg_en/status/1698040605429948699|title=Thank you Soulfly|date=2023-09-02|author='''Sangal Esports'''}}</ref>
+*September 19th - '''Sangal Esports''' sign [[sausol]]. <ref name="+sausol">{{cite web|url=https://twitter.com/sangalgg_en/status/1704165907654656235|title=Bienvenido @sausolCSGO!|trans_title=Welcome @sausolCSGO!|date=2023-09-19|language={{Flag|es}} Spanish|author='''Sangal Esports'''}}</ref>
+*October 10th - [[phzy]] is acquired by [[Rare Atom]]. <ref name="-phzy">{{cite web|url=https://twitter.com/rare_atom/status/1711592815099334820|title=RARE ATOM CS2  TEAM NEW ROSTER ANNOUNCENTMENT|date=2023-10-10|author=[[Rare Atom]]}}</ref>
+*October 12th - '''Sangal Esports''' hire [[Srab]] as the team's manager. <ref name="+Srab">{{cite web|url=https://twitter.com/sangalgg_en/status/1712498430730235921|title=Welcome to the Sangal family @SrabMGMT!|date=2023-10-12|author='''Sangal Esports'''}}</ref>
+*October 13th - [[ScrunK]] is acquired by [[Heroic]] as their analyst. <ref name="-ScrunK">{{cite web|url=https://twitter.com/sangalgg/status/1712828383166402967|title=Bugün kariyeri için yeni bir adım atarak @heroicgg ekibine Analist olarak katılan eski IGL oyuncumuz @ScrunKcs'a yeni kariyerinde başarılar dileriz|language={{Flag|tr}} Turkish|trans_title=We wish success to our former IGL player @ScrunKcs, who took a new step in his career today and joined the @heroicgg team as an Analyst|date=2023-10-13|author='''Sangal Esports'''}}</ref>
+*November 13th - [[PANIX]] is acquired by [[ALTERNATE aTTaX]]. <ref name="-panix">{{cite web|url=https://sangal.gg/danke-panix/|title=Danke PANIX|date=2023-11-13|publisher='''Sangal Esports'''}}</ref>
+*November 27th - [[kyuubii]] is acquired by [[Fnatic]]. <ref name="-kyuubii">{{cite web|url=https://sangal.gg/kyuubii-transfers-to-fnatic/|title=kyuubii transfers to Fnatic|date=2023-11-27|publisher='''Sangal Esports'''}}</ref>
+*November 28th - '''Sangal Esports''' sign [[xfl0ud]] and [[Ganginho]]. <ref name="+xfl0ud Ganginho">{{cite web|url=https://sangal.gg/two-new-faces-join-the-legacy/|title=Two new faces join the legacy|date=2023-11-28|publisher='''Sangal Esports'''}}</ref>
+
+|content7=
+*February 19th - '''Sangal Esports''' part ways with [[stikle-]]. <ref name="-stikle-">{{cite web|url=https://twitter.com/sangalgg_en/status/1759608830600626261|title=Thank you for everything coach!|author='''Sangal Esports'''|date=2024-02-19}}</ref>
+*February 26th - '''Sangal Esports''' sign [[Jumpy]] as the team's head coach. <ref name="+Jumpy">{{cite web|url=https://sangal.gg/welcome-jumpy|title=Welcome, Jumpy|publisher='''Sangal Esports'''|date=2024-02-26}}</ref>
+*March 28th - '''Sangal Esports''' part ways with [[sausol]] and [[Ganginho]]. <ref name="-sau&gang">{{cite web|url=https://sangal.gg/thank-you-sausol-ganginho/|title=Thank you, sausol & Ganginho|publisher='''Sangal Esports'''|date=2024-03-28}}</ref>
+*March 29th - '''Sangal Esports''' acquire [[jottAAA]] on loan from [[Eternal Fire Academy]]. <ref name="+jottaaa">{{cite_web|url=https://sangal.gg/jottaaa-joins-legacy/|title=jottAAA joins Legacy|publisher='''Sangal Esports'''|date=2024-03-28}}</ref>
+*May 4th - '''Sangal Esports''' sign [[SaMey]]. <ref name="+SaMey">{{cite web|url=https://twitter.com/sangalgg_en/status/1786789249032896695|title=We warmly welcome @SaMeyCS in our team!|author='''Sangal Esports'''|date=2024-05-04}}</ref>
+*December 19th - '''Sangal Esports''' part ways with [[SaMey]]. <ref name="-samey">{{cite web|url=https://sangal.gg/farewell-samey/|title=Farewell, SaMey|date=2024-12-19|publisher='''Sangal Esports'''}}</ref>
+*December 21st - '''Sangal Esports''' part ways with [[Srab]]. <ref name="-srab">{{cite web|url=https://sangal.gg/merci-robin/|title=Merci, Robin|date=2024-12-21|publisher='''Sangal Esports'''}}</ref>
+
+|content8=
+*January 2nd - '''Sangal Esports''' part ways with [[jottAAA]] as he is recalled by [[Eternal Fire]]. <ref name="-jottAAA">{{cite web|url=https://sangal.gg/farewell-jottaaa/|title=Farewell, jottAAA|date=2025-01-02|publisher='''Sangal Esports'''}}</ref>
+* January 10th - [[LNZ]], [[yxngstxr]] and [[xfl0ud]] are acquired by [[HEROIC]]. <ref name="-trio HEROIC">{{cite web|url=https://sangal.gg/sangal-cs2-roster-update/|title=Sangal CS2 Roster Update|date=2025-01-10|publisher='''Sangal Esports'''}}</ref>
+* January 12th - '''Sangal Esports''' acquire [[TuGuX]] from [[BIG Academy]] as an assistant coach. <ref name="+tugux">{{cite web|url=https://sangal.gg/tugux-coming-back-home/|title=TuGuX coming back home|date=2025-01-12|publisher='''Sangal Esports'''}}</ref>
+* January 30th - '''Sangal Esports''' sign [[kreaz]] and [[bnox]], and acquire [[Blytz]], [[danistzz]] and [[Calyx]] from [[Dynamo Eclot]], [[Team Space]] and [[Eternal Fire]], respectively. <ref name="sangal 2025">{{cite web|url=https://sangal.gg/cs2-2025-a-strong-start/|title=CS2 2025: A Strong Start|date=2025-01-30|publisher='''Sangal Esports'''}}</ref>
+* March 21st - '''Sangal Esports''' bench [[kreaz]] and [[Calyx]] and acquire [[maaryy]] and [[mASKED]] from [[ESC Gaming]] as their replacements. <ref name="kreaz calyx bench">{{cite web|url=https://x.com/sangalgg_en/status/1903144732114456706|title=We’ve moved Rasmus "kreaz" Johansson and Buğra "Calyx" Arkın to the bench, giving them the chance to explore new opportunities|author='''Sangal Esports'''|date=2025-03-21}}</ref><ref name="+esc duo">{{cite web|url=https://x.com/sangalgg_en/status/1903159826307305941|title=Bartek "mASKED" Trybuła and Martin "maaryy" Nakonieczny have joined the team!|date=2025-03-21|author='''Sangal Esports'''}}</ref>
+* April 23rd - '''Sangal Esports''' release [[Calyx]]. <ref name="-calyx">{{cite web|url=https://x.com/sangalgg_en/status/1915073221478568337|title=Thank you, Calyx|date=2025-04-23|author='''Sangal Esports'''}}</ref>
+* May 9th - '''Sangal Esports''' release [[kreaz]]. <ref name="-kreaz">{{cite web|url=https://x.com/sangalgg_en/status/1920827647002542202|title=We are parting ways with our player Rasmus “kreaz” Johansson, who has been on the bench for a while|date=2025-05-09|author='''Sangal Esports'''}}</ref>
+* June 24th - '''Sangal Esports''' bench [[maaryy]]. <ref name="maaryy bench">{{cite web|url=https://x.com/sangalgg_en/status/1937556455680549335|title=Thank you, maaryy|date=2025-06-24|author='''Sangal Esports'''}}</ref>
+* July 8th - [[Blytz]] acquired by [[Nexus Gaming]]. <ref name="nexus blytz">{{cite web|url=https://x.com/sangalgg_en/status/1942629974998925359|title=Good luck on your new chapter, Raul|date=2025-07-08|author='''Sangal Esports'''}}</ref>
+* July 9th - '''Sangal Esports''' bench [[bnox]] and [[mASKED]]. <ref name="bench bnox, masked">{{cite web|url=https://x.com/sangalgg_en/status/1942992436050956359|title=Thank you bnox & mASKED|date=2025-07-09|author='''Sangal Esports'''}}</ref>
+* July 11th - [[bnox]], [[maaryy]], and [[mASKED]] are acquired by [[Eternal Fire]]. <ref name="polish ef">{{cite web|url=https://x.com/sangalgg_en/status/1943724587834827171|title=Thank you, bnox, mASKED, maaryy|date=2025-07-11|author='''Sangal Esports'''}}</ref>
+* July 12th - '''Sangal Esports''' acquire [[Norwi]], [[clax]], and [[Patsi]] from [[Astrum]]. <ref name="astrum core">{{cite web|url=https://sangal.gg/welcome-norwi-patsi-and-clax/|title=Welcome, Norwi, Patsi and clax|date=2025-07-12|publisher='''Sangal Esports'''}}</ref>
+* August 2nd - '''Sangal Esports''' acquire [[r3salt]] on loan from [[9Pandas]] until the end of the year. <ref name="+r3salt loan">{{cite web|url=https://sangal.gg/welcome-r3salt|title=Welcome, r3salt|date=2025-08-02|publisher='''Sangal Esports'''}}</ref>
+* December 31st - '''Sangal Esports''' part ways with [[r3salt]] upon the expiration of his loan. <ref name="-r3salt">{{cite web|url=https://x.com/sangalgg_en/status/2006365039243166205|title=Thank you, r3salt|date=2025-12-31|author='''Sangal Esports'''}}</ref>
+
+|content9=
+* January 4th - '''Sangal Esports''' bench and transfer-list [[Norwi]]. <ref name="Norwi bench">{{cite web|url=https://x.com/sangalgg_en/status/2007829453003456846|title=After collaborative discussions, we have reached the mutual decision to list Evgeny 'Norwi' Ermolin for transfer|date=2026-01-04|author='''Sangal Esports'''}}</ref>
+* January 11th - '''Sangal Esports''' promote [[R4DYX]] and [[h0kz]] from the [[Sangal ALTERS|academy team]]. <ref name="alters promote">{{cite web|url=https://x.com/sangalgg_en/status/2010382474413756576|title=We’re proud to announce the first graduates of our Sangal 1XALTERS project|date=2026-01-11|author='''Sangal Esports'''}}</ref>
+* February 1st - '''Sangal Esports''' bench [[h0kz]]. <ref name="h0kz bench">{{cite web|url=https://x.com/sangalgg_en/status/2018006737140269531|title=Thank you, h0kz|date=2026-02-01|author='''Sangal Esports'''}}</ref>
+* February 2nd - '''Sangal Esports''' sign [[pr1metapz]]. <ref name="+pr1metapz">{{cite web|url=https://x.com/sangalgg_en/status/2018323573648028054|title=Welcome, pr1metapz|date=2026-02-02|author='''Sangal Esports'''}}</ref>
+* February 12th - [[Norwi]] is acquired by [[SPARTA Esports]] on loan. <ref name="Norwi SPARTA">{{cite web|url=https://t.me/spartaesports/627|title=Every new beginning comes from some other beginning's end...|date=2026-02-12|author=[[SPARTA Esports]]}}</ref>
+* March 8th - '''Sangal Esports''' bench [[danistzz]]. <ref name="danistzz bench">{{cite web|url=https://x.com/sangalgg_en/status/2030570350820446344|title=Thank you, danistzz|date=2026-03-08|author='''Sangal Esports'''}}</ref>
+* March 18th - [[Norwi]] returns to '''Sangal Esports'''<nowiki>'</nowiki> bench following the conclusion of his loan to [[SPARTA Esports]]. <ref name="new SPARTA">{{cite web|url=https://t.me/spartaesports/708|title=Официально|trans_title=It's official|language={{flag|ru}} Russian|date=2026-03-18|author=[[SPARTA Esports]]}}</ref>
+* April 26th - '''Sangal Esports''' release [[h0kz]]. <ref name="-h0kz">{{cite web|url=https://x.com/sangalgg_en/status/2048341507610911207|title=Thank you, h0kz|date=2026-04-26|author='''Sangal Esports'''}}</ref>
+* May 20th - '''Sangal Esports''' loan [[pr1metapz]] to [[OG]]. <ref name="OG pr1metapz">{{cite web|url=https://x.com/sangalgg_en/status/2057115791032508534|title=Best of luck on your journey, Luca|date=2026-05-20|author='''Sangal Esports'''}}</ref>
+* May 24th - '''Sangal Esports''' bench and transfer-list [[clax]] and [[Patsi]]. <ref name="Patsi clax bench">{{cite web|url=https://x.com/sangalgg_en/status/2058578632608555060|title=Thank you, Patsi & clax|date=2026-05-24|author='''Sangal Esports'''}}</ref>
+* June 2nd - '''Sangal Esports''' sign [[adamS]], and acquire [[Joey]] and [[puuha]] from [[MOUZ NXT]] and [[HAVU]], respectively. <ref name="sangal 2026 #2">{{cite web|url=https://sangal.gg/sangals-next-chapter/|title=Sangal’s Next Chapter|date=2026-06-02|publisher='''Sangal Esports'''}}</ref>
+* June 5th - '''Sangal Esports''' release [[danistzz]] and [[Norwi]]. <ref name="-danistzz -norwi">{{cite web|url=https://x.com/sangalgg_en/status/2062942721069756661|title=Thank you, danistzz & Norwi|date=2026-06-05|author='''Sangal Esports'''}}</ref>
+* July 3rd - [[clax]] is acquired by [[K27]]. <ref name="-clax">{{cite web|url=https://x.com/sangalgg_en/status/2073000135521452504|title=Thank you, clax|date=2026-07-03|author='''Sangal Esports'''}}</ref>
+* July 8th - '''Sangal Esports''' acquire [[bnox]] from [[9INE]] to complete their roster. <ref name="+bnox">{{cite web|url=https://x.com/sangalgg_en/status/2074871433876910093|title=A familiar face returns|date=2026-07-08|author='''Sangal Esports'''}}</ref>
+* August 31st - '''Sangal Esports''' release [[Patsi]]. <ref name="-Patsi">{{cite web|url=https://x.com/sangalgg_en/status/2094440289620418717|title=Thank you, Patsi|date=2026-08-31|author='''Sangal Esports'''}}</ref>
+}}
+
+==Player Roster==
+{{tabs dynamic
+|name1={{GameNoLink/cs2}} CS2
+|name2={{GameNoLink/csgo}} CS:GO
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=tr|id=R4DYX|name=Selman Ozan|joindate=2026-01-11 <ref name="alters promote"/>}}
+|{{Person|flag=es|id=Joey|name=Yeray Perez|joindate=2026-06-02 <ref name="sangal 2026 #2"/>}}
+|{{Person|flag=fi|id=puuha|igl=y|name=Luka Eklund|joindate=2026-06-02 <ref name="sangal 2026 #2"/>}}
+|{{Person|flag=ro|id=adamS|name=Adam Marian|joindate=2026-06-02 <ref name="sangal 2026 #2"/>}}
+|{{Person|flag=pl|id=bnox|name=Bartosz Niebisz|joindate=2026-07-08 <ref name="+bnox"/>}}
+|{{Person|flag=se|id=Jumpy|role=Coach|name=Jimmy Berndtsson|joindate=2024-02-26 <ref name="+Jumpy"/>}}
+}}
+
+===Inactive===
+{{Squad|status=inactive
+|{{Person|flag=de|id=pr1metapz|team=og|role=On Loan|name=Luca Voigt|joindate=2026-02-02 <ref name="+pr1metapz"/>|inactivedate=2026-05-20 <ref name="OG pr1metapz"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=ru|id=Patsi|igl=y|name=Robert Isyanov|joindate=2025-07-12 <ref name="astrum core"/>|inactivedate=2026-05-24 <ref name="Patsi clax bench"/>|leavedate=2026-08-31 <ref name="-Patsi"/>|newteam=vp}}
+|{{Person|flag=ru|id=clax|name=Timur Sabirov|joindate=2025-07-12 <ref name="astrum core"/>|inactivedate=2026-05-24 <ref name="Patsi clax bench"/>|leavedate=2026-07-03 <ref name="-clax"/>|newteam=k27}}
+|{{Person|flag=ru|id=danistzz|name=Danil Roslyakov|joindate=2025-01-30 <ref name="sangal 2025"/>|inactivedate=2026-03-08 <ref name="danistzz bench"/>|leavedate=2026-06-05 <ref name="-danistzz -norwi"/>|newteam=baks}}
+|{{Person|flag=ru|id=Norwi|igl=y|name=Evgeniy Ermolin|joindate=2025-07-12 <ref name="astrum core"/>|inactivedate={{abbr|2026-01-04|Was loaned to SPARTA Esports from 2026-02-12 to 2026-03-18}} <ref name="Norwi bench"/><ref name="Norwi SPARTA"/><ref name="new SPARTA"/>|leavedate=2026-06-05 <ref name="-danistzz -norwi"/>|newteam=baks}}
+|{{Person|flag=tr|id=h0kz|name=Hakan Sarıçam|joindate=2026-01-11 <ref name="alters promote"/>|inactivedate=2026-02-01 <ref name="h0kz bench"/>|leavedate=2026-04-26 <ref name="-h0kz"/>|newteam=misa}}
+|{{Person|flag=ru|id=r3salt|role=Loan|team=9pandas|name=Evgeniy Frolov|joindate=2025-08-02 <ref name="+r3salt loan"/>|leavedate=2025-12-31 <ref name="-r3salt"/>|newteam=9pandas|newrole=Inactive}}
+|{{Person|flag=pl|id=bnox|name=Bartosz Niebisz|joindate=2025-01-30 <ref name="sangal 2025"/>|inactivedate=2025-07-09 <ref name="bench bnox, masked"/>|leavedate=2025-07-11 <ref name="polish ef"/>|newteam=ef}}
+|{{Person|flag=pl|id=mASKED|igl=y|name=Bartłomiej Trybuła|joindate=2025-03-21 <ref name="+esc duo"/>|inactivedate=2025-07-09 <ref name="bench bnox, masked"/>|leavedate=2025-07-11 <ref name="polish ef"/>|newteam=ef}}
+|{{Person|flag=pl|id=maaryy|name=Martin Nakonieczny|joindate=2025-03-21 <ref name="+esc duo"/>|inactivedate=2025-06-24 <ref name="maaryy bench"/>|leavedate=2025-07-11 <ref name="polish ef"/>|newteam=ef}}
+|{{Person|flag=ro|id=Blytz|name=Raul Gligor|joindate=2025-01-30 <ref name="sangal 2025"/>|leavedate=2025-07-08 <ref name="nexus blytz"/>|newteam=nexus}}
+|{{Person|flag=se|id=kreaz|igl=y|name=Rasmus Johansson|joindate=2025-01-30 <ref name="sangal 2025"/>|inactivedate=2025-03-21 <ref name="kreaz calyx bench"/>|leavedate=2025-05-09 <ref name="-kreaz"/>|newteam=dynamo eclot}}
+|{{Person|flag=tr|id=Calyx|name=Buğra Arkın|joindate=2025-01-30 <ref name="sangal 2025"/>|inactivedate=2025-03-21 <ref name="kreaz calyx bench"/>|leavedate=2025-04-23 <ref name="-calyx"/>|newteam=ef}}
+}}
+
+
+{{Squad|status=former
+|{{Person|flag=se|id=LNZ|igl=y|name=Linus Holtäng|joindate=2023-07-25 <ref name="+LNZ"/>|leavedate=2025-01-10 <ref name="-trio HEROIC"/>|newteam=HEROIC}}
+|{{Person|flag=se|id=yxngstxr|name=Simon Boije|joindate=2023-08-02 <ref name="+yxngstxr"/>|leavedate=2025-01-10 <ref name="-trio HEROIC"/>|newteam=HEROIC}}
+|{{Person|flag=tr|id=xfl0ud|name=Yasin Koç|joindate=2023-11-28 <ref name="+xfl0ud Ganginho"/>|leavedate=2025-01-10 <ref name="-trio HEROIC"/>|newteam=HEROIC}}
+|{{Person|flag=tr|id=jottAAA|team=eternal fire academy|role=Loan|name=Samet Köklü|joindate=2024-03-29 <ref name="+jottaaa"/>|leavedate=2025-01-02 <ref name="-jottAAA"/>|newteam=eternal fire}}
+|{{Person|flag=pl|id=SaMey|name=Dawid Stańczak|joindate=2024-05-04 <ref name="+SaMey"/>|leavedate=2024-12-19 <ref name="-samey"/>|newteam=los kogutos}}
+}}
+
+{{Squad|status=former|title=Former Players
+|{{Person|flag=ua|id=Ganginho|name=Illia Chernychenko|joindate=2023-11-28 <ref name="+xfl0ud Ganginho"/>|leavedate=2024-03-28 <ref name="-sau&gang"/>|newteam=tnl}}
+|{{Person|flag=es|id=sausol|name=Pere Solsona|joindate=2023-09-19 <ref name="+sausol"/> |leavedate=2024-03-28 <ref name="-sau&gang"/>|newteam=Copenhagen Wolves (American organization)|newrole=Trial}}
+|{{Person|flag=al|id=stikle-|role=Coach|name=Klesti Kola|joindate=2023-01-28 <ref name="+stikle"/>|leavedate=2024-02-19 <ref name="-stikle-"/>|newteam=aimclub|newrole=Coach}}
+|{{Person|flag=de|id=kyuubii|name=Can Ali|joindate=2022-01-17 <ref name="Sangal 2022"/>|leavedate=2023-11-27 <ref name="-kyuubii"/>|newteam=fnatic|newrole=Trial}}
+|{{Person|flag=de|id=PANIX|name=Max Hangebruch|joindate=2023-04-16 <ref name="+PANIX"/>|leavedate=2023-11-13 <ref name="-panix"/>|newteam=alternate attax}}
+|{{Person|flag=de|id=ScrunK|igl=y|name=Robin Röpke|joindate=2022-01-17 <ref name="Sangal 2022"/>|inactivedate=2023-06-27 <ref name="ScrunK bench -kory"/>|leavedate=2023-10-13 <ref name="-ScrunK"/>|newteam=heroic|newrole=Analyst}}
+|{{Person|flag=se|id=phzy|role=Loan|team=yn|name=Love Smidebrant|joindate=2022-08-13 <ref name="+phzy"/>|inactivedate=2023-04-16 <ref name="phzy benched"/>|leavedate=2023-10-10 <ref name="-phzy"/>|newteam=Rare Atom}}
+}}
+
+|content2=
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=tr|id=Soulfly|name=Caner Kesici|joindate=2021-09-01 <ref name="+Soulfly"/> |leavedate=2023-09-02 <ref name="-soulfly"/>|newteam=The Witchers}}
+|{{Person|flag=hu|id=kory|name=Kornél Szedlár|joindate=2022-01-17 <ref name="Sangal 2022"/>|leavedate=2023-06-27 <ref name="ScrunK bench -kory"/>|newteam=looking4org (hungarian team)}}
+|{{Person|flag=at|id=S3NSEY|name=Efekan Topaloğlu|joindate=2021-04-20 <ref name="S3NSEY"/> |inactivedate=2022-08-01 <ref name="s3nsey benched"/>|leavedate=2023-03-10 <ref name="-s3nsey"/>|newteam=big.a}} 
+|{{Person|flag=de|id=TuGuX|role=Coach|name=Tugay Keskin|joindate=2022-01-17 <ref name="Sangal 2022"/>|leavedate=2023-01-10 <ref name="-TuGuX"/>|newteam=BIG Academy|newrole=Coach}}
+}}
+
+
+{{Squad|status=former
+|{{Person|flag=tr|id=MAJ3R|igl=y|name=Engin Küpeli|joindate=2020-04-26 <ref name="Sangal 2020"/>|leavedate=2021-10-29 <ref name="quartet retires"/> |newteam=retired}}
+|{{Person|flag=tr|id=paz|name=Ahmet Karahoca|joindate=2020-04-26 <ref name="Sangal 2020"/>|leavedate=2021-10-29 <ref name="quartet retires"/> |newteam=retired}}
+|{{Person|flag=tr|id=ngiN|name=Engin Kor|joindate=2020-04-26 <ref name="Sangal 2020"/>|leavedate=2021-10-29 <ref name="quartet retires"/> |newteam=retired}}
+|{{Person|flag=tr|id=hardstyle|role=Coach|name=Canpolat Yıldıran|joindate=2020-04-26 <ref name="Sangal 2020"/> |leavedate=2021-10-29 <ref name="quartet retires"/> |newteam=retired}}
+}}
+{{Squad|status=former|title=Former Players
+|{{Person|flag=tr|id=imoRR|name=Ömer Karataş|joindate={{abbr|2020-08-19|Player was inactive from 2021-04-20 to 2021-06-04}} <ref name="imoRR"/><ref name="S3NSEY"/><ref name="imoRR rejoins"/>|leavedate=2021-08-13 <ref name="-imoRR"/><ref name="EF"/>|newteam=Eternal Fire}}
+|{{Person|flag=tr|id=l0gicman|name=Ekrem Aydın|joindate=2020-04-26 <ref name="Sangal 2020"/>|leavedate=2021-06-04 <ref name="-l0gicman"/>|newteam=retired}}
+|{{Person|flag=fr|id=beyAz|role=Backup|name=Beyazıt Körpe|joindate=2020-04-26 <ref name="Sangal 2020"/>|leavedate=2020-10-06 <ref name="beyAz"/>|newteam=retired}}
+|{{Person|flag=tr|id=FURIOUSSS|name=Anıl Bozdoğan|joindate=2020-04-26 <ref name="Sangal 2020"/>|leavedate=2020-08-19 <ref name="imoRR"/>|newteam=retired}}
+}}
+{{Stand-ins table|
+{{Stand-in|flag=de|id=TuGuX|team=Sangal Esports 2020|name=Tugay Keskin|forflag=tr|for=Soulfly|forname=Caner Kesici|tournament={{LeagueIconSmall/pgl}} [[PGL/2022/Antwerp/Europe_B|PGL Major Antwerp 2022: European RMR B]]}}
+}}
+
+
+{{Squad|status=former
+|{{Person|flag=tr|id=Izzy|name=Baran Yılmaz|joindate=2019-02-27 <ref name="1st 19"/>|leavedate=2019-12-??|newteam=BocaBoston}}
+|{{Person|flag=tr|id=Glovee|name=Burak Yildirim|joindate=2019-09-01 <ref name="new trio"/>|leavedate=2019-12-??|newteam=retired}}
+|{{Person|flag=tr|id=qRaxs|name=Doğukan Balaban|joindate=2019-09-01 <ref name="new trio"/>|leavedate=2019-12-??|newteam=9ine 2020}}
+|{{Person|flag=tr|id=m1tez|name=Muhammed Tezcan|joindate=2019-09-01 <ref name="new trio"/>|leavedate=2019-12-??|newteam=retired}}
+|{{Person|flag=tr|id=CyderX|name=Caner Demir|joindate=2019-11-08 <ref name="+Cyder"/>|leavedate=2019-12-??|newteam=BocaBoston}}
+|{{Person|flag=tr|id=andrEX|role=Coach|name=Anılcan Dörtkol|joindate=2019-11-08 <ref name="+Cyder"/>|leavedate=2019-12-??|newteam=Blaze Esports}}
+}}
+{{Squad|status=former|title=Former Players
+|{{Person|flag=tr|id=andrEX|name=Anılcan Dörtkol|joindate=2019-09-01 <ref name="new trio"/>|leavedate=2019-11-08 <ref name="+Cyder"/>|newteam=Sangal|newrole=Coach}}
+|{{Person|flag=tr|id=CyderX|name=Caner Demir|joindate=2019-02-27 <ref name="1st 19"/>|leavedate=2019-09-01 <ref name="new trio"/>|newteam=Sangal}}
+|{{Person|flag=tr|id=MYTH|name=İbrahim Berat Yüksel|joindate=2019-02-27 <ref name="1st 19"/>|leavedate=2019-09-01 <ref name="new trio"/>|newteam=BocaBoston}}
+|{{Person|flag=tr|id=QutionerX|name=Doğukan Dural|joindate=2019-02-27 <ref name="1st 19"/>|leavedate=2019-09-01 <ref name="new trio"/>|newteam=BocaBoston}}
+|{{Person|flag=tr|id=xfl0ud|name=Yasin Koç|joindate=2019-02-27 <ref name="1st 19"/>|leavedate=2019-07-11 <ref name="-xfl0ud"/>|newteam=Arena Bulls}}
+}}
+
+
+{{Squad|status=former
+|{{Person|flag=tr|id=sencerEZ|name=Sencer Başcın|joindate=2018-10-27 <ref name="3rd 18"/>|leavedate=2018-??-??|newteam=Estanbul}}
+|{{Person|flag=tr|id=ELQEW|name=Sonay Siligören|joindate=2018-10-27 <ref name="3rd 18"/>|leavedate=2018-??-??|newteam=Estanbul}}
+|{{Person|flag=tr|id=burAKyoL|name=Burak Akyol|joindate=2018-10-27 <ref name="3rd 18"/>|leavedate=2018-??-??|newteam=Estanbul}}
+|{{Person|flag=tr|id=re1sxd|name=İlyas Çalışkan|joindate=2018-10-27 <ref name="3rd 18"/>|leavedate=2018-??-??|newteam=Estanbul}}
+|{{Person|flag=tr|id=Turko|name=Mehmet Özen|joindate=2018-10-27 <ref name="3rd 18"/>|leavedate=2018-??-??|newteam=retired}}
+}}
+
+
+{{Squad|status=former
+|{{Person|flag=tr|id=CANKU7|name=Cankut Çelik|joindate=2018-07-04 <ref name="2nd 18"/>|leavedate=2018-09-01 <ref name="-2nd 18"/>|newteam=TOA E-Sports}}
+|{{Person|flag=tr|id=l0gicman|name=Ekrem Aydın|joindate=2018-07-04 <ref name="2nd 18"/>|leavedate=2018-09-01 <ref name="-2nd 18"/>|newteam=Arena Bulls}}
+|{{Person|flag=tr|id=sterben|name=Emre Demirci|joindate=2018-07-04 <ref name="2nd 18"/>|leavedate=2018-09-01 <ref name="-2nd 18"/>|newteam=Arena Bulls}}
+|{{Person|flag=tr|id=KEY|name=Mert Çelebi|joindate=2018-07-04 <ref name="2nd 18"/>|leavedate=2018-09-01 <ref name="-2nd 18"/>|newteam=Arena Bulls}}
+|{{Person|flag=tr|id=W1SE<!--also known as wise/wiseMONSTAA-->|name=Berkay Selçuk|joindate=2018-08-11 <ref name="W1SE"/>|leavedate=2018-09-01 <ref name="-2nd 18"/>|newteam=retired}}
+|{{Person|flag=tr|id=Fabre|name=Sezgin Kalaycı|joindate=2018-08-19 <ref name="Fabre"/>|leavedate=2018-09-01 <ref name="-2nd 18"/>|newteam=TOA E-Sports}}
+|{{Person|flag=tr|id=bishop|role=Coach|link=bishop (Turkish player)|name=Timur Şengül|joindate=2018-08-19 <ref name="Fabre"/>|leavedate=2018-09-01 <ref name="-2nd 18"/>|newteam=Arena Bulls}}
+}}
+{{Squad|status=former|title=Former Players
+|{{Person|flag=tr|id=bishop|link=bishop (Turkish player)|name=Timur Şengül|joindate=2018-07-04 <ref name="2nd 18"/>|leavedate=2018-08-19 <ref name="Fabre"/>|newteam=Sangal|newrole=Coach}}
+}}
+
+
+{{Squad|status=former
+|{{Person|flag=tr|id=shagless|name=Atakan Sezgin|joindate=2018-01-31 <ref name="1st 18"/>|leavedate=2018-06-30 <ref name="-1st 18"/>|newteam=Impatient e-Sports}}
+|{{Person|flag=tr|id=Mavera|name=Erim Şaşal|joindate=2018-01-31 <ref name="1st 18"/>|leavedate=2018-06-30 <ref name="-1st 18"/>|newteam=Impatient e-Sports}}
+|{{Person|flag=tr|id=Toronto|name=Erdem Soğukpınar|joindate=2018-01-31 <ref name="1st 18"/>|leavedate=2018-06-30 <ref name="-1st 18"/>|newteam=Impatient e-Sports}}
+|{{Person|flag=tr|id=monst3r|name=Uğurcan Ateş|joindate=2018-01-31 <ref name="1st 18"/>|leavedate=2018-06-30 <ref name="-1st 18"/>|newteam=Impatient e-Sports}}
+|{{Person|flag=tr|id=xfl0ud|name=Yasin Koç|joindate=2018-??-??|leavedate=2018-06-30 <ref name="-1st 18"/>|newteam=Impatient e-Sports}}
+}}
+{{Squad|status=former|title=Former Players
+|{{Person|flag=tr|id=kocak|name=Timur Kocakahya|joindate=2018-01-31 <ref name="1st 18"/>|leavedate=2018-??-??|newteam=retired}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=tr|id=Ruinox|name=Emre Ergül|role=Co-Founder, Operations Director|joindate=2017-06-10}}
+|{{Person|flag=tr|id=hmzsnmz|name=Hamza Sönmez|role=Co-Founder, Managing Partner|joindate=2019-08-??}}
+|{{Person|flag=de|id=TuGuX|name=Tugay Keskin|role=Assistant Coach|joindate=2025-01-12 <ref name="+tugux"/>}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former|former=y
+|{{Person|flag=fr|id=Srab|name=Robin Borget|role=Manager|joindate=2023-10-12 <ref name="+Srab"/>|leavedate=2024-12-21 <ref name="-srab"/>}}
+|{{Person|flag=il|id=Cube|link=Cube (Israeli manager)|name=David Hahiashvili|role=Manager|joindate=2022-08-06 <ref name="+Cube"/>|leavedate=2023-08-04 <ref>{{cite web|url=https://twitter.com/sangalgg_en/status/1687478668770062336|title=Thank you David!|date=2023-08-04|author='''Sangal Esports'''}}</ref>|newteam=NOM Esports|newrole=Manager/Interim Coach}}
+|{{Person|flag=de|id=FrosTy|name=Pascal Rosell|role=Analyst|joindate=2021-05-21 <ref name="+frosty"/>|leavedate=2022-04-15 <ref name="-FrosTy"/>|newteam=ex-touchthecrown|newrole=Analyst}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=Sangal Esports}}
+|name2=Recent Matches|content2={{Team recent matches table|team=Sangal Esports}}
+}}
+
+==Gallery==
+===Logos===
+<gallery mode="packed" heights="200px">
+Sangal Esports orig.png|Original logo<br><small>(prior to May 8, 2018)</small>
+Sangal Esports 2018.png|Second logo<br><small>(prior to November 5, 2019)</small>
+</gallery>
+
+==References==
+{{Reflist}}
+<br>
+{{Team roster}}

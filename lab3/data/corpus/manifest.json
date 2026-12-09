@@ -1,0 +1,484 @@
+[
+  {
+    "kind": "static",
+    "file": "weapons.csv",
+    "url": "https://counterstrikego.com/guides/cs2-weapon-stats.csv",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "static",
+    "file": "callouts.json",
+    "url": "https://raw.githubusercontent.com/sink3x/cs2-server-admin-callouts/main/callouts.json",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "static",
+    "file": "corpus/valve_major_rulebook.md",
+    "url": "https://raw.githubusercontent.com/ValveSoftware/counter-strike_rules_and_regs/main/major-supplemental-rulebook.md",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "static",
+    "file": "corpus/valve_tournament_requirements.md",
+    "url": "https://raw.githubusercontent.com/ValveSoftware/counter-strike_rules_and_regs/main/tournament-operation-requirements.md",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "vrs",
+    "file": "vrs/standings_global_2026_12_07.md",
+    "url": "https://raw.githubusercontent.com/ValveSoftware/counter-strike_regional_standings/main/live/2026/standings_global_2026_12_07.md",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "vrs",
+    "file": "vrs/standings_global_2026_11_02.md",
+    "url": "https://raw.githubusercontent.com/ValveSoftware/counter-strike_regional_standings/main/live/2026/standings_global_2026_11_02.md",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "vrs",
+    "file": "vrs/standings_global_2026_10_05.md",
+    "url": "https://raw.githubusercontent.com/ValveSoftware/counter-strike_regional_standings/main/live/2026/standings_global_2026_10_05.md",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "vrs",
+    "file": "vrs/standings_global_2026_09_07.md",
+    "url": "https://raw.githubusercontent.com/ValveSoftware/counter-strike_regional_standings/main/live/2026/standings_global_2026_09_07.md",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "ESL/Major_Series_One/2014/Katowice",
+    "file": "corpus/liquipedia/ESL__Major_Series_One__2014__Katowice.wikitext",
+    "url": "https://liquipedia.net/counterstrike/ESL/Major_Series_One/2014/Katowice",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "ESL/One/2015/Katowice",
+    "file": "corpus/liquipedia/ESL__One__2015__Katowice.wikitext",
+    "url": "https://liquipedia.net/counterstrike/ESL/One/2015/Katowice",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "DreamHack/2015/Cluj-Napoca",
+    "file": "corpus/liquipedia/DreamHack__2015__Cluj-Napoca.wikitext",
+    "url": "https://liquipedia.net/counterstrike/DreamHack/2015/Cluj-Napoca",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "MLG/2016/Columbus",
+    "file": "corpus/liquipedia/MLG__2016__Columbus.wikitext",
+    "url": "https://liquipedia.net/counterstrike/MLG/2016/Columbus",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "ESL/One/2016/Cologne",
+    "file": "corpus/liquipedia/ESL__One__2016__Cologne.wikitext",
+    "url": "https://liquipedia.net/counterstrike/ESL/One/2016/Cologne",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "ELEAGUE/2017/Major",
+    "file": "corpus/liquipedia/ELEAGUE__2017__Major.wikitext",
+    "url": "https://liquipedia.net/counterstrike/ELEAGUE/2017/Major",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "PGL/2017/Krakow",
+    "file": "corpus/liquipedia/PGL__2017__Krakow.wikitext",
+    "url": "https://liquipedia.net/counterstrike/PGL/2017/Krakow",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "ELEAGUE/2018/Major",
+    "file": "corpus/liquipedia/ELEAGUE__2018__Major.wikitext",
+    "url": "https://liquipedia.net/counterstrike/ELEAGUE/2018/Major",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "FACEIT/2018/Major",
+    "file": "corpus/liquipedia/FACEIT__2018__Major.wikitext",
+    "url": "https://liquipedia.net/counterstrike/FACEIT/2018/Major",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "StarLadder/2019/Major",
+    "file": "corpus/liquipedia/StarLadder__2019__Major.wikitext",
+    "url": "https://liquipedia.net/counterstrike/StarLadder/2019/Major",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "PGL/2021/Stockholm",
+    "file": "corpus/liquipedia/PGL__2021__Stockholm.wikitext",
+    "url": "https://liquipedia.net/counterstrike/PGL/2021/Stockholm",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "PGL/2022/Antwerp",
+    "file": "corpus/liquipedia/PGL__2022__Antwerp.wikitext",
+    "url": "https://liquipedia.net/counterstrike/PGL/2022/Antwerp",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "Intel Extreme Masters/2022/Rio",
+    "file": "corpus/liquipedia/Intel__Extreme__Masters__2022__Rio.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Intel_Extreme_Masters/2022/Rio",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "PGL/2024/Copenhagen",
+    "file": "corpus/liquipedia/PGL__2024__Copenhagen.wikitext",
+    "url": "https://liquipedia.net/counterstrike/PGL/2024/Copenhagen",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "BLAST/Major/2025/Austin",
+    "file": "corpus/liquipedia/BLAST__Major__2025__Austin.wikitext",
+    "url": "https://liquipedia.net/counterstrike/BLAST/Major/2025/Austin",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "StarLadder/2025/Major",
+    "file": "corpus/liquipedia/StarLadder__2025__Major.wikitext",
+    "url": "https://liquipedia.net/counterstrike/StarLadder/2025/Major",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "PGL/2026/Singapore",
+    "file": "corpus/liquipedia/PGL__2026__Singapore.wikitext",
+    "url": "https://liquipedia.net/counterstrike/PGL/2026/Singapore",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "overview",
+    "title": "Majors",
+    "file": "corpus/liquipedia/Majors.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Majors",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "overview",
+    "title": "Counter-Strike Majors",
+    "file": "corpus/liquipedia/Counter-Strike__Majors.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Counter-Strike_Majors",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "Intel Extreme Masters/2026/Cologne",
+    "file": "corpus/liquipedia/Intel__Extreme__Masters__2026__Cologne.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Intel_Extreme_Masters/2026/Cologne",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "MOUZ",
+    "file": "corpus/liquipedia/MOUZ.wikitext",
+    "url": "https://liquipedia.net/counterstrike/MOUZ",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "FURIA",
+    "file": "corpus/liquipedia/FURIA.wikitext",
+    "url": "https://liquipedia.net/counterstrike/FURIA",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "Team Vitality",
+    "file": "corpus/liquipedia/Team__Vitality.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Team_Vitality",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "BetBoom Team",
+    "file": "corpus/liquipedia/BetBoom__Team.wikitext",
+    "url": "https://liquipedia.net/counterstrike/BetBoom_Team",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "Natus Vincere",
+    "file": "corpus/liquipedia/Natus__Vincere.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Natus_Vincere",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "Team Falcons",
+    "file": "corpus/liquipedia/Team__Falcons.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Team_Falcons",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "The MongolZ",
+    "file": "corpus/liquipedia/The__MongolZ.wikitext",
+    "url": "https://liquipedia.net/counterstrike/The_MongolZ",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "FUT Esports",
+    "file": "corpus/liquipedia/FUT__Esports.wikitext",
+    "url": "https://liquipedia.net/counterstrike/FUT_Esports",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "G2 Esports",
+    "file": "corpus/liquipedia/G2__Esports.wikitext",
+    "url": "https://liquipedia.net/counterstrike/G2_Esports",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "Nemiga Gaming",
+    "file": "corpus/liquipedia/Nemiga__Gaming.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Nemiga_Gaming",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "1w Team",
+    "file": "corpus/liquipedia/1w__Team.wikitext",
+    "url": "https://liquipedia.net/counterstrike/1w_Team",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "Ninjas in Pyjamas",
+    "file": "corpus/liquipedia/Ninjas__in__Pyjamas.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Ninjas_in_Pyjamas",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "PARIVISION",
+    "file": "corpus/liquipedia/PARIVISION.wikitext",
+    "url": "https://liquipedia.net/counterstrike/PARIVISION",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "Legacy",
+    "file": "corpus/liquipedia/Legacy.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Legacy",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "Astralis",
+    "file": "corpus/liquipedia/Astralis.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Astralis",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "100 Thieves",
+    "file": "corpus/liquipedia/100__Thieves.wikitext",
+    "url": "https://liquipedia.net/counterstrike/100_Thieves",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "Team Liquid",
+    "file": "corpus/liquipedia/Team__Liquid.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Team_Liquid",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "BIG",
+    "file": "corpus/liquipedia/BIG.wikitext",
+    "url": "https://liquipedia.net/counterstrike/BIG",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "MIBR",
+    "file": "corpus/liquipedia/MIBR.wikitext",
+    "url": "https://liquipedia.net/counterstrike/MIBR",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "Fnatic",
+    "file": "corpus/liquipedia/Fnatic.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Fnatic",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "B8",
+    "file": "corpus/liquipedia/B8.wikitext",
+    "url": "https://liquipedia.net/counterstrike/B8",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "HEROIC",
+    "file": "corpus/liquipedia/HEROIC.wikitext",
+    "url": "https://liquipedia.net/counterstrike/HEROIC",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "FlyQuest",
+    "file": "corpus/liquipedia/FlyQuest.wikitext",
+    "url": "https://liquipedia.net/counterstrike/FlyQuest",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "Eternal Fire",
+    "file": "corpus/liquipedia/Eternal__Fire.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Eternal_Fire",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "HOTU",
+    "file": "corpus/liquipedia/HOTU.wikitext",
+    "url": "https://liquipedia.net/counterstrike/HOTU",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "M80",
+    "file": "corpus/liquipedia/M80.wikitext",
+    "url": "https://liquipedia.net/counterstrike/M80",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "SINNERS Esports",
+    "file": "corpus/liquipedia/SINNERS__Esports.wikitext",
+    "url": "https://liquipedia.net/counterstrike/SINNERS_Esports",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "Luminosity Gaming",
+    "file": "corpus/liquipedia/Luminosity__Gaming.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Luminosity_Gaming",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "FaZe Clan",
+    "file": "corpus/liquipedia/FaZe__Clan.wikitext",
+    "url": "https://liquipedia.net/counterstrike/FaZe_Clan",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "Virtus.pro",
+    "file": "corpus/liquipedia/Virtus.pro.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Virtus.pro",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "DENDELE CS",
+    "file": "corpus/liquipedia/DENDELE__CS.wikitext",
+    "url": "https://liquipedia.net/counterstrike/DENDELE_CS",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "Sangal Esports",
+    "file": "corpus/liquipedia/Sangal__Esports.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Sangal_Esports",
+    "fetched_at": "2026-12-09T21:31:08.121181+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "DreamHack/2013/Winter",
+    "file": "corpus/liquipedia/DreamHack__2013__Winter.wikitext",
+    "url": "https://liquipedia.net/counterstrike/DreamHack/2013/Winter",
+    "fetched_at": "2026-12-10T00:40:00+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "DreamHack/2014/Winter",
+    "file": "corpus/liquipedia/DreamHack__2014__Winter.wikitext",
+    "url": "https://liquipedia.net/counterstrike/DreamHack/2014/Winter",
+    "fetched_at": "2026-12-10T00:40:00+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "ESL/One/2014/Cologne",
+    "file": "corpus/liquipedia/ESL__One__2014__Cologne.wikitext",
+    "url": "https://liquipedia.net/counterstrike/ESL/One/2014/Cologne",
+    "fetched_at": "2026-12-10T00:40:00+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "ESL/One/2015/Cologne",
+    "file": "corpus/liquipedia/ESL__One__2015__Cologne.wikitext",
+    "url": "https://liquipedia.net/counterstrike/ESL/One/2015/Cologne",
+    "fetched_at": "2026-12-10T00:40:00+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "Team Spirit",
+    "file": "corpus/liquipedia/Team__Spirit.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Team_Spirit",
+    "fetched_at": "2026-12-10T00:40:00+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "Aurora Gaming",
+    "file": "corpus/liquipedia/Aurora__Gaming.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Aurora_Gaming",
+    "fetched_at": "2026-12-10T00:40:00+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "BLAST/Major/2023/Paris",
+    "file": "corpus/liquipedia/BLAST__Major__2023__Paris.wikitext",
+    "url": "https://liquipedia.net/counterstrike/BLAST/Major/2023/Paris",
+    "fetched_at": "2026-12-10T00:45:00+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "Perfect World/Major/2024/Shanghai",
+    "file": "corpus/liquipedia/Perfect__World__Major__2024__Shanghai.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Perfect_World/Major/2024/Shanghai",
+    "fetched_at": "2026-12-10T00:45:00+00:00"
+  },
+  {
+    "kind": "major",
+    "title": "Intel Extreme Masters/Season XIII/World Championship",
+    "file": "corpus/liquipedia/Intel__Extreme__Masters__Season__XIII__World__Championship.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Intel_Extreme_Masters/Season_XIII/World_Championship",
+    "fetched_at": "2026-12-10T00:50:00+00:00"
+  },
+  {
+    "kind": "team",
+    "title": "Imperial",
+    "file": "corpus/liquipedia/Imperial.wikitext",
+    "url": "https://liquipedia.net/counterstrike/Imperial",
+    "fetched_at": "2026-12-10T01:00:00+00:00"
+  }
+]

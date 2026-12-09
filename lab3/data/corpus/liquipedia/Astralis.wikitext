@@ -1,0 +1,550 @@
+{{Liquipedia links/Astralis}}{{for|the Finnish ''CS'' team|astralis (Finnish team)}}
+{{Tabs static
+|name1={{Team|astralis}}
+|name2={{Team|astralis talent}}
+|name3={{Team|astralis female}}
+|This=1
+}}
+{{Tabs static
+|name1=Overview|link1=Astralis
+|name2=Results|link2=Astralis/Results
+|name3=Matches|link3=Astralis/Matches
+}}
+{{Infobox team
+|name=Astralis
+|image=Astralis 2020 full allmode.png
+|location=Denmark
+|region=eu
+|founders={{Flag|dk}} Frederik Byskov<br>{{Flag|dk}} Jakob L. Kristensen<br>{{Flag|dk}} [[wikipedia:Nikolaj Nyholm|Nikolaj Nyholm]]
+|ceo={{Flag|dk}} [[calc]]
+|manager=
+|igl={{Flag|pl}} [[siuhy]]
+|coaches={{Flag|pl}} [[NEO]]<br>{{Flag|uk}} [[MiGHTYMAX]]
+|analysts=
+|csgo=y
+|cs2=y
+|website=https://astralis.gg/
+|twitter=AstralisCS
+|facebook=astralisgg
+|instagram=astralis
+|youtube=astralisgg
+|twitch=astralis
+|weibo=7786770943
+|faceit=e87a98c8-0411-4ee5-825a-701078f402dc
+|privsteam=AstralisGroup
+|created={{Org}}: 2016-01-18<br>{{CSGO}}: 2016-01-18
+}}
+
+
+'''Astralis''' is a [[:Category:Denmark|Danish]] professional esports organization founded in January 2016. Astralis are one of the most successful organizations in the history of ''Counter-Strike'' with 4 [[Majors]] and a record 406 consecutive days at #1 on [[HLTV]]'s team ranking from April 2018 to June 2019.
+
+It was partially owned by players of the former Danish [[Team SoloMid]]/[[? (Danish team)|Team Questionmark]] lineup. The rights to the '''Astralis''' name were obtained from the original founders of the [[astralis (Finnish team)|Finnish ''Counter-Strike'' team]]. <ref name="AST 2016">{{cite web|url=https://web.archive.org/web/20190926211128/http://astralis.gg/tqm-becomes-astralis|date=2016-01-18|archiveurl=http://archive.is/uc4uB|archivedate=2020-01-27|title=Team Questionmark becomes Astralis|publisher='''Astralis'''}}</ref>
+
+==History==
+{{See also|Astralis/History|l1=History of Astralis}}
+
+===Timeline===
+{{Tabs dynamic
+|name1=2016
+|name2=2017
+|name3=2018
+|name4=2019
+|name5=2020
+|name6=2021
+|name7=2022
+|name8=2023
+|name9=2024
+|name10=2025
+|name11=2026
+|This=11
+
+|content1=
+*January 18th - [[? (Danish team)|Team Questionmark]] become '''Astralis'''. <ref name="AST 2016"/>
+*May 19th - '''Astralis''' and [[Team Dignitas]] trade [[cajunb]] for [[Kjaerbye]]. <ref name="+Kjaerbye">{{cite web|url=https://www.hltv.org/n/17826|title=Astralis replace cajunb with Kjaerbye|date=2016-05-19|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>
+*October 11th - '''Astralis''' bench [[karrigan]]. <ref name="karrigan bench">{{cite web|url=https://twitter.com/AstralisCS/status/785849270838652929|date=2016-10-11|title=@karriganCSGO has been benched by our coach @CSzonic|author='''Astralis'''}}</ref>
+*October 19th - [[karrigan]] is acquired by [[FaZe Clan]]. <ref name="-karrigan">{{cite web|url=https://www.hltv.org/n/18994|date=2016-10-19|title=karrigan joins FaZe|author=[[Professeur]]|publisher=[[HLTV]]}}</ref>
+*October 24th - '''Astralis''' sign [[gla1ve]]. <ref name="+gla1ve">{{cite web|url=https://www.hltv.org/n/19029|title=gla1ve joins Astralis|date=2016-10-24|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+
+|content2=
+*January 29th - '''Astralis''' win the [[ELEAGUE/2017/Major|ELEAGUE Major]] in Atlanta, defeating [[Virtus.pro]] 2-1 in the grand final.
+*November 22nd - [[dev1ce]] goes on medical leave. <ref name="dev1ce sick">{{cite web|url=https://www.hltv.org/n/22087|title=device on medical leave, dennis and Pimp to stand in|date=2017-11-22|author=[[Professeur]]|publisher=[[HLTV]]}}</ref>
+
+|content3=
+*January 11th - [[dev1ce]] returns to the active roster. <ref name="dev1ce back">{{cite web|url=https://twitter.com/astralisgg/status/951394206056091648|title=He’s back|date=2018-01-11|author='''Astralis'''}}</ref>
+*February 2nd - [[Kjaerbye]] departs for [[North]]. <ref name="-Kjaerbye">{{cite web|url=https://www.hltv.org/n/22681|date=2018-02-02|title=Kjaerbye confirms North move|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*February 7th - '''Astralis''' sign [[Magisk]]. <ref name="+Magisk">{{cite web|url=http://astralis.gg/astralis-sign-magisk|date=2018-02-07|title=Astralis sign Magisk|publisher='''Astralis'''}}</ref>
+*April 23rd - [[zonic]] signs a two-year contract extension with '''Astralis''', keeping him tied to the organization until the end of 2020. <ref name="zonic contract 2018">{{cite web|url=https://www.hltv.org/news/23391/zonic-extends-contract-with-astralis|date=2018-04-23|title=zonic extends contract with Astralis|author=[[Professeur]]|publisher=[[HLTV]]}}</ref>
+*September 23rd - '''Astralis''' win the [[FACEIT/2018/Major|FACEIT Major]] in London, defeating [[Natus Vincere]] 2-0 in the grand final.
+
+|content4=
+*March 3rd - '''Astralis''' win the [[Intel_Extreme_Masters/Season_XIII/World_Championship|IEM Major]] in Katowice, defeating [[ENCE]] 2-0 in the grand final.
+*September 8th - '''Astralis''' win the [[StarLadder/2019/Major|StarLadder Major]] in Berlin, defeating [[AVANGAR]] 2-0 in the grand final.
+
+|content5=
+*May 11th - '''Astralis''' sign [[JUGi]]. <ref name="+JUGi">{{cite web|url=https://www.astralis.gg/news/astralis-sign-jakob-jugi-hansen|title=Astralis sign Jakob "JUGi" Hansen|date=2020-05-11|publisher='''Astralis'''}}</ref>
+*May 19th - [[gla1ve]] is placed on medical leave. <ref name="gla1ve sick">{{cite web|url=https://www.astralis.gg/news/astralis-jugi-will-debut-gla1ve-on-sick-leave|title=Astralis: JUGi will debut - gla1ve on medical leave|date=2020-05-19|publisher='''Astralis'''}}</ref>
+*May 28th - [[Xyp9x]] steps down from the active lineup and goes on leave. <ref name="Xyp inactive">{{cite web|url=https://www.astralis.gg/news/andreas-xyp9x-hojsleth-on-leave|title=Andreas “Xyp9x” Højsleth on leave|date=2020-05-28|publisher='''Astralis'''}}</ref>
+*July 1st - '''Astralis''' sign [[es3tag]] after his contract with [[Heroic]] comes to an end. <ref name="+es3tag">{{cite web|url=https://www.astralis.gg/news/it-s-official-es3tag-in-the-house|title=It's official: es3tag in the house|publisher='''Astralis'''|date=2020-07-01}}</ref>
+*July 31st - '''Astralis''' release [[JUGi]] and acquire [[Bubzkji]] from [[MAD Lions]]. <ref name="+Bubzkji">{{cite web|url=https://www.astralisgroup.net/news/roster-change-lucas-bubzkji-andersen-replace-jakob-jugi-hansen|title=Roster change: Lucas "Bubzkji" Andersen replaces Jakob “JUGi” Hansen|publisher='''Astralis'''|date=2020-07-31}}</ref>
+*September 3rd - [[gla1ve]] returns to the active roster. <ref name="gla1ve back">{{cite web|url=https://www.astralis.gg/post/gla1ve-is-back-for-pro-league|title=Gla1ve Returns, Ready For Tournaments|publisher='''Astralis'''|date=2020-09-03}}</ref>
+*October 5th - [[Xyp9x]] returns to the active roster. <ref name="Xyp back">{{cite web|url=https://twitter.com/MagiskCS/status/1313139464567431170|title=@Xyp9x are back in practice and I love it|author=[[Magisk]]|date=2020-10-05}}</ref>
+*October 25th - [[es3tag]] is acquired by [[Cloud9]]. <ref name="-es3tag">{{cite web|url=https://astralis.gg/post/historic-transfer-astralis-to-sell-es3tag-to-cloud9|title=Historic transfer: Astralis to sell 'es3tag' to Cloud9|publisher='''Astralis'''|date=2020-10-15}}</ref><ref name="-es3tag C9">{{cite web|url=https://twitter.com/HenryGcsgo/status/1316734366379278336|title=The Colossus plucks the brightest star from the Danish night sky to complete a line-up with true astronomical power|date=2020-10-15|author=[[HenryG]]}}</ref>
+*November 12th - '''Astralis''' sign [[VNG]] as assistant coach. <ref name="VNG">{{cite web|url=https://astralis.gg/post/astralis-launches-new-talent-development-initiative|date=2020-11-12|title=Astralis Launches New Talent Development Initiative|publisher='''Astralis'''}}</ref>
+
+|content6=
+*April 23rd - [[dev1ce]] is acquired by [[Ninjas in Pyjamas]]. <ref name="-dev1ce">{{cite web|url=https://astralis.gg/post/astralis-nicolai-dev1ce-reedtz-in-transfer-to-nip|date=2021-04-23|title=Astralis: Nicolai “dev1ce” Reedtz In Transfer To NiP|publisher='''Astralis'''}}</ref><ref name="-dev1ce NIP">{{cite web|url=https://nip.gl/pages/dev|title=NIP dev1ce|date=2021-04-23|publisher=[[Ninjas in Pyjamas]]}}</ref>
+*July 23rd - [[gla1ve]] signs a three-year contract extension with '''Astralis''', keeping him tied to the organization until summer 2024. <ref name="gla1ve contract">{{cite web|url=https://astralis.gg/post/astralis-extends-with-in-game-leader-gla1ve|date=2021-07-23|title=Astralis Extends With In-Game Leader gla1ve|publisher='''Astralis'''}}</ref>
+*August 1st - '''Astralis''' acquire [[Lucky (Danish player)|Lucky]] from [[Tricked Esport]]. <ref name="+Lucky">{{cite web|url=https://www.hltv.org/news/32101/astralis-reestablish-extended-roster-with-lucky-signing|date=2021-07-26|title=Astralis reestablish extended roster with Lucky signing|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>
+*October 18th - [[Xyp9x]] signs a four-year contract extension with '''Astralis''', keeping him tied to the organization until 2025. <ref name="Xyp9x contract">{{cite web|url=https://www.astralis.gg/post/astralis-extends-with-four-time-major-winner|date=2021-10-18|title=4 more years for the Clutch Minister|publisher='''Astralis'''}}</ref>
+*November 4th - '''Astralis''' bench [[dupreeh]], [[Magisk]], and [[zonic]] ahead of the expiration of their contracts. [[k0nfig]], [[blameF]], and [[ave]] are signed as their replacements. <ref name="November 2021">{{cite web|url=https://www.astralis.gg/post/astralis-signs-k0nfig-blamef-and-adds-ave-as-new-head-coach|date=2021-11-04|title=Astralis signs k0nfig, blameF and adds ave as new Head Coach|publisher='''Astralis'''}}</ref>
+*November 22nd - '''Astralis''' sign [[LOMME]] as their analyst. <ref name="+LOMME analyst">{{cite web|url=https://www.astralis.gg/post/astralis-signs-analyst-lomme-to-counter-strike-team|date=2021-11-22|title=Astralis Signs Analyst ‘LOMME’ to Counter-Strike Team|publisher='''Astralis'''}}</ref>
+*December 29th - '''Astralis''' part ways with [[dupreeh]], [[Magisk]], and [[zonic]]. <ref name="Trio departs">{{cite web|url=https://twitter.com/AstralisCS/status/1476191280564563972|date=2021-12-29|title=Today, we bid farewell to three Astralis legends|author='''Astralis'''}}</ref>
+
+|content7=
+*January 3rd - '''Astralis''' part ways with [[VNG]]. <ref name="-VNG">{{cite web|url=https://www.astralis.gg/post/martin-trace-heldt-new-coach-for-cs-talent|date=2022-01-03|title=Martin "trace" Heldt new Coach for CS Talent|publisher='''Astralis'''}}</ref>
+*January 31st - '''Astralis''' terminate [[Bubzkji]]'s contract by mutual agreement. <ref name="-Bubzkji">{{cite web|url=https://www.astralis.gg/post/astralis-and-bubzkji-agrees-to-terminate-contract|date=2022-01-31|title=Astralis and Bubzkji Agree To Terminate Contract|publisher='''Astralis'''}}</ref>
+*February 22nd - '''Astralis''' bench [[Lucky (Danish player)|Lucky]] and sign [[farlig]]. <ref name="+farlig">{{cite web|url=https://www.astralis.gg/post/astralis-sign-farlig|date=2022-02-22|title=Astralis sign “farlig”|publisher='''Astralis'''}}</ref>
+*March 4th - '''Astralis''' promote [[trace]] from [[Astralis Talent]] as coach, [[ave]] is moved to an assistant coach position. <ref name="+trace">{{cite web|url=https://www.astralis.gg/post/astralis-prepares-major-qualification-promotes-talent-coach|date=2022-03-04|title=Astralis prepares Major Qualification: Promotes talent coach|publisher='''Astralis'''}}</ref>
+*May 2nd - '''Astralis''' part ways with [[ave]] while [[trace]] assumes the coaching role on a permanent basis. <ref name="+trace -ave">{{cite web|url=https://www.astralis.gg/post/trace-stays-as-coach-for-main-team-moodii-joins-as-new-coach-for-astralis-talent|date=2022-05-02|title=trace Stays As Coach For Main Team, MOODII Joins As New Coach For Astralis Talent|publisher='''Astralis'''}}</ref>
+*October 10th - '''Astralis''' terminate [[k0nfig]]'s contract by mutual agreement. <ref name="-k0nfig">{{cite web|url=https://www.astralis.gg/post/astralis-and-kristian-k0nfig-terminate-contract|date=2022-10-10|title=Astralis and Kristian "k0nfig" terminate contract|publisher='''Astralis'''}}</ref>
+*October 12th - '''Astralis''' bench [[trace]] and promote [[casle]] from [[Astralis Talent]] as interim coach. <ref name="trace bench">{{cite web|url=https://www.astralis.gg/post/changes-in-the-cs-go-organization-more-to-come|date=2022-10-12|title=Changes in the CS:GO organization – more to come|publisher='''Astralis'''}}</ref>
+*October 27th - '''Astralis''' bench [[farlig]] and reacquire [[dev1ce]] from [[Ninjas in Pyjamas]]. <ref name="-farlig +dev1ce">{{cite web|url=https://www.astralis.gg/post/hes-coming-home|date=2022-10-27|title=He’s coming home: Return of dev1ce|publisher='''Astralis'''}}</ref>
+*December 20th - '''Astralis''' part ways with [[LOMME]] and appoint [[casle]] as head coach on a permanent basis. <ref name="-LOMME +casle perm">{{cite web|url=https://www.astralis.gg/post/peter-casle-ardenskjold-appointed-as-coach|date=2022-12-20|title=Peter "casle" Ardenskjold appointed as Main Team Coach|publisher='''Astralis'''}}</ref>
+*December 22nd - '''Astralis''' acquire [[Buzz]] from [[MASONIC]]. <ref name="+Buzz">{{cite web|url=https://www.astralis.gg/post/astralis-sign-buzz-2023-roster-ready|date=2022-12-20|title=Astralis sign Buzz – 2023 roster ready |publisher='''Astralis'''}}</ref>
+
+|content8=
+*January 5th - '''Astralis''' sign [[HUNDEN]] as Head Analyst. <ref name="+HUNDEN">{{cite web|url=https://www.astralis.gg/post/astralis-sign-nicolai-hunden-petersen|date=2023-01-05|title=Strengthens the analysis work: Astralis sign Nicolai "HUNDEN" Petersen|publisher='''Astralis'''}}</ref>
+*January 21st - '''Astralis''' part ways with [[trace]]. <ref name="-trace">{{cite web|url=https://twitter.com/tracecsgo1/status/1616910560964259840|date=2023-01-21|title=Free agent|author=[[trace]]}}</ref>
+*March 13th - [[farlig]] is acquired by [[Copenhagen Flames]]. <ref name="-farlig">{{cite web|url=https://copenhagenflames.com/welcome-back-farlig/|title=Welcome Back Farlig|date=2023-03-13|publisher=[[Copenhagen Flames]]}}</ref>
+*April 17th - '''Astralis''' promote [[Altekz]] from the [[Astralis Talent|academy team]]. <ref name="+Altekz">{{cite web|url=https://twitter.com/AstralisCS/status/1647887891090010112|date=2023-04-17|title=Team update|author='''Astralis'''}}</ref>
+*April 18th - '''Astralis''' announce [[Xyp9x]] will be playing with the [[Astralis Talent|academy team]] while still being a part of the main lineup. <ref name="Xyp9x Acad">{{cite web|url=https://www.astralis.gg/post/altekz-and-xyp9x-to-switch-roles-in-the-upcoming-matches|date=2023-04-18|title=Altekz and Xyp9x to switch roles in the upcoming matches|publisher='''Astralis'''}}</ref>
+*June 21st - '''Astralis''' part ways with [[Kasper Hvidt]] and terminate [[HUNDEN]]'s contract. <ref name="-Kasper Hvidt -HUNDEN">{{cite web|url=https://www.astralis.gg/post/after-more-than-6-years-astralis-and-kasper-hvidt-go-their-separate-ways|date=2023-06-21|title=After more than 6 years: Astralis and Kasper Hvidt go their separate ways|publisher='''Astralis'''}}</ref>
+*June 22nd - '''Astralis''' bench [[Xyp9x]] and [[gla1ve]], move [[Altekz]] back to [[Astralis Talent]], acquire [[Staehr]] from [[Sprout]], sign [[b0RUP]] and promote [[R0nic]] from the academy as the team's assistant coach. <ref name="rebuild23">{{cite web|url=https://www.astralis.gg/post/astralis-brings-in-staehr-and-b0rup-gla1ve-and-xyp9x-benched|title=Astralis brings in Staehr and b0RUP – gla1ve and Xyp9x benched|date=2023-06-22|publisher='''Astralis'''}}</ref>
+* September 21st - [[blameF]] signs a two-year contract extension with '''Astralis''', keeping him tied to the organization until the end of 2025. <ref name="blameF contract">{{cite web|url=https://www.astralis.gg/post/astralis-extends-with-the-team-captain|date=2023-09-21|title=Astralis Counter-Strike extends with the team captain|publisher='''Astralis'''}}</ref>
+* October 13th - [[dev1ce]] signs a contract extension with '''Astralis''', keeping him tied to the organization until the end of 2026. <ref>{{cite web|url=https://www.astralis.gg/post/astralis-and-reaffirm-the-joint-commitment-and-extend-contract|date=2023-10-13|title=Astralis and dev1ce reaffirm the joint commitment and extend contract|publisher='''Astralis'''}}</ref>
+* November 22nd - [[gla1ve]] is acquired by an undisclosed organization, later revealed to be [[ENCE]]. <ref name="-gla1ve">{{cite web|url=https://www.astralis.gg/post/thank-you-lukas|title=Thank you, Lukas!|date=2023-11-22|publisher='''Astralis'''}}</ref>
+* November 24th - '''Astralis''' bench [[Buzz]] and [[b0RUP]] while acquiring [[stavn]] and [[jabbi]] from [[Heroic]] as their replacements. <ref name="-b0RUP Buzz +jabbi stavn">{{cite web|url=https://www.astralis.gg/post/astralis-sign-danish-star-players-jabbi-and-stavn|title=Astralis sign Danish star players "jabbi" and "stavn"|date=2023-11-24|publisher='''Astralis'''}}</ref>
+* December 20th - '''Astralis''' part ways with [[casle]]. <ref name="-casle">{{cite web|url=https://www.astralis.gg/post/farewell-to-peter-casle-ardenskjold|title=Farewell to Peter "casle" Ardenskjold|date=2023-12-20|publisher='''Astralis'''}}</ref>
+* December 31st - '''Astralis''' release [[b0RUP]] upon the expiration of his contract. <ref name="-b0rup">{{cite web|url=https://twitter.com/b0RUPCS/status/1728040267628896260|title=With that being said i've been allowed to search for a new opportunity where i can grow as a person and as a player|date=2023-11-24|author=[[b0RUP]]}}</ref>
+
+|content9=
+*January 23rd - '''Astralis''' promote [[R0nic]] to act as the team's interim coach. <ref name="+ruggah">{{cite web|url=https://www.astralis.gg/post/astralis-sign-ruggah-as-new-head-coach|title=Astralis sign "ruggah" as new head coach|date=2024-01-23|publisher='''Astralis'''}}</ref>
+*February 28th - '''Astralis''' bench [[blameF]] and release [[R0nic]]. <ref name="blameF benched">{{cite web|url=https://www.astralis.gg/post/astralis-benches-in-game-leader|title=Astralis benches In-game Leader|date=2024-02-28|publisher='''Astralis'''}}</ref><ref name="-R0nic +ruggah2">{{cite web|url=https://www.astralis.gg/post/astralis-brings-in-ruggah|title=Astralis brings in “ruggah”|date=2024-02-28|publisher='''Astralis'''}}</ref>
+*March 1st - '''Astralis''' acquire [[br0]] and [[ruggah]] from [[Monte]] and [[OG]], respectively, the latter as coach. <ref name="+br0">{{cite web|url=https://www.astralis.gg/post/the-homecoming-of-br0-dev1ce-takes-over-as-igl|title=The homecoming of “br0”, dev1ce takes over as IGL|date=2024-02-29|publisher='''Astralis'''}}</ref><ref name="-R0nic +ruggah2"/>
+*March 11th - '''Astralis''' release [[Xyp9x]]. <ref name="-Xyp9x">{{cite web|url=https://www.astralis.gg/post/thank-you-xyp9x|title=Thank you, Xyp9x|date=2024-03-11|publisher='''Astralis'''}}</ref>
+*May 1st - [[Buzz]] is acquired by [[Entropiq]]. <ref name="-Buzz">{{cite web|url=https://www.entropiq.gg/blog/cs2-we-are-stepping-up-our-game/|title=CS2: We are stepping up our game|date=2024-05-01|publisher=[[Entropiq]]}}</ref>
+*May 14th - [[blameF]] is acquired by [[Fnatic]]. <ref name="-blameF">{{cite web|url=https://www.astralis.gg/post/benjamin-blamef-sold-to-fnatic|title=Benjamin "blameF" sold to FNATIC|date=2024-05-14|publisher='''Astralis'''}}</ref>
+*September 4th - '''Astralis''' promote [[alexsomfan]] from the [[Astralis Talent|academy team]] as their new assistant coach. <ref name="+alexsomfan">{{cite web|url=https://www.astralis.gg/post/astralis-welcomes-new-assistant-coach-to-main-team|title=Astralis Welcomes New Assistant Coach to Main Team|date=2024-09-04|publisher='''Astralis'''|author=[[Anders Fuder]]}}</ref>
+*September 17th - '''Astralis''' bench [[br0]] and acquire [[cadiaN]] from [[Team Liquid]] as their new in-game leader. <ref name="+cadian">{{cite web|url=https://www.astralis.gg/post/astralis-sign-star-player-cadian-as-new-igl|title=Astralis Sign Star Player cadiaN as New IGL|date=2024-09-17|publisher='''Astralis'''|author=[[Anders Fuder]]}}</ref>
+*December 9th - '''Astralis''' release [[br0]]. <ref name="-br0">{{cite web|url=https://www.astralis.gg/post/dev1ce-is-back-and-ready-for-2025|title=dev1ce is back and ready for 2025|date=2024-12-09|publisher='''Astralis'''}}</ref>
+
+|content10=
+*March 18th - [[Staehr]] signs a contract extension with '''Astralis''', keeping him tied to the organization until 2027. <ref>{{cite web|url=https://x.com/AstralisCS/status/1901921542910431741|title=@StaehrCS extends until 2027|date=2025-03-18|author='''Astralis'''}}</ref>
+*April 22nd - '''Astralis''' bench [[cadiaN]] and part ways with [[Kasper Straube]]. <ref name="cadian bench">{{cite web|url=https://x.com/astraliscs/status/1914680624562000074|title=Thank you Casper “cadiaN” Møller and Kasper Straube|date=2025-04-22|author='''Astralis'''}}</ref>
+*May 2nd - '''Astralis''' part ways with [[alexsomfan]]. <ref name="-alexsomfan">{{cite web|url=https://x.com/alexsomfar/status/1918353035106959413|title=After mutual agreement with @AstralisCS, I’ve decided to move on and explore new opportunities|date=2025-05-02|author=[[alexsomfan]]}}</ref>
+*June 18th - '''Astralis''' sign [[HooXi]]. <ref name="+hooxi">{{cite web|url=https://x.com/astraliscs/status/1935246104074871055|title=Welcome @HooXiCSGO|date=2025-06-18|author='''Astralis'''}}</ref>
+*September 1st - [[stavn]] steps down from the active lineup, as a result '''Astralis''' acquire [[Magisk]] from [[Team Falcons]] as his replacement. <ref name="bench stavn">{{cite web|url=https://x.com/AstralisCS/status/1962441768013595010|title=Due to personal circumstances, Martin “stavn” Lund will be taking a break from the Astralis team|date=2025-09-01|author='''Astralis'''}}</ref><ref name="magisk back">{{cite web|url=https://x.com/AstralisCS/status/1962442397943546090|title=Astralis means a lot to me, so of course I’m happy to be able to help|date=2025-09-01|author='''Astralis'''}}</ref>
+*December 31st - '''Astralis''' part ways with [[Magisk]] upon the expiration of his contract while [[dev1ce]] is acquired by an undisclosed organization, later revealed to be [[100 Thieves]]. <ref name="-Magisk -dev1ce">{{cite web|url=https://www.astralis.gg/post/astralis-makes-changes-and-signals-a-new-international-direction|date=2025-12-28|title=Astralis makes changes and signals a new international direction|publisher='''Astralis'''}}</ref><ref name="100t dev1ce">{{cite web|url=https://x.com/100T_CS/status/2008599620931420556|date=2026-01-06|title=The King of Danish Counter Strike|author=[[100 Thieves]]}}</ref>
+
+|content11=
+*January 7th - '''Astralis''' release [[stavn]]. <ref name="-stavn">{{cite web|url=https://x.com/AstralisCS/status/2008937194254467422|title=Thank you, @stavnCS|date=2026-01-07|author='''Astralis'''}}</ref>
+*January 8th - '''Astralis''' acquire [[phzy]] and [[ryu (Lithuanian player)|ryu]] from [[9INE]] and [[Monte]], respectively. <ref name="+phzy +ryu">{{cite web|url=https://www.astralis.gg/post/astralis-announces-ryu-and-phzy|title=Astralis announces ryu and phzy|date=2026-01-08|publisher='''Astralis'''}}</ref>
+*March 25th - '''Astralis''' acquire [[MiGHTYMAX]] from [[Endpoint]] as their new assistant coach. <ref name="+MiGHTYMAX">{{cite web|url=https://x.com/astraliscs/status/2036820400487743565|title=The arrival of @MiGHTYMAXcs2|date=2026-03-25|author='''Astralis'''}}</ref>
+*June 15th - '''Astralis''' part ways with [[ruggah]]. <ref name="-ruggah">{{cite web|url=https://x.com/AstralisCS/status/2066520355636642295|title=A coach, a leader, a part of our story|date=2026-06-15|author='''Astralis'''}}</ref>
+*July 16th - '''Astralis''' sign [[NEO]] as the team's coach. <ref name="+coaches">{{cite web|url=https://www.astralis.gg/news/astralis-signs-neo-and-xirreth|title=Astralis Signs Neo and Xirreth|date=2026-06-16|publisher='''Astralis'''}}</ref>
+*October 9th - '''Astralis''' bench [[jabbi]] and [[HooXi]]. <ref name="jabbi HooXi bench">{{cite web|url=https://x.com/AstralisCS/status/2108616267393601943|title=Statement regarding our Counter-Strike roster|date=2026-10-09|author='''Astralis'''}}</ref>
+*October 13th - '''Astralis''' sign [[siuhy]] and acquire [[cmtry]] on loan from [[FUT Esports]]. <ref name="+siuhy +cmtry">{{cite web|url=https://x.com/AstralisCS/status/2110076802257330183|title=We would like to welcome @siuhycs & @cmtrycs to Astralis|date=2026-10-13|author='''Astralis'''}}</ref>
+*November 16th - '''Astralis''' part ways with [[jabbi]] upon the expiration of his contract. <ref name="-jabbi">{{cite web|url=https://x.com/AstralisCS/status/2122377631454683637|title=Thank you, @jabbiCS|date=2026-11-16|author='''Astralis'''}}</ref>
+*November 17th - [[cmtry]] returns to [[FUT Esports]]' bench following the expiration of his loan. <ref name="-cmtry">{{cite web|url=https://www.dust2.dk/nyheder/80011/cmtry-er-ude-af-astralis|title=cmtry er ude af Astralis|language={{Flag|dk}} Danish|trans_title=cmtry out of Astralis|date=2026-11-17|author=[[unclejakes]]|publisher=[[Dust2.dk]]}}</ref>
+}}
+
+==Player Roster==
+{{Tabs dynamic
+|name1={{GameNoLink/cs2}}&nbsp;CS2
+|name2={{GameNoLink/csgo}}&nbsp;CS:GO
+|content1=
+===Active===
+{{Squad|status=active
+|{{Person|flag=dk|id=Staehr|name=Victor Staehr|joindate=2023-06-22 <ref name="rebuild23"/>}}
+|{{Person|flag=se|id=phzy|name=Love Smidebrant|joindate=2026-01-08 <ref name="+phzy +ryu"/>}}
+|{{Person|flag=lt|id=ryu|link=ryu (Lithuanian player)|name=Gytis Glušauskas|joindate=2026-01-08 <ref name="+phzy +ryu"/>}}
+|{{Person|flag=pl|id=siuhy|igl=y|name=Kamil Szkaradek|joindate=2026-10-13 <ref name="+siuhy +cmtry"/>}}
+|{{Person|flag=pl|id=NEO|role=Coach|name=Filip Kubski|joindate=2026-07-16 <ref name="+coaches"/>}}
+}}
+
+===Inactive===
+{{Squad|status=inactive
+|{{Person|flag=dk|id=HooXi|igl=y|name=Rasmus Nielsen|joindate=2025-06-18 <ref name="+hooxi"/>|inactivedate=2026-10-09 <ref name="jabbi HooXi bench"/>}}
+}}
+
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=ua|id=cmtry|name=Mykyta Samolotov|role=Loan|team=fut|joindate=2026-10-13 <ref name="+siuhy +cmtry"/>|leavedate=2026-11-17 <ref name="-cmtry"/>|newteam=fut esports|newrole=Inactive}}
+|{{Person|flag=dk|id=jabbi|name=Jakob Nygaard|joindate=2023-11-24 <ref name="-b0RUP Buzz +jabbi stavn"/>|inactivedate=2026-10-09 <ref name="jabbi HooXi bench"/>|leavedate=2026-11-16 <ref name="-jabbi"/>|newteam=}}
+|{{Person|flag=dk|id=ruggah|role=Coach|name=Casper Due|joindate=2024-03-01 <ref name="-R0nic +ruggah2"/>|leavedate=2026-06-15 <ref name="-ruggah"/>|newteam=retired}}
+|{{Person|flag=dk|id=stavn|name=Martin Lund|joindate=2023-11-24 <ref name="-b0RUP Buzz +jabbi stavn"/>|inactivedate=2025-09-01 <ref name="bench stavn"/>|leavedate=2026-01-07 <ref name="-stavn"/>|newteam=nip}}
+|{{Person|flag=dk|id=dev1ce|name=Nicolai Reedtz|joindate=2022-10-27 <ref name="-farlig +dev1ce"/>|leavedate=2025-12-31 <ref name="-Magisk -dev1ce"/><ref name="100t dev1ce"/>|newteam=100 thieves}}
+|{{Person|flag=dk|id=Magisk|name=Emil Reif|joindate=2025-09-01 <ref name="magisk back"/>|leavedate=2025-12-31 <ref name="-Magisk -dev1ce"/>|newteam=bc.game}}
+|{{Person|flag=dk|id=cadiaN|name=Casper Møller|igl=y|joindate=2024-09-17 <ref name="+cadian"/>|inactivedate=2025-04-22 <ref name="cadian bench"/>|leavedate=2025-07-??|newteam=og}}
+|{{Person|flag=dk|id=br0|name=Alexander Bro|joindate=2024-03-01 <ref name="+br0"/>|inactivedate=2024-09-17 <ref name="+cadian"/>|leavedate=2024-12-09 <ref name="-br0"/>|newteam=nrg}}
+|{{Person|flag=dk|id=blameF|igl=y|name=Benjamin Bremer|joindate=2021-11-04 <ref name="November 2021"/>|inactivedate=2024-02-28 <ref name="blameF benched"/>|leavedate=2024-05-14 <ref name="-blameF"/>|newteam=fnatic}}
+|{{Person|flag=dk|id=Buzz|name=Christian Andersen|joindate=2022-12-22 <ref name="+Buzz"/>|inactivedate=2023-11-24 <ref name="-b0RUP Buzz +jabbi stavn"/>|leavedate=2024-05-01 <ref name="-Buzz"/>|newteam=entropiq}}
+|{{Person|flag=dk|id=Xyp9x|name=Andreas Højsleth|joindate={{abbr|2016-01-18|Was inactive from 2020-05-28 to 2020-10-05}} <ref name="AST 2016"/><ref name="Xyp inactive"/><ref name="Xyp back"/><ref name="Xyp9x Acad"/>|inactivedate=2023-06-22 <ref name="rebuild23"/>|leavedate=2024-03-11 <ref name="-Xyp9x"/>|newteam=mouz|newrole=Assistant Coach}}
+|{{Person|flag=dk|id=R0nic|name=Mathias Pinholt|role=Interim Coach|joindate=2024-01-23 <ref name="+ruggah"/>|leavedate=2024-02-28 <ref name="-R0nic +ruggah2"/>|newteam=gaimin gladiators |newrole=Assistant Coach/Analyst}}
+|{{Person|flag=dk|id=b0RUP|name=Johannes Borup|joindate=2023-06-22 <ref name="rebuild23"/>|inactivedate=2023-11-24 <ref name="-b0RUP Buzz +jabbi stavn"/>|leavedate=2023-12-31 <ref name="-b0rup"/>|newteam=sashi esport}}
+|{{Person|flag=dk|id=casle|role=Coach|name=Peter Ardenskjold|joindate=2022-12-20 <ref name="-LOMME +casle perm"/>|leavedate=2023-12-20 <ref name="-casle"/>|newteam=Gaimin Gladiators|newrole=Coach}}
+|{{Person|flag=dk|id=gla1ve|igl=y|name=Lukas Rossander|joindate={{abbr|2016-10-24|Was inactive from 2020-05-19 to 2020-09-03}} <ref name="+gla1ve"/><ref name="gla1ve sick"/><ref name="gla1ve back"/>|inactivedate=2023-06-22 <ref name="rebuild23"/>|leavedate=2023-11-22 <ref name="-gla1ve"/>|newteam=ence}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=vn|id=Anlelele|team=sashi|name=Anton Huynh|tournament={{LeagueIconSmall/custom|PGL Major Singapore 2026 icon lightmode.png|icondarkmode=PGL Major Singapore 2026 icon darkmode.png|link=PGL/2026/Singapore}} [[PGL/2026/Singapore|PGL Major Singapore 2026]]  <ref>{{cite web|url=https://x.com/AstralisCS/status/2119098475522539862|title=We’re happy to welcome @AnleleleCS to the lineup for this year’s Singapore Major|date=2026-11-07|author='''Astralis'''}}</ref>}}
+{{Stand-in|flag=dk|id=jabbi|team=astralis|name=Jakob Nygaard|for=cmtry|forname=Mykyta Samolotov|forflag=ua|tournament={{LeagueIconSmall/stake ranked}} [[Stake Ranked/Episode 5|Stake Ranked Episode 5]] <small>''(Day 2 onwards)''</small> <ref>{{cite web|url=https://www.hltv.org/n/45836|title=jabbi returns to Astralis for Stake Ranked to help salvage Major invite|date=2026-10-27|author=[[Nohte]]|publisher=[[HLTV]]}}</ref>}}
+{{Stand-in|flag=dk|id=ruggah|team=astralis|name=Casper Due|for=dev1ce|forname=Nicolai Reedtz|forflag=dk|tournament={{LeagueIconSmall/custom|PGL Masters Bucharest 2025 icon allmode.png|link=PGL/2025/Masters}} [[PGL/2025/Masters|PGL Masters Bucharest 2025]] <small>''(Day 5)''</small> <ref>{{cite web|url=https://x.com/AstralisCS/status/1983871191615164701|title=Due to unfortunate sickness on @dev1ce, our coach @casdueh will step in for today's game|date=2025-10-30|author='''Astralis'''}}</ref>}}
+{{Stand-in|flag=dk|id=HooXi|name=Rasmus Nielsen|tournament={{LeagueIconSmall/custom| PGL Astana 2025 icon allmode.png|link=PGL/2025/Astana}} [[PGL/2025/Astana|PGL Astana 2025]] <ref>{{cite web|url=https://x.com/astraliscs/status/1914680628697583778|title=Welcome Rasmus “HooXi” Nielsen|date=2025-04-22|author='''Astralis'''}}</ref>}}
+{{Stand-in|flag=dk|id=br0|team=astralis|name=Alexander Bro|for=dev1ce|forname=Nicolai Reedtz|forflag=dk|tournament={{LeagueIconSmall/custom|Perfect World Shanghai Major 2024 European RMR icon allmode.png|link=Perfect World/Major/2024/Shanghai/Europe B}} [[Perfect World/Major/2024/Shanghai/Europe B|Perfect World Shanghai Major 2024: European RMR B]] <ref>{{cite web|url=https://www.astralis.gg/post/dev1ce-to-miss-the-shanghai-major-rmr-br0-returns|title=dev1ce To Miss the Shanghai Major RMR, br0 returns|date=2024-11-14|publisher='''Astralis'''}}</ref>}}
+}}
+
+|content2=
+===Former===
+{{Squad|status=former|title=Former Players
+|{{Person|flag=dk|id=Altekz|name=Alexander Givskov|joindate=2023-04-17 <ref name="+Altekz"/>|leavedate=2023-06-22 <ref name="rebuild23"/>|newteam=Astralis Talent}}
+|{{Person|flag=dk|id=farlig|name=Asger Jensen|joindate=2022-02-22 <ref name="+farlig"/>|inactivedate=2022-10-27 <ref name="-farlig +dev1ce"/>|leavedate=2023-03-13 <ref name="-farlig"/>|newteam=cphf}}
+|{{Person|flag=dk|id=trace|role=Coach|name=Martin Heldt|joindate=2022-05-02 <ref name="+trace -ave"/>|inactivedate=2022-10-12 <ref name="trace bench"/>|leavedate=2023-01-21 <ref name="-trace"/>|newteam=into the breach|newrole=Coach}}
+|{{Person|flag=dk|id=casle|role=Interim Coach|name=Peter Ardenskjold|joindate=2022-10-12 <ref name="trace bench"/>|leavedate=2022-12-20 <ref name="-LOMME +casle perm"/>|newteam=astralis|newrole=Coach}}
+|{{Person|flag=dk|id=k0nfig|name=Kristian Wienecke|joindate=2021-11-04 <ref name="November 2021"/>|leavedate=2022-10-10 <ref name="-k0nfig"/>|newteam=nip}}
+|{{Person|flag=dk|id=Lucky|link=Lucky (Danish player)|name=Philip Ewald|joindate=2021-08-01 <ref name="+Lucky"/>|inactivedate=2022-02-22 <ref name="+farlig"/>|leavedate=2022-05-??|newteam=tricked}}
+|{{Person|flag=dk|id=trace|role=Interim Coach|name=Martin Heldt|joindate=2022-03-04 <ref name="+trace"/>|leavedate=2022-05-02 <ref name="+trace -ave"/>|newteam=astralis|newrole=Coach}}
+|{{Person|flag=dk|id=ave|role=Coach|name=Alexander Holdt|joindate=2021-11-04 <ref name="November 2021"/>|leavedate=2022-03-04 <ref name="+trace"/>|newteam=astralis|newrole=Assistant Coach}}
+|{{Person|flag=dk|id=Bubzkji|name=Lucas Andersen|joindate=2020-07-31 <ref name="+Bubzkji"/>|leavedate=2022-01-31 <ref name="-Bubzkji"/>|newteam=retired}}
+|{{Person|flag=dk|id=dupreeh|name=Peter Rasmussen|joindate=2016-01-18 <ref name="AST 2016"/>|inactivedate=2021-11-04 <ref name="November 2021"/>|leavedate=2021-12-29 <ref name="Trio departs"/>|newteam=VIT}}
+|{{Person|flag=dk|id=Magisk|name=Emil Reif|joindate=2018-02-07 <ref name="+Magisk"/> |inactivedate=2021-11-04 <ref name="November 2021"/>|leavedate=2021-12-29 <ref name="Trio departs"/>|newteam=VIT}}
+|{{Person|flag=dk|id=zonic|role=Coach|name=Danny Sørensen|joindate=2016-01-18 <ref name="AST 2016"/> |inactivedate=2021-11-04 <ref name="November 2021"/>|leavedate=2021-12-29 <ref name="Trio departs"/>|newteam=VIT|newrole=Coach}}
+|{{Person|flag=dk|id=dev1ce|name=Nicolai Reedtz|joindate={{abbr|2016-01-18|Was inactive from 2017-11-22 to 2018-01-11}} <ref name="AST 2016"/><ref name="dev1ce sick"/><ref name="dev1ce back"/>|leavedate=2021-04-23 <ref name="-dev1ce"/><ref name="-dev1ce NIP"/>|newteam=NIP}}
+|{{Person|flag=dk|id=es3tag|name=Patrick Hansen|joindate=2020-07-01 <ref name="+es3tag"/>|leavedate=2020-10-25 <ref name="-es3tag"/><ref name="-es3tag C9"/>|newteam=C9}}
+|{{Person|flag=dk|id=JUGi|name=Jakob Hansen|joindate=2020-05-11 <ref name="+JUGi"/>|leavedate=2020-07-31 <ref name="+Bubzkji"/>|newteam=South (Danish team)}}
+|{{Person|flag=dk|id=Kjaerbye|name=Markus Kjærbye|joindate=2016-05-19 <ref name="+Kjaerbye"/>|leavedate=2018-02-02 <ref name="-Kjaerbye"/>|newteam=North}}
+|{{Person|flag=dk|id=karrigan|igl=y|name=Finn Andersen|joindate=2016-01-18 <ref name="AST 2016"/>|inactivedate=2016-10-11 <ref name="karrigan bench"/>|leavedate=2016-10-19 <ref name="-karrigan"/>|newteam=FaZe}}
+|{{Person|flag=dk|id=cajunb|name=René Borg|joindate=2016-01-18 <ref name="AST 2016"/>|leavedate=2016-05-19 <ref name="+Kjaerbye"/>|newteam=DIG}}
+}}
+
+{{Stand-ins table|
+{{Stand-in|flag=dk|id=kristou|team=astt|name=Kristoffer Aamand|forflag=dk|for=dev1ce|forname=Nicolai Reedtz|tournament={{LeagueIconSmall/elisa}} [[Elisa/Masters/2022|Elisa Masters Espoo 2022]] <ref name="elisa">{{cite web|url=https://www.astralis.gg/post/astralis-promotes-kristou-for-elisa-masters|title=Astralis promotes “kristou” for Elisa Masters|date=2022-11-08|publisher='''Astralis'''}}</ref>}}
+{{Stand-in|flag=dk|id=MistR|team=astt|name=Mikkel Thomsen|tournament={{LeagueIconSmall/elisa}} [[Elisa/Masters/2022|Elisa Masters Espoo 2022]] <ref name="elisa"/><br>{{LeagueIconSmall/blast premier}} [[BLAST/Premier/2022/Fall/Showdown/Europe|BLAST Premier: Fall European Showdown 2022]] <ref>{{cite web|url=https://twitter.com/AstralisCS/status/1579456759215054849|title=Since MistR will be helping out on the main team for the BLAST Showdown|date=2022-10-10|author='''Astralis'''}}</ref>}}
+{{Stand-in|flag=dk|id=MistR|team=astt|name=Mikkel Thomsen|forflag=dk|for=k0nfig|forname=Kristian Wienecke|tournament={{LeagueIconSmall/intel extreme masters 2022}} [[Intel Extreme Masters/2022/Rio/Europe A|IEM Road to Rio: EU RMR A]] <ref>{{cite web|url=https://twitter.com/AstralisCS/status/1572148843889803267|title=As Kristian @k0nfig Wienecke has unfortunately suffered a complicated ankle fracture, our official reserve, Mikkel MistR Thomsen, will be included in the main roster|date=2022-09-20|author='''Astralis'''}}</ref>}}
+{{Stand-in|flag=dk|id=Snappi|team=TIGER|name=Marco Pfeiffer|forflag=dk|for=Xyp9x|forname=Andreas Højsleth|tournament={{LeagueIconSmall/dhm}} [[DreamHack/2020/Spring/Europe|DreamHack Masters Spring 2020: Europe]] <ref name="-Snappi">{{cite web|url=https://twitter.com/astralisgg/status/1270385843048497152|title=Thanks for your help @SnappiCSGO|date=2020-06-09|author='''Astralis'''}}</ref><br>{{LeagueIconSmall/blast premier}}[[BLAST/Premier/2020/Spring/Showdown/Europe|BLAST Premier: Spring 2020 European Showdown]] <ref name="-Snappi"/>}}
+{{Stand-in|flag=no|id=RUBINO|team=Team Dignitas orig|name=Ruben Villarroel|forflag=dk|for=dev1ce|forname=Nicolai Reedtz|tournament={{LeagueIconSmall/ecs orig}} [[Esports_Championship_Series/Season_4|ECS Season 4 - Finals]] <ref name="RUBINO stand">{{cite web|url=https://www.hltv.org/n/22158|title=Astralis to use RUBINO for ESL Pro League Finals|date=2017-11-30|author=[[Professeur]]|publisher=[[HLTV]]}}</ref><br>{{LeagueIconSmall/esl pro league 2016}} [[ESL/Pro_League/Season_6/Finals|ESL Pro League Season 6 - Finals]] <ref name="RUBINO stand"/>}}
+{{Stand-in|flag=se|id=dennis|team=GODSENT|name=Dennis Edman|forflag=dk|for=dev1ce|forname=Nicolai Reedtz|tournament={{LeagueIconSmall/blast}} [[BLAST/Pro_Series/2017/Copenhagen|BLAST Pro Series: Copenhagen 2017]] <ref name="dev1ce sick"/>}}
+{{Stand-in|flag=dk|id=Pimp|name=Jacob Winneche|forflag=dk|for=dev1ce|forname=Nicolai Reedtz|tournament={{LeagueIconSmall/ecs orig}} [[Esports_Championship_Series/Season_4/Europe|ECS Season 4 Europe]] <small>''(Week 7)''</small> <ref name="dev1ce sick"/>}}
+{{Stand-in|flag=dk|id=zonic|team=Astralis orig|name=Danny Sørensen|forflag=dk|for=dev1ce|forname=Nicolai Reedtz|tournament={{LeagueIconSmall/intel extreme masters orig}} [[IEM Oakland 2017]] <small>''(vs. [[NiP]])''</small> <ref>{{cite web|url=https://www.hltv.org/n/22021|date=2017-11-14|title=zonic to step in for Astralis in first IEM Oakland game|author=[[Professeur]]|publisher=[[HLTV]]}}</ref><br>{{LeagueIconSmall/esl pro league 2016}} [[ESL/Pro_League/Season_5/Europe|ESL Pro League Season 5]] <small>''(vs. [[VP]])''</small> <ref>{{cite web|url=https://dotesports.com/counter-strike/device-sits-out-esl-pro-league-games-medical-issue-5056|date=2017-03-08|title=Device sits out ESL Pro League matches due to medical issue|author=[[Sam Nordmark]]|publisher=[[Dot Esports]]}}</ref>}}
+{{Stand-in|flag=dk|id=NoTaN1dgl|name=Anton Pedersen|forflag=dk|for=karrigan|forname=Finn Andersen|tournament={{LeagueIconSmall/esl pro league 2016}} [[ESL_ESEA/Pro_League/Season/IV/Europe|ESL Pro League Season 4]] <small>''(Week 9)''</small> <ref>{{cite web|url=https://www.hltv.org/n/18924|date=2016-10-11|title=Astralis bench karrigan|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>}}
+{{Stand-in|flag=dk|id=zonic|team=Astralis orig|name=Danny Sørensen|forflag=dk|for=dupreeh|forname=Peter Rasmussen|tournament={{LeagueIconSmall/esl one 2016}} [[ESL/One/2016/Cologne|ESL One Cologne 2016]] <small>''(Group Decider & Playoffs)''</small> <ref>{{cite web|url=https://www.hltv.org/n/18221|date=2016-07-06|title=dupreeh to miss rest of major|author=[[BenjaCS]]|publisher=[[HLTV]]}}</ref>}}
+{{Stand-in|flag=dk|id=gla1ve|team=Team X (Danish team)|name=Lukas Rossander|forflag=dk|for=Kjaerbye|forname=Markus Kjærbye|tournament={{LeagueIconSmall/esl one 2016}} [[ESL/One/2016/Cologne|ESL One Cologne 2016]] <ref>{{cite web|url=https://www.hltv.org/n/17894|date=2016-05-26|title=Astralis to use gla1ve at major|author=[[Striker (Czech journalist)|Striker]]|publisher=[[HLTV]]}}</ref>}}
+{{Stand-in|flag=dk|id=zonic|team=Astralis orig|name=Danny Sørensen|forflag=dk|for=karrigan|forname=Finn Andersen|tournament={{LeagueIconSmall/eleague}} [[ELEAGUE/Season 1|ELEAGUE Season 1]] <small>''(vs. [[NRG]] & [[CLG]])''</small> <ref>{{cite web|url=https://www.hltv.org/n/17962|date=2016-06-06|title=zonic steps in for Astralis in ELEAGUE|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>}}
+}}
+}}
+
+==Organization==
+===Active===
+{{Squad|type=staff|status=active
+|{{Person|flag=dk|id=|name=Jakob Lund Kristensen|role=Co-Founder, {{abbr|CRO|Chief Revenue Officer}}|joindate=2019-08-??}}
+|{{Person|flag=dk|id=calc|name=Jonas Gundersen|role={{abbr|CEO|Chief Executive Officer}}|joindate=2025-09-10 <ref name="oct25 sale">{{cite web|url=https://www.astralis.gg/post/astralis-acquired-by-local-esports-investor-group-with-global-ambitions-|title=Astralis acquired by local esports investor group with global ambitions|date=2025-09-10|publisher='''Astralis'''}}</ref>}}
+|{{Person|flag=uk|id=MiGHTYMAX|name=Max Heath|role=Assistant Coach|joindate=2026-03-25 <ref name="+MiGHTYMAX"/>}}
+|{{Person|flag=pl|id=Xirreth|name=Urszula Klimczak|role=Performance Coach|joindate=2026-07-16 <ref name="+coaches"/>}}
+}}
+
+===Former===
+{{Squad|type=staff|status=former
+|{{Person|flag=dk|id=peekweit|manager=y|name=Villads Kieffer-Rasch|role=Head of Team Operations|joindate=2025-03-03 <ref name="peekweit team ops">{{cite web|url=https://x.com/AstralisCS/status/1896500573609881979|title=Villads Kieffer-Rasch changes title to Head of Team Operations for Astralis|date=2025-03-03|author='''Astralis'''}}</ref>|leavedate=2025-09-30 <ref>{{inside source|source=morxzas}}</ref>}}
+|{{Person|flag=dk|id=|name=Jakob Hansen|role=Interim {{abbr|CEO|Chief Executive Officer}}|joindate=2024-10-04 <ref name="ceo change"/>|leavedate=2025-09-10 <ref name="oct25 sale"/>}}
+|{{Person|flag=dk|id=nikolaj|link=wikipedia:Nikolaj Nyholm|name=Nikolaj Nyholm|role=Board Member|joindate=2024-10-04 <ref name="ceo change"/>|leavedate=2025-09-10 <ref name="oct25 sale"/>}}
+|{{Person|flag=dk|id=|name=Anders Hørsholt|role=Strategic Advisor|joindate=2024-01-09 <ref name="leadership changes"/>|leavedate=2025-09-10 <ref name="oct25 sale"/>}}
+|{{Person|flag=dk|id=B. S. Christiansen|link=wikipedia:B. S. Christiansen|name=Bjarne Slot Christiansen|role=Mental Coach|joindate=2022-12-28 <ref name="+PerfMental"/>|leavedate=2025-09-10 <ref name="oct25 sale"/>}}
+|{{Person|flag=dk|id=alexsomfan|name=Alexander Nielsen|role=Assistant Coach|joindate=2024-09-04 <ref name="+alexsomfan"/>|leavedate=2025-05-02 <ref name="-alexsomfan"/>|newteam=sashi esport|newrole=Assistant Coach}}
+|{{Person|flag=dk|id=p1vi|name=Kasper Straube|role=Sports Director|joindate=2023-07-07 <ref>{{cite web|url=https://www.astralis.gg/post/new-sports-director-takes-office-immediately|title=New Sports Director takes office immediately|date=2023-07-07|publisher='''Astralis'''}}</ref>|leavedate=2025-04-22 <ref name="cadian bench"/>}}
+|{{Person|flag=dk|id=peekweit|manager=y|name=Villads Kieffer-Rasch|role=Team Manager|joindate=2022-05-??|leavedate=2025-03-03 <ref name="peekweit team ops"/>|newteam=astralis|newrole=Head of Team Operations}}
+|{{Person|flag=dk|id=Jan Ø. Jørgensen|link=wikipedia:Jan Ø. Jørgensen|name=Jan Østergaard Jørgensen|role=Head of Performance|joindate=2023-07-05 <ref name="jan o head of perf">{{cite web|url=https://www.astralis.gg/post/jan-o-jorgensen-new-head-of-performance|date=2023-07-05|title=Jan Ø Jørgensen new Head of Performance|publisher='''Astralis'''}}</ref>|leavedate=2025-02-27 <ref>{{cite web|url=https://x.com/janojorgensen/status/1895085527474544928|title=Today marks the end of my Astralis journey|date=2025-02-27|author=[[wikipedia:Jan Ø. Jørgensen|Jan Ø. Jørgensen]]}}</ref>|newteam=}}
+|{{Person|flag=dk|id=nikolaj|link=wikipedia:Nikolaj Nyholm|name=Nikolaj Nyholm|role={{abbr|CEO|Chief Executive Officer}}|joindate=2024-01-09 <ref name="leadership changes>{{cite web|url=https://www.astralis.gg/post/changes-in-astralis-leadership|date=2024-01-09|title=Changes in Astralis Leadership|publisher='''Astralis'''}}</ref>|leavedate=2024-10-04 <ref name="ceo change">{{cite web|url=https://www.linkedin.com/posts/astralisorg_nikolaj-nyholm-has-stepped-down-from-the-activity-7247924267231678464-xC_L/?utm_source=share&utm_medium=member_desktop|title=Nikolaj Nyholm has stepped down from the role of CEO|author='''Astralis'''}}</ref>|newteam=astralis|newrole=Board Member}}
+|{{Person|flag=dk|id=|name=Jakob Hansen|role={{abbr|CFO|Chief Financial Officer}}|joindate=2019-10-??|leavedate=2024-10-04 <ref name="ceo change"/>|newteam=astralis|newrole=Interim {{abbr|CEO|Chief Executive Officer}}}}
+|{{Person|flag=dk|id=R0nic|name=Mathias Pinholt|role=Assistant Coach|joindate=2023-06-22 <ref name="rebuild23"/>|leavedate=2024-01-23 <ref name="+ruggah"/>|newteam=astralis|newrole=Interim Coach}}
+|{{Person|flag=dk|id=|name=Anders Hørsholt|role={{abbr|CEO|Chief Executive Officer}}, President|joindate=2019-10-01 <ref>{{cite web|url=https://www.facebook.com/astralisgroup/photos/we-are-happy-to-announce-the-newest-addition-to-our-team-anders-h%C3%B8rsholt-as-our-/129264668423916|date=2019-09-12|title=We are happy to announce the newest addition to our team, Anders Hørsholt, as our co-CEO next to the Founder and present CEO Nikolaj Nyholm|publisher='''Astralis'''}}</ref>|leavedate=2024-01-09 <ref name="leadership changes></ref>|newteam=astralis|newrole=Strategic Advisor}}
+|{{Person|flag=dk|id=nikolaj|link=wikipedia:Nikolaj Nyholm|name=Nikolaj Nyholm|role=Co-Founder, Chairman|joindate=2020-03-??|leavedate=2024-01-09 <ref name="leadership changes></ref>|newteam=astralis|newrole=CEO}}
+|{{Person|flag=dk|id=Jan Ø. Jørgensen|link=wikipedia:Jan Ø. Jørgensen|name=Jan Østergaard Jørgensen|role=Performance Coach|joindate=2022-12-28 <ref name="+PerfMental">{{cite web|url=https://www.astralis.gg/post/astralis-roster-and-performance-organization-in-place|date=2022-12-28|title=Astralis: Roster and performance organization in place|publisher='''Astralis'''}}</ref>|leavedate=2023-07-05 <ref name="jan o head of perf"/>|newteam=Astralis|newrole=Head of Performance}}
+|{{Person|flag=dk|id=Kasper Hvidt|link=wikipedia:Kasper Hvidt|manager=y|name=Kasper Hvidt|role=Director of Sports|joindate=2017-08-01 <ref>{{cite web|url=https://www.astralis.gg/kasper-hvidt|title=Kasper Hvidt|publisher='''Astralis'''}}</ref>|leavedate=2023-06-21 <ref name="-Kasper Hvidt -HUNDEN"/>}}
+|{{Person|flag=dk|id=HUNDEN|name=Nicolai Petersen|role=Head Analyst|joindate=2023-01-05 <ref name="+HUNDEN"/>|leavedate=2023-06-21 <ref name="-Kasper Hvidt -HUNDEN"/>|newteam=sashi esport|newrole=Coach}}
+|{{Person|flag=dk|id=LOMME|name=Frederik Nielsen|role=Analyst|joindate=2021-11-22 <ref name="+LOMME analyst"/>|leavedate=2022-12-20 <ref name="-LOMME +casle perm"/>}}
+|{{Person|flag=dk|id=ave|name=Alexander Holdt|role=Assistant Coach|joindate=2022-03-04 <ref name="+trace"/>|leavedate=2022-05-02 <ref name="+trace -ave"/>}}
+|{{Person|flag=dk|id=VNG|name=Dennis Vang|role=Assistant Coach|joindate=2020-11-12 <ref name="VNG"/>|leavedate=2022-01-03 <ref name="-VNG"/>}}
+|{{Person|flag=dk|id=ROBL|name=Lars Robl|role=Sports Psychologist, Performance Coach|joindate=2018-02-??|leavedate=2021-12-31 <ref>{{cite web|url=https://twitter.com/larsrobl/status/1476556151030489088|date=2021-12-30|title=New challenges in esport|author=[[Lars Robl]]}}</ref>|newteam=vit|newrole=Sports Psychologist}}
+|{{Person|flag=dk|id=nikolaj|link=wikipedia:Nikolaj Nyholm|name=Nikolaj Nyholm|role=Co-Founder, Co-{{abbr|CEO|Chief Executive Officer}}|joindate=2019-08-??|leavedate=2020-03-??|newteam=Astralis|newrole=Chairman}}
+|{{Person|flag=dk|id=realition|name=Frederik Byskov|role=Co-Founder, Co-{{abbr|CEO|Chief Executive Officer}}|joindate=2016-01-18 <ref name="AST 2016"/>|leavedate=2018-03-12 <ref>{{cite web|url=http://www.mynewsdesk.com/blastproseries/pressreleases/rfrsh-entertainment-and-blast-expands-opens-london-office-2443602|date=2017-03-12|title=RFRSH Entertainment and BLAST expands: Opens London Office|publisher=[[RFRSH]]}}</ref>|newteam=RFRSH|newrole=Co-Owner}}
+|{{Person|flag=dk|id=|name=Jakob Lund Kristensen|role=Co-Founder, Chairman|joindate=2016-01-18 <ref name="AST 2016"/>|leavedate=2016-12-21 <ref>{{cite web|url=http://www.dust2.dk/Nyheder/1325-jlk-har-afgivet-sit-medejerskab-af-astralis|date=2016-12-21|title=JLK has surrendered joint control of Astralis|language={{Flag|dk}} Danish|author=[[Sander]]|publisher=[[Dust2.dk]]}}</ref>|newteam=RFRSH|newrole=Co-Owner}}
+}}
+
+==Results==
+{{Tabs dynamic|hide-showall=y
+|name1=Achievements|content1={{Team achievements table|team=Astralis}}
+|name2=Recent Matches|content2={{Team recent matches table|team=Astralis}}
+}}
+
+==Trivia==
+*Named the Esports Team of the Year at the Esports Awards 2018. <ref>{{cite web|url=https://twitter.com/esportsawards/status/1062096807424073729|title=Congratulations to the winner of the Esports Team of the Year are @astralisgg|date=2018-11-12|author=[[Esports Awards]]}}</ref><ref>{{cite web|url=https://twitter.com/astralisgg/status/1062100761788772353|title=We’re the @esportsawards “Esports Team of the Year”!|date=2018-11-12|author='''Astralis'''}}</ref>
+*Won the most [[Majors|''CS:GO'' Majors]] in history with 4: [[ELEAGUE/2017/Major|ELEAGUE Atlanta 2017]], [[FACEIT/2018/Major|FACEIT London 2018]], [[Intel_Extreme_Masters/Season_XIII/World_Championship|IEM Katowice 2019]], and [[StarLadder/2019/Major|StarLadder Berlin 2019]].
+*Winning [[Intel_Extreme_Masters/Season_XIII/World_Championship|IEM Katowice Major 2019]] made '''Astralis''' the third team to win back-to-back Majors (after [[Fnatic]] and [[Luminosity Gaming]]/[[SK Gaming]]), and the second to win three Majors in total (after [[Fnatic]]).
+*The only team to win 3 consecutive Majors, doing so at [[FACEIT/2018/Major|FACEIT London 2018]], [[Intel_Extreme_Masters/Season_XIII/World_Championship|IEM Katowice 2019]], and [[StarLadder/2019/Major|StarLadder Berlin 2019]].
+*The first team to win a Major without losing a map in the playoffs, doing so at [[FACEIT/2018/Major|FACEIT London 2018]], [[Intel_Extreme_Masters/Season_XIII/World_Championship|IEM Katowice 2019]], and [[StarLadder/2019/Major|StarLadder Berlin 2019]].
+*Has the second-longest top 4 streak in CS:GO and CS2 Big Events history with 19 consecutive top 4 placements. <ref>{{ExternalMediaLink
+	|link=https://www.hltv.org/news/44405/vitality-bounce-back-from-loss-with-navi-drubbing-to-reach-rio-semis
+	|title=Vitality bounce back from loss with NAVI drubbing to reach Rio semis
+	|date=2026-04-17|by=MIRAA|of=HLTV}}</ref>
+*Hold a 31-match LAN win streak on [[Nuke/csgo|Nuke]]. The streak lasted from February 2018 until May 2019 when [[ENCE]] defeated them at [[BLAST/Pro_Series/2019/Madrid|BLAST Pro Series: Madrid 2019]]. <ref>{{cite web|url=https://www.hltv.org/stats/teams/map/34/6665/Astralis?matchType=Lan&startDate=2017-12-16&endDate=2019-05-12|title=Astralis' Nuke Streak|publisher=[[HLTV]]}}</ref>
+*Hold the record for the longest reign as #1 on [[HLTV]]'s [[HLTV/Team_Ranking|Team Ranking]] with 406 consecutive days, starting from April 2018 to June 2019 when they were dethroned by [[Team Liquid]]. <ref>{{cite web|url=https://www.hltv.org/n/26974|title=Liquid claim No.1 world ranking spot with Dallas victory|date=2019-06-03|author=[[MIRAA]]|publisher=[[HLTV]]}}</ref>
+*The first team to feature all players of a roster in the same edition of [[HLTV]]'s [[HLTV/Top_20_Players#2018|Top 20 Players of the Year]], doing so in 2018 with [[dev1ce]], [[dupreeh]], [[Xyp9x]], [[gla1ve]] and [[Magisk]].
+
+==Features==
+{{Tabs dynamic
+|name1=2016
+|name2=2017
+|name3=2018
+|name4=2019
+|name5=2020
+|name6=2021
+|name7=2022
+|This=7
+
+|content1=
+*{{ExternalMediaLink
+|date=2016-10-12
+|link=https://www.hltv.org/n/18929
+|title=Examining Astralis' Major spot
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|event=ELEAGUE Major 2017
+|event-link=ELEAGUE/2017/Major
+|type=Miscellaneous
+}}
+*{{ExternalMediaLink
+|date=2016-05-21
+|link=https://www.hltv.org/n/17837
+|title=Kjaerbye and Astralis: A Comparison
+|by=stich
+|of=HLTV
+|type=Miscellaneous
+}}
+
+|content2=
+*{{ExternalMediaLink
+|date=2017-10-10
+|link=https://cybersport.com/post/exposing-perfection-the-astralis-puzzle
+|title=Exposing perfection: The Astralis puzzle, and what's stopping them from being the best
+|by=Max Melit
+|of=Cybersport
+|type=Miscellaneous
+}}
+*{{ExternalMediaLink
+|date=2017-07-15
+|link=https://www.hltv.org/n/21027
+|title=The unsung champions - Astralis remain SK's greatest threat
+|by=MIRAA
+|of=HLTV
+|event=PGL Major Kraków 2017
+|event-link=PGL/2017/Krakow
+|type=Miscellaneous
+}}
+
+|content3=
+*{{ExternalMediaLink
+|date=2018-12-26
+|link=https://www.hltv.org/n/25672
+|title=The Mind Game meta: Astralis' mental supremacy
+|by=Yossarian
+|of=HLTV
+|type=Miscellaneous
+}}
+*{{ExternalMediaLink
+|date=2018-12-17
+|link=https://www.vpesports.com/csgo/from-unheralded-to-undisputed-astralis-2018
+|title=From Unheralded to Undisputed, Astralis 2018
+|by=stuchiu
+|of=VPEsports
+|type=Miscellaneous
+}}
+*{{ExternalMediaLink
+|date=2018-12-03
+|link=https://www.hltv.org/n/25528
+|title=Astralis's Nuke: analyzing the 26-0 streak
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=Miscellaneous
+}}
+*{{ExternalMediaLink
+|date=2018-11-12
+|link=https://www.vpesports.com/csgo/victory-in-adversity-the-core-of-astralis-greatness
+|title=Victory in Adversity, The Core of Astralis’ Greatness
+|by=stuchiu
+|of=VPEsports
+|event=IEM Chicago 2018
+|event-link=Intel_Extreme_Masters/Season_XIII/Chicago
+|type=Miscellaneous
+}}
+*{{ExternalMediaLink
+|date=2018-08-28
+|link=https://www.hltv.org/n/24545
+|title=Astralis: A legend in the making
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=Miscellaneous
+}}
+*{{ExternalMediaLink
+|date=2018-07-30
+|link=https://www.vpesports.com/csgo/astralis-and-the-beauty-of-counter-strike
+|title=Astralis and the Beauty of Counter-Strike
+|by=stuchiu
+|of=VPEsports
+|type=Miscellaneous
+}}
+*{{ExternalMediaLink
+|date=2018-04-27
+|link=https://www.vpesports.com/csgo/no-team-in-the-world-can-stop-astralis
+|title=No team in the world can stop Astralis
+|by=stuchiu
+|of=VPEsports
+|event=DreamHack Masters Marseille 2018
+|event-link=DreamHack/2018/Marseille
+|type=Miscellaneous
+}}
+*{{ExternalMediaLink
+|date=2018-04-23
+|link=https://www.vpesports.com/csgo/astralis-over-one-year-later-from-iem-wc-to-dh-marseille
+|title=Astralis Over One Year Later: From IEM WC to DH Marseille
+|by=stuchiu
+|of=VPEsports
+|event=DreamHack Masters Marseille 2018
+|event-link=DreamHack/2018/Marseille
+|type=Miscellaneous
+}}
+
+|content4=
+*{{ExternalMediaLink
+|date=2019-10-11
+|link=https://www.dexerto.com/csgo/stuchius-standpoint-prime-astralis-is-not-post-berlin-astralis-1127096
+|title=Stuchiu’s Standpoint: Prime Astralis is not post-Berlin Astralis
+|by=stuchiu
+|of=Dexerto
+|type=Miscellaneous
+}}
+*{{ExternalMediaLink
+|date=2019-04-29
+|link=https://www.hltv.org/news/26664/a-year-at-the-summit-how-astralis-wrote-history
+|title=A year at the summit: how Astralis wrote history
+|by=LucasAM
+|of=HLTV
+|type=Miscellaneous
+}}
+*{{ExternalMediaLink
+|date=2019-03-04
+|link=https://www.vpesports.com/csgo/news/why-astralis-are-the-greatest-of-all-time
+|title=Why Astralis are the Greatest of All Time
+|by=stuchiu
+|of=VPEsports
+|type=Miscellaneous
+}}
+*{{ExternalMediaLink
+|date=2019-01-11
+|link=https://www.vpesports.com/csgo/nothing-is-true-everything-is-permitted-the-astralis-t-side
+|title=Nothing is True, Everything is Permitted, The Astralis T-side
+|by=stuchiu
+|of=VPEsports
+|type=Miscellaneous
+}}
+
+|content5=
+*{{ExternalMediaLink
+|date=2020-09-09
+|link=https://www.esportsheaven.com/features/thorins-time-until-you-become-idols-to-your-rivals
+|title=Thorin’s Time: Until You Become Idols to Your Rivals
+|by=Thorin
+|of=Esports Heaven
+|type=Miscellaneous
+}}
+*{{ExternalMediaLink
+|date=2020-09-09
+|link=https://www.ggrecon.com/articles/the-strategic-implications-of-astralis-7-man-rotation
+|title=The Strategic Implications Of Astralis' 7-Man Rotation
+|by=stuchiu
+|of=GGRecon
+|type=Miscellaneous
+}}
+
+|content6=
+*{{ExternalMediaLink
+|date=2021-12-31
+|link=https://www.hltv.org/n/33042
+|title=Gone, but not to be forgotten: The legacy of Astralis, the greatest team of all time (Part 1)
+|by=King Dempz
+|of=HLTV
+|type=Miscellaneous
+}}
+
+|content7=
+*{{ExternalMediaLink
+|date=2022-01-01
+|link=https://www.hltv.org/n/33044
+|title=Gone, but not to be forgotten: The legacy of Astralis, the greatest team of all time (Part 2)
+|by=King Dempz
+|of=HLTV
+|type=Miscellaneous
+}}
+}}
+
+==Interviews==
+<div>
+*{{ExternalMediaLink
+|date=2020-05-15
+|link=https://www.hltv.org/n/29638
+|title=Astralis' Kasper Hvidt: "Things changed around JUGi's contractual situation and we decided to go for it"
+|by=Striker
+|by_link=Striker (Czech journalist)
+|of=HLTV
+|type=Interview
+}}
+</div>
+
+==Gallery==
+===Rosters===
+====''Counter-Strike 2''====
+<gallery mode="packed-hover" heights="200px">
+Astralis at Stake Ranked Episode 4.jpg|Astralis upon winning [[Stake Ranked/Episode 4|Stake Ranked Episode 4]]<br><small>From left to right:</small><br>[[phzy]] ∙ Urszula Klimczak ∙ [[Staehr]] ∙ [[HooXi]] ∙ [[jabbi]] ∙ [[ryu (Lithuanian player)|ryu]] ∙ [[NEO]]
+Astralis at BLAST Bounty Fall 2025.jpg|Astralis at [[BLAST/Bounty/2025/Fall|BLAST Bounty Fall 2025]]<br><small>From left to right:</small><br>[[HooXi]] ∙ [[dev1ce]] ∙ [[jabbi]] ∙ [[Staehr]] ∙ [[stavn]]
+</gallery>
+
+====''Global Offensive''====
+<gallery mode="packed-hover" heights="200px">
+Astralis at Antwerp Major 2022 EU RMR.jpg|Astralis at [[PGL/2022/Antwerp/Europe B|PGL Major Antwerp 2022: European RMR B]]<br><small>From left to right:</small><br>[[k0nfig]] ∙ [[farlig]] ∙ [[blameF]] ∙ [[trace]] ∙ [[gla1ve]] ∙ [[Xyp9x]]
+Astralis Late 2021.jpg|Astralis in late 2021<br><small>From left to right:</small><br>[[gla1ve]] ∙ [[Lucky (Danish player)|Lucky]] ∙ [[k0nfig]] ∙ [[Xyp9x]] ∙ [[blameF]]
+Astralis CS 2021.jpg|Astralis in September 2021<br><small>From left to right:</small><br>[[Xyp9x]] ∙ [[Bubzkji]] ∙ [[Lucky (Danish player)|Lucky]] ∙ [[gla1ve]] ∙ [[dupreeh]] ∙ [[Magisk]] ∙ [[zonic]]
+Astralis @ IEM Cologne 2021.jpg|Astralis at [[IEM Cologne 2021]]<br><small>From left to right:</small><br>[[Xyp9x]] ∙ [[dupreeh]] ∙ [[Magisk]] ∙ [[gla1ve]] ∙ [[Bubzkji]]
+Astralis CS 2020-09.jpg|Astralis in September 2020<br><small>From left to right:</small><br>[[Magisk]] ∙ [[Bubzkji]] ∙ [[es3tag]] ∙ [[dev1ce]] ∙ [[gla1ve]] ∙ [[dupreeh]] ∙ [[Xyp9x]]
+Astralis @ SL Berlin Major 2019.jpg|Astralis at [[StarLadder/2019/Major|StarLadder Berlin Major 2019]]<br><small>From left to right:</small><br>[[zonic]] ∙ [[Magisk]] ∙ [[dupreeh]] ∙ [[Xyp9x]] ∙ [[dev1ce]] ∙ [[gla1ve]]
+Astralis at IEM Katowice Major 2019.jpg|Astralis upon winning [[IEM Katowice 2019|IEM Katowice Major 2019]]<br><small>From left to right:</small><br>[[Magisk]] ∙ [[gla1ve]] ∙ [[dupreeh]] ∙ [[device]] ∙ [[Xyp9x]]
+Astralis at ELEAGUE Premier 2018.jpg|Astralis upon winning [[ELEAGUE/2018/Premier|ELEAGUE CS:GO Premier 2018]]<br><small>From left to right:</small><br>[[zonic]] ∙ [[gla1ve]] ∙ [[Magisk]] ∙ [[device]] ∙ [[Xyp9x]] ∙ [[dupreeh]]
+Astralis DH Marseille.png|Astralis upon winning [[DreamHack/2018/Marseille|DreamHack Masters Marseille 2018]]<br><small>From left to right:</small><br>[[Xyp9x]] ∙ [[gla1ve]] ∙ [[dupreeh]] ∙ [[Magisk]] ∙ [[dev1ce]]
+Astralis @ EPL S6 Finals.jpg|Astralis at [[ESL/Pro_League/Season_6/Finals|ESL Pro League Season 6 - Finals]]<br><small>From left to right:</small><br>[[gla1ve]] ∙ [[dupreeh]] ∙ [[Kjaerbye]] ∙ [[RUBINO]] ∙ [[Xyp9x]]
+Astralis wins ELEAGUE Clash for Cash.jpg|Astralis upon winning [[ELEAGUE/Clash_for_Cash:_The_Rematch|ELEAGUE Clash for Cash: The Rematch]]<br><small>From left to right:</small><br>[[Kjaerbye]] ∙ [[zonic]] ∙ [[dupreeh]] ∙ [[gla1ve]] ∙ [[Xyp9x]]
+Astralis eleague major.jpg|Astralis upon winning [[ELEAGUE/2017/Major|ELEAGUE Major: Atlanta 2017]]<br><small>From left to right:</small><br>[[Xyp9x]] ∙ [[Kjaerbye]] ∙ [[dupreeh]] ∙ [[dev1ce]] ∙ [[gla1ve]]
+Astralis @ ESL Cologne 2016.jpg|Astralis at day three of [[ESL/One/2016/Cologne|ESL One: Cologne 2016]]<br><small>From left to right:</small><br>[[dev1ce]] ∙ [[karrigan]] ∙ [[zonic]] ∙ [[gla1ve]] ∙ [[Xyp9x]]
+Astralis at DH Summer 2016.jpg|Astralis at [[DreamHack/2016/Summer|DreamHack Open Summer 2016]]<br><small>From left to right:</small><br>[[dev1ce]] ∙ [[karrigan]] ∙ [[Kjaerbye]] ∙ [[dupreeh]] ∙ [[Xyp9x]]
+Astralis at DH Leipzig 2016.jpg|Astralis at [[DreamHack/2016/Leipzig|DreamHack Open Leipzig 2016]]<br><small>From left to right:<br></small>[[karrigan]] ∙ [[Xyp9x]] ∙ [[dupreeh]] ∙ [[dev1ce]] ∙ [[cajunb]]
+</gallery>
+
+===Logos===
+<gallery mode="packed" heights="200px">
+Astralis Logo.png|Original logo<br><small>(Jan 18 2016 – Sep 15 2020)</small>
+</gallery>
+
+==References==
+{{Reflist|2}}
+<br>
+{{Team roster}}
