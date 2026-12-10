@@ -79,7 +79,7 @@ TITLE_CARDS: list[tuple[str, str]] = [
     (
         "Итоги",
         "весь цикл рассуждений виден в трассировке; факты — с источниками.\n"
-        "Подробнее: README.md и REPORT.md · тесты: pytest (98 зелёных)",
+        "Подробнее: README.md и REPORT.md · тесты: pytest (99 зелёных)",
     ),
 ]
 
@@ -155,7 +155,7 @@ def _adaptive_ban(app: "ConsoleApp") -> str:
 # момент хода, поэтому план не ломается, если Тренер забанит не ту карту,
 # что в сценарии (реальный ход модели непредсказуем)
 REAL_PLAN: list[tuple[str | Callable[["ConsoleApp"], str], float]] = [
-    ("кто выиграл ESL One Cologne 2014?", 12.0),
+    ("кто выиграл ESL One Cologne 2014 и с каким счётом был финал?", 12.0),
     ("что купить на второй раунд при бюджете 3000$?", 12.0),
     ("сыграем veto за Spirit против MOUZ, бан Ancient", 10.0),
     (_adaptive_pick, 9.0),

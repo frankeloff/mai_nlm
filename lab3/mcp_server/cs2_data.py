@@ -15,7 +15,8 @@ from typing import Literal
 from mcp.server.mcpserver import MCPServer
 
 from cs2agent.data import VrsEntry, load_callouts, load_mapstats, load_vrs, load_weapons
-from cs2agent.mapstats import aggregate_team, norm_name as _norm
+from cs2agent.mapstats import aggregate_team, resolve_team_name
+from cs2agent.mapstats import norm_name as _norm
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -262,7 +263,11 @@ def team_map_stats(team: str, opponent: str = "") -> str:
     matches = _mapstats()
     note = "источник: stage-страницы мейджоров Liquipedia (CC BY-SA 3.0)"
     if opponent:
-        wanted = {_norm(team), _norm(opponent)}
+        resolved = {
+            resolve_team_name(matches, team),
+            resolve_team_name(matches, opponent),
+        }
+        wanted = {_norm(t) for t in resolved if t is not None}
         head_to_head = [
             m
             for m in matches

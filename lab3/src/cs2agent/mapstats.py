@@ -58,6 +58,23 @@ def alias_keys(name: str) -> list[str]:
     return list(dict.fromkeys(k for k in (full, stripped) if k))
 
 
+def resolve_team_name(matches: list[MapMatch], name: str) -> str | None:
+    """Имя команды в любом написании → имя как в статистике (или None).
+
+    «Team Spirit», «spirit» и «Spirit» → «Spirit»: точная нормализация,
+    затем пересечение алиасов (без org-слов) и известные аббревиатуры.
+    """
+    keys = set(alias_keys(name))
+    short = SHORT_ALIASES.get(norm_name(name))
+    if short is not None:
+        keys.update(alias_keys(short))
+    for m in matches:
+        for team in (m.team1, m.team2):
+            if set(alias_keys(team)) & keys:
+                return team
+    return None
+
+
 def _canonical(name: str, aliases: Mapping[str, str]) -> str:
     """Имя из Liquipedia → каноническое имя команды (алиасы из VRS-снапшотов).
 
@@ -182,21 +199,25 @@ def parse_matches(
 
 
 def aggregate_team(matches: list[MapMatch], team: str) -> TeamMapStats:
-    """Матчи → статистика одной команды: W/L по картам + история матчей."""
-    key = norm_name(team)
-    mine: list[tuple[MapMatch, int]] = []  # (матч, мой индекс: 1 или 2)
-    for m in matches:
-        if norm_name(m.team1) == key:
-            mine.append((m, 1))
-        elif norm_name(m.team2) == key:
-            mine.append((m, 2))
-    if not mine:
+    """Матчи → статистика одной команды: W/L по картам + история матчей.
+
+    Имя команды разрешается алиасами: «Team Spirit» и «spirit» → «Spirit».
+    """
+    resolved = resolve_team_name(matches, team)
+    if resolved is None:
         known = _known_teams(matches)
         raise ValueError(
             f"У команды {team!r} нет матчей в статистике карт. "
             f"Команды в статистике (по числу матчей): {', '.join(known)}. "
             "Проверь написание имени."
         )
+    key = norm_name(resolved)
+    mine: list[tuple[MapMatch, int]] = []  # (матч, мой индекс: 1 или 2)
+    for m in matches:
+        if norm_name(m.team1) == key:
+            mine.append((m, 1))
+        elif norm_name(m.team2) == key:
+            mine.append((m, 2))
 
     wl: dict[str, list[int]] = {}
     history: list[MatchRecord] = []
@@ -230,7 +251,7 @@ def aggregate_team(matches: list[MapMatch], team: str) -> TeamMapStats:
         for name, (w, l) in sorted(wl.items(), key=lambda kv: -kv[1][0])
     )
     return TeamMapStats(
-        team=team,
+        team=resolved,
         maps=maps,
         matches=tuple(reversed(history)),  # свежие сверху
     )

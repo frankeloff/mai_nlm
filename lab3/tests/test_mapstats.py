@@ -11,7 +11,14 @@ from pathlib import Path
 import pytest
 
 from cs2agent.data import load_mapstats
-from cs2agent.mapstats import MapResult, aggregate_team, parse_matches
+from cs2agent.mapstats import (
+    MapMatch,
+    MapResult,
+    MapWl,
+    aggregate_team,
+    parse_matches,
+    resolve_team_name,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -102,6 +109,30 @@ def test_aggregate_team_head_to_head_counts() -> None:
     stats = aggregate_team(matches, "Team Spirit")
     assert stats.maps[0].map in {"Mirage", "Inferno"}
     assert stats.matches[0].result == "win 2:0 (Mirage 13:8, Inferno 13:5)"
+
+
+def test_resolve_team_name_aliases() -> None:
+    """Регрессия реального прогона: агент назвал команду «Team Spirit»,
+    а в статистике она лежит как «Spirit» (канон из VRS) — до фикса
+    aggregate_team молча не находил матчи, ход Тренера оставался «без данных».
+    """
+    match = MapMatch(
+        date="d",
+        url="u",
+        team1="Spirit",
+        team2="MOUZ",
+        maps=(MapResult(map="Mirage", score1=16, score2=5),),
+    )
+    matches = [match]
+    assert resolve_team_name(matches, "Team Spirit") == "Spirit"
+    assert resolve_team_name(matches, "spirit") == "Spirit"
+    assert resolve_team_name(matches, "MOUZ") == "MOUZ"
+    assert resolve_team_name(matches, "mouz") == "MOUZ"
+    assert resolve_team_name(matches, "Нет такой") is None
+    # статистика под алиасом считается и зовётся каноническим именем
+    stats = aggregate_team(matches, "Team Spirit")
+    assert stats.team == "Spirit"
+    assert stats.maps[0] == MapWl(map="Mirage", wins=1, losses=0)
 
 
 def test_aggregate_unknown_team_hint_lists_known() -> None:

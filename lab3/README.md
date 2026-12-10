@@ -64,7 +64,7 @@ python scripts/build_index.py   # индекс корпуса (кэширует�
 cs2hq            # TUI «Консоль агента» (или: python -m cs2agent.tui.app)
 cs2hq-chat       # тот же агент в простом CLI-режиме
 
-pytest           # 98 тестов: сессия, RAG, MCP, mapstats, veto, TUI (Pilot) — без сети
+pytest           # 99 тестов: сессия, RAG, MCP, mapstats, veto, TUI (Pilot) — без сети
 ```
 
 Артефакты демо воспроизводимы скриптами: `python scripts/tui_screenshots.py` (скриншоты), `python scripts/tui_video.py` (видео-SVG, `--demo` — без сети), `python scripts/svg_to_mp4.py` (SVG → MP4 с кроссфейдами; нужны `resvg` и `ffmpeg`).
