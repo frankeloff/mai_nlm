@@ -62,12 +62,12 @@ TITLE_CARDS: list[tuple[str, str]] = [
     (
         "MCP-сервер cs2-data",
         "отдельный процесс по stdio: характеристики оружия, VRS-рейтинги,\n"
-        "экономика закупа, коллауты карт — агент зовёт инструменты MCP",
+        "экономика закупа, коллауты карт, статистика карт на мейджорах",
     ),
     (
-        "Veto против Тренера",
-        "субагент «Тренер» с собственной стратегией, handoff через Agents SDK;\n"
-        "конечный автомат BO3: бан-бан · пик-пик · бан-бан · решающая карта",
+        "Veto команда на команду",
+        "сыграем за Team Spirit против MOUZ; Тренер — субагент, который перед\n"
+        "каждым ходом зовёт team_map_stats и обосновывает баны и пики цифрами",
     ),
     (
         "Скилл «Превью матча»",
@@ -85,14 +85,14 @@ TITLE_CARDS: list[tuple[str, str]] = [
 REAL_PLAN: list[tuple[str, float]] = [
     ("кто выиграл ESL One Cologne 2014?", 12.0),
     ("что купить на второй раунд при бюджете 3000$?", 12.0),
-    ("сыграем veto, бан мираж", 9.0),
+    ("сыграем veto за Team Spirit против MOUZ, бан мираж", 10.0),
     ("пик Nuke", 9.0),
     ("бан Ancient", 10.0),
     ("подключи скилл match-preview и сделай превью матча Team Spirit против MOUZ", 14.0),
 ]
 
 DEMO_PLAN: list[tuple[str, float]] = [
-    ("сыграем veto, бан мираж", 6.0),
+    ("сыграем veto за Team Spirit против MOUZ, бан мираж", 6.0),
     ("пик Nuke", 6.0),
     ("бан Ancient", 7.0),
 ]
@@ -335,13 +335,9 @@ async def main() -> None:
     args = parser.parse_args()
     if args.demo:
         from cs2agent.session import AgentSession
+        from cs2agent.tui.demo import build_app
 
-        from cs2agent.tui.demo import demo_index
-
-        app = ConsoleApp(
-            session=AgentSession(model=veto_model(), index=demo_index()),
-            model_name="демо-LLM",
-        )
+        app = build_app(veto_model(), model_name="демо-LLM", mcp=True)
     else:
         app = _app_real()
     await _record(DEMO_PLAN if args.demo else REAL_PLAN, app, demo=args.demo)

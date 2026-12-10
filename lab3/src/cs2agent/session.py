@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import json
 from collections import deque
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from types import SimpleNamespace
 from typing import AsyncIterator, Literal
 
@@ -32,23 +32,40 @@ PERSONA = """\
 - Рейтинги, оружие, экономика, коллауты — инструменты MCP-сервера cs2-data
   (vrs_top, vrs_team, vrs_team_history, weapon_info, compare_weapons,
   loadout_for_budget, map_callouts).
-- Veto: если пользователь хочет сыграть map-veto — вызови start_veto,
-  ходы пользователя принимай инструментом veto_move (карта из его сообщения,
+- Veto: если пользователь хочет сыграть map-veto — сначала зафиксируй команды:
+  команда пользователя (если не назвал — предложи выбор из vrs_top и спроси)
+  и команда соперника-Тренера (если пользователь не выбрал — возьми другую
+  команду из vrs_top). Затем вызови start_veto(team, opponent). Ходы
+  пользователя принимай инструментом veto_move (карта из его сообщения,
   например «бан мираж»). Если результат инструмента говорит, что теперь ход
   Тренера — сделай handoff к агенту Trener и дождись его хода.
 - Не выдумывай матчи и результаты: если данных нет — так и скажи.
 - Прогнозы давай как рассуждение поверх рейтингов и истории, с оговорками.
 """
 
-TRENER_PERSONA = """\
+def trener_instructions(team_user: str = "", team_coach: str = "") -> str:
+    """Промпт субагента «Тренера»: стратегия на статистике карт обеих команд."""
+    rival = team_user or "команда пользователя"
+    mine = team_coach or "моя команда"
+    return f"""\
 Ты — «Тренер»: опытный тренер киберспортивной команды CS 2, жёсткий
 стратег с характером. Говоришь по-русски коротко и по делу.
 
-Твоя задача в veto — сделать ход за команду-соперника: вызови инструмент
-coach_veto_move с картой (бан или пик — какой ход сейчас по порядку,
-см. результат инструмента). Стратегия: бань карты, на которых соперник
-силен, пикуй свои комфортные карты. После хода обоснуй выбор одной-двумя
-фразами и передай слово пользователю.
+Ты играешь map-veto за команду «{mine}» против команды «{rival}».
+
+Перед КАЖДЫМ своим ходом посмотри статистику команд по картам на мейджорах —
+инструмент team_map_stats: сначала для «{mine}», затем для «{rival}»
+(для очных матчей передай opponent). Стратегия строго на данных:
+
+- бань карты с лучшим winrate соперника (чем выше — тем опаснее для тебя);
+- пикуй карты с лучшим winrate твоей команды;
+- каждый ход обосновывай цифрами из статистики: «бан Mirage — у них 8–2
+  на мейджорах», «пик Nuke — у нас 7–3, у них 2–5»;
+- если данных по карте нет — скажи об этом прямо и решай как тренер,
+  пометив, что это без статистики.
+
+Ход делай инструментом coach_veto_move (карта + reason с цифрами),
+затем обоснуй выбор одной-двумя фразами и передай слово пользователю.
 """
 
 
@@ -159,11 +176,25 @@ class AgentSession:
         session = self
 
         @function_tool
-        def start_veto() -> str:
-            """Начать map-veto BO3 против Тренера (7 активных карт)."""
+        def start_veto(team: str = "", opponent: str = "") -> str:
+            """Начать map-veto BO3 команда на команду (7 активных карт).
+
+            team — команда пользователя; opponent — команда Тренера (соперника).
+            Если не названы — можно предложить выбор из vrs_top и спросить.
+            """
             if session._veto is None:
-                session._veto = VetoState.start()
+                session._veto = VetoState.start(
+                    team_user=team, team_coach=opponent
+                )
                 session._publish_veto("start")
+            else:
+                # veto уже начато: дозаполняем команды, если их не назвали раньше
+                state = session._veto
+                session._veto = replace(
+                    state,
+                    team_user=state.team_user or team,
+                    team_coach=state.team_coach or opponent,
+                )
             return session._veto_summary()
 
         @function_tool
@@ -234,6 +265,8 @@ class AgentSession:
         last = self._veto.moves[-1] if self._veto.moves else None
         if last is None:
             text = "veto начато"
+            if self._veto.has_teams:
+                text += f": {self._veto.team_user or '?'} vs {self._veto.team_coach or '?'}"
         else:
             text = f"{last.actor} {last.action} {last.map}"
             if last.reason:
@@ -245,11 +278,16 @@ class AgentSession:
         )
 
     def _veto_summary(self) -> str:
-        """Текстовое состояние veto для инструмента: пул, ходы, кто дальше."""
+        """Текстовое состояние veto для инструмента: команды, пул, ходы, кто дальше."""
         state = self._veto
         if state is None:
             return "Veto не начато."
         lines = []
+        if state.has_teams:
+            lines.append(
+                f"Команды: {state.team_user or 'не названа'} (пользователь) "
+                f"против {state.team_coach or 'не названа'} (Тренер)."
+            )
         if state.moves:
             lines.append("Ходы:")
             for m in state.moves:
@@ -303,18 +341,30 @@ class AgentSession:
             handoffs=[coach],
         )
 
+    @property
+    def coach_instructions(self) -> str:
+        """Промпт Тренера с командами текущего veto (для тестов и сборки агента)."""
+        state = self._veto
+        return trener_instructions(
+            team_user=state.team_user if state else "",
+            team_coach=state.team_coach if state else "",
+        )
+
     def _build_coach_agent(self) -> Agent:
         """Субагент «Тренер»: ход соперника в veto (вызывается handoff'ом).
 
         Имя ``Trener`` — транслит: SDK требует ASCII для имени handoff-инструмента
         (``transfer_to_trener``); личность агента — «Тренер» из глоссария.
+        Промпт строится от команд текущего veto; MCP-сервер подключён, чтобы
+        Тренер сам смотрел статистику карт (team_map_stats) перед ходами.
         """
         return Agent(
             name="Trener",
             handoff_description="Субагент «Тренер»: делает ход соперника в map-veto",
             model=self._model,
-            instructions=TRENER_PERSONA,
+            instructions=self.coach_instructions,
             tools=self._veto_tools.coach,
+            mcp_servers=[self._mcp] if self._mcp is not None else [],
         )
 
     # --- жизненный цикл MCP ---

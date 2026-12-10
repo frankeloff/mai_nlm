@@ -137,6 +137,146 @@ async def _collect(session, message: str) -> list:
     return [event async for event in session.send(message)]
 
 
+def test_veto_state_keeps_teams() -> None:
+    """Тикет 09: команды сторон живут в состоянии veto."""
+    state = VetoState.start(team_user="Team Spirit", team_coach="MOUZ")
+    assert state.team_user == "Team Spirit"
+    assert state.team_coach == "MOUZ"
+    moved = state.apply("user", "ban", "Mirage")
+    assert moved.team_user == "Team Spirit", "команды теряются при ходах"
+
+
+async def test_start_veto_with_teams_via_session() -> None:
+    """Тикет 09: start_veto(team, opponent) фиксирует команды, событие их называет."""
+    from agents.testing import ScriptedModel, assistant_message, function_call
+
+    from cs2agent.rag import CorpusIndex, Doc, HashEmbedder
+    from cs2agent.session import AgentSession
+
+    index = CorpusIndex.build(
+        [Doc(title="x", url="https://example.com/x", text="текст")],
+        embedder=HashEmbedder(dim=64),
+    )
+    model = ScriptedModel(
+        [
+            [function_call(name="start_veto", arguments={
+                "team": "Team Spirit", "opponent": "MOUZ"
+            }, call_id="v0")],
+            [function_call(name="veto_move", arguments={"map_name": "мираж"}, call_id="v1")],
+            [function_call(name="transfer_to_trener", arguments={}, call_id="h1")],
+            [function_call(name="coach_veto_move", arguments={
+                "map_name": "Inferno", "reason": "у соперника 5–1 на Inferno — баню"
+            }, call_id="v2")],
+            [function_call(name="veto_move", arguments={"map_name": "Nuke"}, call_id="v3")],
+            [function_call(name="transfer_to_trener", arguments={}, call_id="h2")],
+            [function_call(name="coach_veto_move", arguments={
+                "map_name": "Overpass", "reason": "наша карта: 7–3 на мейджорах"
+            }, call_id="v4")],
+            [function_call(name="veto_move", arguments={"map_name": "Ancient"}, call_id="v5")],
+            [function_call(name="transfer_to_trener", arguments={}, call_id="h3")],
+            [function_call(name="coach_veto_move", arguments={
+                "map_name": "Anubis", "reason": "у них 6–2 — убираю"
+            }, call_id="v6")],
+            [function_call(name="veto_move", arguments={"map_name": "Dust II"}, call_id="v7")],
+        ]
+    )
+    session = AgentSession(model=model, index=index)
+
+    events = await _collect(session, "сыграем veto за Team Spirit против MOUZ, бан мираж")
+    await _collect(session, "пик Nuke")
+    await _collect(session, "бан Ancient")
+
+    state = session.veto_state
+    assert state is not None and state.team_user == "Team Spirit"
+    assert state.team_coach == "MOUZ"
+    start_events = [e for e in events if e.type == "veto" and e.name == "start"]
+    assert start_events, "стартовое событие veto не опубликовано"
+    assert "Team Spirit" in (start_events[0].text or "") and "MOUZ" in (start_events[0].text or "")
+
+
+def test_trener_instructions_grounded_in_teams_and_data() -> None:
+    """Тикет 10: промпт Тренера содержит обе команды и работу со статистикой."""
+    from cs2agent.session import trener_instructions
+
+    text = trener_instructions(team_user="Team Spirit", team_coach="MOUZ")
+    assert "Team Spirit" in text and "MOUZ" in text
+    assert "team_map_stats" in text, "Тренеру не положен инструмент статистики"
+    assert "winrate" in text, "промпт без метрики winrate"
+    assert "цифр" in text, "промпт не требует обоснований цифрами"
+
+
+async def test_coach_instructions_update_after_start() -> None:
+    """После старта veto промпт Тренера получает актуальные команды."""
+    from agents.testing import ScriptedModel, assistant_message, function_call
+
+    from cs2agent.rag import CorpusIndex, Doc, HashEmbedder
+    from cs2agent.session import AgentSession
+
+    index = CorpusIndex.build(
+        [Doc(title="x", url="https://example.com/x", text="текст")],
+        embedder=HashEmbedder(dim=64),
+    )
+    model = ScriptedModel(
+        [
+            [function_call(name="start_veto", arguments={
+                "team": "Team Spirit", "opponent": "MOUZ"
+            }, call_id="v0")],
+            [assistant_message("Veto начато: Team Spirit против MOUZ. Твой первый бан.")],
+        ]
+    )
+    session = AgentSession(model=model, index=index)
+    assert "Team Spirit" not in session.coach_instructions
+    await _collect(session, "сыграем veto за Team Spirit против MOUZ")
+    assert "Team Spirit" in session.coach_instructions
+    assert "MOUZ" in session.coach_instructions
+
+
+async def test_start_veto_fills_teams_for_started_veto() -> None:
+    """Повторный start_veto дозаполняет команды, а не молча теряет их."""
+    from agents.testing import ScriptedModel, assistant_message, function_call
+
+    from cs2agent.rag import CorpusIndex, Doc, HashEmbedder
+    from cs2agent.session import AgentSession
+
+    index = CorpusIndex.build(
+        [Doc(title="x", url="https://example.com/x", text="текст")],
+        embedder=HashEmbedder(dim=64),
+    )
+    model = ScriptedModel(
+        [
+            [function_call(name="start_veto", arguments={}, call_id="v0")],
+            [function_call(name="start_veto", arguments={
+                "team": "Team Spirit", "opponent": "MOUZ"
+            }, call_id="v1")],
+            [assistant_message("Команды зафиксированы. Твой первый бан.")],
+        ]
+    )
+    session = AgentSession(model=model, index=index)
+    await _collect(session, "сыграем veto")
+    state = session.veto_state
+    assert state is not None
+    assert state.team_user == "Team Spirit" and state.team_coach == "MOUZ"
+
+
+def test_coach_agent_gets_mcp_server() -> None:
+    """Тикет 10: у субагента Trener подключён MCP-сервер (team_map_stats)."""
+    from agents.mcp import MCPServerStdio
+    from agents.testing import ScriptedModel
+
+    from cs2agent.rag import CorpusIndex, Doc, HashEmbedder
+    from cs2agent.session import AgentSession
+
+    index = CorpusIndex.build(
+        [Doc(title="x", url="https://example.com/x", text="текст")],
+        embedder=HashEmbedder(dim=64),
+    )
+    server = MCPServerStdio(params={"command": "python3", "args": ["-c", "pass"]})
+    session = AgentSession(
+        model=ScriptedModel([]), index=index, mcp_server=server
+    )
+    assert session._build_coach_agent().mcp_servers, "у Тренера нет MCP-сервера"
+
+
 async def test_full_veto_dialogue_through_session() -> None:
     """Демо-критерий тикета 05: полный BO3-veto через сессию даёт 3 карты."""
     from agents.testing import ScriptedModel, assistant_message, function_call

@@ -74,6 +74,27 @@ class ManifestEntry:
     title: str | None = None
 
 
+def load_mapstats(path: str | Path) -> list[MapMatch]:
+    """Статистика карт по мейджорам (data/mapstats.json) → список матчей."""
+    from cs2agent.mapstats import MapMatch, MapResult
+
+    raw = json.loads(Path(path).read_text(encoding="utf-8"))
+    return [
+        MapMatch(
+            date=item["date"],
+            url=item.get("url", ""),
+            team1=item["team1"],
+            team2=item["team2"],
+            maps=tuple(
+                MapResult(map=m["map"], score1=m["score1"], score2=m["score2"])
+                for m in item["maps"]
+            ),
+            tournament=item.get("tournament", ""),
+        )
+        for item in raw["matches"]
+    ]
+
+
 def load_vrs(md: str, date: str) -> list[VrsEntry]:
     """Парсит Markdown-снапшот VRS-рейтинга Valve."""
     entries: list[VrsEntry] = []

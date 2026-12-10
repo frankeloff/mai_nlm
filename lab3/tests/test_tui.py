@@ -11,7 +11,7 @@ from textual.widgets import RichLog, Static, TabbedContent
 
 from cs2agent.session import SessionEvent
 from cs2agent.tui.app import ConsoleApp
-from cs2agent.tui.demo import build_app, chat_model, submit_and_wait, veto_model
+from cs2agent.tui.demo import VETO_MESSAGES, build_app, chat_model, submit_and_wait, veto_model
 
 
 async def test_send_message_shows_answer_and_trace() -> None:
@@ -79,12 +79,12 @@ async def test_chat_log_follows_new_events() -> None:
 
 async def test_veto_screen_updates_and_switches_by_key() -> None:
     """F2 переключает на экран veto; доска отражает пул, ходы и итог."""
-    app = build_app(veto_model())
+    app = build_app(veto_model(), mcp=True)
     async with app.run_test() as pilot:
         board = app.query_one("#veto-board", Static)
         assert "Veto не начато" in str(board.content)
 
-        for message in ("сыграем veto, бан мираж", "пик Nuke", "бан Ancient"):
+        for message in VETO_MESSAGES:
             await submit_and_wait(app, pilot, message)
         await pilot.pause()
 
@@ -93,8 +93,10 @@ async def test_veto_screen_updates_and_switches_by_key() -> None:
         text = str(board.content)
         assert "Mirage" in text, "пул карт не отображается"
         assert "Active Duty" in text, "происхождение пула не объяснено"
-        assert "команда-соперник" in text, "сторона Тренера не объяснена"
+        assert "Team Spirit" in text and "MOUZ" in text, "команды не отображаются"
         assert "Тренер" in text, "ходы соперника не отображаются"
+        assert "team_map_stats" in text, "стратегия Тренера не объяснена"
+        assert "winrate" in text, "стратегия без метрики winrate"
         assert "обоснование" in text, "ходы Тренера без обоснования"
         assert "Nuke (твой пик)" in text and "Overpass (пик Тренера)" in text, (
             "итог veto не размечен по сторонам"
@@ -109,12 +111,13 @@ async def test_veto_screen_updates_and_switches_by_key() -> None:
 
 async def test_handoff_and_coach_moves_appear_in_trace() -> None:
     """Трассировка показывает handoff к Тренеру и его ходы."""
-    app = build_app(veto_model())
+    app = build_app(veto_model(), mcp=True)
     async with app.run_test() as pilot:
-        await submit_and_wait(app, pilot, "сыграем veto, бан мираж")
+        await submit_and_wait(app, pilot, VETO_MESSAGES[0])
         trace = "\n".join(app.trace_lines)
         assert "Trener" in trace, "handoff к Тренеру не попал в трассировку"
         assert "coach_veto_move" in trace
+        assert "team_map_stats" in trace, "Тренер не смотрел статистику карт"
 
 
 async def test_streaming_deltas_chunked_into_trace() -> None:

@@ -31,7 +31,7 @@ async def export_dialog(path: Path) -> None:
 
 
 async def export_veto(path: Path) -> None:
-    app: ConsoleApp = build_app(veto_model(), model_name="deepseek-flash")
+    app: ConsoleApp = build_app(veto_model(), model_name="deepseek-flash", mcp=True)
     async with app.run_test(size=(110, 34)) as pilot:
         for message in VETO_MESSAGES:
             await submit_and_wait(app, pilot, message)

@@ -61,14 +61,27 @@ class VetoMove:
 
 @dataclass(frozen=True)
 class VetoState:
-    """Неизменяемое состояние veto: пул, история ходов, итоговые карты."""
+    """Неизменяемое состояние veto: команды, пул, история ходов, итоговые карты."""
 
     pool: tuple[str, ...]
+    team_user: str = ""  # команда пользователя (называет сам или выбор из vrs_top)
+    team_coach: str = ""  # команда Тренера — соперник
     moves: tuple[VetoMove, ...] = ()
 
     @classmethod
-    def start(cls, pool: tuple[str, ...] = ACTIVE_POOL) -> "VetoState":
-        return cls(pool=pool)
+    def start(
+        cls,
+        pool: tuple[str, ...] = ACTIVE_POOL,
+        *,
+        team_user: str = "",
+        team_coach: str = "",
+    ) -> "VetoState":
+        return cls(pool=pool, team_user=team_user, team_coach=team_coach)
+
+    @property
+    def has_teams(self) -> bool:
+        """Зафиксированы ли команды сторон (для экрана и сводки)."""
+        return bool(self.team_user or self.team_coach)
 
     @property
     def current_actor(self) -> Actor | None:

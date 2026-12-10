@@ -14,7 +14,8 @@ from typing import Literal
 
 from mcp.server.mcpserver import MCPServer
 
-from cs2agent.data import VrsEntry, load_callouts, load_vrs, load_weapons
+from cs2agent.data import VrsEntry, load_callouts, load_mapstats, load_vrs, load_weapons
+from cs2agent.mapstats import aggregate_team, norm_name as _norm
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -45,9 +46,8 @@ _WEAPON_SIDE = {
 
 _UTILITY_PRICES = (("Smoke Grenade", 300), ("Flashbang", 200), ("Flashbang", 200))
 
-
-def _norm(name: str) -> str:
-    return re.sub(r"[\s\-_\.]", "", name).lower()
+# сколько свежих матчей отдавать в team_map_stats (без подкачки истории)
+_RECENT_MATCHES = 8
 
 
 @functools.lru_cache(maxsize=1)
@@ -87,6 +87,17 @@ def _vrs_snapshots() -> list[tuple[str, Path]]:
         if m:
             snaps.append((m.group(1).replace("_", "-"), path))
     return snaps
+
+
+@functools.lru_cache(maxsize=1)
+def _mapstats() -> tuple:
+    path = DATA / "mapstats.json"
+    if not path.exists():
+        raise RuntimeError(
+            "Статистика карт не собрана: нет data/mapstats.json. "
+            "Запусти .venv/bin/python scripts/fetch_mapstats.py и повтори."
+        )
+    return tuple(load_mapstats(path))
 
 
 def _affordable(remaining: int, categories: tuple[str, ...], side: str) -> list:
@@ -237,6 +248,60 @@ def vrs_team_history(team: str) -> str:
     if not history:
         raise ValueError(f"Команда не найдена в истории VRS: {team!r}")
     return json.dumps(history, ensure_ascii=False)
+
+
+@mcp.tool()
+def team_map_stats(team: str, opponent: str = "") -> str:
+    """Статистика команды по картам на мейджорах: W/L на каждой карте + матчи.
+
+    Возвращает карты (wins/losses/winrate) и последние 8 матчей.
+    opponent — очные матчи двух команд; если очных не было, вернёт общую
+    статистику team с пометкой в note.
+    Источник: stage-страницы мейджоров Liquipedia (лицензия CC BY-SA).
+    """
+    matches = _mapstats()
+    note = "источник: stage-страницы мейджоров Liquipedia (CC BY-SA 3.0)"
+    if opponent:
+        wanted = {_norm(team), _norm(opponent)}
+        head_to_head = [
+            m
+            for m in matches
+            if {_norm(m.team1), _norm(m.team2)} == wanted
+        ]
+        if head_to_head:
+            matches = head_to_head
+        else:
+            note = (
+                f"очных матчей {team} — {opponent} в статистике нет; "
+                f"ниже общая статистика {team}. " + note
+            )
+    stats = aggregate_team(matches, team)
+    return json.dumps(
+        {
+            "team": stats.team,
+            "maps": [
+                {
+                    "map": s.map,
+                    "wins": s.wins,
+                    "losses": s.losses,
+                    "winrate": round(s.winrate, 2),
+                }
+                for s in stats.maps
+            ],
+            "matches": [
+                {
+                    "date": r.date,
+                    "tournament": r.tournament,
+                    "opponent": r.opponent,
+                    "result": r.result,
+                    "url": r.url,
+                }
+                for r in stats.matches[:_RECENT_MATCHES]
+            ],
+            "note": note,
+        },
+        ensure_ascii=False,
+    )
 
 
 @mcp.tool()

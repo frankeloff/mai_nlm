@@ -18,7 +18,11 @@ CITATION = (
     "https://liquipedia.net/counterstrike/ESL/One/2014/Cologne"
 )
 
-VETO_MESSAGES = ("сыграем veto, бан мираж", "пик Nuke", "бан Ancient")
+VETO_MESSAGES = (
+    "сыграем veto за Team Spirit против MOUZ, бан мираж",
+    "пик Nuke",
+    "бан Ancient",
+)
 
 
 def demo_index() -> CorpusIndex:
@@ -52,56 +56,115 @@ def chat_model() -> ScriptedModel:
 
 
 def veto_model() -> ScriptedModel:
-    """Полный BO3-veto: старт, ходы пользователя, handoff'ы к Тренеру."""
+    """Полный BO3-veto команда на команду: Тренер на статистике карт.
+
+    Перед каждым ходом Тренер зовёт team_map_stats (MCP) для обеих команд,
+    затем ходит с обоснованием цифрами. Сценарий требует MCP-сервер cs2-data
+    (``build_app(mcp=True)``).
+    """
     return ScriptedModel(
         [
-            [function_call(name="start_veto", arguments={}, call_id="v0")],
+            [
+                function_call(
+                    name="start_veto",
+                    arguments={"team": "Team Spirit", "opponent": "MOUZ"},
+                    call_id="v0",
+                )
+            ],
             [function_call(name="veto_move", arguments={"map_name": "мираж"}, call_id="v1")],
             [function_call(name="transfer_to_trener", arguments={}, call_id="h1")],
+            [
+                function_call(
+                    name="team_map_stats",
+                    arguments={"team": "MOUZ", "opponent": "Team Spirit"},
+                    call_id="s1",
+                )
+            ],
+            [
+                function_call(
+                    name="team_map_stats",
+                    arguments={"team": "Team Spirit"},
+                    call_id="s2",
+                )
+            ],
             [
                 function_call(
                     name="coach_veto_move",
                     arguments={
                         "map_name": "Inferno",
-                        "reason": "твоя сильная карта — не отдам её тебе",
+                        "reason": "у Team Spirit 6–1 на Inferno — баню их карту",
                     },
                     call_id="v2",
                 )
             ],
-            [assistant_message("Забанил Inferno — ваша сильная карта. Ваш пик.")],
+            [assistant_message("Забанил Inferno — у соперника 6–1 на ней. Ваш пик.")],
             [function_call(name="veto_move", arguments={"map_name": "Nuke"}, call_id="v3")],
             [function_call(name="transfer_to_trener", arguments={}, call_id="h2")],
+            [
+                function_call(
+                    name="team_map_stats",
+                    arguments={"team": "MOUZ", "opponent": "Team Spirit"},
+                    call_id="s3",
+                )
+            ],
             [
                 function_call(
                     name="coach_veto_move",
                     arguments={
                         "map_name": "Overpass",
-                        "reason": "наш комфортный пик — на нём мы сыграны",
+                        "reason": "наша карта: у MOUZ 7–3 на Overpass — пикую",
                     },
                     call_id="v4",
                 )
             ],
-            [assistant_message("Пикую Overpass — наш комфортный выбор.")],
+            [assistant_message("Пикую Overpass — у нас 7–3 на ней.")],
             [function_call(name="veto_move", arguments={"map_name": "Ancient"}, call_id="v5")],
             [function_call(name="transfer_to_trener", arguments={}, call_id="h3")],
+            [
+                function_call(
+                    name="team_map_stats",
+                    arguments={"team": "Team Spirit"},
+                    call_id="s4",
+                )
+            ],
             [
                 function_call(
                     name="coach_veto_move",
                     arguments={
                         "map_name": "Anubis",
-                        "reason": "убираю твою сильную — решающая останется на Dust II",
+                        "reason": "у Team Spirit 5–2 на Anubis — убираю, решающая Dust II",
                     },
                     call_id="v6",
                 )
             ],
-            [assistant_message("Баню Anubis. Решающая карта — Dust II. Удачи!")],
+            [assistant_message("Баню Anubis — у них 5–2. Решающая карта — Dust II. Удачи!")],
         ]
     )
 
 
-def build_app(model: ScriptedModel, model_name: str = "демо-LLM") -> ConsoleApp:
-    """Сценарий → приложение с инъектированной сессией (шов для Pilot)."""
-    session = AgentSession(model=model, index=demo_index())
+def build_app(
+    model: ScriptedModel,
+    model_name: str = "демо-LLM",
+    *,
+    mcp: bool = False,
+) -> ConsoleApp:
+    """Сценарий → приложение с инъектированной сессией (шов для Pilot).
+
+    mcp=True подключает реальный MCP-сервер cs2-data по stdio (нужен veto-
+    сценарию: Тренер зовёт team_map_stats). Тесты со сценарием veto обязаны
+    передавать mcp=True.
+    """
+    from agents.mcp import MCPServerStdio
+
+    from cs2agent.config import load_settings
+
+    server = None
+    if mcp:
+        settings = load_settings()
+        server = MCPServerStdio(
+            params={"command": settings.mcp_command, "args": list(settings.mcp_args)}
+        )
+    session = AgentSession(model=model, index=demo_index(), mcp_server=server)
     return ConsoleApp(session=session, model_name=model_name)
 
 

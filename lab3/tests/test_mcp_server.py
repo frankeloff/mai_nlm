@@ -49,6 +49,7 @@ async def test_server_exposes_expected_tools() -> None:
             "vrs_top",
             "vrs_team",
             "vrs_team_history",
+            "team_map_stats",
             "map_callouts",
         } <= names
 
@@ -139,5 +140,40 @@ async def test_map_callouts_unknown_map_is_error() -> None:
     async with mcp_session() as session:
         result = await session.call_tool(
             "map_callouts", {"map_name": "de_nuke_old", "lang": "ru"}
+        )
+    assert result.is_error
+
+
+needs_mapstats = pytest.mark.skipif(
+    not (ROOT / "data" / "mapstats.json").exists(), reason="нет mapstats.json"
+)
+
+
+@needs_mapstats
+async def test_team_map_stats_known_team() -> None:
+    async with mcp_session() as session:
+        stats = await call(session, "team_map_stats", {"team": "MOUZ"})
+    assert stats["team"] == "MOUZ"
+    assert stats["maps"], "нет статистики по картам"
+    assert all({"map", "wins", "losses", "winrate"} <= set(s) for s in stats["maps"])
+    assert stats["matches"], "нет списка матчей"
+    assert all("url" in m and "opponent" in m for m in stats["matches"])
+
+
+@needs_mapstats
+async def test_team_map_stats_head_to_head_filter() -> None:
+    async with mcp_session() as session:
+        stats = await call(
+            session, "team_map_stats", {"team": "MOUZ", "opponent": "Team Spirit"}
+        )
+    assert stats["matches"], "нет очных матчей MOUZ — Team Spirit"
+    assert {m["opponent"] for m in stats["matches"]} == {"Team Spirit"}
+
+
+@needs_mapstats
+async def test_team_map_stats_unknown_team_is_error() -> None:
+    async with mcp_session() as session:
+        result = await session.call_tool(
+            "team_map_stats", {"team": "Команда мечты"}
         )
     assert result.is_error
