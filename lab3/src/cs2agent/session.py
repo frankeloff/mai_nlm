@@ -9,6 +9,7 @@ from __future__ import annotations
 import json
 from collections import deque
 from dataclasses import dataclass, replace
+from pathlib import Path
 from types import SimpleNamespace
 from typing import AsyncIterator, Literal
 
@@ -16,6 +17,8 @@ from agents import Agent, Runner
 from agents import function_tool
 from agents.mcp import MCPServerStdio
 
+from cs2agent.data import load_mapstats
+from cs2agent.mapstats import aggregate_team
 from cs2agent.rag import CorpusIndex
 from cs2agent.skills import Skill, SkillLibrary
 from cs2agent.veto import InvalidVetoMove, VetoState, parse_user_move
@@ -38,10 +41,74 @@ PERSONA = """\
   команду из vrs_top). Затем вызови start_veto(team, opponent). Ходы
   пользователя принимай инструментом veto_move (карта из его сообщения,
   например «бан мираж»). Если результат инструмента говорит, что теперь ход
-  Тренера — сделай handoff к агенту Trener и дождись его хода.
+  Тренера — сделай handoff к агенту Trener и дождись его хода. Ход Тренера
+  НИКОГДА не делай сам: инструмента coach_veto_move у тебя нет — это инструмент
+  агента Trener, вызовешь — получишь ошибку. После хода пользователя, если
+  следующий ход Тренера, сразу transfer_to_trener.
 - Не выдумывай матчи и результаты: если данных нет — так и скажи.
 - Прогнозы давай как рассуждение поверх рейтингов и истории, с оговорками.
 """
+
+# --- страховка хода Тренера: детерминированная стратегия на статистике ---
+
+_MAPSTATS_PATH = Path(__file__).resolve().parents[2] / "data" / "mapstats.json"
+_mapstats_cache: list | None = None  # кэш матчей (тесты могут подменить)
+
+
+def _winrates(team: str, remaining: tuple[str, ...]) -> dict[str, tuple[int, int]]:
+    """W/L команды по оставшимся картам (без данных — пусто)."""
+    if _mapstats_cache is None:
+        try:
+            loaded: list = load_mapstats(_MAPSTATS_PATH)
+        except FileNotFoundError:
+            loaded = []
+        globals()["_mapstats_cache"] = loaded
+    try:
+        stats = aggregate_team(_mapstats_cache, team)
+    except ValueError:  # команды нет в статистике
+        return {}
+    return {
+        s.map: (s.wins, s.losses)
+        for s in stats.maps
+        if s.map in remaining and s.matches
+    }
+
+
+def coach_fallback_move(state: VetoState) -> tuple[str, str, str] | None:
+    """Ход Тренера без LLM: бан сильнейшей карты соперника, пик своей.
+
+    Страховка на случай, когда субагент-Тренер не сделал ход (ответил
+    текстом или промолчал): veto обязано двигаться, иначе сессия зависает
+    на «ход Тренера». Стратегия та же, что в промпте Тренера, но на числах:
+    бан — карта соперника с лучшим winrate, пик — своя с лучшим winrate.
+    """
+    if state.is_finished or state.current_actor != "coach":
+        return None
+    remaining = state.remaining_maps
+    if not remaining:
+        return None
+    action = state.expected_action
+    mine = _winrates(state.team_coach, remaining)
+    theirs = _winrates(state.team_user, remaining)
+    if action == "ban":
+        # бань сильнейшее соперника; своих карт не касаемся
+        pool = theirs
+        who = f"у {state.team_user or 'соперника'}"
+    else:
+        pool = mine
+        who = "у нас"
+    if pool:
+        map_name = max(
+            pool, key=lambda m: pool[m][0] / (pool[m][0] + pool[m][1])
+        )
+        w, l = pool[map_name]
+        pct = round(100 * w / (w + l))
+        reason = f"{who} {w}–{l} ({pct}%) на мейджорах"
+    else:
+        map_name = remaining[0]
+        reason = "данных по статистике нет — решение по составу пула"
+    return action, map_name, reason
+
 
 def trener_instructions(team_user: str = "", team_coach: str = "") -> str:
     """Промпт субагента «Тренера»: стратегия на статистике карт обеих команд."""
@@ -66,6 +133,10 @@ def trener_instructions(team_user: str = "", team_coach: str = "") -> str:
 
 Ход делай инструментом coach_veto_move (карта + reason с цифрами),
 затем обоснуй выбор одной-двумя фразами и передай слово пользователю.
+
+ЖЁСТКОЕ ПРАВИЛО: пока ход не сделан, отвечай ТОЛЬКО вызовами инструментов
+(сначала team_map_stats, затем coach_veto_move). Текст без вызова инструмента
+на этом этапе запрещён — «Слово Тренеру» уже сказано, жди не тебя.
 """
 
 
@@ -300,7 +371,10 @@ class AgentSession:
             who = "пользователь" if state.current_actor == "user" else "Тренер"
             lines.append(f"Следующий ход ({state.expected_action}) — {who}.")
             if state.current_actor == "coach":
-                lines.append("Ход Тренера: сделай handoff к агенту Trener.")
+                lines.append(
+                    "Ход Тренера: НЕ делай его ход сам (coach_veto_move тебе недоступен) — "
+                    "сразу сделай handoff к агенту Trener (transfer_to_trener) и дождись его хода."
+                )
         return "\n".join(lines)
 
     # --- состояние ---
@@ -355,14 +429,20 @@ class AgentSession:
 
         Имя ``Trener`` — транслит: SDK требует ASCII для имени handoff-инструмента
         (``transfer_to_trener``); личность агента — «Тренер» из глоссария.
-        Промпт строится от команд текущего veto; MCP-сервер подключён, чтобы
-        Тренер сам смотрел статистику карт (team_map_stats) перед ходами.
+        Промпт — callable: вычисляется в момент хода Тренера (после start_veto),
+        поэтому команды сторон попадают в него даже в том же ходе, что и старт
+        veto. MCP-сервер подключён, чтобы Тренер сам смотрел статистику карт
+        (team_map_stats) перед ходами.
         """
+
+        async def coach_prompt(_run_context, _agent) -> str:
+            return self.coach_instructions
+
         return Agent(
             name="Trener",
             handoff_description="Субагент «Тренер»: делает ход соперника в map-veto",
             model=self._model,
-            instructions=self.coach_instructions,
+            instructions=coach_prompt,
             tools=self._veto_tools.coach,
             mcp_servers=[self._mcp] if self._mcp is not None else [],
         )
@@ -391,7 +471,9 @@ class AgentSession:
         try:
             agent = self._build_agent()
             result = Runner.run_streamed(
-                agent, self._history + [{"role": "user", "content": message}]
+                agent,
+                self._history + [{"role": "user", "content": message}],
+                max_turns=25,
             )
             async for event in result.stream_events():
                 translated = _translate(event)
@@ -400,6 +482,14 @@ class AgentSession:
                 while self._veto_events:
                     yield self._veto_events.popleft()
             self._history = result.to_input_list()
+            # страховка: субагент-Тренер не всегда делает ход (отвечает
+            # текстом вместо инструмента) — veto обязано двигаться, поэтому
+            # незакрытый ход Тренера сессия доигрывает детерминированно
+            if self._veto is not None:
+                fallback = coach_fallback_move(self._veto)
+                if fallback is not None:
+                    action, map_name, reason = fallback
+                    self._commit_veto("coach", action, map_name, reason=reason)
         except Exception as exc:  # noqa: BLE001 — событие ошибки часть шва
             yield SessionEvent(type="error", text=str(exc))
             return

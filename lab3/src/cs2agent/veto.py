@@ -205,11 +205,15 @@ def parse_user_move(text: str, state: VetoState) -> VetoMove:
         action = "pick"
 
     map_name: str | None = None
-    for w in words:
-        if w in _BAN_WORDS or w in _PICK_WORDS:
+    # сперва пробуем карту целиком («Dust II» — единственная карта из двух
+    # слов: по одному слову она не разрешается), затем отдельные слова
+    candidates = [" ".join(w for w in words if w not in _BAN_WORDS and w not in _PICK_WORDS)]
+    candidates += [w for w in words if w not in _BAN_WORDS and w not in _PICK_WORDS]
+    for candidate in candidates:
+        if not candidate:
             continue
         try:
-            map_name = state.resolve_map(w)
+            map_name = state.resolve_map(candidate)
             break
         except InvalidVetoMove:
             continue

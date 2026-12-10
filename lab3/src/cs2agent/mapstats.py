@@ -25,6 +25,8 @@ _MAP = re.compile(
 )
 _DATE = re.compile(r"\|date=([^-|}]+)")
 _HALF_SCORE = re.compile(r"\|t(1|2)(t|ct)=(\d+)")
+# овертаймы: |o1t1t=…|o1t1ct=…|o1t2t=… (номер OT × команда × сторона)
+_OT_SCORE = re.compile(r"\|o\d+t(1|2)(t|ct)=(\d+)")
 
 
 def norm_name(name: str) -> str:
@@ -32,7 +34,28 @@ def norm_name(name: str) -> str:
     return re.sub(r"[\s\-_\.]", "", name).lower()
 
 
-_norm = norm_name
+# organizational words that are not part of a team's distinctive name
+_ORG_WORDS = ("team", "esports", "gaming", "clan", "sports")
+
+# well-known Liquipedia short pages/abbreviations that cannot be derived
+# from the full name (full names cover the rest via alias_keys)
+SHORT_ALIASES = {
+    "navi": "Natus Vincere",
+    "vit": "Team Vitality",
+    "nip": "Ninjas in Pyjamas",
+    "1w": "1w Team",
+    "100t": "100 Thieves",
+}
+
+
+def alias_keys(name: str) -> list[str]:
+    """Canonical name → all alias keys: full and without organizational words.
+
+    «Team Spirit» → ['teamspirit', 'spirit']; «G2 Esports» → ['g2esports', 'g2'].
+    """
+    full = norm_name(name)
+    stripped = re.sub("|".join(_ORG_WORDS), "", full)
+    return list(dict.fromkeys(k for k in (full, stripped) if k))
 
 
 def _canonical(name: str, aliases: Mapping[str, str]) -> str:
@@ -40,7 +63,7 @@ def _canonical(name: str, aliases: Mapping[str, str]) -> str:
 
     Неизвестные имена остаются как есть — с заглавной буквы.
     """
-    key = _norm(name)
+    key = norm_name(name)
     if key in aliases:
         return aliases[key]
     return " ".join(w.capitalize() if len(w) > 3 else w.upper() for w in name.split())
@@ -137,8 +160,11 @@ def parse_matches(
             halves = {(t, side): int(v) for t, side, v in _HALF_SCORE.findall(params)}
             if not all(k in halves for k in (("1", "t"), ("1", "ct"), ("2", "t"), ("2", "ct"))):
                 continue  # счёта нет (не играли/воковер) — не статистика
-            s1 = halves[("1", "t")] + halves[("1", "ct")]
-            s2 = halves[("2", "t")] + halves[("2", "ct")]
+            # овертаймы добивают счёт до победных 13+: |o1t1t=… и т.д.
+            for t, _side, v in _OT_SCORE.findall(params):
+                halves[(t, "ot")] = halves.get((t, "ot"), 0) + int(v)
+            s1 = sum(v for (t, _s), v in halves.items() if t == "1")
+            s2 = sum(v for (t, _s), v in halves.items() if t == "2")
             maps.append(MapResult(map=map_m.group(1).strip(), score1=s1, score2=s2))
         if not maps:
             continue

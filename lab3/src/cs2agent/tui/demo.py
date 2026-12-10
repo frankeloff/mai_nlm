@@ -19,9 +19,9 @@ CITATION = (
 )
 
 VETO_MESSAGES = (
-    "сыграем veto за Team Spirit против MOUZ, бан мираж",
-    "пик Nuke",
-    "бан Ancient",
+    "сыграем veto за Spirit против MOUZ, бан Ancient",
+    "пик Mirage",
+    "бан Dust II",
 )
 
 
@@ -59,31 +59,33 @@ def veto_model() -> ScriptedModel:
     """Полный BO3-veto команда на команду: Тренер на статистике карт.
 
     Перед каждым ходом Тренер зовёт team_map_stats (MCP) для обеих команд,
-    затем ходит с обоснованием цифрами. Сценарий требует MCP-сервер cs2-data
-    (``build_app(mcp=True)``).
+    затем ходит с обоснованием цифрами. Все цифры — реальные, из
+    data/mapstats.json (статистика Spirit и MOUZ по мейджорам). Сценарий
+    требует MCP-сервер cs2-data (``build_app(mcp=True)``).
     """
     return ScriptedModel(
         [
             [
                 function_call(
                     name="start_veto",
-                    arguments={"team": "Team Spirit", "opponent": "MOUZ"},
+                    arguments={"team": "Spirit", "opponent": "MOUZ"},
                     call_id="v0",
                 )
             ],
-            [function_call(name="veto_move", arguments={"map_name": "мираж"}, call_id="v1")],
+            # ход 1 (бан): убираю Ancient — там MOUZ сильнее (2–1 против наших 1–2)
+            [function_call(name="veto_move", arguments={"map_name": "Ancient"}, call_id="v1")],
             [function_call(name="transfer_to_trener", arguments={}, call_id="h1")],
             [
                 function_call(
                     name="team_map_stats",
-                    arguments={"team": "MOUZ", "opponent": "Team Spirit"},
+                    arguments={"team": "MOUZ", "opponent": "Spirit"},
                     call_id="s1",
                 )
             ],
             [
                 function_call(
                     name="team_map_stats",
-                    arguments={"team": "Team Spirit"},
+                    arguments={"team": "Spirit"},
                     call_id="s2",
                 )
             ],
@@ -91,19 +93,20 @@ def veto_model() -> ScriptedModel:
                 function_call(
                     name="coach_veto_move",
                     arguments={
-                        "map_name": "Inferno",
-                        "reason": "у Team Spirit 6–1 на Inferno — баню их карту",
+                        "map_name": "Nuke",
+                        "reason": "у Spirit 2–3 на Nuke, у нас 1–3 — баню их карту",
                     },
                     call_id="v2",
                 )
             ],
-            [assistant_message("Забанил Inferno — у соперника 6–1 на ней. Ваш пик.")],
-            [function_call(name="veto_move", arguments={"map_name": "Nuke"}, call_id="v3")],
+            [assistant_message("Забанил Nuke — у них 2–3, у нас 1–3. Ваш пик.")],
+            # ход 2 (пик): Mirage — наша лучшая из оставшихся (Spirit 2–3, MOUZ 5–11)
+            [function_call(name="veto_move", arguments={"map_name": "Mirage"}, call_id="v3")],
             [function_call(name="transfer_to_trener", arguments={}, call_id="h2")],
             [
                 function_call(
                     name="team_map_stats",
-                    arguments={"team": "MOUZ", "opponent": "Team Spirit"},
+                    arguments={"team": "MOUZ", "opponent": "Spirit"},
                     call_id="s3",
                 )
             ],
@@ -111,19 +114,20 @@ def veto_model() -> ScriptedModel:
                 function_call(
                     name="coach_veto_move",
                     arguments={
-                        "map_name": "Overpass",
-                        "reason": "наша карта: у MOUZ 7–3 на Overpass — пикую",
+                        "map_name": "Inferno",
+                        "reason": "наша лучшая из оставшихся: 6–3 на Inferno, у Spirit данных нет",
                     },
                     call_id="v4",
                 )
             ],
-            [assistant_message("Пикую Overpass — у нас 7–3 на ней.")],
-            [function_call(name="veto_move", arguments={"map_name": "Ancient"}, call_id="v5")],
+            [assistant_message("Пикую Inferno — у нас 6–3, у Spirit матчей на ней нет.")],
+            # ход 3 (бан): Dust II — там у MOUZ 2–5, у нас 1–1
+            [function_call(name="veto_move", arguments={"map_name": "Dust II"}, call_id="v5")],
             [function_call(name="transfer_to_trener", arguments={}, call_id="h3")],
             [
                 function_call(
                     name="team_map_stats",
-                    arguments={"team": "Team Spirit"},
+                    arguments={"team": "Spirit"},
                     call_id="s4",
                 )
             ],
@@ -131,13 +135,13 @@ def veto_model() -> ScriptedModel:
                 function_call(
                     name="coach_veto_move",
                     arguments={
-                        "map_name": "Anubis",
-                        "reason": "у Team Spirit 5–2 на Anubis — убираю, решающая Dust II",
+                        "map_name": "Overpass",
+                        "reason": "наш Overpass 1–2 — убираю; решающая Anubis, там у обеих статистики нет",
                     },
                     call_id="v6",
                 )
             ],
-            [assistant_message("Баню Anubis — у них 5–2. Решающая карта — Dust II. Удачи!")],
+            [assistant_message("Баню Overpass — у нас 1–2. Решающая Anubis, без статистики у обеих. Удачи!")],
         ]
     )
 

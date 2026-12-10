@@ -19,9 +19,11 @@ from __future__ import annotations
 
 import argparse
 import asyncio
+import json
 import re
 import sys
 import time
+from collections.abc import Callable
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -77,24 +79,94 @@ TITLE_CARDS: list[tuple[str, str]] = [
     (
         "Итоги",
         "весь цикл рассуждений виден в трассировке; факты — с источниками.\n"
-        "Подробнее: README.md и REPORT.md · тесты: pytest (75 зелёных)",
+        "Подробнее: README.md и REPORT.md · тесты: pytest (98 зелёных)",
     ),
 ]
 
+# --- адаптивные veto-сообщения: ход по фактическому состоянию и статистике ---
+
+_WL_CACHE: dict[str, dict[str, tuple[int, int]]] | None = None
+
+
+def _wl_by_team() -> dict[str, dict[str, tuple[int, int]]]:
+    """W/L команд по картам из data/mapstats.json (кэш на модуль)."""
+    global _WL_CACHE
+    if _WL_CACHE is None:
+        data = json.loads((ROOT / "data" / "mapstats.json").read_text())
+        agg: dict[str, dict[str, tuple[int, int]]] = {}
+        for m in data["matches"]:
+            for mp in m["maps"]:
+                for team, own, other in (
+                    (m["team1"], mp["score1"], mp["score2"]),
+                    (m["team2"], mp["score2"], mp["score1"]),
+                ):
+                    w, l = agg.setdefault(team, {}).get(mp["map"], (0, 0))
+                    if own > other:
+                        w += 1
+                    elif other > own:
+                        l += 1
+                    agg[team][mp["map"]] = (w, l)
+        _WL_CACHE = agg
+    return _WL_CACHE
+
+
+def _team_maps(needle: str) -> dict[str, tuple[int, int]]:
+    """Статистика первой команды, чьё имя содержит needle (регистр неважен)."""
+    for team, maps in _wl_by_team().items():
+        if needle.lower() in team.lower():
+            return maps
+    return {}
+
+
+def _winrate(maps: dict[str, tuple[int, int]], map_name: str) -> float | None:
+    w, l = maps.get(map_name, (0, 0))
+    return w / (w + l) if w + l else None
+
+
+def _best_for(team: str, remaining: tuple[str, ...]) -> str:
+    """Карта из remaining с лучшим winrate команды (без данных — последняя)."""
+    maps = _team_maps(team)
+    rated = [(wr, m) for m in remaining if (wr := _winrate(maps, m)) is not None]
+    if rated:
+        return max(rated)[1]
+    return remaining[-1]
+
+
+def _adaptive_pick(app: "ConsoleApp") -> str:
+    """Пик пользователя: лучшая карта Spirit из оставшихся в пуле."""
+    state = app.session._veto
+    remaining = state.remaining_maps if state else ()
+    if not remaining:
+        return "пик Mirage"  # недостижимо: veto уже начато ходом раньше
+    return f"пик {_best_for('Spirit', remaining)}"
+
+
+def _adaptive_ban(app: "ConsoleApp") -> str:
+    """Бан пользователя: самая опасная карта MOUZ из оставшихся."""
+    state = app.session._veto
+    remaining = state.remaining_maps if state else ()
+    if not remaining:
+        return "бан Nuke"
+    return f"бан {_best_for('MOUZ', remaining)}"
+
+
 # ходы демо: (сообщение, сколько держать итоговый кадр, с)
-REAL_PLAN: list[tuple[str, float]] = [
+# veto-сообщения — callable: вычисляются по фактическому состоянию veto на
+# момент хода, поэтому план не ломается, если Тренер забанит не ту карту,
+# что в сценарии (реальный ход модели непредсказуем)
+REAL_PLAN: list[tuple[str | Callable[["ConsoleApp"], str], float]] = [
     ("кто выиграл ESL One Cologne 2014?", 12.0),
     ("что купить на второй раунд при бюджете 3000$?", 12.0),
-    ("сыграем veto за Team Spirit против MOUZ, бан мираж", 10.0),
-    ("пик Nuke", 9.0),
-    ("бан Ancient", 10.0),
-    ("подключи скилл match-preview и сделай превью матча Team Spirit против MOUZ", 14.0),
+    ("сыграем veto за Spirit против MOUZ, бан Ancient", 10.0),
+    (_adaptive_pick, 9.0),
+    (_adaptive_ban, 10.0),
+    ("подключи скилл match-preview и сделай превью матча Spirit против MOUZ", 14.0),
 ]
 
 DEMO_PLAN: list[tuple[str, float]] = [
-    ("сыграем veto за Team Spirit против MOUZ, бан мираж", 6.0),
-    ("пик Nuke", 6.0),
-    ("бан Ancient", 7.0),
+    ("сыграем veto за Spirit против MOUZ, бан Ancient", 6.0),
+    ("пик Mirage", 6.0),
+    ("бан Dust II", 7.0),
 ]
 
 
@@ -285,7 +357,12 @@ def _app_real() -> ConsoleApp:
     return ConsoleApp(session=session, model_name=settings.model_name)
 
 
-async def _record(plan: list[tuple[str, float]], app: ConsoleApp, *, demo: bool) -> Path:
+async def _record(
+    plan: list[tuple[str | Callable[["ConsoleApp"], str], float]],
+    app: ConsoleApp,
+    *,
+    demo: bool,
+) -> Path:
     rec = Recorder(app)
     async with app.run_test(size=(WIDTH, HEIGHT)) as pilot:
         await pilot.pause()
@@ -301,7 +378,8 @@ async def _record(plan: list[tuple[str, float]], app: ConsoleApp, *, demo: bool)
 
         add_card()  # заставка
 
-        for i, (message, hold) in enumerate(plan):
+        for i, (entry, hold) in enumerate(plan):
+            message = entry(app) if callable(entry) else entry
             await rec.type_message(pilot, message)
             await rec.run_turn(pilot, message, hold)
             # титры между смысловыми блоками: после RAG-вопроса, после MCP-вопроса,

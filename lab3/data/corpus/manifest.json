@@ -480,5 +480,13 @@
     "file": "corpus/liquipedia/Imperial.wikitext",
     "url": "https://liquipedia.net/counterstrike/Imperial",
     "fetched_at": "2026-12-10T01:00:00+00:00"
+  },
+  {
+    "kind": "mapstats",
+    "file": "mapstats.json",
+    "url": "https://liquipedia.net/counterstrike/Category:Majors (stage-страницы)",
+    "license": "CC BY-SA 3.0",
+    "fetched_at": "2026-12-10T18:01:36+00:00",
+    "partial": true
   }
 ]

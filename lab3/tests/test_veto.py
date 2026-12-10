@@ -115,6 +115,11 @@ def test_parse_en_and_de_notation() -> None:
     assert parse_user_move("пик de_overpass", VetoState.start()).map == "Overpass"
 
 
+def test_parse_two_word_map_name() -> None:
+    """«Dust II» — карта из двух слов: распознаётся целиком, не по словам."""
+    assert parse_user_move("бан Dust II", VetoState.start()).map == "Dust II"
+
+
 def test_parse_action_defaults_to_expected() -> None:
     # без слова «бан»/«пик» действие берётся из ожидаемого по порядку
     move = parse_user_move("мираж", VetoState.start())
@@ -275,6 +280,180 @@ def test_coach_agent_gets_mcp_server() -> None:
         model=ScriptedModel([]), index=index, mcp_server=server
     )
     assert session._build_coach_agent().mcp_servers, "у Тренера нет MCP-сервера"
+
+
+def test_veto_summary_forbids_playing_coach_move() -> None:
+    """Регрессия видеопрогона: на ходе Тренера инструмент обязан явно запретить
+    главному агенту делать этот ход самому (он звал coach_veto_move и ловил
+    ошибку «tool not found», из-за чего ход Тренера выпадал из turno) —
+    и указать на handoff к агенту Trener.
+    """
+    from cs2agent.session import AgentSession
+    from cs2agent.veto import VetoMove, VetoState
+
+    session = AgentSession.__new__(AgentSession)  # только сводка, без I/O
+    session._veto = VetoState.start(team_user="Team Spirit", team_coach="MOUZ")
+    from dataclasses import replace
+
+    session._veto = replace(
+        session._veto,
+        moves=(VetoMove(actor="user", action="ban", map="Ancient", reason=""),),
+    )
+    summary = session._veto_summary()
+    assert "coach_veto_move" in summary and "НЕ делай" in summary
+    assert "transfer_to_trener" in summary
+    assert "handoff" in summary
+
+
+def test_coach_fallback_bans_opponents_best_and_picks_own(monkeypatch) -> None:
+    """Страховка хода Тренера: бан — сильнейшая карта соперника, пик — своя."""
+    from cs2agent import session as session_mod
+    from cs2agent.mapstats import MapMatch, MapResult
+    from cs2agent.session import coach_fallback_move
+    from cs2agent.veto import VetoMove, VetoState
+    from dataclasses import replace
+
+    def match(loser: str, winner: str, map_name: str) -> MapMatch:
+        return MapMatch(
+            date="d",
+            url="u",
+            team1=loser,
+            team2=winner,
+            maps=(MapResult(map=map_name, score1=5, score2=16),),
+        )
+
+    # Spirit сильнее всех на Mirage (2-0), слабее на Nuke (0-2);
+    # MOUZ сильна на Inferno (2-0)
+    matches = [
+        match("MOUZ", "Spirit", "Mirage"),
+        match("MOUZ", "Spirit", "Mirage"),
+        match("Spirit", "MOUZ", "Nuke"),
+        match("Spirit", "MOUZ", "Nuke"),
+        match("Spirit", "MOUZ", "Inferno"),
+        match("Spirit", "MOUZ", "Inferno"),
+    ]
+    monkeypatch.setattr(session_mod, "_mapstats_cache", matches)
+
+    state = VetoState.start(team_user="Spirit", team_coach="MOUZ")
+    # ход 2 Тренера — бан: Mirage у Spirit 2–0, банить нужно её
+    state = replace(state, moves=(
+        VetoMove(actor="user", action="ban", map="Ancient", reason=""),
+    ))
+    action, map_name, reason = coach_fallback_move(state)
+    assert (action, map_name) == ("ban", "Mirage")
+    assert "2–0" in reason
+    # ход 4 Тренера — пик: своя сильнейшая Inferno (2–0)
+    state = replace(state, moves=(
+        VetoMove(actor="user", action="ban", map="Ancient", reason=""),
+        VetoMove(actor="coach", action="ban", map="Mirage", reason=""),
+        VetoMove(actor="user", action="pick", map="Nuke", reason=""),
+    ))
+    action, map_name, reason = coach_fallback_move(state)
+    assert (action, map_name) == ("pick", "Inferno")
+    assert "2–0" in reason
+    # не ход Тренера или veto завершено — страховка молчит
+    finished = replace(state, moves=state.moves + (
+        VetoMove(actor="coach", action="pick", map="Inferno", reason=""),
+        VetoMove(actor="user", action="ban", map="Overpass", reason=""),
+        VetoMove(actor="coach", action="ban", map="Anubis", reason=""),
+    ))
+    assert coach_fallback_move(finished) is None
+
+
+async def test_coach_fallback_completes_stalled_veto(monkeypatch) -> None:
+    """Субагент-Тренер ответил текстом без хода — сессия доигрывает его ход.
+
+    Регрессия реальных прогонов deepseek-flash: Тренер дважды игнорировал
+    правило «до хода — только инструменты», veto зависало на «ход Тренера».
+    """
+    from agents.testing import ScriptedModel, assistant_message, function_call
+
+    from cs2agent import session as session_mod
+    from cs2agent.mapstats import MapMatch, MapResult
+    from cs2agent.rag import CorpusIndex, Doc, HashEmbedder
+    from cs2agent.session import AgentSession
+
+    index = CorpusIndex.build(
+        [Doc(title="x", url="https://example.com/x", text="текст")],
+        embedder=HashEmbedder(dim=64),
+    )
+    monkeypatch.setattr(
+        session_mod,
+        "_mapstats_cache",
+        [MapMatch(
+            date="d", url="u", team1="MOUZ", team2="Spirit",
+            maps=(MapResult(map="Mirage", score1=5, score2=16),),
+        )],
+    )
+    # модель: старт veto, ход пользователя, handoff… и Тренер «молчит» —
+    # финальный текст без coach_veto_move
+    model = ScriptedModel(
+        [
+            [function_call(name="start_veto", arguments={
+                "team": "Spirit", "opponent": "MOUZ"
+            }, call_id="v0")],
+            [function_call(name="veto_move", arguments={
+                "map_name": "Ancient"
+            }, call_id="v1")],
+            [assistant_message("Слово Тренеру. Жду его бан.")],
+        ]
+    )
+    session = AgentSession(model=model, index=index)
+    events = []
+    async with session:
+        async for event in session.send("сыграем veto за Spirit против MOUZ, бан Ancient"):
+            events.append(event)
+    state = session.veto_state
+    assert state is not None and len(state.moves) == 2, "ход Тренера не доигран"
+    assert state.moves[1].actor == "coach" and state.moves[1].action == "ban"
+    assert state.moves[1].map == "Mirage"  # сильнейшая карта Spirit в синтетике
+    assert any(e.type == "veto" for e in events), "ход страховки не попал в поток"
+
+
+async def test_coach_instructions_evaluated_at_handoff_time() -> None:
+    """Промпт Тренера вычисляется в момент его хода, а не в начале хода сессии.
+
+    Регрессия: в ходе «сыграем veto за X против Y, бан Z» агент строится до
+    start_veto — зашитая строка промпта оставала бы Тренера без команд.
+    Callable-инструкции SDK вычисляет при заходе в субагента — команды уже
+    зафиксированы start_veto.
+    """
+    import inspect
+
+    from agents.testing import ScriptedModel, assistant_message, function_call
+
+    from cs2agent.rag import CorpusIndex, Doc, HashEmbedder
+    from cs2agent.session import AgentSession
+
+    index = CorpusIndex.build(
+        [Doc(title="x", url="https://example.com/x", text="текст")],
+        embedder=HashEmbedder(dim=64),
+    )
+    model = ScriptedModel(
+        [
+            [function_call(name="start_veto", arguments={"team": "Spirit", "opponent": "MOUZ"}, call_id="v0")],
+            [assistant_message("Veto начато. Твой бан.")],
+        ]
+    )
+    session = AgentSession(model=model, index=index)
+    async with session:
+        coach = session._build_agent().handoffs[0]
+        assert callable(coach.instructions), "промпт Тренера не callable — устареет"
+        prompt = coach.instructions(None, coach)
+        if inspect.isawaitable(prompt):
+            prompt = await prompt
+        assert "Spirit" not in prompt, "до start_veto команд в промпте быть не должно"
+
+        async for _event in session.send("сыграем veto за Spirit против MOUZ"):
+            pass
+        # после start_veto тот же callable отдаёт промпт с командами:
+        # именно так SDK вычислит его в момент хода Тренера внутри этого хода
+        prompt = coach.instructions(None, coach)
+        if inspect.isawaitable(prompt):
+            prompt = await prompt
+        assert "Spirit" in prompt and "MOUZ" in prompt, (
+            "промпт Тренера застрял без команд — Тренер получит мусорный промпт"
+        )
 
 
 async def test_full_veto_dialogue_through_session() -> None:

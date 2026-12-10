@@ -164,10 +164,10 @@ async def test_team_map_stats_known_team() -> None:
 async def test_team_map_stats_head_to_head_filter() -> None:
     async with mcp_session() as session:
         stats = await call(
-            session, "team_map_stats", {"team": "MOUZ", "opponent": "Team Spirit"}
+            session, "team_map_stats", {"team": "MOUZ", "opponent": "Spirit"}
         )
-    assert stats["matches"], "нет очных матчей MOUZ — Team Spirit"
-    assert {m["opponent"] for m in stats["matches"]} == {"Team Spirit"}
+    assert stats["matches"], "нет очных матчей MOUZ — Spirit"
+    assert {m["opponent"] for m in stats["matches"]} == {"Spirit"}
 
 
 @needs_mapstats

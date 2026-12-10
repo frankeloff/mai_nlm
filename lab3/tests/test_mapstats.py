@@ -11,7 +11,7 @@ from pathlib import Path
 import pytest
 
 from cs2agent.data import load_mapstats
-from cs2agent.mapstats import aggregate_team, parse_matches
+from cs2agent.mapstats import MapResult, aggregate_team, parse_matches
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -110,6 +110,36 @@ def test_aggregate_unknown_team_hint_lists_known() -> None:
     with pytest.raises(ValueError, match="BB Team") as exc:
         aggregate_team(matches, "Natus Vincere")
     assert "Проверь написание" in str(exc.value), "нет подсказки об опечатке"
+
+
+def test_alias_keys_strip_org_words() -> None:
+    """«Team Spirit» матчится и по полному ключу, и по короткому «spirit»."""
+    from cs2agent.mapstats import alias_keys
+
+    assert alias_keys("Team Spirit") == ["teamspirit", "spirit"]
+    assert alias_keys("G2 Esports") == ["g2esports", "g2"]
+    assert alias_keys("MOUZ") == ["mouz"]
+
+
+OT_FIXTURE = """
+{{Match
+\t|opponent1={{TeamOpponent|legacy}}|opponent2={{TeamOpponent|navi}}
+\t|date=December 4, 2026 - 21:30 {{Abbr/SGT}} |finished=true
+\t|map1={{Map|map=Ancient|finished=true
+\t\t|t1firstside=ct|t1t=6|t1ct=6|t2t=6|t2ct=6
+\t\t|o1t1firstside=t|o1t1t=1|o1t1ct=0|o1t2t=2|o1t2ct=2
+\t\t|stats=245411}}
+\t}}
+"""
+
+
+def test_parse_overtime_counts_into_final_score() -> None:
+    """Овертаймы (|o1t1t=…) добивают счёт: 12:12 + OT → 13:16, не 12:12."""
+    matches = parse_matches(OT_FIXTURE, url="u", aliases={"navi": "Natus Vincere"})
+    assert len(matches) == 1
+    assert list(matches[0].maps) == [
+        MapResult(map="Ancient", score1=13, score2=16)
+    ]
 
 
 def test_load_mapstats_roundtrip(tmp_path: Path) -> None:

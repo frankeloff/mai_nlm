@@ -218,3 +218,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# отладочный артефакт сухого прогона видео
+images/demo-dryrun.svg
+
+# кэш ответов Liquipedia (краулер mapstats, переживает rate-limit)
+data/cache/

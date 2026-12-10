@@ -192,7 +192,7 @@ class ConsoleApp(App[None]):
             return (
                 "Veto не начато.\n\n"
                 "Скажи «сыграем veto за <команду> против <команды>» —\n"
-                "например, за Team Spirit против MOUZ\n"
+                "например, за Spirit против MOUZ\n"
                 "против субагента-«Тренера»."
             )
         taken = {m.map for m in state.moves}
